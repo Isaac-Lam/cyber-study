@@ -321,6 +321,31 @@ async function main() {
       assert.equal(rSync.json.state.parentSettings.pinSet, true);
       assert.equal(rSync.json.state.parentSettings.pin, undefined);
 
+      assert.ok(typeof rSync.json.revision === 'number');
+      assert.ok(typeof rSync.json.state.revision === 'number');
+      const rev1 = rSync.json.revision;
+
+      // Dual-write: stale revision merges rather than clobbering
+      const rStale = await requestJson(
+        baseUrl,
+        'POST',
+        '/api/user/sync',
+        {
+          revision: Math.max(0, rev1 - 1),
+          state: {
+            records: [{ id: 'r-stale', score: 80, createdAt: '2026-11-29T00:00:00.000Z' }],
+            mistakes: [{ questionId: 'q-stale', wrongCount: 2, lastWrongAt: '2026-11-29T00:00:00.000Z' }],
+          },
+        },
+        user2Token
+      );
+      assert.equal(rStale.status, 200);
+      assert.equal(rStale.json.merged, true);
+      assert.ok(rStale.json.revision > rev1);
+      const recIds = (rStale.json.state.records || []).map((r) => r.id);
+      assert.ok(recIds.includes('r1'));
+      assert.ok(recIds.includes('r-stale'));
+
       const rPinBad = await requestJson(
         baseUrl,
         'POST',

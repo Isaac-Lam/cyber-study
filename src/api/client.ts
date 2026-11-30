@@ -160,6 +160,8 @@ export function buildUserAccountFromAuth(
       Array.isArray(s.weeklyTrend) && s.weeklyTrend.length > 0
         ? (s.weeklyTrend as DailyAccuracyPoint[])
         : DEFAULT_WEEKLY_TREND,
+    revision: typeof s.revision === 'number' ? s.revision : 0,
+    updatedAt: typeof s.updatedAt === 'string' ? s.updatedAt : null,
   };
 }
 
@@ -520,7 +522,15 @@ function parentSettingsForSync(settings: ParentSettings): Record<string, unknown
 export async function syncUserApi(
   account: UserAccount,
   token?: string | null
-): Promise<ApiResponse<{ readonly ok: boolean }>> {
+): Promise<
+  ApiResponse<{
+    readonly ok: boolean;
+    readonly merged?: boolean;
+    readonly revision?: number;
+    readonly user?: unknown;
+    readonly state?: unknown;
+  }>
+> {
   const statePayload: UserSyncStatePayload = {
     streakDays: account.streakDays,
     todayAnsweredCount: account.todayAnsweredCount,
@@ -529,9 +539,16 @@ export async function syncUserApi(
     records: account.records,
     mistakes: account.mistakes,
     weeklyTrend: account.weeklyTrend,
+    revision: account.revision ?? 0,
   };
 
-  return requestJson<{ readonly ok: boolean }>('/api/user/sync', {
+  return requestJson<{
+    readonly ok: boolean;
+    readonly merged?: boolean;
+    readonly revision?: number;
+    readonly user?: unknown;
+    readonly state?: unknown;
+  }>('/api/user/sync', {
     method: 'POST',
     token,
     body: {
@@ -540,6 +557,7 @@ export async function syncUserApi(
       avatarEmoji: account.avatarEmoji,
       ...statePayload,
       parentSettings: parentSettingsForSync(account.parentSettings),
+      revision: account.revision ?? 0,
     },
   });
 }

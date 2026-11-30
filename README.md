@@ -2,9 +2,9 @@
 
 面向中国小学 1–6 年级与初中 7–9 年级学生的同步教材智能出题与沉浸式刷题平台，采用 **「实体纸质练习册 + 日系文具美学」** 视觉体系（米白练习纸网格底纹、黑板松绿主色、教师红笔批改印章、荧光笔高亮、宋体标题与等宽数字计时）。
 
-支持纯前端静态体验，也内置基于 **Node 24 原生 `node:sqlite`** 的完整前后端与 **Docker 一键部署方案**（零外部数据库依赖、零 C++ 原生编译）。
+内置基于 **Node 24 原生 `node:sqlite`** 的完整前后端与 **Docker 一键部署方案**（零外部数据库依赖、零 C++ 原生编译）。仓库里的 `vercel.json` **仅用于静态 UI 预览**，完整登录/同步/媒体能力见 **[docs/HOSTING.md](./docs/HOSTING.md)**。
 
-> 详细保姆级服务器部署手册（含私有仓库拉取、权限配置、Nginx/Caddy HTTPS、数据备份与常见排错）请直接阅读：**[DEPLOY_DOCKER.md](./DEPLOY_DOCKER.md)**。
+> 详细保姆级服务器部署手册（含私有仓库拉取、权限配置、Nginx/Caddy HTTPS、数据备份与常见排错）请直接阅读：**[DEPLOY_DOCKER.md](./DEPLOY_DOCKER.md)**。备份演练摘要：**[docs/BACKUP_AND_RESTORE.md](./docs/BACKUP_AND_RESTORE.md)**。
 
 ---
 

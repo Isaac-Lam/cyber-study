@@ -273,6 +273,9 @@ export interface UserAccount {
   readonly records: readonly ExamRecord[];
   readonly mistakes: readonly MistakeEntry[];
   readonly weeklyTrend: readonly DailyAccuracyPoint[];
+  /** Server sync revision; omit/0 for offline local drafts */
+  readonly revision?: number;
+  readonly updatedAt?: string | null;
 }
 
 export interface AdminUserSummary {
@@ -304,4 +307,5 @@ export interface UserSyncStatePayload {
   readonly records: readonly ExamRecord[];
   readonly mistakes: readonly MistakeEntry[];
   readonly weeklyTrend: readonly DailyAccuracyPoint[];
+  readonly revision?: number;
 }

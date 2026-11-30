@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Cloud, Download, LogOut, Save, ShieldCheck, Trash2, X } from 'lucide-react';
 import { GRADES, getGradeLabel } from '../data/curriculumData';
+import { useModalA11y } from '../hooks/useModalA11y';
 import type { GradeNumber, UserAccount } from '../types/study';
 
 export interface AccountModalProps {
@@ -46,6 +47,8 @@ export const AccountModal: React.FC<AccountModalProps> = ({
     }
   }, [isOpen, currentAccount.name, currentAccount.grade]);
 
+  const dialogRef = useModalA11y({ isOpen, onClose });
+
   if (!isOpen) return null;
 
   const stampChar =
@@ -72,6 +75,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
 
   return (
     <div
+      ref={dialogRef as React.RefObject<HTMLDivElement>}
       role="dialog"
       aria-modal="true"
       aria-label="家庭账号资料"

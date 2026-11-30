@@ -20,10 +20,14 @@ import {
   generateQuestionId,
   generateUserId,
   getMediaFileRow,
+  hydrateStateFromTables,
+  mergeMistakesByQuestionId,
+  mergeRecordsById,
   normalizeCustomQuestionInput,
   normalizeParentSettings,
   parseStrictInt,
   parseUserState,
+  persistUserLearningState,
   registerMediaFile,
   rowToCustomQuestion,
   sanitizeStateForClient,
@@ -36,6 +40,11 @@ import {
   buildContentSecurityPolicy,
   MIN_PASSWORD_LENGTH,
 } from '../security.mjs';
+
+function loadHydratedState(db, row) {
+  const base = parseUserState(row.state_json, Number(row.grade) || 3);
+  return hydrateStateFromTables(db, row, base);
+}
 
 const MAX_BODY_BYTES = 2 * 1024 * 1024; // 2 MB
 const MAX_UPLOAD_BODY_BYTES = 16 * 1024 * 1024; // 16 MB (base64 overhead for 10MB audio)
@@ -404,8 +413,9 @@ export function createRequestListener(ctx) {
 
         db.prepare(
           `INSERT INTO users (
-             id, username, password_hash, name, grade, role, avatar_emoji, disabled, state_json, created_at
-           ) VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?, ?)`
+             id, username, password_hash, name, grade, role, avatar_emoji, disabled,
+             state_json, revision, updated_at, created_at
+           ) VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?, 0, ?, ?)`
         ).run(
           id,
           username,
@@ -415,6 +425,7 @@ export function createRequestListener(ctx) {
           role,
           avatarEmoji,
           JSON.stringify(initialState),
+          createdAt,
           createdAt
         );
 
@@ -466,7 +477,7 @@ export function createRequestListener(ctx) {
         }
 
         const { token } = createSession(db, row.id);
-        const state = parseUserState(row.state_json, Number(row.grade) || 3);
+        const state = loadHydratedState(db, row);
 
         sendJson(
           res,
@@ -494,7 +505,7 @@ export function createRequestListener(ctx) {
         const auth = requireAuth(db, req, res);
         if (!auth) return;
 
-        const state = parseUserState(auth.user.state_json, Number(auth.user.grade) || 3);
+        const state = loadHydratedState(db, auth.user);
         sendJson(res, 200, {
           user: toPublicUser(auth.user),
           state: sanitizeStateForClient(state),
@@ -599,7 +610,7 @@ export function createRequestListener(ctx) {
       if (method === 'GET' && pathname === '/api/user/export') {
         const auth = requireAuth(db, req, res);
         if (!auth) return;
-        const state = parseUserState(auth.user.state_json, Number(auth.user.grade) || 3);
+        const state = loadHydratedState(db, auth.user);
         sendJson(res, 200, {
           exportedAt: new Date().toISOString(),
           user: toPublicUser(auth.user),
@@ -704,7 +715,8 @@ export function createRequestListener(ctx) {
         const body = await readJsonBody(req);
         const currentUser = auth.user;
         const currentGrade = Number(currentUser.grade) || 3;
-        const currentState = parseUserState(currentUser.state_json, currentGrade);
+        const currentState = loadHydratedState(db, currentUser);
+        const serverRevision = Number(currentState.revision) || 0;
 
         let nextGrade = currentGrade;
         if (body.grade !== undefined) {
@@ -730,6 +742,21 @@ export function createRequestListener(ctx) {
           body.state && typeof body.state === 'object' && !Array.isArray(body.state)
             ? body.state
             : body;
+
+        const clientRevisionRaw =
+          incoming.revision !== undefined
+            ? incoming.revision
+            : body.revision !== undefined
+              ? body.revision
+              : null;
+        const clientRevision =
+          clientRevisionRaw === null || clientRevisionRaw === undefined
+            ? null
+            : Number(clientRevisionRaw);
+        const isStale =
+          clientRevision !== null &&
+          Number.isFinite(clientRevision) &&
+          clientRevision < serverRevision;
 
         let nextLastPracticeDate = currentState.lastPracticeDate;
         if (incoming.lastPracticeDate !== undefined && incoming.lastPracticeDate !== null) {
@@ -806,40 +833,67 @@ export function createRequestListener(ctx) {
           }
         }
 
+        let nextRecords = Array.isArray(incoming.records)
+          ? incoming.records
+          : currentState.records;
+        let nextMistakes = Array.isArray(incoming.mistakes)
+          ? incoming.mistakes
+          : currentState.mistakes;
+        if (isStale) {
+          if (Array.isArray(incoming.records)) {
+            nextRecords = mergeRecordsById(currentState.records, incoming.records);
+          }
+          if (Array.isArray(incoming.mistakes)) {
+            nextMistakes = mergeMistakesByQuestionId(
+              currentState.mistakes,
+              incoming.mistakes
+            );
+          }
+          // Prefer the newer practice day when merging soft counters.
+          if (
+            typeof incoming.lastPracticeDate === 'string' &&
+            incoming.lastPracticeDate < currentState.lastPracticeDate
+          ) {
+            nextLastPracticeDate = currentState.lastPracticeDate;
+          }
+        }
+
         const nextState = {
           streakDays:
             Number.isInteger(incoming.streakDays) && incoming.streakDays >= 0
-              ? incoming.streakDays
+              ? isStale
+                ? Math.max(incoming.streakDays, currentState.streakDays)
+                : incoming.streakDays
               : currentState.streakDays,
           todayAnsweredCount:
             Number.isInteger(incoming.todayAnsweredCount) && incoming.todayAnsweredCount >= 0
-              ? incoming.todayAnsweredCount
+              ? isStale
+                ? Math.max(incoming.todayAnsweredCount, currentState.todayAnsweredCount)
+                : incoming.todayAnsweredCount
               : currentState.todayAnsweredCount,
           lastPracticeDate: nextLastPracticeDate,
           parentSettings: nextParentSettings,
-          records: Array.isArray(incoming.records)
-            ? incoming.records
-            : currentState.records,
-          mistakes: Array.isArray(incoming.mistakes)
-            ? incoming.mistakes
-            : currentState.mistakes,
+          records: nextRecords,
+          mistakes: nextMistakes,
           weeklyTrend:
             Array.isArray(incoming.weeklyTrend) && incoming.weeklyTrend.length > 0
               ? incoming.weeklyTrend
               : currentState.weeklyTrend,
         };
 
-        db.prepare(
-          `UPDATE users
-           SET name = ?, grade = ?, avatar_emoji = ?, state_json = ?
-           WHERE id = ?`
-        ).run(
-          nextName,
-          nextGrade,
-          nextAvatar,
-          JSON.stringify(nextState),
-          currentUser.id
-        );
+        const persisted = persistUserLearningState(db, {
+          userId: currentUser.id,
+          name: nextName,
+          grade: nextGrade,
+          avatarEmoji: nextAvatar,
+          state: nextState,
+          expectedRevision: clientRevision,
+        });
+
+        if (!persisted.ok) {
+          sendError(res, persisted.status || 500, persisted.error || '同步失败');
+          return;
+        }
 
         const updatedRow = db
           .prepare('SELECT * FROM users WHERE id = ?')
@@ -847,8 +901,10 @@ export function createRequestListener(ctx) {
 
         sendJson(res, 200, {
           ok: true,
+          merged: Boolean(persisted.merged || isStale),
+          revision: persisted.revision,
           user: toPublicUser(updatedRow),
-          state: sanitizeStateForClient(nextState),
+          state: sanitizeStateForClient(persisted.state),
         });
         return;
       }
@@ -1325,17 +1381,23 @@ export function createRequestListener(ctx) {
           );
         }
 
-        const totalRecords = Number(
-          db
-            .prepare(
-              `SELECT COALESCE(SUM(
-                 CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
-                      THEN json_array_length(state_json, '$.records')
-                      ELSE 0 END
-               ), 0) AS total_records FROM users`
-            )
-            .get()?.total_records || 0
+        const tableRecordTotal = Number(
+          db.prepare('SELECT COUNT(*) AS c FROM exam_records').get()?.c || 0
         );
+        const totalRecords =
+          tableRecordTotal > 0
+            ? tableRecordTotal
+            : Number(
+                db
+                  .prepare(
+                    `SELECT COALESCE(SUM(
+                       CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
+                            THEN json_array_length(state_json, '$.records')
+                            ELSE 0 END
+                     ), 0) AS total_records FROM users`
+                  )
+                  .get()?.total_records || 0
+              );
 
         sendJson(res, 200, {
           // Hide whole-site user count from non-admin parents (anti-enumeration).
@@ -1360,15 +1422,17 @@ export function createRequestListener(ctx) {
 
         const rows = db
           .prepare(
-            `SELECT id, username, name, grade, role, avatar_emoji, disabled, created_at,
-                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
-                         THEN json_array_length(state_json, '$.records')
-                         ELSE 0 END AS record_count,
-                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.mistakes') = 'array'
-                         THEN json_array_length(state_json, '$.mistakes')
-                         ELSE 0 END AS mistake_count
-             FROM users
-             ORDER BY created_at ASC`
+            `SELECT u.id, u.username, u.name, u.grade, u.role, u.avatar_emoji, u.disabled, u.created_at,
+                    COALESCE(r.c, 0) AS record_count,
+                    COALESCE(m.c, 0) AS mistake_count
+             FROM users u
+             LEFT JOIN (
+               SELECT user_id, COUNT(*) AS c FROM exam_records GROUP BY user_id
+             ) r ON r.user_id = u.id
+             LEFT JOIN (
+               SELECT user_id, COUNT(*) AS c FROM user_mistakes GROUP BY user_id
+             ) m ON m.user_id = u.id
+             ORDER BY u.created_at ASC`
           )
           .all();
 
@@ -1486,14 +1550,10 @@ export function createRequestListener(ctx) {
 
         const updatedRow = db
           .prepare(
-            `SELECT id, username, name, grade, role, avatar_emoji, disabled, created_at,
-                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
-                         THEN json_array_length(state_json, '$.records')
-                         ELSE 0 END AS record_count,
-                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.mistakes') = 'array'
-                         THEN json_array_length(state_json, '$.mistakes')
-                         ELSE 0 END AS mistake_count
-             FROM users WHERE id = ?`
+            `SELECT u.id, u.username, u.name, u.grade, u.role, u.avatar_emoji, u.disabled, u.created_at,
+                    (SELECT COUNT(*) FROM exam_records er WHERE er.user_id = u.id) AS record_count,
+                    (SELECT COUNT(*) FROM user_mistakes um WHERE um.user_id = u.id) AS mistake_count
+             FROM users u WHERE u.id = ?`
           )
           .get(targetId);
 

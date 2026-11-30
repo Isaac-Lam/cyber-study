@@ -1,9 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Check,
-  ChevronDown,
-  ChevronUp,
-  Copy,
   Download,
   FileSpreadsheet,
   FileUp,
@@ -20,9 +17,7 @@ import {
 } from 'lucide-react';
 import { useStudy } from '../context/StudyContext';
 import {
-  AI_TOOL_BADGES,
   buildAiPromptTemplate,
-  PROMPT_KIND_META,
   SVG_PRESET_CATALOG,
   type PromptOutputFormat,
   type PromptQuestionKind,
@@ -30,7 +25,6 @@ import {
 import {
   buildFreePepReaderUrl,
   DIFFICULTIES,
-  getSubjectsForGrade,
   getUnitById,
   getUnitsForSelection,
   GRADES,
@@ -52,7 +46,11 @@ import {
   SAMPLE_SMART_MARKDOWN,
   uploadOrFallbackMedia,
 } from '../utils/smartQuestionParser';
+import { useModalA11y } from '../hooks/useModalA11y';
 import { QuestionIllustration } from './QuestionIllustration';
+import { AiPromptSection } from './questionImport/AiPromptSection';
+import { ImportBatchPanel } from './questionImport/ImportBatchPanel';
+import { ImportManualPanel } from './questionImport/ImportManualPanel';
 import { ImportManagedLibrary } from './questionImport/ImportManagedLibrary';
 import {
   EMPTY_OPTION_RE,
@@ -99,19 +97,8 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   // --- AI Prompt Template State ---
+  const [promptSubject, setPromptSubject] = useState<SubjectId>('english');
   const [promptGrade, setPromptGrade] = useState<GradeNumber>(defaultGrade);
-  const promptSubjectsForGrade = useMemo(
-    () => getSubjectsForGrade(promptGrade),
-    [promptGrade]
-  );
-  const [promptSubject, setPromptSubject] = useState<SubjectId>(
-    getSubjectsForGrade(defaultGrade).includes('english') ? 'english' : 'math'
-  );
-  const resolvedPromptSubject: SubjectId = promptSubjectsForGrade.includes(
-    promptSubject
-  )
-    ? promptSubject
-    : (promptSubjectsForGrade[0] ?? 'chinese');
   const [promptCount, setPromptCount] = useState<number>(5);
   const [promptFormat, setPromptFormat] = useState<PromptOutputFormat>('markdown');
   const [promptTypes, setPromptTypes] = useState<readonly PromptQuestionKind[]>([
@@ -127,39 +114,23 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
   // --- Smart Paste & Preview State ---
   const [rawText, setRawText] = useState('');
   const [batchGrade, setBatchGrade] = useState<GradeNumber>(defaultGrade);
-  const batchSubjectsForGrade = useMemo(
-    () => getSubjectsForGrade(batchGrade),
-    [batchGrade]
-  );
   const [batchSemester, setBatchSemester] = useState<Semester>('upper');
   const [batchSubject, setBatchSubject] = useState<SubjectId>('math');
-  const resolvedBatchSubject: SubjectId = batchSubjectsForGrade.includes(
-    batchSubject
-  )
-    ? batchSubject
-    : (batchSubjectsForGrade[0] ?? 'chinese');
   const [draftItems, setDraftItems] = useState<QuestionItem[]>([]);
   const [uploadingItemId, setUploadingItemId] = useState<string | null>(null);
   const [mediaNotice, setMediaNotice] = useState<string>('');
 
   // --- Manual Entry State ---
   const [mGrade, setMGrade] = useState<GradeNumber>(defaultGrade);
-  const manualSubjectsForGrade = useMemo(
-    () => getSubjectsForGrade(mGrade),
-    [mGrade]
-  );
   const [mSemester, setMSemester] = useState<Semester>('upper');
   const [mSubject, setMSubject] = useState<SubjectId>('math');
-  const resolvedMSubject: SubjectId = manualSubjectsForGrade.includes(mSubject)
-    ? mSubject
-    : (manualSubjectsForGrade[0] ?? 'chinese');
   const manualUnits = useMemo(
-    () => getUnitsForSelection(mGrade, mSemester, resolvedMSubject),
-    [mGrade, mSemester, resolvedMSubject]
+    () => getUnitsForSelection(mGrade, mSemester, mSubject),
+    [mGrade, mSemester, mSubject]
   );
   const subjectTags = useMemo(
-    () => getKnowledgeTagsBySubject(resolvedMSubject),
-    [resolvedMSubject]
+    () => getKnowledgeTagsBySubject(mSubject),
+    [mSubject]
   );
 
   const [mUnitId, setMUnitId] = useState<string>(manualUnits[0]?.id ?? '');
@@ -190,7 +161,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
   const generatedPrompt = useMemo(
     () =>
       buildAiPromptTemplate({
-        subject: resolvedPromptSubject,
+        subject: promptSubject,
         grade: promptGrade,
         semester: batchSemester,
         types: promptTypes,
@@ -199,7 +170,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
         topicHint: promptTopicHint,
       }),
     [
-      resolvedPromptSubject,
+      promptSubject,
       promptGrade,
       batchSemester,
       promptTypes,
@@ -214,9 +185,9 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
     return parseSmartQuestions(rawText, {
       grade: batchGrade,
       semester: batchSemester,
-      subject: resolvedBatchSubject,
+      subject: batchSubject,
     });
-  }, [rawText, batchGrade, batchSemester, resolvedBatchSubject]);
+  }, [rawText, batchGrade, batchSemester, batchSubject]);
 
   useEffect(() => {
     if (!parsedResult) {
@@ -225,6 +196,8 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
     }
     setDraftItems([...parsedResult.items]);
   }, [parsedResult]);
+
+  const dialogRef = useModalA11y({ isOpen, onClose });
 
   if (!isOpen) return null;
 
@@ -501,6 +474,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
 
   return (
     <div
+      ref={dialogRef as React.RefObject<HTMLDivElement>}
       role="dialog"
       aria-modal="true"
       aria-label="智能题库导入与 AI 出题模板"
@@ -531,9 +505,13 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
         </div>
 
         {/* Binder Tabs */}
-        <div className="flex border-b border-rule-divider dark:border-dark-rule-divider bg-surface-muted/40 dark:bg-dark-surface-muted/50 px-6 pt-2.5 gap-2 overflow-x-auto no-scrollbar">
+        <div role="tablist" aria-label="题库导入方式" className="flex border-b border-rule-divider dark:border-dark-rule-divider bg-surface-muted/40 dark:bg-dark-surface-muted/50 px-6 pt-2.5 gap-2 overflow-x-auto no-scrollbar">
           <button
             type="button"
+            role="tab"
+            id="import-tab-batch-trigger"
+            aria-selected={activeTab === 'batch'}
+            aria-controls="import-tab-batch"
             onClick={() => setActiveTab('batch')}
             className={`flex shrink-0 items-center gap-1.5 rounded-t-md px-4 py-2 text-xs font-semibold ${
               activeTab === 'batch'
@@ -546,6 +524,10 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
           </button>
           <button
             type="button"
+            role="tab"
+            id="import-tab-manual-trigger"
+            aria-selected={activeTab === 'manual'}
+            aria-controls="import-tab-manual"
             onClick={() => setActiveTab('manual')}
             className={`flex shrink-0 items-center gap-1.5 rounded-t-md px-4 py-2 text-xs font-semibold ${
               activeTab === 'manual'
@@ -558,6 +540,10 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
           </button>
           <button
             type="button"
+            role="tab"
+            id="import-tab-manage-trigger"
+            aria-selected={activeTab === 'manage'}
+            aria-controls="import-tab-manage"
             onClick={() => setActiveTab('manage')}
             className={`flex shrink-0 items-center gap-1.5 rounded-t-md px-4 py-2 text-xs font-semibold ${
               activeTab === 'manage'
@@ -573,177 +559,32 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
         {/* Body */}
         <div className="flex-1 overflow-y-auto p-5 md:p-6 space-y-5">
           {activeTab === 'batch' && (
-            <div className="space-y-5">
-              {/* 1. Prominent One-Click AI Prompt Template Panel */}
-              <section className="rounded-md border-[1.5px] border-primary/35 bg-primary-container/25 dark:bg-dark-primary-container/30 p-4 space-y-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="space-y-0.5">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center gap-1.5 font-serif text-sm font-bold text-primary dark:text-dark-success">
-                        <Sparkles className="h-4 w-4" strokeWidth={1.5} />
-                        一键复制 AI 出题模板
-                      </span>
-                      <div className="flex flex-wrap items-center gap-1">
-                        {AI_TOOL_BADGES.map((tool) => (
-                          <span
-                            key={tool}
-                            className="rounded-sm border border-primary/25 bg-surface/80 dark:bg-dark-surface/80 px-1.5 py-0.5 text-[10px] font-medium text-on-surface-variant dark:text-dark-on-surface-variant"
-                          >
-                            {tool}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                    <p className="text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
-                      选好学科年级与题型 → 复制提示词发给任意 AI → 把 AI 回复整段粘贴到下方即可自动解析！
-                    </p>
-                  </div>
-
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => setShowPromptPreview((v) => !v)}
-                      className="stationery-btn-outline inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-semibold"
-                    >
-                      {showPromptPreview ? (
-                        <ChevronUp className="h-3.5 w-3.5" strokeWidth={1.5} />
-                      ) : (
-                        <ChevronDown className="h-3.5 w-3.5" strokeWidth={1.5} />
-                      )}
-                      <span>{showPromptPreview ? '收起预览' : '预览模板'}</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => void handleCopyPrompt()}
-                      className="stationery-btn-primary inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-bold"
-                    >
-                      {copiedPrompt ? (
-                        <Check className="h-3.5 w-3.5" strokeWidth={2} />
-                      ) : (
-                        <Copy className="h-3.5 w-3.5" strokeWidth={1.5} />
-                      )}
-                      <span>{copiedPrompt ? '已复制提示词！' : '一键复制提示词'}</span>
-                    </button>
-                  </div>
-                </div>
-
-                {/* Template Config Controls */}
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-                  <label className="space-y-1">
-                    <span className="font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
-                      出题学科
-                    </span>
-                    <select
-                      value={resolvedPromptSubject}
-                      onChange={(e) => {
-                        const sub = e.target.value as SubjectId;
-                        setPromptSubject(sub);
-                        setBatchSubject(sub);
-                      }}
-                      className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
-                    >
-                      {promptSubjectsForGrade.map((sub) => (
-                        <option key={sub} value={sub}>
-                          {SUBJECT_EDITIONS[sub].name}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-
-                  <label className="space-y-1">
-                    <span className="font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
-                      适用年级
-                    </span>
-                    <select
-                      value={promptGrade}
-                      onChange={(e) => {
-                        const g = Number(e.target.value) as GradeNumber;
-                        setPromptGrade(g);
-                        setBatchGrade(g);
-                      }}
-                      className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
-                    >
-                      {GRADES.map((g) => (
-                        <option key={g.id} value={g.id}>
-                          {g.label}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-
-                  <label className="space-y-1">
-                    <span className="font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
-                      生成题量
-                    </span>
-                    <select
-                      value={promptCount}
-                      onChange={(e) => setPromptCount(Number(e.target.value))}
-                      className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
-                    >
-                      {[5, 10, 15, 20].map((n) => (
-                        <option key={n} value={n}>
-                          {n} 道题
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-
-                  <label className="space-y-1">
-                    <span className="font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
-                      AI 输出格式
-                    </span>
-                    <select
-                      value={promptFormat}
-                      onChange={(e) =>
-                        setPromptFormat(e.target.value as PromptOutputFormat)
-                      }
-                      className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
-                    >
-                      <option value="markdown">自然文本（推荐家长阅览）</option>
-                      <option value="json">结构化 JSON</option>
-                    </select>
-                  </label>
-                </div>
-
-                {/* Question Kind Multi-Select Chips & Topic Hint */}
-                <div className="flex flex-col sm:flex-row sm:items-center gap-2 justify-between">
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    {PROMPT_KIND_META.filter(
-                      (k) => !k.englishOnly || resolvedPromptSubject === 'english'
-                    ).map((kind) => {
-                      const active = promptTypes.includes(kind.id);
-                      return (
-                        <button
-                          key={kind.id}
-                          type="button"
-                          onClick={() => handleTogglePromptType(kind.id)}
-                          className={`rounded-sm border px-2 py-1 text-[11px] font-semibold transition-colors ${
-                            active
-                              ? 'border-primary bg-primary text-on-primary'
-                              : 'border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface text-on-surface-variant dark:text-dark-on-surface-variant hover:border-primary'
-                          }`}
-                        >
-                          {kind.label}
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  <input
-                    type="text"
-                    value={promptTopicHint}
-                    onChange={(e) => setPromptTopicHint(e.target.value)}
-                    placeholder="可选：指定单元/考点，如「长方形周长」"
-                    className="sm:w-64 rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1 text-xs text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
-                  />
-                </div>
-
-                {showPromptPreview && (
-                  <pre className="max-h-56 overflow-y-auto whitespace-pre-wrap rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface p-3 font-mono text-[11px] leading-relaxed text-on-surface dark:text-dark-on-surface">
-                    {generatedPrompt}
-                  </pre>
-                )}
-              </section>
+            <ImportBatchPanel>
+              <AiPromptSection
+                promptSubject={promptSubject}
+                promptGrade={promptGrade}
+                promptCount={promptCount}
+                promptFormat={promptFormat}
+                promptTypes={promptTypes}
+                promptTopicHint={promptTopicHint}
+                showPromptPreview={showPromptPreview}
+                promptPreviewText={generatedPrompt}
+                copiedPrompt={copiedPrompt}
+                onSubjectChange={(sub) => {
+                  setPromptSubject(sub);
+                  setBatchSubject(sub);
+                }}
+                onGradeChange={(g) => {
+                  setPromptGrade(g);
+                  setBatchGrade(g);
+                }}
+                onCountChange={setPromptCount}
+                onFormatChange={setPromptFormat}
+                onToggleType={handleTogglePromptType}
+                onTopicHintChange={setPromptTopicHint}
+                onTogglePreview={() => setShowPromptPreview((v) => !v)}
+                onCopyPrompt={() => void handleCopyPrompt()}
+              />
 
               {/* 2. Smart Paste & File Upload Area */}
               <div className="space-y-3">
@@ -844,11 +685,11 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                       默认归属学科
                     </span>
                     <select
-                      value={resolvedBatchSubject}
+                      value={batchSubject}
                       onChange={(e) => setBatchSubject(e.target.value as SubjectId)}
                       className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
                     >
-                      {batchSubjectsForGrade.map((sub) => (
+                      {(['chinese', 'math', 'english'] as const).map((sub) => (
                         <option key={sub} value={sub}>
                           {SUBJECT_EDITIONS[sub].name}
                         </option>
@@ -1085,11 +926,11 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
               >
                 确认一键导入 {draftItems.length} 道题目到同步题库
               </button>
-            </div>
+            </ImportBatchPanel>
           )}
 
           {activeTab === 'manual' && (
-            <form onSubmit={handleManualSubmit} className="space-y-4 text-xs">
+            <ImportManualPanel onSubmit={handleManualSubmit}>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <label className="space-y-1">
                   <span className="font-semibold text-on-surface dark:text-dark-on-surface">
@@ -1130,11 +971,11 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                     学科
                   </span>
                   <select
-                    value={resolvedMSubject}
+                    value={mSubject}
                     onChange={(e) => setMSubject(e.target.value as SubjectId)}
                     className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-2 font-semibold text-on-surface dark:text-dark-on-surface"
                   >
-                    {manualSubjectsForGrade.map((sub) => (
+                    {(['chinese', 'math', 'english'] as const).map((sub) => (
                       <option key={sub} value={sub}>
                         {SUBJECT_EDITIONS[sub].name}
                       </option>
@@ -1486,7 +1327,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
               >
                 保存到同步题库
               </button>
-            </form>
+            </ImportManualPanel>
           )}
 
           {activeTab === 'manage' && (

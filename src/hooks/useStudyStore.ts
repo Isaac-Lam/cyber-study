@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  buildUserAccountFromAuth,
   checkApiHealth,
   clearStoredAuthToken,
   createCustomQuestionsApi,
@@ -14,7 +15,6 @@ import {
   registerApi,
   setApiUnauthorizedHandler,
   setParentPinApi,
-  setStoredAuthToken,
   syncUserApi,
   updateCustomQuestionApi,
   updateProfileApi,
@@ -35,6 +35,11 @@ import type {
   UserAccount,
   UserRole,
 } from '../types/study';
+import {
+  applyAuthenticatedSession,
+  clearAuthenticatedSession,
+  type AuthSessionSetters,
+} from './studyStore/authSession';
 import {
   applyGradedQuizToAccount,
   createQuizSession,
@@ -121,6 +126,23 @@ export function useStudyStore() {
     }
     return merged;
   }, [backendCustomQuestions, localCustomQuestions]);
+
+  const authSessionSetters = useMemo<AuthSessionSetters>(
+    () => ({
+      authTokenRef,
+      authGenRef,
+      pendingSyncRef,
+      cloudAccountRef,
+      backendOnlineRef,
+      submittedQuizIdRef,
+      setAuthToken,
+      setCloudAccount,
+      setBackendOnline,
+      setPinUnlocked,
+      setActiveQuiz,
+    }),
+    []
+  );
 
   useEffect(() => {
     try {
@@ -302,6 +324,18 @@ export function useStudyStore() {
           if (res.ok) {
             backendOnlineRef.current = true;
             setBackendOnline(true);
+            if (res.data?.user && res.data?.state) {
+              const synced = buildUserAccountFromAuth(res.data.user, res.data.state);
+              cloudAccountRef.current = synced;
+              setCloudAccount(synced);
+            } else if (typeof res.data?.revision === 'number') {
+              const withRev = {
+                ...next.account,
+                revision: res.data.revision,
+              };
+              cloudAccountRef.current = withRev;
+              setCloudAccount(withRev);
+            }
           } else if (res.offline) {
             backendOnlineRef.current = false;
             setBackendOnline(false);
@@ -352,24 +386,17 @@ export function useStudyStore() {
       }
 
       const { token, account } = res.data;
-      authGenRef.current += 1;
-      pendingSyncRef.current = null;
-      setStoredAuthToken(token);
-      authTokenRef.current = token;
-      setAuthToken(token);
-      backendOnlineRef.current = true;
-      setBackendOnline(true);
-      cloudAccountRef.current = account;
-      setCloudAccount(account);
-      setPinUnlocked(false);
-      submittedQuizIdRef.current = null;
-      setActiveQuiz(loadActiveQuizDraft(account.id));
+      applyAuthenticatedSession(authSessionSetters, {
+        token,
+        account,
+        loadQuizDraft: true,
+      });
 
       void refreshCustomQuestions(token);
       showToast(`欢迎回来，${account.name}（已连接云端数据同步）`);
       return { ok: true as const, user: account };
     },
-    [refreshCustomQuestions, showToast]
+    [authSessionSetters, refreshCustomQuestions, showToast]
   );
 
   const registerWithPassword = useCallback(
@@ -392,24 +419,17 @@ export function useStudyStore() {
       }
 
       const { token, account } = res.data;
-      authGenRef.current += 1;
-      pendingSyncRef.current = null;
-      setStoredAuthToken(token);
-      authTokenRef.current = token;
-      setAuthToken(token);
-      backendOnlineRef.current = true;
-      setBackendOnline(true);
-      cloudAccountRef.current = account;
-      setCloudAccount(account);
-      setPinUnlocked(false);
-      submittedQuizIdRef.current = null;
-      setActiveQuiz(null);
+      applyAuthenticatedSession(authSessionSetters, {
+        token,
+        account,
+        loadQuizDraft: false,
+      });
 
       void refreshCustomQuestions(token);
       showToast(`注册成功！欢迎 ${account.name} 加入 Cyber智学`);
       return { ok: true as const, user: account };
     },
-    [refreshCustomQuestions, showToast]
+    [authSessionSetters, refreshCustomQuestions, showToast]
   );
 
   const updateChildProfile = useCallback(
@@ -471,23 +491,14 @@ export function useStudyStore() {
   );
 
   const logoutAccount = useCallback(async () => {
-    authGenRef.current += 1;
-    pendingSyncRef.current = null;
     const existingToken = authTokenRef.current;
     if (existingToken) {
       void logoutApi(existingToken);
     }
-    clearStoredAuthToken();
-    authTokenRef.current = null;
-    setAuthToken(null);
-    cloudAccountRef.current = null;
-    setCloudAccount(null);
-    setPinUnlocked(false);
-    submittedQuizIdRef.current = null;
-    setActiveQuiz(null);
+    clearAuthenticatedSession(authSessionSetters);
     void refreshCustomQuestions(null);
     showToast('已退出登录');
-  }, [refreshCustomQuestions, showToast]);
+  }, [authSessionSetters, refreshCustomQuestions, showToast]);
 
   const createBackendCustomQuestion = useCallback(
     async (item: QuestionItem, isPublic = true) => {

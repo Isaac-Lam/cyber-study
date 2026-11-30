@@ -213,6 +213,8 @@ docker compose logs --tail=100 -f   # 查看最近 100 行日志并持续追踪
 ```
 
 ### 3. 完整备份与恢复（包含数据库 + 上传的图片/音频）
+
+> 另见精简版：[docs/BACKUP_AND_RESTORE.md](./docs/BACKUP_AND_RESTORE.md)（含恢复演练检查项）。
 ```bash
 # 备份（建议先短暂停止容器，确保 SQLite WAL 完全落盘）
 docker compose stop

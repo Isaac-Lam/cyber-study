@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { KeyRound, Lock, ShieldCheck, Unlock, X } from 'lucide-react';
 import { DIFFICULTIES, GRADES } from '../data/curriculumData';
+import { useModalA11y } from '../hooks/useModalA11y';
 import type {
   DifficultyLevel,
   GradeNumber,
@@ -48,6 +49,8 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
     }
   }, [isOpen, settings]);
 
+  const dialogRef = useModalA11y({ isOpen, onClose });
+
   if (!isOpen) return null;
 
   const needsPinGate = Boolean(settings.pinEnabled) && !pinUnlocked;
@@ -87,6 +90,7 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
 
   return (
     <div
+      ref={dialogRef as React.RefObject<HTMLDivElement>}
       role="dialog"
       aria-modal="true"
       aria-label="家长控制模式"

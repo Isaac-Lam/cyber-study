@@ -194,6 +194,8 @@ export function authenticateRequest(db, req) {
          u.avatar_emoji,
          u.disabled,
          u.state_json,
+         u.revision,
+         u.updated_at,
          u.created_at
        FROM sessions s
        JOIN users u ON u.id = s.user_id

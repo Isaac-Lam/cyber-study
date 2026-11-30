@@ -4,6 +4,10 @@ import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { hashPasswordSync } from './auth.mjs';
 import { assertStrongAdminPassword, hashPin, verifyPin } from './security.mjs';
+import {
+  backfillTablesIfEmpty,
+  ensureRecordsSchema,
+} from './userRecords.mjs';
 
 export function parseStrictInt(value) {
   if (typeof value === 'boolean' || value === null || value === undefined || value === '') {
@@ -186,6 +190,8 @@ export function sanitizeStateForClient(state) {
   return {
     ...state,
     parentSettings: sanitizeParentSettingsForClient(state.parentSettings),
+    revision: Number.isInteger(state.revision) ? state.revision : Number(state.revision) || 0,
+    updatedAt: typeof state.updatedAt === 'string' ? state.updatedAt : null,
   };
 }
 
@@ -198,6 +204,8 @@ export function createDefaultState(grade = 3) {
     records: [],
     mistakes: [],
     weeklyTrend: createEmptyWeeklyTrend(),
+    revision: 0,
+    updatedAt: null,
   };
 }
 
@@ -346,6 +354,14 @@ export function parseUserState(rawJson, fallbackGrade = 3) {
         Array.isArray(parsed.weeklyTrend) && parsed.weeklyTrend.length > 0
           ? parsed.weeklyTrend
           : base.weeklyTrend,
+      revision:
+        Number.isInteger(parsed.revision) && parsed.revision >= 0
+          ? parsed.revision
+          : Number(parsed.revision) >= 0
+            ? Number(parsed.revision)
+            : base.revision,
+      updatedAt:
+        typeof parsed.updatedAt === 'string' ? parsed.updatedAt : base.updatedAt,
     };
   } catch {
     return base;
@@ -1356,6 +1372,8 @@ export function initDatabase(customDbPath) {
       avatar_emoji TEXT NOT NULL DEFAULT '学',
       disabled INTEGER NOT NULL DEFAULT 0,
       state_json TEXT NOT NULL,
+      revision INTEGER NOT NULL DEFAULT 0,
+      updated_at TEXT,
       created_at TEXT NOT NULL
     );
 
@@ -1428,9 +1446,22 @@ export function initDatabase(customDbPath) {
 
   migrateUsersSchema(db);
   migrateCustomQuestionsSchema(db);
+  ensureRecordsSchema(db);
   seedInitialData(db);
+  backfillAllUsersRecordTables(db);
 
   return { db, dbPath };
+}
+
+/**
+ * @param {import('node:sqlite').DatabaseSync} db
+ */
+function backfillAllUsersRecordTables(db) {
+  const rows = db.prepare('SELECT id, grade, state_json FROM users').all();
+  for (const row of rows) {
+    const state = parseUserState(row.state_json, Number(row.grade) || 3);
+    backfillTablesIfEmpty(db, row.id, state);
+  }
 }
 
 function migrateUsersSchema(db) {
@@ -1624,3 +1655,15 @@ export function generateQuestionId() {
 export function generateUserId() {
   return `usr-${Date.now()}-${crypto.randomBytes(4).toString('hex')}`;
 }
+
+export {
+  ensureRecordsSchema,
+  hydrateStateFromTables,
+  mergeRecordsById,
+  mergeMistakesByQuestionId,
+  persistUserLearningState,
+  countExamRecords,
+  countMistakes,
+  replaceUserRecordTables,
+} from './userRecords.mjs';
+

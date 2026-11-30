@@ -17,7 +17,12 @@ export const ImportManagedLibrary: React.FC<ImportManagedLibraryProps> = ({
   onDeleteCustomQuestion,
   onClearCustomQuestions,
 }) => (
-  <div className="space-y-4">
+  <div
+    className="space-y-4"
+    role="tabpanel"
+    id="import-tab-manage"
+    aria-labelledby="import-tab-manage-trigger"
+  >
     <div className="flex flex-wrap items-center justify-between gap-2">
       <span className="text-xs font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
         共 {customQuestions.length} 道自定义题目

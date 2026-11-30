@@ -1,6 +1,7 @@
 import React from 'react';
 import { Clock, Printer, X } from 'lucide-react';
 import { DIFFICULTIES, SUBJECT_EDITIONS } from '../data/curriculumData';
+import { useModalA11y } from '../hooks/useModalA11y';
 import { formatDuration } from '../hooks/useQuizTimer';
 import { QuestionCard } from './QuestionCard';
 import type { ExamRecord } from '../types/study';
@@ -14,6 +15,8 @@ export const RecordReviewModal: React.FC<RecordReviewModalProps> = ({
   record,
   onClose,
 }) => {
+  const dialogRef = useModalA11y({ isOpen: Boolean(record), onClose });
+
   if (!record) return null;
 
   const diffLabel =
@@ -21,6 +24,7 @@ export const RecordReviewModal: React.FC<RecordReviewModalProps> = ({
 
   return (
     <div
+      ref={dialogRef as React.RefObject<HTMLDivElement>}
       role="dialog"
       aria-modal="true"
       aria-label="原卷与解析回看"
