@@ -1,0 +1,2414 @@
+{
+  "packId": "g2-math",
+  "grade": 2,
+  "subject": "math",
+  "editionName": "人教版",
+  "units": {
+    "g2-upper-math-u1": [
+      {
+        "id": "g2-upper-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "长度单位换算：3 米 5 厘米 = ？ 厘米。",
+        "options": [
+          "A. 305",
+          "B. 35",
+          "C. 301",
+          "D. 3005"
+        ],
+        "answer": "A. 305",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，3 米 = 300 厘米，加上 5 厘米等于 305 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "长度单位换算：4 米 10 厘米 = ____ 厘米。",
+        "answer": "410",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，4 米 = 400 厘米，加上 10 厘米等于 410 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "长度单位换算：5 米 15 厘米 = ？ 厘米。",
+        "options": [
+          "A. 515",
+          "B. 65",
+          "C. 503",
+          "D. 5015"
+        ],
+        "answer": "A. 515",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，5 米 = 500 厘米，加上 15 厘米等于 515 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "长度单位换算：6 米 20 厘米 = ____ 厘米。",
+        "answer": "620",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，6 米 = 600 厘米，加上 20 厘米等于 620 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "长度单位换算：2 米 25 厘米 = ？ 厘米。",
+        "options": [
+          "A. 225",
+          "B. 45",
+          "C. 205",
+          "D. 2025"
+        ],
+        "answer": "A. 225",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，2 米 = 200 厘米，加上 25 厘米等于 225 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "长度单位换算：3 米 30 厘米 = ____ 厘米。",
+        "answer": "330",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，3 米 = 300 厘米，加上 30 厘米等于 330 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "长度单位换算：4 米 35 厘米 = ？ 厘米。",
+        "options": [
+          "A. 435",
+          "B. 75",
+          "C. 407",
+          "D. 4035"
+        ],
+        "answer": "A. 435",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，4 米 = 400 厘米，加上 35 厘米等于 435 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "长度单位换算：5 米 40 厘米 = ____ 厘米。",
+        "answer": "540",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（米与厘米换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 米 = 100 厘米，5 米 = 500 厘米，加上 40 厘米等于 540 厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      }
+    ],
+    "g2-upper-math-u2": [
+      {
+        "id": "g2-upper-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 4 = ____。",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 4 = 20！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 8 = ____。",
+        "answer": "56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 8 = 56！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 6 = ____。",
+        "answer": "54",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 6 = 54！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 4 = ____。",
+        "answer": "16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，4 × 4 = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      }
+    ],
+    "g2-upper-math-u3": [
+      {
+        "id": "g2-upper-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 5 = ____。",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 5 = 25！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 9 = ____。",
+        "answer": "63",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 9 = 63！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 7 = ____。",
+        "answer": "63",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 7 = 63！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      },
+      {
+        "id": "g2-upper-math-u3-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 5 = ____。",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，4 × 5 = 20！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+      }
+    ],
+    "g2-upper-math-u4": [
+      {
+        "id": "g2-upper-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 6 = ____。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 6 = 30！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 4 = ____。",
+        "answer": "28",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 4 = 28！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 8 = ____。",
+        "answer": "72",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 8 = 72！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      },
+      {
+        "id": "g2-upper-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 6 = ____。",
+        "answer": "24",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，4 × 6 = 24！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+      }
+    ],
+    "g2-upper-math-u5": [
+      {
+        "id": "g2-upper-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 7 = ____。",
+        "answer": "35",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 7 = 35！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 5 = ____。",
+        "answer": "35",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 5 = 35！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 9 = ____。",
+        "answer": "81",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 9 = 81！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      },
+      {
+        "id": "g2-upper-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 7 = ____。",
+        "answer": "28",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，4 × 7 = 28！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+      }
+    ],
+    "g2-upper-math-u6": [
+      {
+        "id": "g2-upper-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 8 = ____。",
+        "answer": "40",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 8 = 40！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 6 = ____。",
+        "answer": "42",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 6 = 42！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 4 = ____。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 4 = 36！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      },
+      {
+        "id": "g2-upper-math-u6-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 8 = ____。",
+        "answer": "32",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，4 × 8 = 32！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+      }
+    ],
+    "g2-upper-math-u7": [
+      {
+        "id": "g2-upper-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（100 以内进位加法）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 9 = ____。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（表内乘法口诀）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "牢记九九乘法表，5 × 9 = 45！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（100 以内进位加法）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 7 = ____。",
+        "answer": "49",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（表内乘法口诀）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "牢记九九乘法表，7 × 7 = 49！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（100 以内进位加法）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 5 = ____。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（表内乘法口诀）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "牢记九九乘法表，9 × 5 = 45！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（100 以内进位加法）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      },
+      {
+        "id": "g2-upper-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 9 = ____。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（表内乘法口诀）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "牢记九九乘法表，4 × 9 = 36！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+      }
+    ],
+    "g2-upper-math-u8": [
+      {
+        "id": "g2-upper-math-u8-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：5 × 4 = ____。",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 4 = 20！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 8 = ____。",
+        "answer": "56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 8 = 56！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：9 × 6 = ____。",
+        "answer": "54",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 6 = 54！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      },
+      {
+        "id": "g2-upper-math-u8-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：4 × 4 = ____。",
+        "answer": "16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，4 × 4 = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+      }
+    ],
+    "g2-lower-math-u1": [
+      {
+        "id": "g2-lower-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：3 × 7 = ____。",
+        "answer": "21",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，3 × 7 = 21！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：5 × 5 = ____。",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 5 = 25！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 9 = ____。",
+        "answer": "63",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 9 = 63！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      },
+      {
+        "id": "g2-lower-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：9 × 7 = ____。",
+        "answer": "63",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 7 = 63！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+      }
+    ],
+    "g2-lower-math-u2": [
+      {
+        "id": "g2-lower-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 16 颗糖平均分给 4 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 3 颗",
+          "B. 4 颗",
+          "C. 5 颗",
+          "D. 6 颗"
+        ],
+        "answer": "B. 4 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "16 ÷ 4 = 4，所以每人最多分到 4 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 25 颗糖平均分给 5 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 4 颗",
+          "B. 5 颗",
+          "C. 6 颗",
+          "D. 7 颗"
+        ],
+        "answer": "B. 5 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "25 ÷ 5 = 5，所以每人最多分到 5 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "在有余数的除法中，如果除数是 6，那么余数最大只能是 5。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "记住黄金规律：余数必须比除数小，所以余数最大是 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 49 颗糖平均分给 7 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 6 颗",
+          "B. 7 颗",
+          "C. 8 颗",
+          "D. 9 颗"
+        ],
+        "answer": "B. 7 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "49 ÷ 7 = 7，所以每人最多分到 7 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 64 颗糖平均分给 8 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 7 颗",
+          "B. 8 颗",
+          "C. 9 颗",
+          "D. 10 颗"
+        ],
+        "answer": "B. 8 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "64 ÷ 8 = 8，所以每人最多分到 8 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "在有余数的除法中，如果除数是 3，那么余数最大只能是 2。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "记住黄金规律：余数必须比除数小，所以余数最大是 2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 20 颗糖平均分给 4 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 4 颗",
+          "B. 5 颗",
+          "C. 6 颗",
+          "D. 7 颗"
+        ],
+        "answer": "B. 5 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "20 ÷ 4 = 5，所以每人最多分到 5 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      },
+      {
+        "id": "g2-lower-math-u2-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 30 颗糖平均分给 5 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 5 颗",
+          "B. 6 颗",
+          "C. 7 颗",
+          "D. 8 颗"
+        ],
+        "answer": "B. 6 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平均分）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "30 ÷ 5 = 6，所以每人最多分到 6 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+      }
+    ],
+    "g2-lower-math-u3": [
+      {
+        "id": "g2-lower-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：3 × 9 = ____。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，3 × 9 = 27！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：5 × 7 = ____。",
+        "answer": "35",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 7 = 35！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 5 = ____。",
+        "answer": "35",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 5 = 35！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      },
+      {
+        "id": "g2-lower-math-u3-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：9 × 9 = ____。",
+        "answer": "81",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 9 = 81！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+      }
+    ],
+    "g2-lower-math-u4": [
+      {
+        "id": "g2-lower-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 32 颗糖平均分给 4 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 7 颗",
+          "B. 8 颗",
+          "C. 9 颗",
+          "D. 10 颗"
+        ],
+        "answer": "B. 8 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "32 ÷ 4 = 8，所以每人最多分到 8 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 20 颗糖平均分给 5 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 3 颗",
+          "B. 4 颗",
+          "C. 5 颗",
+          "D. 6 颗"
+        ],
+        "answer": "B. 4 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "20 ÷ 5 = 4，所以每人最多分到 4 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "在有余数的除法中，如果除数是 6，那么余数最大只能是 5。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "记住黄金规律：余数必须比除数小，所以余数最大是 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 42 颗糖平均分给 7 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 5 颗",
+          "B. 6 颗",
+          "C. 7 颗",
+          "D. 8 颗"
+        ],
+        "answer": "B. 6 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "42 ÷ 7 = 6，所以每人最多分到 6 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 56 颗糖平均分给 8 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 6 颗",
+          "B. 7 颗",
+          "C. 8 颗",
+          "D. 9 颗"
+        ],
+        "answer": "B. 7 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "56 ÷ 8 = 7，所以每人最多分到 7 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "在有余数的除法中，如果除数是 3，那么余数最大只能是 2。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "记住黄金规律：余数必须比除数小，所以余数最大是 2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 16 颗糖平均分给 4 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 3 颗",
+          "B. 4 颗",
+          "C. 5 颗",
+          "D. 6 颗"
+        ],
+        "answer": "B. 4 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "16 ÷ 4 = 4，所以每人最多分到 4 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      },
+      {
+        "id": "g2-lower-math-u4-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 25 颗糖平均分给 5 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 4 颗",
+          "B. 5 颗",
+          "C. 6 颗",
+          "D. 7 颗"
+        ],
+        "answer": "B. 5 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（口诀求商）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "25 ÷ 5 = 5，所以每人最多分到 5 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+      }
+    ],
+    "g2-lower-math-u5": [
+      {
+        "id": "g2-lower-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：3 × 5 = ____。",
+        "answer": "15",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，3 × 5 = 15！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：5 × 9 = ____。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 9 = 45！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 7 = ____。",
+        "answer": "49",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 7 = 49！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      },
+      {
+        "id": "g2-lower-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：9 × 5 = ____。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 5 = 45！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+      }
+    ],
+    "g2-lower-math-u6": [
+      {
+        "id": "g2-lower-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 30 颗糖平均分给 4 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 6 颗",
+          "B. 7 颗",
+          "C. 8 颗",
+          "D. 9 颗"
+        ],
+        "answer": "B. 7 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "30 ÷ 4 = 7 …… 2，所以每人最多分到 7 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 43 颗糖平均分给 5 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 7 颗",
+          "B. 8 颗",
+          "C. 9 颗",
+          "D. 10 颗"
+        ],
+        "answer": "B. 8 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "43 ÷ 5 = 8 …… 3，所以每人最多分到 8 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "在有余数的除法中，如果除数是 6，那么余数最大只能是 5。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "记住黄金规律：余数必须比除数小，所以余数最大是 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 40 颗糖平均分给 7 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 4 颗",
+          "B. 5 颗",
+          "C. 6 颗",
+          "D. 7 颗"
+        ],
+        "answer": "B. 5 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "40 ÷ 7 = 5 …… 5，所以每人最多分到 5 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 54 颗糖平均分给 8 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 5 颗",
+          "B. 6 颗",
+          "C. 7 颗",
+          "D. 8 颗"
+        ],
+        "answer": "B. 6 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "54 ÷ 8 = 6 …… 6，所以每人最多分到 6 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "在有余数的除法中，如果除数是 3，那么余数最大只能是 2。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "记住黄金规律：余数必须比除数小，所以余数最大是 2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 34 颗糖平均分给 4 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 7 颗",
+          "B. 8 颗",
+          "C. 9 颗",
+          "D. 10 颗"
+        ],
+        "answer": "B. 8 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "34 ÷ 4 = 8 …… 2，所以每人最多分到 8 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      },
+      {
+        "id": "g2-lower-math-u6-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 21 颗糖平均分给 5 个小朋友，每人最多分到几颗？",
+        "options": [
+          "A. 3 颗",
+          "B. 4 颗",
+          "C. 5 颗",
+          "D. 6 颗"
+        ],
+        "answer": "B. 4 颗",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（余数规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "21 ÷ 5 = 4 …… 1，所以每人最多分到 4 颗。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+      }
+    ],
+    "g2-lower-math-u7": [
+      {
+        "id": "g2-lower-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：3 × 7 = ____。",
+        "answer": "21",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，3 × 7 = 21！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：5 × 5 = ____。",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 5 = 25！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 9 = ____。",
+        "answer": "63",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 9 = 63！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      },
+      {
+        "id": "g2-lower-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：9 × 7 = ____。",
+        "answer": "63",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 7 = 63！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+      }
+    ],
+    "g2-lower-math-u8": [
+      {
+        "id": "g2-lower-math-u8-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：3 × 8 = ____。",
+        "answer": "24",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，3 × 8 = 24！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：5 × 6 = ____。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 6 = 30！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 4 = ____。",
+        "answer": "28",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 4 = 28！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      },
+      {
+        "id": "g2-lower-math-u8-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：9 × 8 = ____。",
+        "answer": "72",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 8 = 72！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+      }
+    ],
+    "g2-lower-math-u9": [
+      {
+        "id": "g2-lower-math-u9-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：35 + 21 = ？",
+        "options": [
+          "A. 46",
+          "B. 56",
+          "C. 66",
+          "D. 55"
+        ],
+        "answer": "B. 56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：35 + 21 = 56。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乘法口诀快算：3 × 9 = ____。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，3 × 9 = 27！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100 以内进位笔算：49 + 31 = ？",
+        "options": [
+          "A. 70",
+          "B. 80",
+          "C. 90",
+          "D. 79"
+        ],
+        "answer": "B. 80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：49 + 31 = 80。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：5 × 7 = ____。",
+        "answer": "35",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，5 × 7 = 35！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "100 以内进位笔算：63 + 41 = ？",
+        "options": [
+          "A. 94",
+          "B. 104",
+          "C. 114",
+          "D. 103"
+        ],
+        "answer": "B. 104",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：63 + 41 = 104。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "乘法口诀快算：7 × 5 = ____。",
+        "answer": "35",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，7 × 5 = 35！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "100 以内进位笔算：77 + 51 = ？",
+        "options": [
+          "A. 118",
+          "B. 128",
+          "C. 138",
+          "D. 127"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（100 以内进位加法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "个位相加满十向十位进 1：77 + 51 = 128。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      },
+      {
+        "id": "g2-lower-math-u9-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "乘法口诀快算：9 × 9 = ____。",
+        "answer": "81",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（表内乘法口诀）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "牢记九九乘法表，9 × 9 = 81！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+      }
+    ]
+  }
+}

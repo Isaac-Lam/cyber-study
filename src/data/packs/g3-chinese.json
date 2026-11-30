@@ -1,0 +1,2344 @@
+{
+  "packId": "g3-chinese",
+  "grade": 3,
+  "subject": "chinese",
+  "editionName": "统编/人教版",
+  "units": {
+    "g3-upper-chinese-u1": [
+      {
+        "id": "g3-upper-chinese-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      },
+      {
+        "id": "g3-upper-chinese-u1-q8",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+      }
+    ],
+    "g3-upper-chinese-u2": [
+      {
+        "id": "g3-upper-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借助关键句把握课文中心）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（小古文重点字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《守株待兔》古今异义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（语文园地词语归类）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（过渡句作用分析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      }
+    ],
+    "g3-upper-chinese-u3": [
+      {
+        "id": "g3-upper-chinese-u3-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q4",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      },
+      {
+        "id": "g3-upper-chinese-u3-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+      }
+    ],
+    "g3-upper-chinese-u4": [
+      {
+        "id": "g3-upper-chinese-u4-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q2",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q4",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q6",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      },
+      {
+        "id": "g3-upper-chinese-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+      }
+    ],
+    "g3-upper-chinese-u5": [
+      {
+        "id": "g3-upper-chinese-u5-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q2",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      },
+      {
+        "id": "g3-upper-chinese-u5-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+      }
+    ],
+    "g3-upper-chinese-u6": [
+      {
+        "id": "g3-upper-chinese-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（多音字与易错音辨析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借助关键句把握课文中心）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（小古文重点字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《守株待兔》古今异义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g3-upper-chinese-u6-q8",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（语文园地词语归类）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+      }
+    ],
+    "g3-upper-chinese-u7": [
+      {
+        "id": "g3-upper-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      },
+      {
+        "id": "g3-upper-chinese-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+      }
+    ],
+    "g3-upper-chinese-u8": [
+      {
+        "id": "g3-upper-chinese-u8-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q4",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（语文园地词语归类）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（过渡句作用分析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（多音字与易错音辨析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      },
+      {
+        "id": "g3-upper-chinese-u8-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+      }
+    ],
+    "g3-lower-chinese-u1": [
+      {
+        "id": "g3-lower-chinese-u1-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借助关键句把握课文中心）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（小古文重点字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《守株待兔》古今异义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q5",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（语文园地词语归类）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（过渡句作用分析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      },
+      {
+        "id": "g3-lower-chinese-u1-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（多音字与易错音辨析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+      }
+    ],
+    "g3-lower-chinese-u2": [
+      {
+        "id": "g3-lower-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q3",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      },
+      {
+        "id": "g3-lower-chinese-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+      }
+    ],
+    "g3-lower-chinese-u3": [
+      {
+        "id": "g3-lower-chinese-u3-q1",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（语文园地词语归类）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（过渡句作用分析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（多音字与易错音辨析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借助关键句把握课文中心）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      },
+      {
+        "id": "g3-lower-chinese-u3-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+      }
+    ],
+    "g3-lower-chinese-u4": [
+      {
+        "id": "g3-lower-chinese-u4-q1",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      },
+      {
+        "id": "g3-lower-chinese-u4-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+      }
+    ],
+    "g3-lower-chinese-u5": [
+      {
+        "id": "g3-lower-chinese-u5-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q7",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      },
+      {
+        "id": "g3-lower-chinese-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+      }
+    ],
+    "g3-lower-chinese-u6": [
+      {
+        "id": "g3-lower-chinese-u6-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q5",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      },
+      {
+        "id": "g3-lower-chinese-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+      }
+    ],
+    "g3-lower-chinese-u7": [
+      {
+        "id": "g3-lower-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《司马光》中“众皆弃去，光持石击瓮破之”的“皆”字意思是？",
+        "options": [
+          "A. 全，都",
+          "B. 只有",
+          "C. 立刻",
+          "D. 害怕"
+        ],
+        "answer": "A. 全，都",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（小古文重点字义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "“众皆弃去”意思是其他小朋友全都吓跑了，只有司马光沉着冷静砸缸救人！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“兔走触株，折颈而死”中的“走”在文言文中是什么意思？",
+        "options": [
+          "A. 跑",
+          "B. 慢慢走",
+          "C. 离开",
+          "D. 跳"
+        ],
+        "answer": "A. 跑",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《守株待兔》古今异义）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "古今异义词：古代汉语里“走”表示“跑”，“行”才是“走”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q3",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      },
+      {
+        "id": "g3-lower-chinese-u7-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+      }
+    ],
+    "g3-lower-chinese-u8": [
+      {
+        "id": "g3-lower-chinese-u8-q1",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "成语“摇头晃脑、披头散发、张牙舞爪”都含有身体部位名称。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（语文园地词语归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "分别含有头、脑、发、牙、爪，是三年级上册语文园地一重点积累的四字词语！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "课文《赵州桥》中“这座桥不但坚固，而且美观”在文中的作用是？",
+        "options": [
+          "A. 承上启下的过渡句",
+          "B. 总领全文的开头句",
+          "C. 抒情结尾句",
+          "D. 举例说明句"
+        ],
+        "answer": "A. 承上启下的过渡句",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（过渡句作用分析）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "前一句总结上文写赵州桥“坚固”，后一句引出下文写桥面雕刻“美观”，是典型的过渡句！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王维《九月九日忆山东兄弟》：独在异乡为异客，____。",
+        "answer": "每逢佳节倍思亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（传统节日古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "重阳节登高插茱萸，远在他乡的游子逢年过节更加思念亲人。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列加点字的读音完全正确的一项是？",
+        "options": [
+          "A. 坪坝(bà)  绒球花(róng)",
+          "B. 放假(jiǎ)  洁白(jī)",
+          "C. 背诵(bēi)  摔跤(jiāo)",
+          "D. 挑促织(tiāo)  几乎(jǐ)"
+        ],
+        "answer": "A. 坪坝(bà)  绒球花(róng)",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（多音字与易错音辨析）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "放假读 jià，背诵读 bèi，挑促织读 tiǎo，几乎读 jī，只有 A 全部正确！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "杜牧《山行》名句：停车坐爱枫林晚，____。",
+        "answer": "霜叶红于二月花",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《山行》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“坐”意为“因为”，经霜打过的枫叶比二月的鲜花还要红艳！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？",
+        "options": [
+          "A. 深秋初冬",
+          "B. 早春二月",
+          "C. 盛夏七月",
+          "D. 寒冬腊月"
+        ],
+        "answer": "A. 深秋初冬",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "课文《海滨小城》紧扣哪两个关键词写出了广东海滨小城的风貌？",
+        "options": [
+          "A. 美丽、整洁",
+          "B. 繁华、喧闹",
+          "C. 古老、神秘",
+          "D. 寒冷、辽阔"
+        ],
+        "answer": "A. 美丽、整洁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（借助关键句把握课文中心）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "结尾总结句点明中心：“这座海滨小城真是又美丽又整洁。”",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      },
+      {
+        "id": "g3-lower-chinese-u8-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "苏轼《惠崇春江晚景》：竹外桃花三两枝，____。",
+        "answer": "春江水暖鸭先知",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（三下古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "春水变暖，常在江中游水的鸭子最先感知到，观察非常细腻！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+      }
+    ]
+  }
+}

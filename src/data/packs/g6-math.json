@@ -1,0 +1,1988 @@
+{
+  "packId": "g6-math",
+  "grade": 6,
+  "subject": "math",
+  "editionName": "人教版",
+  "units": {
+    "g6-upper-math-u1": [
+      {
+        "id": "g6-upper-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【单位“1”应用】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【单位“1”应用】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【单位“1”应用】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【单位“1”应用】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【单位“1”应用】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【单位“1”应用】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【单位“1”应用】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【单位“1”应用】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      }
+    ],
+    "g6-upper-math-u2": [
+      {
+        "id": "g6-upper-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【角度与距离】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【角度与距离】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【角度与距离】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【角度与距离】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【角度与距离】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【角度与距离】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【角度与距离】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【角度与距离】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      }
+    ],
+    "g6-upper-math-u3": [
+      {
+        "id": "g6-upper-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【倒数与量率】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【倒数与量率】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【倒数与量率】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【倒数与量率】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【倒数与量率】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【倒数与量率】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【倒数与量率】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      },
+      {
+        "id": "g6-upper-math-u3-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【倒数与量率】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+      }
+    ],
+    "g6-upper-math-u4": [
+      {
+        "id": "g6-upper-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【化简比与分配】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【化简比与分配】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【化简比与分配】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【化简比与分配】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【化简比与分配】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【化简比与分配】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【化简比与分配】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      },
+      {
+        "id": "g6-upper-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【化简比与分配】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+      }
+    ],
+    "g6-upper-math-u5": [
+      {
+        "id": "g6-upper-math-u5-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个圆的半径是 2 厘米（π 取 3.14），它的周长是 ____ 厘米。",
+        "answer": "12.56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的周长 C = 2πr = 2 × 3.14 × 2 = 12.56（厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个圆的半径是 3 厘米（π 取 3.14），它的面积是 ____ 平方厘米。",
+        "answer": "28.26",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的面积 S = πr² = 3.14 × 3² = 28.26（平方厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个圆的半径是 4 厘米（π 取 3.14），它的周长是 ____ 厘米。",
+        "answer": "25.12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的周长 C = 2πr = 2 × 3.14 × 4 = 25.12（厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个圆的半径是 5 厘米（π 取 3.14），它的面积是 ____ 平方厘米。",
+        "answer": "78.5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的面积 S = πr² = 3.14 × 5² = 78.5（平方厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个圆的半径是 1 厘米（π 取 3.14），它的周长是 ____ 厘米。",
+        "answer": "6.28",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的周长 C = 2πr = 2 × 3.14 × 1 = 6.28（厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个圆的半径是 2 厘米（π 取 3.14），它的面积是 ____ 平方厘米。",
+        "answer": "12.56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的面积 S = πr² = 3.14 × 2² = 12.56（平方厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一个圆的半径是 3 厘米（π 取 3.14），它的周长是 ____ 厘米。",
+        "answer": "18.84",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的周长 C = 2πr = 2 × 3.14 × 3 = 18.84（厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      },
+      {
+        "id": "g6-upper-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一个圆的半径是 4 厘米（π 取 3.14），它的面积是 ____ 平方厘米。",
+        "answer": "50.24",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（圆的周长与面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "圆的面积 S = πr² = 3.14 × 4² = 50.24（平方厘米）。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+      }
+    ],
+    "g6-upper-math-u6": [
+      {
+        "id": "g6-upper-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "书店一套科普丛书原价 100 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 80 元",
+          "B. 20 元",
+          "C. 10 元",
+          "D. 40 元"
+        ],
+        "answer": "B. 20 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，100 × 20% = 20 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "书店一套科普丛书原价 150 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 120 元",
+          "B. 30 元",
+          "C. 15 元",
+          "D. 60 元"
+        ],
+        "answer": "B. 30 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，150 × 20% = 30 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "书店一套科普丛书原价 200 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 160 元",
+          "B. 40 元",
+          "C. 20 元",
+          "D. 80 元"
+        ],
+        "answer": "B. 40 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，200 × 20% = 40 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书店一套科普丛书原价 50 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 40 元",
+          "B. 10 元",
+          "C. 5 元",
+          "D. 20 元"
+        ],
+        "answer": "B. 10 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，50 × 20% = 10 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书店一套科普丛书原价 100 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 80 元",
+          "B. 20 元",
+          "C. 10 元",
+          "D. 40 元"
+        ],
+        "answer": "B. 20 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，100 × 20% = 20 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书店一套科普丛书原价 150 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 120 元",
+          "B. 30 元",
+          "C. 15 元",
+          "D. 60 元"
+        ],
+        "answer": "B. 30 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，150 × 20% = 30 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "书店一套科普丛书原价 200 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 160 元",
+          "B. 40 元",
+          "C. 20 元",
+          "D. 80 元"
+        ],
+        "answer": "B. 40 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，200 × 20% = 40 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      },
+      {
+        "id": "g6-upper-math-u6-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "书店一套科普丛书原价 50 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 40 元",
+          "B. 10 元",
+          "C. 5 元",
+          "D. 20 元"
+        ],
+        "answer": "B. 10 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，50 × 20% = 10 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+      }
+    ],
+    "g6-upper-math-u7": [
+      {
+        "id": "g6-upper-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【部分与整体】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【部分与整体】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【部分与整体】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【部分与整体】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【部分与整体】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【部分与整体】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【部分与整体】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      },
+      {
+        "id": "g6-upper-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【部分与整体】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+      }
+    ],
+    "g6-upper-math-u8": [
+      {
+        "id": "g6-upper-math-u8-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数形结合】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【数形结合】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数形结合】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数形结合】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【数形结合】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数形结合】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【数形结合】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      },
+      {
+        "id": "g6-upper-math-u8-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【数形结合】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+      }
+    ],
+    "g6-lower-math-u1": [
+      {
+        "id": "g6-lower-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数轴与正负】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【数轴与正负】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数轴与正负】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数轴与正负】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【数轴与正负】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数轴与正负】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【数轴与正负】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g6-lower-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【数轴与正负】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+      }
+    ],
+    "g6-lower-math-u2": [
+      {
+        "id": "g6-lower-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "书店一套科普丛书原价 100 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 80 元",
+          "B. 20 元",
+          "C. 10 元",
+          "D. 40 元"
+        ],
+        "answer": "B. 20 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，100 × 20% = 20 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "书店一套科普丛书原价 150 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 120 元",
+          "B. 30 元",
+          "C. 15 元",
+          "D. 60 元"
+        ],
+        "answer": "B. 30 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，150 × 20% = 30 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "书店一套科普丛书原价 200 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 160 元",
+          "B. 40 元",
+          "C. 20 元",
+          "D. 80 元"
+        ],
+        "answer": "B. 40 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，200 × 20% = 40 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书店一套科普丛书原价 50 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 40 元",
+          "B. 10 元",
+          "C. 5 元",
+          "D. 20 元"
+        ],
+        "answer": "B. 10 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，50 × 20% = 10 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书店一套科普丛书原价 100 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 80 元",
+          "B. 20 元",
+          "C. 10 元",
+          "D. 40 元"
+        ],
+        "answer": "B. 20 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，100 × 20% = 20 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书店一套科普丛书原价 150 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 120 元",
+          "B. 30 元",
+          "C. 15 元",
+          "D. 60 元"
+        ],
+        "answer": "B. 30 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，150 × 20% = 30 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "书店一套科普丛书原价 200 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 160 元",
+          "B. 40 元",
+          "C. 20 元",
+          "D. 80 元"
+        ],
+        "answer": "B. 40 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，200 × 20% = 40 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      },
+      {
+        "id": "g6-lower-math-u2-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "书店一套科普丛书原价 50 元，周末打八折出售，买这套书便宜了多少元？",
+        "options": [
+          "A. 40 元",
+          "B. 10 元",
+          "C. 5 元",
+          "D. 20 元"
+        ],
+        "answer": "B. 10 元",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（百分数折扣与差价）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "打八折即按原价的 80% 付款，便宜了 1 - 80% = 20%，50 × 20% = 10 元！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+      }
+    ],
+    "g6-lower-math-u3": [
+      {
+        "id": "g6-lower-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 27 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 9 立方分米",
+          "B. 81 立方分米",
+          "C. 13.5 立方分米",
+          "D. 18 立方分米"
+        ],
+        "answer": "A. 9 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 27 ÷ 3 = 9（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 36 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 12 立方分米",
+          "B. 108 立方分米",
+          "C. 18 立方分米",
+          "D. 24 立方分米"
+        ],
+        "answer": "A. 12 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 36 ÷ 3 = 12（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 45 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 15 立方分米",
+          "B. 135 立方分米",
+          "C. 22.5 立方分米",
+          "D. 30 立方分米"
+        ],
+        "answer": "A. 15 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 45 ÷ 3 = 15（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 54 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 18 立方分米",
+          "B. 162 立方分米",
+          "C. 27 立方分米",
+          "D. 36 立方分米"
+        ],
+        "answer": "A. 18 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 54 ÷ 3 = 18（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 63 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 21 立方分米",
+          "B. 189 立方分米",
+          "C. 31.5 立方分米",
+          "D. 42 立方分米"
+        ],
+        "answer": "A. 21 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 63 ÷ 3 = 21（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 72 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 24 立方分米",
+          "B. 216 立方分米",
+          "C. 36 立方分米",
+          "D. 48 立方分米"
+        ],
+        "answer": "A. 24 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 72 ÷ 3 = 24（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 81 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 27 立方分米",
+          "B. 243 立方分米",
+          "C. 40.5 立方分米",
+          "D. 54 立方分米"
+        ],
+        "answer": "A. 27 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 81 ÷ 3 = 27（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      },
+      {
+        "id": "g6-lower-math-u3-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个圆柱与一个圆锥等底等高，已知圆柱体积是 90 立方分米，那么圆锥体积是？",
+        "options": [
+          "A. 30 立方分米",
+          "B. 270 立方分米",
+          "C. 45 立方分米",
+          "D. 60 立方分米"
+        ],
+        "answer": "A. 30 立方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等底等高圆柱圆锥关系）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "等底等高时，圆锥体积 = 圆柱体积 × 1/3 = 90 ÷ 3 = 30（立方分米）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+      }
+    ],
+    "g6-lower-math-u4": [
+      {
+        "id": "g6-lower-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【比例尺应用】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【比例尺应用】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【比例尺应用】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【比例尺应用】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【比例尺应用】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【比例尺应用】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【比例尺应用】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      },
+      {
+        "id": "g6-lower-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【比例尺应用】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+      }
+    ],
+    "g6-lower-math-u5": [
+      {
+        "id": "g6-lower-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【抽屉原理】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【抽屉原理】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【抽屉原理】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【抽屉原理】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【抽屉原理】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【抽屉原理】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【抽屉原理】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      },
+      {
+        "id": "g6-lower-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【抽屉原理】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+      }
+    ],
+    "g6-lower-math-u6": [
+      {
+        "id": "g6-lower-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数与代数几何】一根彩带长 24 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 6 米",
+          "B. 18 米",
+          "C. 23 米",
+          "D. 12 米"
+        ],
+        "answer": "B. 18 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【数与代数几何】一根彩带长 36 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "27",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数与代数几何】一根彩带长 48 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 12 米",
+          "B. 36 米",
+          "C. 47 米",
+          "D. 24 米"
+        ],
+        "answer": "B. 36 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数与代数几何】一根彩带长 60 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 60 米，剩下 1 - 1/4 = 3/4，60 × 3/4 = 45 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【数与代数几何】一根彩带长 12 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 3 米",
+          "B. 9 米",
+          "C. 11 米",
+          "D. 6 米"
+        ],
+        "answer": "B. 9 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 12 米，剩下 1 - 1/4 = 3/4，12 × 3/4 = 9 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数与代数几何】一根彩带长 24 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 24 米，剩下 1 - 1/4 = 3/4，24 × 3/4 = 18 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【数与代数几何】一根彩带长 36 米，用去它的 1/4，还剩下 ？ 米。",
+        "options": [
+          "A. 9 米",
+          "B. 27 米",
+          "C. 35 米",
+          "D. 18 米"
+        ],
+        "answer": "B. 27 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 36 米，剩下 1 - 1/4 = 3/4，36 × 3/4 = 27 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      },
+      {
+        "id": "g6-lower-math-u6-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【数与代数几何】一根彩带长 48 米，用去它的 1/4，还剩下 ____ 米。",
+        "answer": "36",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分数应用题单位“1”）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "单位“1”是全长 48 米，剩下 1 - 1/4 = 3/4，48 × 3/4 = 36 米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+      }
+    ]
+  }
+}

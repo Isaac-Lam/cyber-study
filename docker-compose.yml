@@ -1,0 +1,18 @@
+services:
+  gz-study:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gz-study
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./data:/app/data
+    environment:
+      NODE_ENV: production
+      PORT: "3001"
+      HOST: 0.0.0.0
+      DB_PATH: /app/data/gz-study.db
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-GzStudy@2026}
+    restart: unless-stopped

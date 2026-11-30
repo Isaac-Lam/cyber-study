@@ -1,0 +1,2653 @@
+{
+  "stage": "小学",
+  "sourceRepo": "https://github.com/TapXWorld/ChinaTextbook/tree/master/小学",
+  "defaultRegion": "广州小学主流同步教材",
+  "grades": [
+    {
+      "grade": 1,
+      "label": "一年级",
+      "subjects": {
+        "chinese": {
+          "subject": "chinese",
+          "label": "语文",
+          "editions": [
+            {
+              "editionName": "统编/人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "一年级上册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g1-upper-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 识字（天地人·金木水火土·口耳目）",
+                      "focusTag": "象形识字",
+                      "pageRange": "p.2-19",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 汉语拼音（a o e · 声母 b p m f ~ z c s）",
+                      "focusTag": "单韵母声母",
+                      "pageRange": "p.20-41",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 汉语拼音（复韵母 ai ei ui ~ 鼻韵母）",
+                      "focusTag": "复韵母拼读",
+                      "pageRange": "p.42-53",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 课文（秋天·小小的船·江南·四季）",
+                      "focusTag": "自然朗读",
+                      "pageRange": "p.54-66",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 识字（画·大小多少·小书包·日月明）",
+                      "focusTag": "会意归类",
+                      "pageRange": "p.67-81",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 课文（影子·比尾巴·青蛙写诗·雨点儿）",
+                      "focusTag": "逗号句号",
+                      "pageRange": "p.82-92",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 课文（明天要远足·大还是小·项链）",
+                      "focusTag": "生活体验",
+                      "pageRange": "p.93-103",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+                    },
+                    {
+                      "id": "g1-upper-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 课文（雪地里的小画家·乌鸦喝水·小蜗牛）",
+                      "focusTag": "童话观察",
+                      "pageRange": "p.104-114",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "一年级下册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g1-lower-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 识字（春夏秋冬·姓氏歌·小青蛙·猜字谜）",
+                      "focusTag": "四季识字",
+                      "pageRange": "p.2-15",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 课文（吃水不忘挖井人·我多想去看看·四个太阳）",
+                      "focusTag": "心愿表达",
+                      "pageRange": "p.16-28",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 课文（小公鸡和小鸭子·树和喜鹊·怎么都快乐）",
+                      "focusTag": "音序查字",
+                      "pageRange": "p.29-42",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 课文（静夜思·夜色·端午粽·彩虹）",
+                      "focusTag": "家人温情",
+                      "pageRange": "p.43-55",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 识字（动物儿歌·古对今·操场上·人之初）",
+                      "focusTag": "形声字规律",
+                      "pageRange": "p.56-68",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 课文（古诗二首·荷叶圆圆·要下雨了）",
+                      "focusTag": "夏日风情",
+                      "pageRange": "p.69-81",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 课文（文具的家·一分钟·动物王国开大会）",
+                      "focusTag": "习惯养成",
+                      "pageRange": "p.82-99",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+                    },
+                    {
+                      "id": "g1-lower-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 课文（棉花姑娘·咕咚·小壁虎借尾巴）",
+                      "focusTag": "科普童话",
+                      "pageRange": "p.100-116",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "math": {
+          "subject": "math",
+          "label": "数学",
+          "editions": [
+            {
+              "editionName": "人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "一年级上册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g1-upper-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 准备课（数一数·比多少）",
+                      "focusTag": "点数比较",
+                      "pageRange": "p.2-8",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+                    },
+                    {
+                      "id": "g1-upper-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 位置（上下前后·左右）",
+                      "focusTag": "空间方位",
+                      "pageRange": "p.9-13",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+                    },
+                    {
+                      "id": "g1-upper-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 1~5的认识和加减法",
+                      "focusTag": "分与合",
+                      "pageRange": "p.14-33",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+                    },
+                    {
+                      "id": "g1-upper-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 认识图形（一）（立体图形）",
+                      "focusTag": "长方体正方体",
+                      "pageRange": "p.34-38",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+                    },
+                    {
+                      "id": "g1-upper-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 6~10的认识和加减法",
+                      "focusTag": "连加连减",
+                      "pageRange": "p.39-72",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+                    },
+                    {
+                      "id": "g1-upper-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 11~20各数的认识",
+                      "focusTag": "十位个位",
+                      "pageRange": "p.73-83",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+                    },
+                    {
+                      "id": "g1-upper-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 认识钟表（整时）",
+                      "focusTag": "整时认读",
+                      "pageRange": "p.84-87",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+                    },
+                    {
+                      "id": "g1-upper-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 20以内的进位加法",
+                      "focusTag": "凑十法",
+                      "pageRange": "p.88-103",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "一年级下册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g1-lower-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 认识图形（二）（平面图形与七巧板）",
+                      "focusTag": "平面拼组",
+                      "pageRange": "p.2-7",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+                    },
+                    {
+                      "id": "g1-lower-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 20以内的退位减法",
+                      "focusTag": "破十法",
+                      "pageRange": "p.8-26",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+                    },
+                    {
+                      "id": "g1-lower-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 分类与整理",
+                      "focusTag": "标准分类",
+                      "pageRange": "p.27-32",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+                    },
+                    {
+                      "id": "g1-lower-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 100以内数的认识",
+                      "focusTag": "读写比大小",
+                      "pageRange": "p.33-51",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+                    },
+                    {
+                      "id": "g1-lower-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 认识人民币",
+                      "focusTag": "元角分换算",
+                      "pageRange": "p.52-60",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+                    },
+                    {
+                      "id": "g1-lower-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 100以内的加法和减法（一）",
+                      "focusTag": "两位数口算",
+                      "pageRange": "p.61-84",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+                    },
+                    {
+                      "id": "g1-lower-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 找规律",
+                      "focusTag": "图形数字规律",
+                      "pageRange": "p.85-91",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "english": {
+          "subject": "english",
+          "label": "英语",
+          "editions": [
+            {
+              "editionName": "广州教科版（口语启蒙）",
+              "publisher": "教育科学出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "一年级上册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g1-upper-english-u1",
+                      "unitNumber": 1,
+                      "title": "Unit 1 Hello! Good Morning (口语启蒙)",
+                      "focusTag": "日常问候",
+                      "pageRange": "p.2-9",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+                    },
+                    {
+                      "id": "g1-upper-english-u2",
+                      "unitNumber": 2,
+                      "title": "Unit 2 What Is Your Name?",
+                      "focusTag": "姓名介绍",
+                      "pageRange": "p.10-17",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+                    },
+                    {
+                      "id": "g1-upper-english-u3",
+                      "unitNumber": 3,
+                      "title": "Unit 3 My Face & My Body",
+                      "focusTag": "五官身体",
+                      "pageRange": "p.18-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+                    },
+                    {
+                      "id": "g1-upper-english-u4",
+                      "unitNumber": 4,
+                      "title": "Unit 4 Numbers 1 to 10",
+                      "focusTag": "数字认读",
+                      "pageRange": "p.26-33",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+                    },
+                    {
+                      "id": "g1-upper-english-u5",
+                      "unitNumber": 5,
+                      "title": "Unit 5 My Classroom & Schoolbag",
+                      "focusTag": "教室文具",
+                      "pageRange": "p.34-41",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+                    },
+                    {
+                      "id": "g1-upper-english-u6",
+                      "unitNumber": 6,
+                      "title": "Unit 6 Happy New Year! (Review)",
+                      "focusTag": "节日复习",
+                      "pageRange": "p.42-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "一年级下册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g1-lower-english-u1",
+                      "unitNumber": 1,
+                      "title": "Unit 1 Colours Around Us (口语启蒙)",
+                      "focusTag": "颜色表达",
+                      "pageRange": "p.2-9",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+                    },
+                    {
+                      "id": "g1-lower-english-u2",
+                      "unitNumber": 2,
+                      "title": "Unit 2 Cute Animals at the Zoo",
+                      "focusTag": "常见动物",
+                      "pageRange": "p.10-17",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+                    },
+                    {
+                      "id": "g1-lower-english-u3",
+                      "unitNumber": 3,
+                      "title": "Unit 3 Yummy Fruits & Drinks",
+                      "focusTag": "水果饮品",
+                      "pageRange": "p.18-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+                    },
+                    {
+                      "id": "g1-lower-english-u4",
+                      "unitNumber": 4,
+                      "title": "Unit 4 My Toys & Playtime",
+                      "focusTag": "玩具分享",
+                      "pageRange": "p.26-33",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+                    },
+                    {
+                      "id": "g1-lower-english-u5",
+                      "unitNumber": 5,
+                      "title": "Unit 5 I Can Sing and Dance",
+                      "focusTag": "动作能力",
+                      "pageRange": "p.34-41",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+                    },
+                    {
+                      "id": "g1-lower-english-u6",
+                      "unitNumber": 6,
+                      "title": "Unit 6 Happy Children's Day",
+                      "focusTag": "校园活动",
+                      "pageRange": "p.42-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "grade": 2,
+      "label": "二年级",
+      "subjects": {
+        "chinese": {
+          "subject": "chinese",
+          "label": "语文",
+          "editions": [
+            {
+              "editionName": "统编/人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "二年级上册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g2-upper-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 课文（小蝌蚪找妈妈·我是什么·植物妈妈有办法）",
+                      "focusTag": "自然科普",
+                      "pageRange": "p.1-14",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=1-14"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 识字（场景歌·树之歌·拍手歌·田家四季歌）",
+                      "focusTag": "部首查字",
+                      "pageRange": "p.15-27",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=15-27"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 课文（曹冲称象·玲玲的画·一封信·妈妈睡了）",
+                      "focusTag": "儿童成长",
+                      "pageRange": "p.28-42",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=28-42"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 课文（古诗二首·黄山奇石·日月潭·葡萄沟）",
+                      "focusTag": "祖国山河",
+                      "pageRange": "p.43-56",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=43-56"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 课文（坐井观天·寒号鸟·我要的是葫芦）",
+                      "focusTag": "寓言思维",
+                      "pageRange": "p.57-69",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=57-69"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 课文（大禹治水·朱德的扁担·难忘的泼水节）",
+                      "focusTag": "伟人故事",
+                      "pageRange": "p.70-82",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=70-82"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 课文（古诗二首·雾在哪里·雪孩子）",
+                      "focusTag": "自然想象",
+                      "pageRange": "p.83-96",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=83-96"
+                    },
+                    {
+                      "id": "g2-upper-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 课文（狐假虎威·纸船和风筝·风娃娃）",
+                      "focusTag": "相处之道",
+                      "pageRange": "p.97-112",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=97-112"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "二年级下册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g2-lower-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 课文（古诗二首·找春天·开满鲜花的小路·邓小平爷爷植树）",
+                      "focusTag": "春日描写",
+                      "pageRange": "p.2-16",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=2-16"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 课文（雷锋叔叔，你在哪里·千人糕·一匹出色的马）",
+                      "focusTag": "关爱互助",
+                      "pageRange": "p.17-28",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=17-28"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 识字（神州谣·传统节日·“贝”的故事·中国美食）",
+                      "focusTag": "传统文化",
+                      "pageRange": "p.29-42",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=29-42"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 课文（彩色的梦·枫树上的喜鹊·沙滩上的童话·我是一只小虫子）",
+                      "focusTag": "童心想象",
+                      "pageRange": "p.43-56",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=43-56"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 课文（寓言二则·画杨桃·小马过河）",
+                      "focusTag": "独立思考",
+                      "pageRange": "p.57-70",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=57-70"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 课文（古诗二首·雷雨·要是你在野外迷了路·太空生活趣事多）",
+                      "focusTag": "自然奥秘",
+                      "pageRange": "p.71-84",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=71-84"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 课文（大象的耳朵·蜘蛛开店·青蛙卖泥塘·小毛虫）",
+                      "focusTag": "改变成长",
+                      "pageRange": "p.85-102",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=85-102"
+                    },
+                    {
+                      "id": "g2-lower-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 课文（祖先的摇篮·羿射九日·黄帝的传说）",
+                      "focusTag": "神话起源",
+                      "pageRange": "p.103-116",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf#page=103-116"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "math": {
+          "subject": "math",
+          "label": "数学",
+          "editions": [
+            {
+              "editionName": "人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "二年级上册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g2-upper-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 长度单位（厘米和米·线段）",
+                      "focusTag": "测量换算",
+                      "pageRange": "p.2-10",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+                    },
+                    {
+                      "id": "g2-upper-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 100以内的加法和减法（二）",
+                      "focusTag": "竖式进退位",
+                      "pageRange": "p.11-37",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+                    },
+                    {
+                      "id": "g2-upper-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 角的初步认识（直角·锐角·钝角）",
+                      "focusTag": "角的特征",
+                      "pageRange": "p.38-45",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=38-45"
+                    },
+                    {
+                      "id": "g2-upper-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 表内乘法（一）（2~6乘法口诀）",
+                      "focusTag": "乘加乘减",
+                      "pageRange": "p.46-67",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=46-67"
+                    },
+                    {
+                      "id": "g2-upper-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 观察物体（一）",
+                      "focusTag": "多角度观察",
+                      "pageRange": "p.68-71",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=68-71"
+                    },
+                    {
+                      "id": "g2-upper-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 表内乘法（二）（7~9乘法口诀）",
+                      "focusTag": "九九口诀",
+                      "pageRange": "p.72-89",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=72-89"
+                    },
+                    {
+                      "id": "g2-upper-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 认识时间（分与几时几分）",
+                      "focusTag": "分针读写",
+                      "pageRange": "p.90-96",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=90-96"
+                    },
+                    {
+                      "id": "g2-upper-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 数学广角——搭配（一）",
+                      "focusTag": "排列组合",
+                      "pageRange": "p.97-99",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=97-99"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "二年级下册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g2-lower-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 数据收集整理",
+                      "focusTag": "正字统计",
+                      "pageRange": "p.2-6",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=2-6"
+                    },
+                    {
+                      "id": "g2-lower-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 表内除法（一）",
+                      "focusTag": "平均分",
+                      "pageRange": "p.7-27",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=7-27"
+                    },
+                    {
+                      "id": "g2-lower-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 图形的运动（一）（轴对称·平移·旋转）",
+                      "focusTag": "平移旋转",
+                      "pageRange": "p.28-36",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=28-36"
+                    },
+                    {
+                      "id": "g2-lower-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 表内除法（二）（7~9口诀求商）",
+                      "focusTag": "口诀求商",
+                      "pageRange": "p.37-46",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=37-46"
+                    },
+                    {
+                      "id": "g2-lower-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 混合运算",
+                      "focusTag": "脱式顺序",
+                      "pageRange": "p.47-58",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=47-58"
+                    },
+                    {
+                      "id": "g2-lower-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 有余数的除法",
+                      "focusTag": "余数规律",
+                      "pageRange": "p.59-73",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=59-73"
+                    },
+                    {
+                      "id": "g2-lower-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 万以内数的认识",
+                      "focusTag": "千位万位",
+                      "pageRange": "p.74-99",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=74-99"
+                    },
+                    {
+                      "id": "g2-lower-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 克和千克",
+                      "focusTag": "质量感知",
+                      "pageRange": "p.100-108",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=100-108"
+                    },
+                    {
+                      "id": "g2-lower-math-u9",
+                      "unitNumber": 9,
+                      "title": "第9单元 数学广角——推理",
+                      "focusTag": "逻辑排除",
+                      "pageRange": "p.109-112",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf#page=109-112"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "english": {
+          "subject": "english",
+          "label": "英语",
+          "editions": [
+            {
+              "editionName": "广州教科版（口语启蒙）",
+              "publisher": "教育科学出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "二年级上册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g2-upper-english-u1",
+                      "unitNumber": 1,
+                      "title": "Unit 1 My Classroom & Stationery (口语启蒙)",
+                      "focusTag": "教室文具",
+                      "pageRange": "p.2-9",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=2-9"
+                    },
+                    {
+                      "id": "g2-upper-english-u2",
+                      "unitNumber": 2,
+                      "title": "Unit 2 My Family & Lovely Pets",
+                      "focusTag": "家庭成员",
+                      "pageRange": "p.10-17",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=10-17"
+                    },
+                    {
+                      "id": "g2-upper-english-u3",
+                      "unitNumber": 3,
+                      "title": "Unit 3 Shapes & Numbers 11-20",
+                      "focusTag": "形状数字",
+                      "pageRange": "p.18-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=18-25"
+                    },
+                    {
+                      "id": "g2-upper-english-u4",
+                      "unitNumber": 4,
+                      "title": "Unit 4 Clothes I Wear",
+                      "focusTag": "日常服饰",
+                      "pageRange": "p.26-33",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=26-33"
+                    },
+                    {
+                      "id": "g2-upper-english-u5",
+                      "unitNumber": 5,
+                      "title": "Unit 5 At the Park (Actions)",
+                      "focusTag": "公园活动",
+                      "pageRange": "p.34-41",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=34-41"
+                    },
+                    {
+                      "id": "g2-upper-english-u6",
+                      "unitNumber": 6,
+                      "title": "Unit 6 Going to School by Bus",
+                      "focusTag": "交通方式",
+                      "pageRange": "p.42-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=42-49"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "二年级下册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g2-lower-english-u1",
+                      "unitNumber": 1,
+                      "title": "Unit 1 Seasons & Weather (口语启蒙)",
+                      "focusTag": "季节天气",
+                      "pageRange": "p.2-9",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf#page=2-9"
+                    },
+                    {
+                      "id": "g2-lower-english-u2",
+                      "unitNumber": 2,
+                      "title": "Unit 2 Yummy Food in Guangzhou",
+                      "focusTag": "广府饮食",
+                      "pageRange": "p.10-17",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf#page=10-17"
+                    },
+                    {
+                      "id": "g2-lower-english-u3",
+                      "unitNumber": 3,
+                      "title": "Unit 3 Rooms in My House",
+                      "focusTag": "家居房间",
+                      "pageRange": "p.18-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf#page=18-25"
+                    },
+                    {
+                      "id": "g2-lower-english-u4",
+                      "unitNumber": 4,
+                      "title": "Unit 4 Days & Daily Routine",
+                      "focusTag": "作息日常",
+                      "pageRange": "p.26-33",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf#page=26-33"
+                    },
+                    {
+                      "id": "g2-lower-english-u5",
+                      "unitNumber": 5,
+                      "title": "Unit 5 Farm Animals & Nature",
+                      "focusTag": "农场自然",
+                      "pageRange": "p.34-41",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf#page=34-41"
+                    },
+                    {
+                      "id": "g2-lower-english-u6",
+                      "unitNumber": 6,
+                      "title": "Unit 6 Summer Holiday Fun",
+                      "focusTag": "暑假计划",
+                      "pageRange": "p.42-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级下册.pdf#page=42-49"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "grade": 3,
+      "label": "三年级",
+      "subjects": {
+        "chinese": {
+          "subject": "chinese",
+          "label": "语文",
+          "editions": [
+            {
+              "editionName": "统编/人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "三年级上册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g3-upper-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 大青树下的小学·花的学校·不懂就要问",
+                      "focusTag": "校园新鲜句",
+                      "pageRange": "p.1-13",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=1-13"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 古诗三首·铺满金色巴掌的水泥道·秋天的雨",
+                      "focusTag": "金秋写景",
+                      "pageRange": "p.14-26",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 卖火柴的小女孩·那一定会很好·在牛肚子里旅行",
+                      "focusTag": "童话世界",
+                      "pageRange": "p.27-44",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=27-44"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 总也倒不了的老屋·胡萝卜先生的长胡子·小狗学叫",
+                      "focusTag": "预测策略",
+                      "pageRange": "p.45-62",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=45-62"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 搭船的鸟·金色的草地",
+                      "focusTag": "留心观察",
+                      "pageRange": "p.63-75",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=63-75"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 古诗三首·富饶的西沙群岛·海滨小城·美丽的小兴安岭",
+                      "focusTag": "祖国风光",
+                      "pageRange": "p.76-90",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=76-90"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 大自然的声音·读不完的大书·父亲、树林和鸟",
+                      "focusTag": "自然生灵",
+                      "pageRange": "p.91-101",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=91-101"
+                    },
+                    {
+                      "id": "g3-upper-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 司马光·灰雀·手术台就是阵地·一个粗瓷大碗",
+                      "focusTag": "美好品质",
+                      "pageRange": "p.102-114",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=102-114"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "三年级下册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g3-lower-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 古诗三首·燕子·荷花·昆虫备忘录",
+                      "focusTag": "生灵之美",
+                      "pageRange": "p.2-14",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=2-14"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 守株待兔·陶罐和铁罐·鹿角和鹿腿·池子与河流",
+                      "focusTag": "寓言道理",
+                      "pageRange": "p.15-32",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=15-32"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 古诗三首·纸的发明·赵州桥·一幅名扬中外的画",
+                      "focusTag": "中华文化",
+                      "pageRange": "p.33-47",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=33-47"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 花钟·蜜蜂·小虾",
+                      "focusTag": "观察发现",
+                      "pageRange": "p.48-58",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=48-58"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 宇宙的另一边·我变成了一棵树",
+                      "focusTag": "奇妙想象",
+                      "pageRange": "p.59-70",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=59-70"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 童年的水墨画·剃头大师·肥皂泡·我不能失信",
+                      "focusTag": "多彩童年",
+                      "pageRange": "p.71-84",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=71-84"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 我们奇妙的世界·海底世界·火烧云",
+                      "focusTag": "天地奥秘",
+                      "pageRange": "p.85-98",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=85-98"
+                    },
+                    {
+                      "id": "g3-lower-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 慢性子裁缝和急性子顾客·方帽子店·漏·枣核",
+                      "focusTag": "民间复述",
+                      "pageRange": "p.99-116",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级下册.pdf#page=99-116"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "math": {
+          "subject": "math",
+          "label": "数学",
+          "editions": [
+            {
+              "editionName": "人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "三年级上册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g3-upper-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 时、分、秒",
+                      "focusTag": "时间换算",
+                      "pageRange": "p.2-8",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8"
+                    },
+                    {
+                      "id": "g3-upper-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 万以内的加法和减法（一）",
+                      "focusTag": "口算估算",
+                      "pageRange": "p.9-20",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=9-20"
+                    },
+                    {
+                      "id": "g3-upper-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 测量（毫米·分米·千米·吨）",
+                      "focusTag": "长度与质量",
+                      "pageRange": "p.21-35",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=21-35"
+                    },
+                    {
+                      "id": "g3-upper-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 万以内的加法和减法（二）",
+                      "focusTag": "三位数笔算",
+                      "pageRange": "p.36-49",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=36-49"
+                    },
+                    {
+                      "id": "g3-upper-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 倍的认识",
+                      "focusTag": "倍数建模",
+                      "pageRange": "p.50-58",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=50-58"
+                    },
+                    {
+                      "id": "g3-upper-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 多位数乘一位数",
+                      "focusTag": "笔算乘法",
+                      "pageRange": "p.59-78",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=59-78"
+                    },
+                    {
+                      "id": "g3-upper-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 长方形和正方形（周长）",
+                      "focusTag": "周长计算",
+                      "pageRange": "p.79-88",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=79-88"
+                    },
+                    {
+                      "id": "g3-upper-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 分数的初步认识",
+                      "focusTag": "几分之一",
+                      "pageRange": "p.89-103",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=89-103"
+                    },
+                    {
+                      "id": "g3-upper-math-u9",
+                      "unitNumber": 9,
+                      "title": "第9单元 数学广角——集合",
+                      "focusTag": "韦恩图重叠",
+                      "pageRange": "p.104-107",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=104-107"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "三年级下册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g3-lower-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 位置与方向（一）（东南西北）",
+                      "focusTag": "八个方向",
+                      "pageRange": "p.2-10",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=2-10"
+                    },
+                    {
+                      "id": "g3-lower-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 除数是一位数的除法",
+                      "focusTag": "竖式除法",
+                      "pageRange": "p.11-35",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=11-35"
+                    },
+                    {
+                      "id": "g3-lower-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 复式统计表",
+                      "focusTag": "数据对比",
+                      "pageRange": "p.36-40",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=36-40"
+                    },
+                    {
+                      "id": "g3-lower-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 两位数乘两位数",
+                      "focusTag": "进位笔算",
+                      "pageRange": "p.41-59",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=41-59"
+                    },
+                    {
+                      "id": "g3-lower-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 面积（长方形与正方形面积）",
+                      "focusTag": "面积进率",
+                      "pageRange": "p.60-75",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=60-75"
+                    },
+                    {
+                      "id": "g3-lower-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 年、月、日（24时计时法）",
+                      "focusTag": "平年闰年",
+                      "pageRange": "p.76-90",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=76-90"
+                    },
+                    {
+                      "id": "g3-lower-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 小数的初步认识",
+                      "focusTag": "小数加减",
+                      "pageRange": "p.91-100",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=91-100"
+                    },
+                    {
+                      "id": "g3-lower-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 数学广角——搭配（二）",
+                      "focusTag": "分类枚举",
+                      "pageRange": "p.101-107",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级下册.pdf#page=101-107"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "english": {
+          "subject": "english",
+          "label": "英语",
+          "editions": [
+            {
+              "editionName": "广州教科版",
+              "publisher": "教育科学出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "三年级上册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g3-upper-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 Greetings (Unit 1-2 Hello & Good morning)",
+                      "focusTag": "日常问候",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g3-upper-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 Introductions (Unit 3-4 This is my friend)",
+                      "focusTag": "人物介绍",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g3-upper-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 My Body (Unit 5-6 Wash your face & Touch your head)",
+                      "focusTag": "祈使句与身体",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g3-upper-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Family (Unit 7-8 Who is that lady?)",
+                      "focusTag": "家庭问答",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g3-upper-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Toys (Unit 9-10 Do you have a toy car?)",
+                      "focusTag": "玩具与拥有",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g3-upper-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 School Things (Unit 11-12 Put it on the desk)",
+                      "focusTag": "文具与方位",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "三年级下册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g3-lower-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 Colours (Unit 1-2 I like red & Let's colour it)",
+                      "focusTag": "颜色句型",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g3-lower-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 Positions (Unit 3-4 Where is my car?)",
+                      "focusTag": "方位介词",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g3-lower-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 Personal Information (Unit 5-6 How old are you?)",
+                      "focusTag": "年龄电话",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g3-lower-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Fruits (Unit 7-8 May I have some grapes?)",
+                      "focusTag": "水果复数",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g3-lower-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Relatives (Unit 9-10 Who is this cute baby?)",
+                      "focusTag": "亲属称谓",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g3-lower-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Pets (Unit 11-12 They are lovely rabbits)",
+                      "focusTag": "宠物描述",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "grade": 4,
+      "label": "四年级",
+      "subjects": {
+        "chinese": {
+          "subject": "chinese",
+          "label": "语文",
+          "editions": [
+            {
+              "editionName": "统编/人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "四年级上册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g4-upper-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 观潮·走月亮·现代诗二首·繁星",
+                      "focusTag": "自然画卷",
+                      "pageRange": "p.2-15",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 一个豆荚里的五粒豆·夜间飞行的秘密·呼风唤雨的世纪",
+                      "focusTag": "提问策略",
+                      "pageRange": "p.16-32",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 古诗三首·爬山虎的脚·蟋蟀的住宅",
+                      "focusTag": "连续观察",
+                      "pageRange": "p.33-46",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 盘古开天地·精卫填海·普罗米修斯·女娲补天",
+                      "focusTag": "中外神话",
+                      "pageRange": "p.47-60",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 麻雀·爬天都峰",
+                      "focusTag": "写事习作",
+                      "pageRange": "p.61-72",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 牛和鹅·一只窝囊的大老虎·陀螺",
+                      "focusTag": "批注成长",
+                      "pageRange": "p.73-90",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 古诗三首·为中华之崛起而读书·梅兰芳蓄须·延安",
+                      "focusTag": "家国情怀",
+                      "pageRange": "p.91-106",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+                    },
+                    {
+                      "id": "g4-upper-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 王戎不取道旁李·西门豹治邺·故事二则",
+                      "focusTag": "历史复述",
+                      "pageRange": "p.107-120",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "四年级下册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g4-lower-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 古诗词三首·乡下人家·天窗·三月桃花水",
+                      "focusTag": "田园诗意",
+                      "pageRange": "p.2-15",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 琥珀·飞向蓝天的恐龙·纳米技术就在我们身边",
+                      "focusTag": "科学探索",
+                      "pageRange": "p.16-32",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 短诗三首·绿·白桦·在天晴了的时候",
+                      "focusTag": "现代诗歌",
+                      "pageRange": "p.33-46",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 猫·母鸡·白鹅",
+                      "focusTag": "动物之爱",
+                      "pageRange": "p.47-62",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 海上日出·记金华的双龙洞",
+                      "focusTag": "游记顺序",
+                      "pageRange": "p.63-76",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 文言文二则·小英雄雨来·我们家的男子汉·芦花鞋",
+                      "focusTag": "成长足迹",
+                      "pageRange": "p.77-98",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 古诗三首·“诺曼底号”遇难记·黄继光·挑山工",
+                      "focusTag": "人物精神",
+                      "pageRange": "p.99-112",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+                    },
+                    {
+                      "id": "g4-lower-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 宝葫芦的秘密·巨人的花园·海的女儿",
+                      "focusTag": "奇妙童话",
+                      "pageRange": "p.113-128",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "math": {
+          "subject": "math",
+          "label": "数学",
+          "editions": [
+            {
+              "editionName": "人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "四年级上册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g4-upper-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 大数的认识（亿以内与亿以上数）",
+                      "focusTag": "分级读数",
+                      "pageRange": "p.2-33",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=2-33"
+                    },
+                    {
+                      "id": "g4-upper-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 公顷和平方千米",
+                      "focusTag": "大面积单位",
+                      "pageRange": "p.34-37",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=34-37"
+                    },
+                    {
+                      "id": "g4-upper-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 角的度量",
+                      "focusTag": "量角画角",
+                      "pageRange": "p.38-46",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=38-46"
+                    },
+                    {
+                      "id": "g4-upper-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 三位数乘两位数",
+                      "focusTag": "积的变化规律",
+                      "pageRange": "p.47-55",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=47-55"
+                    },
+                    {
+                      "id": "g4-upper-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 平行四边形和梯形",
+                      "focusTag": "平行垂直",
+                      "pageRange": "p.56-70",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=56-70"
+                    },
+                    {
+                      "id": "g4-upper-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 除数是两位数的除法",
+                      "focusTag": "商的变化规律",
+                      "pageRange": "p.71-93",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=71-93"
+                    },
+                    {
+                      "id": "g4-upper-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 条形统计图",
+                      "focusTag": "以一当多",
+                      "pageRange": "p.94-103",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=94-103"
+                    },
+                    {
+                      "id": "g4-upper-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 数学广角——优化（沏茶·烙饼）",
+                      "focusTag": "统筹优化",
+                      "pageRange": "p.104-108",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=104-108"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "四年级下册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g4-lower-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 四则运算（含中括号）",
+                      "focusTag": "运算顺序",
+                      "pageRange": "p.2-12",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=2-12"
+                    },
+                    {
+                      "id": "g4-lower-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 观察物体（二）",
+                      "focusTag": "三视图",
+                      "pageRange": "p.13-16",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=13-16"
+                    },
+                    {
+                      "id": "g4-lower-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 运算律（加法·乘法分配律）",
+                      "focusTag": "简便计算",
+                      "pageRange": "p.17-31",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=17-31"
+                    },
+                    {
+                      "id": "g4-lower-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 小数的意义和性质",
+                      "focusTag": "小数点移动",
+                      "pageRange": "p.32-58",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=32-58"
+                    },
+                    {
+                      "id": "g4-lower-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 三角形（三边关系·内角和）",
+                      "focusTag": "三角形性质",
+                      "pageRange": "p.59-70",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=59-70"
+                    },
+                    {
+                      "id": "g4-lower-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 小数的加法和减法",
+                      "focusTag": "小数简算",
+                      "pageRange": "p.71-81",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=71-81"
+                    },
+                    {
+                      "id": "g4-lower-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 图形的运动（二）（轴对称与平移）",
+                      "focusTag": "不规则面积",
+                      "pageRange": "p.82-89",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=82-89"
+                    },
+                    {
+                      "id": "g4-lower-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 平均数与条形统计图",
+                      "focusTag": "复式条形图",
+                      "pageRange": "p.90-102",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=90-102"
+                    },
+                    {
+                      "id": "g4-lower-math-u9",
+                      "unitNumber": 9,
+                      "title": "第9单元 数学广角——鸡兔同笼",
+                      "focusTag": "假设法建模",
+                      "pageRange": "p.103-107",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf#page=103-107"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "english": {
+          "subject": "english",
+          "label": "英语",
+          "editions": [
+            {
+              "editionName": "广州教科版",
+              "publisher": "教育科学出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "四年级上册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g4-upper-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 My Bedroom (Unit 1-2 What is in your room?)",
+                      "focusTag": "There be句型",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g4-upper-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 My House (Unit 3-4 Welcome to my house)",
+                      "focusTag": "房屋布局",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g4-upper-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 My School (Unit 5-6 Let me show you our new school)",
+                      "focusTag": "校园场所",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g4-upper-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 My Class (Unit 7-8 How many stars does each group have?)",
+                      "focusTag": "课堂与科目",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g4-upper-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Clothes (Unit 9-10 How much is this T-shirt?)",
+                      "focusTag": "衣物与价格",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g4-upper-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Occupations (Unit 11-12 I want to be a painter)",
+                      "focusTag": "职业理想",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "四年级下册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g4-lower-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 People (Unit 1-2 She is very kind)",
+                      "focusTag": "外貌性格",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g4-lower-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 Daily Routine (Unit 3-4 It's time to get up)",
+                      "focusTag": "整点作息",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g4-lower-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 Days of the Week (Unit 5-6 What day is it today?)",
+                      "focusTag": "星期活动",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g4-lower-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Activities (Unit 7-8 What do you do when you have free time?)",
+                      "focusTag": "现在进行时",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g4-lower-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Sports (Unit 9-10 I like playing basketball)",
+                      "focusTag": "体育运动",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g4-lower-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Celebrations (Unit 11-12 Happy Birthday & Festivals)",
+                      "focusTag": "节日庆典",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "grade": 5,
+      "label": "五年级",
+      "subjects": {
+        "chinese": {
+          "subject": "chinese",
+          "label": "语文",
+          "editions": [
+            {
+              "editionName": "统编/人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "五年级上册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g5-upper-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 白鹭·落花生·桂花雨·珍珠鸟",
+                      "focusTag": "借物抒情",
+                      "pageRange": "p.2-15",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 搭石·将相和·什么比猎豹的速度更快·冀中的地道战",
+                      "focusTag": "提高阅读速度",
+                      "pageRange": "p.16-32",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 猎人海力布·牛郎织女（一）（二）",
+                      "focusTag": "民间故事",
+                      "pageRange": "p.33-47",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 古诗三首·少年中国说·圆明园的毁灭·小岛",
+                      "focusTag": "家国使命",
+                      "pageRange": "p.48-63",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 太阳·松鼠",
+                      "focusTag": "说明方法",
+                      "pageRange": "p.64-75",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 慈母情深·父爱之舟·“精彩极了”和“糟糕透了”",
+                      "focusTag": "舐犊情深",
+                      "pageRange": "p.76-90",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 古诗词三首·四季之美·鸟的天堂·月迹",
+                      "focusTag": "动静描写",
+                      "pageRange": "p.91-104",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+                    },
+                    {
+                      "id": "g5-upper-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 古人谈读书·忆读书·我的“长生果”",
+                      "focusTag": "读书明智",
+                      "pageRange": "p.105-118",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "五年级下册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g5-lower-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 古诗三首·祖父的园子·月是故乡明·梅花魂",
+                      "focusTag": "童年往事",
+                      "pageRange": "p.2-17",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 草船借箭·景阳冈·猴王出世·红楼春趣",
+                      "focusTag": "古典名著",
+                      "pageRange": "p.18-39",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 综合性学习：遨游汉字王国",
+                      "focusTag": "汉字演变",
+                      "pageRange": "p.40-52",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 古诗三首·青山处处埋忠骨·军神·清贫",
+                      "focusTag": "责任担当",
+                      "pageRange": "p.53-68",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 人物描写一组·刷子李",
+                      "focusTag": "人物刻画",
+                      "pageRange": "p.69-82",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 自相矛盾·田忌赛马·跳水",
+                      "focusTag": "思维火花",
+                      "pageRange": "p.83-94",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 威尼斯的小艇·牧场之国·金字塔",
+                      "focusTag": "异域风情",
+                      "pageRange": "p.95-108",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+                    },
+                    {
+                      "id": "g5-lower-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 杨氏之子·手指·童年的发现",
+                      "focusTag": "风趣幽默",
+                      "pageRange": "p.109-120",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "math": {
+          "subject": "math",
+          "label": "数学",
+          "editions": [
+            {
+              "editionName": "人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "五年级上册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g5-upper-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 小数乘法",
+                      "focusTag": "小数点定位",
+                      "pageRange": "p.2-18",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+                    },
+                    {
+                      "id": "g5-upper-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 位置（用数对表示位置）",
+                      "focusTag": "数对坐标",
+                      "pageRange": "p.19-23",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+                    },
+                    {
+                      "id": "g5-upper-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 小数除法（循环小数·进一去尾）",
+                      "focusTag": "商的近似数",
+                      "pageRange": "p.24-43",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+                    },
+                    {
+                      "id": "g5-upper-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 可能性",
+                      "focusTag": "随机大小",
+                      "pageRange": "p.44-51",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+                    },
+                    {
+                      "id": "g5-upper-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 简易方程",
+                      "focusTag": "列方程解题",
+                      "pageRange": "p.52-85",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+                    },
+                    {
+                      "id": "g5-upper-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 多边形的面积（平行四边形·三角形·梯形）",
+                      "focusTag": "组合图形",
+                      "pageRange": "p.86-105",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+                    },
+                    {
+                      "id": "g5-upper-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 数学广角——植树问题",
+                      "focusTag": "间隔规律",
+                      "pageRange": "p.106-111",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "五年级下册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g5-lower-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 观察物体（三）",
+                      "focusTag": "立体还原",
+                      "pageRange": "p.2-4",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+                    },
+                    {
+                      "id": "g5-lower-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 因数和倍数（质数·合数·2/3/5特征）",
+                      "focusTag": "数论基础",
+                      "pageRange": "p.5-17",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+                    },
+                    {
+                      "id": "g5-lower-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 长方体和正方体",
+                      "focusTag": "表面积与体积",
+                      "pageRange": "p.18-44",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+                    },
+                    {
+                      "id": "g5-lower-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 分数的意义和性质（约分·通分）",
+                      "focusTag": "公因数公倍数",
+                      "pageRange": "p.45-82",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+                    },
+                    {
+                      "id": "g5-lower-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 图形的运动（三）（旋转）",
+                      "focusTag": "图形旋转",
+                      "pageRange": "p.83-88",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+                    },
+                    {
+                      "id": "g5-lower-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 分数的加法和减法",
+                      "focusTag": "异分母加减",
+                      "pageRange": "p.89-103",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+                    },
+                    {
+                      "id": "g5-lower-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 折线统计图",
+                      "focusTag": "趋势分析",
+                      "pageRange": "p.104-110",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+                    },
+                    {
+                      "id": "g5-lower-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 数学广角——找次品",
+                      "focusTag": "三分天平",
+                      "pageRange": "p.111-114",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "english": {
+          "subject": "english",
+          "label": "英语",
+          "editions": [
+            {
+              "editionName": "广州教科版",
+              "publisher": "教育科学出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "五年级上册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g5-upper-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 Hobbies (Unit 1-2 What is your hobby?)",
+                      "focusTag": "动名词爱好",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g5-upper-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 Abilities (Unit 3-4 I can swim very fast)",
+                      "focusTag": "情态动词can",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g5-upper-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 Daily Life (Unit 5-6 Where is Ben?)",
+                      "focusTag": "一般现在时三单",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g5-upper-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Foods and Drinks (Unit 7-8 Do you want coffee or tea?)",
+                      "focusTag": "选择疑问句",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g5-upper-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Foods We Need (Unit 9-10 Dim Sum & Healthy Food)",
+                      "focusTag": "广州早茶饮食",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g5-upper-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Weather (Unit 11-12 What's the weather like today?)",
+                      "focusTag": "天气问答",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "五年级下册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g5-lower-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 Seasons (Unit 1-2 What's your favourite season?)",
+                      "focusTag": "季节偏好",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g5-lower-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 Plans (Unit 3-4 We are going to have an English test)",
+                      "focusTag": "be going to计划",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g5-lower-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 Invitations (Unit 5-6 Would you like to go with us?)",
+                      "focusTag": "礼貌邀请",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g5-lower-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Travel (Unit 7-8 We will go by train)",
+                      "focusTag": "一般将来时will",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g5-lower-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Safety (Unit 9-10 Be careful! Don't run on the stairs)",
+                      "focusTag": "安全祈使句",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g5-lower-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Directions (Unit 11-12 Can you tell me the way to...?)",
+                      "focusTag": "问路指路",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "grade": 6,
+      "label": "六年级",
+      "subjects": {
+        "chinese": {
+          "subject": "chinese",
+          "label": "语文",
+          "editions": [
+            {
+              "editionName": "统编/人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "六年级上册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g6-upper-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 草原·丁香结·古诗词三首·花之歌",
+                      "focusTag": "情景交融",
+                      "pageRange": "p.2-15",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=2-15"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 七律·长征·狼牙山五壮士·开国大典·灯光",
+                      "focusTag": "点面结合",
+                      "pageRange": "p.16-34",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=16-34"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 竹节人·宇宙生命之谜·故宫博物院",
+                      "focusTag": "有目的地阅读",
+                      "pageRange": "p.35-52",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=35-52"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 桥·穷人·金色的鱼钩",
+                      "focusTag": "小说三要素",
+                      "pageRange": "p.53-68",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=53-68"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 夏天里的成长·盼",
+                      "focusTag": "围绕中心写",
+                      "pageRange": "p.69-80",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=69-80"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 古诗三首·只有一个地球·青山不老·三黑和土地",
+                      "focusTag": "生态环保",
+                      "pageRange": "p.81-95",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=81-95"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u7",
+                      "unitNumber": 7,
+                      "title": "第七单元 文言文二则（伯牙鼓琴·书戴嵩画牛）·月光曲·京剧趣谈",
+                      "focusTag": "艺术之美",
+                      "pageRange": "p.96-110",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=96-110"
+                    },
+                    {
+                      "id": "g6-upper-chinese-u8",
+                      "unitNumber": 8,
+                      "title": "第八单元 少年闰土·好的故事·我的伯父鲁迅先生·有的人",
+                      "focusTag": "走近鲁迅",
+                      "pageRange": "p.111-126",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=111-126"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "六年级下册",
+                  "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g6-lower-chinese-u1",
+                      "unitNumber": 1,
+                      "title": "第一单元 北京的春节·腊八粥·古诗三首·藏戏",
+                      "focusTag": "民风民俗",
+                      "pageRange": "p.2-17",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf#page=2-17"
+                    },
+                    {
+                      "id": "g6-lower-chinese-u2",
+                      "unitNumber": 2,
+                      "title": "第二单元 鲁滨逊漂流记·骑鹅旅行记·汤姆·索亚历险记",
+                      "focusTag": "外国名著",
+                      "pageRange": "p.18-38",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf#page=18-38"
+                    },
+                    {
+                      "id": "g6-lower-chinese-u3",
+                      "unitNumber": 3,
+                      "title": "第三单元 匆匆·那个星期天",
+                      "focusTag": "真情流露",
+                      "pageRange": "p.39-52",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf#page=39-52"
+                    },
+                    {
+                      "id": "g6-lower-chinese-u4",
+                      "unitNumber": 4,
+                      "title": "第四单元 古诗三首·十六年前的回忆·为人民服务·董存瑞",
+                      "focusTag": "理想信念",
+                      "pageRange": "p.53-70",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf#page=53-70"
+                    },
+                    {
+                      "id": "g6-lower-chinese-u5",
+                      "unitNumber": 5,
+                      "title": "第五单元 文言文二则（学弈·两小儿辩日）·真理诞生于一百个问号之后",
+                      "focusTag": "科学思辨",
+                      "pageRange": "p.71-90",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf#page=71-90"
+                    },
+                    {
+                      "id": "g6-lower-chinese-u6",
+                      "unitNumber": 6,
+                      "title": "第六单元 综合性学习：难忘小学生活",
+                      "focusTag": "毕业纪念",
+                      "pageRange": "p.91-112",
+                      "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级下册.pdf#page=91-112"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "math": {
+          "subject": "math",
+          "label": "数学",
+          "editions": [
+            {
+              "editionName": "人教版",
+              "publisher": "人民教育出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "六年级上册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g6-upper-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 分数乘法",
+                      "focusTag": "单位“1”应用",
+                      "pageRange": "p.2-18",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+                    },
+                    {
+                      "id": "g6-upper-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 位置与方向（二）",
+                      "focusTag": "角度与距离",
+                      "pageRange": "p.19-27",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+                    },
+                    {
+                      "id": "g6-upper-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 分数除法（倒数·工程问题）",
+                      "focusTag": "倒数与量率",
+                      "pageRange": "p.28-47",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=28-47"
+                    },
+                    {
+                      "id": "g6-upper-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 比（按比分配）",
+                      "focusTag": "化简比与分配",
+                      "pageRange": "p.48-56",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=48-56"
+                    },
+                    {
+                      "id": "g6-upper-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 圆（周长·面积·扇形）",
+                      "focusTag": "圆环与组合",
+                      "pageRange": "p.57-81",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=57-81"
+                    },
+                    {
+                      "id": "g6-upper-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 百分数（一）",
+                      "focusTag": "增减百分比",
+                      "pageRange": "p.82-95",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=82-95"
+                    },
+                    {
+                      "id": "g6-upper-math-u7",
+                      "unitNumber": 7,
+                      "title": "第7单元 扇形统计图",
+                      "focusTag": "部分与整体",
+                      "pageRange": "p.96-106",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=96-106"
+                    },
+                    {
+                      "id": "g6-upper-math-u8",
+                      "unitNumber": 8,
+                      "title": "第8单元 数学广角——数与形",
+                      "focusTag": "数形结合",
+                      "pageRange": "p.107-111",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=107-111"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "六年级下册",
+                  "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g6-lower-math-u1",
+                      "unitNumber": 1,
+                      "title": "第1单元 负数",
+                      "focusTag": "数轴与正负",
+                      "pageRange": "p.2-7",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=2-7"
+                    },
+                    {
+                      "id": "g6-lower-math-u2",
+                      "unitNumber": 2,
+                      "title": "第2单元 百分数（二）（折扣·成数·税率·利率）",
+                      "focusTag": "经济应用",
+                      "pageRange": "p.8-16",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=8-16"
+                    },
+                    {
+                      "id": "g6-lower-math-u3",
+                      "unitNumber": 3,
+                      "title": "第3单元 圆柱与圆锥",
+                      "focusTag": "表面积与体积",
+                      "pageRange": "p.17-39",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=17-39"
+                    },
+                    {
+                      "id": "g6-lower-math-u4",
+                      "unitNumber": 4,
+                      "title": "第4单元 比例（正反比例与比例尺）",
+                      "focusTag": "比例尺应用",
+                      "pageRange": "p.40-67",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=40-67"
+                    },
+                    {
+                      "id": "g6-lower-math-u5",
+                      "unitNumber": 5,
+                      "title": "第5单元 数学广角——鸽巢问题（抽屉原理）",
+                      "focusTag": "抽屉原理",
+                      "pageRange": "p.68-71",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=68-71"
+                    },
+                    {
+                      "id": "g6-lower-math-u6",
+                      "unitNumber": 6,
+                      "title": "第6单元 整理和复习（小升初全科总复习）",
+                      "focusTag": "数与代数几何",
+                      "pageRange": "p.72-112",
+                      "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级下册.pdf#page=72-112"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "english": {
+          "subject": "english",
+          "label": "英语",
+          "editions": [
+            {
+              "editionName": "广州教科版",
+              "publisher": "教育科学出版社",
+              "isGuangzhouDefault": true,
+              "semesters": {
+                "upper": {
+                  "semester": "upper",
+                  "label": "上册",
+                  "volumeLabel": "六年级上册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf",
+                  "units": [
+                    {
+                      "id": "g6-upper-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 Country Life (Unit 1-2 A country life is a healthy life)",
+                      "focusTag": "城乡对比",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g6-upper-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 City Life (Unit 3-4 Where are you from? Guangzhou)",
+                      "focusTag": "广州城市风貌",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g6-upper-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 Health (Unit 5-6 What's the matter with you?)",
+                      "focusTag": "健康与建议",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g6-upper-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Past Experiences (Unit 7-8 What did you do yesterday?)",
+                      "focusTag": "一般过去时",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g6-upper-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Changes (Unit 9-10 Was it different before?)",
+                      "focusTag": "今昔变化对比",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g6-upper-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Festivals (Unit 11-12 I like the Spring Festival best)",
+                      "focusTag": "中西节日文化",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+                    }
+                  ]
+                },
+                "lower": {
+                  "semester": "lower",
+                  "label": "下册",
+                  "volumeLabel": "六年级下册",
+                  "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf",
+                  "units": [
+                    {
+                      "id": "g6-lower-english-u1",
+                      "unitNumber": 1,
+                      "title": "Module 1 Stories (Unit 1-2 Slow and steady wins the race)",
+                      "focusTag": "寓言与过去时",
+                      "pageRange": "p.2-13",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+                    },
+                    {
+                      "id": "g6-lower-english-u2",
+                      "unitNumber": 2,
+                      "title": "Module 2 Animals (Unit 3-4 Where do pandas live?)",
+                      "focusTag": "珍稀动物保护",
+                      "pageRange": "p.14-25",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+                    },
+                    {
+                      "id": "g6-lower-english-u3",
+                      "unitNumber": 3,
+                      "title": "Module 3 Famous People (Unit 5-6 Dr Sun Yatsen & Steve Jobs)",
+                      "focusTag": "岭南与世界名人",
+                      "pageRange": "p.26-37",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+                    },
+                    {
+                      "id": "g6-lower-english-u4",
+                      "unitNumber": 4,
+                      "title": "Module 4 Good Manners (Unit 7-8 It's the polite thing to do)",
+                      "focusTag": "文明礼仪",
+                      "pageRange": "p.38-49",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+                    },
+                    {
+                      "id": "g6-lower-english-u5",
+                      "unitNumber": 5,
+                      "title": "Module 5 Travel Abroad (Unit 9-10 Where will you go?)",
+                      "focusTag": "世界名胜旅行",
+                      "pageRange": "p.50-61",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+                    },
+                    {
+                      "id": "g6-lower-english-u6",
+                      "unitNumber": 6,
+                      "title": "Module 6 Review & Graduation (小升初语法综合)",
+                      "focusTag": "时态总复习",
+                      "pageRange": "p.62-73",
+                      "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

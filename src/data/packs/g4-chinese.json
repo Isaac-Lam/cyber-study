@@ -1,0 +1,2352 @@
+{
+  "packId": "g4-chinese",
+  "grade": 4,
+  "subject": "chinese",
+  "editionName": "统编/人教版",
+  "units": {
+    "g4-upper-chinese-u1": [
+      {
+        "id": "g4-upper-chinese-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文逻辑推理）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《观潮》修辞赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q6",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（科普仿生学理解）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（作家表达特色对比）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      }
+    ],
+    "g4-upper-chinese-u2": [
+      {
+        "id": "g4-upper-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q4",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-upper-chinese-u2-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=16-32"
+      }
+    ],
+    "g4-upper-chinese-u3": [
+      {
+        "id": "g4-upper-chinese-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《观潮》修辞赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（科普仿生学理解）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（作家表达特色对比）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（病句修改：成分残缺）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-upper-chinese-u3-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=33-46"
+      }
+    ],
+    "g4-upper-chinese-u4": [
+      {
+        "id": "g4-upper-chinese-u4-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q6",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      },
+      {
+        "id": "g4-upper-chinese-u4-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=47-60"
+      }
+    ],
+    "g4-upper-chinese-u5": [
+      {
+        "id": "g4-upper-chinese-u5-q1",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      },
+      {
+        "id": "g4-upper-chinese-u5-q8",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=61-72"
+      }
+    ],
+    "g4-upper-chinese-u6": [
+      {
+        "id": "g4-upper-chinese-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q6",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      },
+      {
+        "id": "g4-upper-chinese-u6-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=73-90"
+      }
+    ],
+    "g4-upper-chinese-u7": [
+      {
+        "id": "g4-upper-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文逻辑推理）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《观潮》修辞赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q4",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（科普仿生学理解）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（作家表达特色对比）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      },
+      {
+        "id": "g4-upper-chinese-u7-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（病句修改：成分残缺）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=91-106"
+      }
+    ],
+    "g4-upper-chinese-u8": [
+      {
+        "id": "g4-upper-chinese-u8-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      },
+      {
+        "id": "g4-upper-chinese-u8-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=107-120"
+      }
+    ],
+    "g4-lower-chinese-u1": [
+      {
+        "id": "g4-lower-chinese-u1-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《观潮》修辞赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（科普仿生学理解）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（作家表达特色对比）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（病句修改：成分残缺）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-lower-chinese-u1-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=2-15"
+      }
+    ],
+    "g4-lower-chinese-u2": [
+      {
+        "id": "g4-lower-chinese-u2-q1",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q4",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      },
+      {
+        "id": "g4-lower-chinese-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=16-32"
+      }
+    ],
+    "g4-lower-chinese-u3": [
+      {
+        "id": "g4-lower-chinese-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（作家表达特色对比）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q2",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（病句修改：成分残缺）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文逻辑推理）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      },
+      {
+        "id": "g4-lower-chinese-u3-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《观潮》修辞赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=33-46"
+      }
+    ],
+    "g4-lower-chinese-u4": [
+      {
+        "id": "g4-lower-chinese-u4-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      },
+      {
+        "id": "g4-lower-chinese-u4-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=47-62"
+      }
+    ],
+    "g4-lower-chinese-u5": [
+      {
+        "id": "g4-lower-chinese-u5-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q5",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（科普仿生学理解）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      },
+      {
+        "id": "g4-lower-chinese-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=63-76"
+      }
+    ],
+    "g4-lower-chinese-u6": [
+      {
+        "id": "g4-lower-chinese-u6-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（《观潮》修辞赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（科普仿生学理解）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（作家表达特色对比）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（病句修改：成分残缺）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      },
+      {
+        "id": "g4-lower-chinese-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=77-98"
+      }
+    ],
+    "g4-lower-chinese-u7": [
+      {
+        "id": "g4-lower-chinese-u7-q1",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "《夜间飞行的秘密》中，科学家通过研究蝙蝠探路原理发明了雷达。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（科普仿生学理解）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "雷达的天线像蝙蝠的嘴，发出的无线电波像超声波，荧光屏像蝙蝠的耳朵！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列哪一句古诗与“梅须逊雪三分白，雪却输梅一段香”蕴含相同哲理？",
+        "options": [
+          "A. 尺有所短，寸有所长",
+          "B. 机不可失，时不再来",
+          "C. 差之毫厘，谬以千里",
+          "D. 一言既出，驷马难追"
+        ],
+        "answer": "A. 尺有所短，寸有所长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（诗句哲理与谚语迁移）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "梅花虽不如雪白却胜在幽香，说明事物各有长处也各有短处！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（作家表达特色对比）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q4",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（病句修改：成分残缺）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      },
+      {
+        "id": "g4-lower-chinese-u7-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文逻辑推理）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=99-112"
+      }
+    ],
+    "g4-lower-chinese-u8": [
+      {
+        "id": "g4-lower-chinese-u8-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老舍先生在《猫》和《母鸡》中，写作手法的共同特点不包括？",
+        "options": [
+          "A. 通篇用纯文言文写成",
+          "B. 用具体事例写出动物特点",
+          "C. 字里行间饱含喜爱与敬佩",
+          "D. 善用“明贬实褒”的表达"
+        ],
+        "answer": "A. 通篇用纯文言文写成",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（作家表达特色对比）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "老舍的作品语言通俗京味十足、亲切自然，并非文言文。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q2",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "王昌龄《出塞》：但使龙城飞将在，____。",
+        "answer": "不教胡马度阴山",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（边塞古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“教”读 jiào，意思是“令、使”，表达了诗人期盼良将守卫边关的豪情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "修改病句：“通过这次研学活动，使我增长了许多见识。”病因是？",
+        "options": [
+          "A. 缺少主语（“通过”和“使”连用）",
+          "B. 搭配不当",
+          "C. 语序颠倒",
+          "D. 语义重复"
+        ],
+        "answer": "A. 缺少主语（“通过”和“使”连用）",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（病句修改：成分残缺）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "去掉“通过”或去掉“使”，句子就有了明确主语，非常常见的病句考点！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "苏轼《题西林壁》“不识庐山真面目，只缘身在此山中”的“缘”字意思是？",
+        "options": [
+          "A. 因为",
+          "B. 缘分",
+          "C. 边缘",
+          "D. 沿着"
+        ],
+        "answer": "A. 因为",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（哲理古诗字义）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“只缘”即“只因为”，说明人处在局部之中往往难以看清全局（当局者迷）。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "白居易《暮江吟》：可怜九月初三夜，____。",
+        "answer": "露似真珠月似弓",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《暮江吟》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“可怜”在古诗里是“可爱”的意思，露珠像珍珠、弯月像小弓，画面极美！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《王戎不取道旁李》中，王戎判断路边李子是苦的，依据是？",
+        "options": [
+          "A. 树在道边而多子，此必苦李",
+          "B. 李子长得太小",
+          "C. 有人提前告诉了他",
+          "D. 李子树太高够不着"
+        ],
+        "answer": "A. 树在道边而多子，此必苦李",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文逻辑推理）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "如果路边的李子是甜的，早就被过路人摘光了，留满树果子必然是苦的，体现了王戎善于观察和推理！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杨万里《宿新市徐公店》：儿童急走追黄蝶，____。",
+        "answer": "飞入菜花无处寻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（田园诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "黄蝶飞入金黄色的油菜花丛中难以分辨，充满烂漫童趣！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      },
+      {
+        "id": "g4-lower-chinese-u8-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“浪潮越来越近，犹如千万匹白色战马齐头并进”运用了什么修辞手法？",
+        "options": [
+          "A. 比喻",
+          "B. 拟人",
+          "C. 设问",
+          "D. 反问"
+        ],
+        "answer": "A. 比喻",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（《观潮》修辞赏析）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "把汹涌的钱塘江大潮比作“千万匹白色战马”，生动写出大潮的壮观气势！",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf#page=113-128"
+      }
+    ]
+  }
+}

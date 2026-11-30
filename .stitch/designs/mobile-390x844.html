@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{colors:{background:'#F8F9F4',surface:'#FFFFFF','on-surface':'#1F2937','surface-variant':'#F1F3EB','on-surface-variant':'#64748B',primary:'#2563EB','on-primary':'#FFFFFF','primary-container':'#EFF6FF','on-primary-container':'#1D4ED8',secondary:'#0D9488','on-secondary':'#FFFFFF',success:'#10B981','on-success':'#FFFFFF',warning:'#F97316','on-warning':'#FFFFFF',error:'#EF4444','on-error':'#FFFFFF','stone-border':'#E7E9E1'},fontFamily:{body:['system-ui','-apple-system','BlinkMacSystemFont','PingFang SC','Hiragino Sans GB','Microsoft YaHei','sans-serif']}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-14 px-3 flex items-center justify-between"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-xl bg-primary flex items-center justify-center shadow-[0_2px_6px_rgba(37,99,235,0.25)]"><span class="material-symbols-outlined text-on-primary text-[20px]">school</span></div><div class="flex flex-col"><span class="text-sm font-bold tracking-tight text-on-surface leading-tight">羊城智学</span><span class="text-[9px] font-medium text-primary tracking-wider uppercase leading-none">GZ-STUDY</span></div></div><div class="flex items-center gap-1.5"><button class="w-9 h-9 min-h-[44px] min-w-[44px] rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">visibility</span></button><button class="w-9 h-9 min-h-[44px] min-w-[44px] rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">shield</span></button><div class="flex items-center gap-1.5 pl-2 pr-1.5 py-1 rounded-full bg-surface-variant"><span class="text-[11px] font-semibold text-on-surface whitespace-nowrap">三(2) 林小满</span><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></div></header><main class="flex flex-col relative w-full pt-14 pb-24 bg-background min-h-screen px-4"><div class="flex flex-col w-full pb-8 space-y-4">
+<!-- 每日目标与打卡进度卡片 -->
+<section class="bg-surface rounded-3xl p-4 shadow-sm flex flex-col gap-3 relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-28 h-28 bg-primary/5 rounded-full pointer-events-none blur-xl"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-variant text-on-surface-variant text-[11px] font-medium w-fit mb-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">location_on</span>
+<span>广州天河区 · 华阳小学 · 三年级上</span>
+</div>
+<h2 class="text-base font-bold text-on-surface flex items-center gap-1.5">
+          早安，小满！今天也要元气满满哦 <span class="text-base">✨</span>
+</h2>
+</div>
+<!-- 连续打卡徽章 -->
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-gradient-to-r from-amber-500 to-warning text-white shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[16px] animate-pulse" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="text-[11px] font-bold tracking-tight">连续7天</span>
+</div>
+</div>
+<!-- 进度展示 -->
+<div class="bg-surface-variant/70 rounded-2xl p-3 flex flex-col gap-2">
+<div class="flex justify-between items-baseline">
+<div class="flex items-baseline gap-1">
+<span class="text-xs font-semibold text-on-surface-variant">今日练题目标</span>
+<span class="text-base font-extrabold text-primary tabular-nums">15</span>
+<span class="text-xs text-on-surface-variant">/ 20 题</span>
+</div>
+<span class="text-xs font-bold text-primary tabular-nums">75%</span>
+</div>
+<!-- 双色跑道进度条 -->
+<div class="w-full h-3 bg-surface rounded-full overflow-hidden p-0.5 shadow-inner flex">
+<div class="h-full bg-primary rounded-full transition-all duration-500 relative" style="width: 75%;">
+<div class="absolute inset-0 bg-white/20 rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant font-medium pt-0.5">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-warning" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+          还差 5 题达成全对勋章
+        </span>
+<span class="flex items-center gap-1 tabular-nums">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+          已用时 14m
+        </span>
+</div>
+</div>
+</section>
+<!-- 错题本联动快捷巩固提醒条 -->
+<section class="bg-warning/10 rounded-2xl p-3 shadow-sm flex items-center justify-between gap-2.5">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-xl bg-warning/20 text-warning flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="text-[11px] font-bold text-warning uppercase">待攻克高频错点</span>
+<span class="text-[10px] bg-warning/20 text-warning px-1 rounded font-semibold tabular-nums">38% 错误率</span>
+</div>
+<p class="text-xs font-medium text-on-surface truncate">第2单元: 405 - 198 连续退位笔算</p>
+</div>
+</div>
+<button class="shrink-0 px-2.5 py-1.5 rounded-xl bg-warning text-on-warning text-xs font-bold shadow-[0_2px_0_#C2410C] active:translate-y-0.5 transition-transform flex items-center gap-0.5">
+<span>强练</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</section>
+<!-- 教材同步快捷筛选区 -->
+<section class="bg-surface rounded-3xl p-4 shadow-sm flex flex-col gap-3">
+<!-- 年级横滑 + 学期切换 -->
+<div class="flex items-center justify-between gap-2">
+<!-- 年级横向滚动条 -->
+<div class="flex items-center gap-1.5 overflow-x-auto py-0.5 no-scrollbar shrink">
+<button class="px-2.5 py-1 rounded-full text-xs font-medium text-on-surface-variant bg-surface-variant whitespace-nowrap">一年级</button>
+<button class="px-2.5 py-1 rounded-full text-xs font-medium text-on-surface-variant bg-surface-variant whitespace-nowrap">二年级</button>
+<button class="px-3 py-1 rounded-full text-xs font-bold text-on-primary bg-primary shadow-sm shadow-primary/30 whitespace-nowrap scale-105">三年级</button>
+<button class="px-2.5 py-1 rounded-full text-xs font-medium text-on-surface-variant bg-surface-variant whitespace-nowrap">四年级</button>
+<button class="px-2.5 py-1 rounded-full text-xs font-medium text-on-surface-variant bg-surface-variant whitespace-nowrap">五年级</button>
+<button class="px-2.5 py-1 rounded-full text-xs font-medium text-on-surface-variant bg-surface-variant whitespace-nowrap">六年级</button>
+</div>
+<!-- 学期切换开关 -->
+<div class="flex items-center p-0.5 bg-surface-variant rounded-xl shrink-0">
+<span class="px-2 py-0.5 rounded-lg bg-surface text-primary font-bold text-[11px] shadow-sm">上册</span>
+<span class="px-2 py-0.5 text-on-surface-variant font-medium text-[11px]">下册</span>
+</div>
+</div>
+<!-- 3 列学科卡片 -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<!-- 语文 -->
+<div class="bg-surface-variant/60 rounded-2xl p-2.5 flex flex-col items-center text-center relative transition-transform active:scale-95 cursor-pointer">
+<div class="w-9 h-9 rounded-xl bg-surface flex items-center justify-center text-secondary mb-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">edit_note</span>
+</div>
+<span class="text-xs font-bold text-on-surface">语文</span>
+<span class="text-[10px] text-on-surface-variant font-medium mt-0.5">统编版</span>
+<span class="text-[9px] text-on-surface-variant/80 mt-1 tabular-nums">320题</span>
+</div>
+<!-- 数学 (选中高亮) -->
+<div class="bg-primary/10 rounded-2xl p-2.5 flex flex-col items-center text-center relative shadow-sm transition-transform cursor-pointer">
+<div class="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center shadow">
+<span class="material-symbols-outlined text-[13px] font-bold">check</span>
+</div>
+<div class="w-9 h-9 rounded-xl bg-primary flex items-center justify-center text-on-primary mb-1.5 shadow-sm shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">calculate</span>
+</div>
+<span class="text-xs font-extrabold text-primary">数学</span>
+<span class="text-[10px] text-primary font-semibold mt-0.5">人教版</span>
+<span class="text-[9px] text-primary/80 font-semibold mt-1 tabular-nums">480题</span>
+</div>
+<!-- 英语 -->
+<div class="bg-surface-variant/60 rounded-2xl p-2.5 flex flex-col items-center text-center relative transition-transform active:scale-95 cursor-pointer">
+<div class="w-9 h-9 rounded-xl bg-surface flex items-center justify-center text-on-surface-variant mb-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">translate</span>
+</div>
+<span class="text-xs font-bold text-on-surface">英语</span>
+<span class="text-[10px] text-on-surface-variant font-medium mt-0.5">广州教科版</span>
+<span class="text-[9px] text-on-surface-variant/80 mt-1 tabular-nums">260题</span>
+</div>
+</div>
+<!-- 课本同步元信息提示 -->
+<div class="bg-primary-container/60 rounded-xl px-3 py-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">menu_book</span>
+<p class="text-[11px] text-on-primary-container font-medium leading-tight">
+        人教版 · 三年级上册 · 课本页码精准锚定
+      </p>
+</div>
+</section>
+<!-- 单元章节与知识点勾选卡片 -->
+<section class="bg-surface rounded-3xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-4 bg-primary rounded-full"></span>
+<h3 class="text-sm font-bold text-on-surface">同步章节勾选 (多选)</h3>
+</div>
+<button class="text-xs font-semibold text-primary flex items-center gap-0.5 active:opacity-75">
+<span class="material-symbols-outlined text-[15px]">done_all</span>
+<span>全选单元</span>
+</button>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- 单元 1 (已勾选) -->
+<label class="flex items-start gap-3 p-3 rounded-2xl bg-primary-container/40 cursor-pointer active:scale-[0.99] transition-all">
+<div class="w-5 h-5 rounded-lg bg-primary text-on-primary flex items-center justify-center mt-0.5 shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[15px] font-bold">check</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface truncate">第1单元 时、分、秒【基础计算】</span>
+<span class="text-[10px] font-semibold text-success bg-success/10 px-1.5 py-0.5 rounded-full shrink-0 tabular-nums">掌握 88%</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant mt-1">
+<span class="tabular-nums">课本索引: p.2-8</span>
+<span class="tabular-nums">45 题</span>
+</div>
+</div>
+</label>
+<!-- 单元 2 (已勾选 - 带易错提示) -->
+<label class="flex items-start gap-3 p-3 rounded-2xl bg-primary-container/40 cursor-pointer active:scale-[0.99] transition-all">
+<div class="w-5 h-5 rounded-lg bg-primary text-on-primary flex items-center justify-center mt-0.5 shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[15px] font-bold">check</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface truncate">第2单元 万以内的加法和减法（一）</span>
+<span class="text-[10px] font-semibold text-warning bg-warning/10 px-1.5 py-0.5 rounded-full shrink-0">易错重点</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant mt-1">
+<span class="tabular-nums text-warning font-medium">易错: 连续进退位 (p.9-20)</span>
+<span class="tabular-nums">62 题</span>
+</div>
+</div>
+</label>
+<!-- 单元 3 (未勾选) -->
+<label class="flex items-start gap-3 p-3 rounded-2xl bg-surface-variant/50 cursor-pointer active:scale-[0.99] transition-all">
+<div class="w-5 h-5 rounded-lg bg-surface shadow-inner flex items-center justify-center mt-0.5 shrink-0"></div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface truncate">第3单元 测量【长度与质量】</span>
+<span class="text-[10px] font-semibold text-success bg-success/10 px-1.5 py-0.5 rounded-full shrink-0 tabular-nums">掌握 91%</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant mt-1">
+<span class="tabular-nums">课本索引: p.21-35</span>
+<span class="tabular-nums">38 题</span>
+</div>
+</div>
+</label>
+<!-- 单元 4 (未勾选) -->
+<label class="flex items-start gap-3 p-3 rounded-2xl bg-surface-variant/50 cursor-pointer active:scale-[0.99] transition-all">
+<div class="w-5 h-5 rounded-lg bg-surface shadow-inner flex items-center justify-center mt-0.5 shrink-0"></div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface truncate">第4单元 倍的认识【概念理解】</span>
+<span class="text-[10px] font-semibold text-on-surface-variant bg-surface px-1.5 py-0.5 rounded-full shrink-0">新章节</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant mt-1">
+<span class="tabular-nums">课本索引: p.50-58</span>
+<span class="tabular-nums">32 题</span>
+</div>
+</div>
+</label>
+</div>
+<!-- 底部已选章节统计汇总条 -->
+<div class="flex items-center justify-between px-3 py-2 rounded-xl bg-surface-variant/80 text-[11px] text-on-surface-variant mt-1">
+<span class="font-medium">已勾选 <span class="font-bold text-primary">2</span> 个单元</span>
+<span class="font-medium">共覆盖 <span class="font-bold text-primary tabular-nums">107</span> 道精编同步题</span>
+</div>
+</section>
+<!-- 难度与题量智能控制区 -->
+<section class="bg-surface rounded-3xl p-4 shadow-sm flex flex-col gap-4">
+<!-- 难度分段 -->
+<div class="flex flex-col gap-1.5">
+<span class="text-xs font-bold text-on-surface">难度层级设定</span>
+<div class="grid grid-cols-3 gap-2 bg-surface-variant p-1 rounded-2xl">
+<button class="py-2 text-center rounded-xl text-xs font-medium text-on-surface-variant transition-colors">基础巩固</button>
+<button class="py-2 text-center rounded-xl text-xs font-bold bg-surface text-primary shadow-sm flex flex-col items-center justify-center">
+<span>同步提升</span>
+<span class="text-[9px] text-primary/80 font-normal leading-none mt-0.5">校测常考</span>
+</button>
+<button class="py-2 text-center rounded-xl text-xs font-medium text-on-surface-variant transition-colors">培优拓展</button>
+</div>
+</div>
+<!-- 题量选择 -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold text-on-surface">单次出题量</span>
+<span class="text-[11px] text-on-surface-variant">建议时长约 8 分钟</span>
+</div>
+<div class="grid grid-cols-3 gap-2 bg-surface-variant p-1 rounded-2xl">
+<button class="py-2 text-center rounded-xl text-xs font-medium text-on-surface-variant transition-colors">5 题</button>
+<button class="py-2 text-center rounded-xl text-xs font-bold bg-surface text-primary shadow-sm flex items-center justify-center gap-1">
+<span>10 题</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</button>
+<button class="py-2 text-center rounded-xl text-xs font-medium text-on-surface-variant transition-colors">20 题</button>
+</div>
+</div>
+<!-- 护眼关怀微提示 -->
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-success/10 text-success text-[11px] font-medium">
+<span class="material-symbols-outlined text-[17px] shrink-0" style="font-variation-settings: 'FILL' 1;">visibility</span>
+<span>羊城护眼建议：单次练习 15 分钟将自动提醒做眼保健操 👁️</span>
+</div>
+<!-- 触觉质感微3D开始按钮组 -->
+<div class="flex flex-col gap-2 pt-1">
+<button class="w-full py-3.5 px-4 rounded-2xl bg-primary text-on-primary font-bold text-base shadow-[0_4px_0_#1D4ED8] active:translate-y-1 active:shadow-none transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+<span>开始智能刷题 (10 题)</span>
+</button>
+<button class="w-full py-3 px-4 rounded-2xl bg-surface-variant hover:bg-surface-variant/80 text-on-surface font-semibold text-xs active:scale-[0.99] transition-all flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">picture_as_pdf</span>
+<span>导出高清 PDF 纸质卷 (带名师详细解析)</span>
+</button>
+</div>
+</section>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-bold"><div class="grid grid-cols-4 items-center h-16 px-1"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 h-full min-h-[44px] transition-colors relative text-primary font-bold" data-path="tong-bu-chu-ti" href="#"><span class="material-symbols-outlined text-[22px]">edit_document</span><span class="text-[11px] font-medium">同步出题</span><span class="w-1 h-1 rounded-full bg-primary absolute bottom-1.5"></span></a><a class="flex flex-col items-center justify-center gap-0.5 h-full min-h-[44px] text-on-surface-variant transition-colors relative" data-path="chen-jin-shua-ti" href="#"><span class="material-symbols-outlined text-[22px]">timer</span><span class="text-[11px] font-medium">沉浸刷题</span></a><a class="flex flex-col items-center justify-center gap-0.5 h-full min-h-[44px] text-on-surface-variant transition-colors relative" data-path="cheng-ji-ji-lu" href="#"><span class="material-symbols-outlined text-[22px]">insights</span><span class="text-[11px] font-medium">成绩记录</span></a><a class="flex flex-col items-center justify-center gap-0.5 h-full min-h-[44px] text-on-surface-variant transition-colors relative" data-path="cuo-ti-ben" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[22px]">auto_stories</span><span class="absolute -top-1 -right-3.5 bg-warning text-on-warning text-[9px] font-bold px-1.5 py-0.2 rounded-full tabular-nums leading-tight shadow-sm">12</span></div><span class="text-[11px] font-medium">错题本</span></a></div></nav></body></html>

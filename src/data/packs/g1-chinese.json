@@ -1,0 +1,2400 @@
+{
+  "packId": "g1-chinese",
+  "grade": 1,
+  "subject": "chinese",
+  "editionName": "统编/人教版",
+  "units": {
+    "g1-upper-chinese-u1": [
+      {
+        "id": "g1-upper-chinese-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（课文内容记忆）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      }
+    ],
+    "g1-upper-chinese-u2": [
+      {
+        "id": "g1-upper-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（《江南》古诗默写）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（会意字识字规律）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（课文内容记忆）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（《静夜思》默写）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（音序查字法）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（常见反义词归类）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      },
+      {
+        "id": "g1-upper-chinese-u2-q8",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（形声字规律）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=20-41"
+      }
+    ],
+    "g1-upper-chinese-u3": [
+      {
+        "id": "g1-upper-chinese-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（会意字识字规律）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（课文内容记忆）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（《静夜思》默写）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（音序查字法）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（常见反义词归类）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q6",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（形声字规律）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（《金木水火土》背诵）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      },
+      {
+        "id": "g1-upper-chinese-u3-q8",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=42-53"
+      }
+    ],
+    "g1-upper-chinese-u4": [
+      {
+        "id": "g1-upper-chinese-u4-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q4",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q6",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      },
+      {
+        "id": "g1-upper-chinese-u4-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=54-66"
+      }
+    ],
+    "g1-upper-chinese-u5": [
+      {
+        "id": "g1-upper-chinese-u5-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q2",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q4",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      },
+      {
+        "id": "g1-upper-chinese-u5-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（课文内容记忆）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=67-81"
+      }
+    ],
+    "g1-upper-chinese-u6": [
+      {
+        "id": "g1-upper-chinese-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《金木水火土》背诵）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（会意字识字规律）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（课文内容记忆）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      },
+      {
+        "id": "g1-upper-chinese-u6-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=82-92"
+      }
+    ],
+    "g1-upper-chinese-u7": [
+      {
+        "id": "g1-upper-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（课文内容记忆）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      },
+      {
+        "id": "g1-upper-chinese-u7-q8",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=93-103"
+      }
+    ],
+    "g1-upper-chinese-u8": [
+      {
+        "id": "g1-upper-chinese-u8-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（课文内容记忆）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q6",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      },
+      {
+        "id": "g1-upper-chinese-u8-q8",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=104-114"
+      }
+    ],
+    "g1-lower-chinese-u1": [
+      {
+        "id": "g1-lower-chinese-u1-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（课文内容记忆）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q7",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      },
+      {
+        "id": "g1-lower-chinese-u1-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=2-15"
+      }
+    ],
+    "g1-lower-chinese-u2": [
+      {
+        "id": "g1-lower-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（课文内容记忆）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（常见反义词归类）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q5",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（形声字规律）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（《金木水火土》背诵）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      },
+      {
+        "id": "g1-lower-chinese-u2-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=16-28"
+      }
+    ],
+    "g1-lower-chinese-u3": [
+      {
+        "id": "g1-lower-chinese-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q3",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q5",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      },
+      {
+        "id": "g1-lower-chinese-u3-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=29-42"
+      }
+    ],
+    "g1-lower-chinese-u4": [
+      {
+        "id": "g1-lower-chinese-u4-q1",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（课文内容记忆）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      },
+      {
+        "id": "g1-lower-chinese-u4-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=43-55"
+      }
+    ],
+    "g1-lower-chinese-u5": [
+      {
+        "id": "g1-lower-chinese-u5-q1",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（课文内容记忆）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q6",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      },
+      {
+        "id": "g1-lower-chinese-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=56-68"
+      }
+    ],
+    "g1-lower-chinese-u6": [
+      {
+        "id": "g1-lower-chinese-u6-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（会意字识字规律）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（课文内容记忆）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（常见反义词归类）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q7",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（形声字规律）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      },
+      {
+        "id": "g1-lower-chinese-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《金木水火土》背诵）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=69-81"
+      }
+    ],
+    "g1-lower-chinese-u7": [
+      {
+        "id": "g1-lower-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《雪地里的小画家》里，小鸡画竹叶，小狗画梅花，小鸭画什么？",
+        "options": [
+          "A. 枫叶",
+          "B. 月牙",
+          "C. 荷叶",
+          "D. 菊花"
+        ],
+        "answer": "A. 枫叶",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（课文内容记忆）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "小鸭的脚掌有蹼，印在雪地上像一片片可爱的枫叶！小马画的才是月牙。",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "李白《静夜思》：举头望明月，低头思____。",
+        "answer": "故乡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《静夜思》默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "《静夜思》表达了诗人抬头看月亮时深深思念故乡的感情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q5",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      },
+      {
+        "id": "g1-lower-chinese-u7-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=82-99"
+      }
+    ],
+    "g1-lower-chinese-u8": [
+      {
+        "id": "g1-lower-chinese-u8-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用音序查字法查“厨(chú)”字，应先查大写字母（ ）。",
+        "options": [
+          "A. C",
+          "B. CH",
+          "C. U",
+          "D. Z"
+        ],
+        "answer": "A. C",
+        "explanation": {
+          "keyPointHint": "本题重点考查【音序与部首查字法】（音序查字法）。音序查首字母大写，部首查字先定部首再数剩余笔画。",
+          "stepByStep": "音序指的是音节的第一个大写字母，chú 的第一个字母是大写 C！",
+          "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
+        },
+        "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪一组词语全是反义词？",
+        "options": [
+          "A. 大小 · 多少 · 远近",
+          "B. 高兴 · 开心 · 快乐",
+          "C. 太阳 · 月亮 · 星星",
+          "D. 铅笔 · 橡皮 · 尺子"
+        ],
+        "answer": "A. 大小 · 多少 · 远近",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】（常见反义词归类）。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "大对小、多对少、远对近，意思完全相反，是反义词！",
+          "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q3",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“青”字加上不同的偏旁可以变成“清、晴、请、情”，它们都属于形声字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（形声字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "偏旁表意思（如三点水与水有关，日字旁与太阳有关），“青”表读音，都是典型的形声字。",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "《金木水火土》中“一二三四五”的下一句是？",
+        "options": [
+          "A. 金木水火土",
+          "B. 天地分上下",
+          "C. 日月照今古",
+          "D. 口耳目手足"
+        ],
+        "answer": "A. 金木水火土",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（《金木水火土》背诵）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q5",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "声母 j、q、x 和韵母 ü 相拼时，ü 上面的两点要省去不写。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（汉语拼音拼写规则）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "小口诀：“小 ü 见到 j、q、x，擦掉眼泪笑嘻嘻。”所以要去掉两点。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一个音节属于“整体认读音节”？",
+        "options": [
+          "A. zhi",
+          "B. ba",
+          "C. ma",
+          "D. fu"
+        ],
+        "answer": "A. zhi",
+        "explanation": {
+          "keyPointHint": "本题重点考查【汉语拼音与拼读规则】（整体认读音节辨析）。牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。",
+          "stepByStep": "zhi、chi、shi、ri、zi、ci、si、yi、wu、yu 等都是整体认读音节，不需要拼读直接读出。",
+          "dailyExample": "平时在手机或电脑上拼写“橘子(jú zi)”时，我们只打 ju 不打两点，这就是 j q x 遇 ü 去两点的日常用法。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全古诗《江南》：江南可采莲，莲叶何____。",
+        "answer": "田田",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《江南》古诗默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“莲叶何田田”形容荷叶茂盛、一片挨着一片的样子。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      },
+      {
+        "id": "g1-lower-chinese-u8-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“明”字由“日”和“月”组成，它运用了哪种造字法？",
+        "options": [
+          "A. 会意字",
+          "B. 象形字",
+          "C. 指事字",
+          "D. 拼音字"
+        ],
+        "answer": "A. 会意字",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】（会意字识字规律）。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "《日月明》告诉我们：太阳和月亮合在一起很明亮，两个字合起来表新意就是会意字！",
+          "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf#page=100-116"
+      }
+    ]
+  }
+}

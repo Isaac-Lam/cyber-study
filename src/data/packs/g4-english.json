@@ -1,0 +1,1892 @@
+{
+  "packId": "g4-english",
+  "grade": 4,
+  "subject": "english",
+  "editionName": "广州教科版",
+  "units": {
+    "g4-upper-english-u1": [
+      {
+        "id": "g4-upper-english-u1-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q7",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      }
+    ],
+    "g4-upper-english-u2": [
+      {
+        "id": "g4-upper-english-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q5",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      }
+    ],
+    "g4-upper-english-u3": [
+      {
+        "id": "g4-upper-english-u3-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q3",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      }
+    ],
+    "g4-upper-english-u4": [
+      {
+        "id": "g4-upper-english-u4-q1",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-upper-english-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=38-49"
+      }
+    ],
+    "g4-upper-english-u5": [
+      {
+        "id": "g4-upper-english-u5-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q7",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-upper-english-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=50-61"
+      }
+    ],
+    "g4-upper-english-u6": [
+      {
+        "id": "g4-upper-english-u6-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q5",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-upper-english-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=62-73"
+      }
+    ],
+    "g4-lower-english-u1": [
+      {
+        "id": "g4-lower-english-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q4",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-lower-english-u1-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=2-13"
+      }
+    ],
+    "g4-lower-english-u2": [
+      {
+        "id": "g4-lower-english-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q2",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（购物价格问答）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-lower-english-u2-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=14-25"
+      }
+    ],
+    "g4-lower-english-u3": [
+      {
+        "id": "g4-lower-english-u3-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（购物价格问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（现在进行时 be + doing）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（It's time to / for 辨析）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-lower-english-u3-q8",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（球类运动零冠词规则）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=26-37"
+      }
+    ],
+    "g4-lower-english-u4": [
+      {
+        "id": "g4-lower-english-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（购物价格问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（现在进行时 be + doing）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（It's time to / for 辨析）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q6",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（球类运动零冠词规则）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g4-lower-english-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=38-49"
+      }
+    ],
+    "g4-lower-english-u5": [
+      {
+        "id": "g4-lower-english-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（It's time to / for 辨析）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q4",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（购物价格问答）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g4-lower-english-u5-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=50-61"
+      }
+    ],
+    "g4-lower-english-u6": [
+      {
+        "id": "g4-lower-english-u6-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "It is 7:00 in the morning. It is time ____ get up.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. in",
+          "D. on"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（It's time to / for 辨析）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "口诀：“It's time to + 动词原形，It's time for + 名词”！get up 是动词，填 to。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q2",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "表达“我喜欢打篮球”，在英语中应该说 “I like playing basketball.”，球类运动前不加 the。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（球类运动零冠词规则）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "play + 球类/棋类直接接名词（不加 the），play + the + 乐器才加 the！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "How many ____ are there in your new school?",
+        "options": [
+          "A. libraries",
+          "B. library",
+          "C. librarys",
+          "D. a library"
+        ],
+        "answer": "A. libraries",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（名词复数不规则变形）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "How many 后接可数名词复数，library 以“辅音 + y”结尾，变 y 为 i 加 es -> libraries！",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There ____ a desk and two chairs in my bedroom.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. be"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（There be 就近原则）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "There be 句型遵守“就近原则”！离它最近的是单数 a desk，所以选 is。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How much ____ this pair of shoes?\n— It is 120 yuan.",
+        "options": [
+          "A. is",
+          "B. are",
+          "C. am",
+          "D. do"
+        ],
+        "answer": "A. is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（购物价格问答）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "主语是单数 “this pair（这一双）”，而且答句用了 It is，所以用 is！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What do you want to be when you grow up?\n— I want to be a ____. I like helping sick people.",
+        "options": [
+          "A. doctor",
+          "B. driver",
+          "C. cook",
+          "D. builder"
+        ],
+        "answer": "A. doctor",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（职业词汇与情景理解）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "help sick people（帮助生病的人）对应的职业是 doctor（医生）或 nurse（护士）！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What day is it today?\n— ____",
+        "options": [
+          "A. It is Wednesday.",
+          "B. It is 7:30.",
+          "C. It is sunny.",
+          "D. It is May."
+        ],
+        "answer": "A. It is Wednesday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（星期问答句型）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What day 问星期几，回答用星期单词（Monday ~ Sunday）。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g4-lower-english-u6-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用现在进行时填空：Look! The children are ____ (play) football in the playground.",
+        "answer": "playing",
+        "acceptedAnswers": [
+          "playing"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（现在进行时 be + doing）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Look! 是现在进行时的标志词，结构为 be + 动词-ing -> playing！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级下册.pdf#page=62-73"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1082 @@
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
+import { hashPassword } from './auth.mjs';
+
+const CHINA_TEXTBOOK_REPO_URL =
+  'https://github.com/TapXWorld/ChinaTextbook/tree/master';
+
+const GRADE_LABELS = {
+  1: '一年级',
+  2: '二年级',
+  3: '三年级',
+  4: '四年级',
+  5: '五年级',
+  6: '六年级',
+};
+
+const SUBJECT_DEFAULTS = {
+  chinese: {
+    name: '语文',
+    editionName: '统编/人教版',
+    dir: '小学/语文/统编版',
+    defaultTag: 'CH-READ-CENTRAL',
+  },
+  math: {
+    name: '数学',
+    editionName: '人教版',
+    dir: '小学/数学/人教版',
+    defaultTag: 'MA-CALC-MULT-DIV',
+  },
+  english: {
+    name: '英语',
+    editionName: '广州教科版',
+    dir: '小学/英语/教科版（广州）',
+    defaultTag: 'EN-ORAL-GREETING',
+  },
+};
+
+export function getTodayKey() {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+function buildChinaTextbookUrl(pdfPath) {
+  const basePath = String(pdfPath || '').split('#')[0];
+  const encoded = basePath
+    .split('/')
+    .filter(Boolean)
+    .map((seg) => encodeURIComponent(seg))
+    .join('/');
+  return `${CHINA_TEXTBOOK_REPO_URL}/${encoded}`;
+}
+
+export function createEmptyWeeklyTrend() {
+  return [
+    { dateLabel: 'Day 1', dayLabel: '周一', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+    { dateLabel: 'Day 2', dayLabel: '周二', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+    { dateLabel: 'Day 3', dayLabel: '周三', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+    { dateLabel: 'Day 4', dayLabel: '周四', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+    { dateLabel: 'Day 5', dayLabel: '周五', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+    { dateLabel: 'Day 6', dayLabel: '周六', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+    { dateLabel: 'Day 7', dayLabel: '周日', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
+  ];
+}
+
+export function createDefaultParentSettings(grade = 3) {
+  return {
+    pin: '1234',
+    lockGrade: false,
+    defaultGrade: grade,
+    lockDifficulty: false,
+    defaultDifficulty: 'standard',
+    dailyGoalCount: 20,
+  };
+}
+
+export function createDefaultState(grade = 3) {
+  return {
+    streakDays: 1,
+    todayAnsweredCount: 0,
+    lastPracticeDate: getTodayKey(),
+    parentSettings: createDefaultParentSettings(grade),
+    records: [],
+    mistakes: [],
+    weeklyTrend: createEmptyWeeklyTrend(),
+  };
+}
+
+export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null) {
+  const base = existing || createDefaultParentSettings(fallbackGrade);
+  if (!raw || typeof raw !== 'object') return base;
+  const obj = raw;
+  const allowedGoals = [10, 15, 20, 30];
+  const allowedDiffs = ['basic', 'standard', 'advanced'];
+
+  const nextDefaultGrade = Number(obj.defaultGrade);
+  const nextDailyGoal = Number(obj.dailyGoalCount);
+
+  return {
+    pin:
+      typeof obj.pin === 'string' && /^\d{4}$/.test(obj.pin.trim())
+        ? obj.pin.trim()
+        : base.pin,
+    lockGrade:
+      typeof obj.lockGrade === 'boolean' ? obj.lockGrade : base.lockGrade,
+    defaultGrade:
+      Number.isInteger(nextDefaultGrade) && nextDefaultGrade >= 1 && nextDefaultGrade <= 6
+        ? nextDefaultGrade
+        : base.defaultGrade,
+    lockDifficulty:
+      typeof obj.lockDifficulty === 'boolean'
+        ? obj.lockDifficulty
+        : base.lockDifficulty,
+    defaultDifficulty: allowedDiffs.includes(obj.defaultDifficulty)
+      ? obj.defaultDifficulty
+      : base.defaultDifficulty,
+    dailyGoalCount: allowedGoals.includes(nextDailyGoal)
+      ? nextDailyGoal
+      : base.dailyGoalCount,
+  };
+}
+
+export function parseUserState(rawJson, fallbackGrade = 3) {
+  const base = createDefaultState(fallbackGrade);
+  if (!rawJson || typeof rawJson !== 'string') return base;
+  try {
+    const parsed = JSON.parse(rawJson);
+    if (!parsed || typeof parsed !== 'object') return base;
+    return {
+      streakDays:
+        Number.isInteger(parsed.streakDays) && parsed.streakDays >= 0
+          ? parsed.streakDays
+          : base.streakDays,
+      todayAnsweredCount:
+        Number.isInteger(parsed.todayAnsweredCount) && parsed.todayAnsweredCount >= 0
+          ? parsed.todayAnsweredCount
+          : base.todayAnsweredCount,
+      lastPracticeDate:
+        typeof parsed.lastPracticeDate === 'string' && parsed.lastPracticeDate
+          ? parsed.lastPracticeDate
+          : base.lastPracticeDate,
+      parentSettings: normalizeParentSettings(parsed.parentSettings, fallbackGrade),
+      records: Array.isArray(parsed.records) ? parsed.records : [],
+      mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes : [],
+      weeklyTrend:
+        Array.isArray(parsed.weeklyTrend) && parsed.weeklyTrend.length > 0
+          ? parsed.weeklyTrend
+          : base.weeklyTrend,
+    };
+  } catch {
+    return base;
+  }
+}
+
+export function toPublicUser(row) {
+  return {
+    id: row.id,
+    username: row.username,
+    name: row.name,
+    grade: Number(row.grade),
+    role: row.role,
+    avatarEmoji: row.avatar_emoji,
+    disabled: Boolean(row.disabled),
+    createdAt: row.created_at,
+    isAuthenticated: true,
+  };
+}
+
+export function toAdminUserSummary(row) {
+  const state = parseUserState(row.state_json, Number(row.grade) || 3);
+  return {
+    id: row.id,
+    username: row.username,
+    name: row.name,
+    grade: Number(row.grade),
+    role: row.role,
+    avatarEmoji: row.avatar_emoji,
+    disabled: Boolean(row.disabled),
+    createdAt: row.created_at,
+    recordCount: state.records.length,
+    mistakeCount: state.mistakes.length,
+  };
+}
+
+export function rowToCustomQuestion(row) {
+  let options;
+  if (row.options_json) {
+    try {
+      const parsed = JSON.parse(row.options_json);
+      if (Array.isArray(parsed)) options = parsed;
+    } catch {
+      options = undefined;
+    }
+  }
+
+  let acceptedAnswers;
+  if (row.accepted_answers_json) {
+    try {
+      const parsed = JSON.parse(row.accepted_answers_json);
+      if (Array.isArray(parsed)) acceptedAnswers = parsed;
+    } catch {
+      acceptedAnswers = undefined;
+    }
+  }
+
+  let explanation = {
+    keyPointHint: '',
+    stepByStep: '',
+    dailyExample: '',
+  };
+  try {
+    const parsedExp = JSON.parse(row.explanation_json);
+    if (parsedExp && typeof parsedExp === 'object') {
+      explanation = {
+        keyPointHint: String(parsedExp.keyPointHint || ''),
+        stepByStep: String(parsedExp.stepByStep || ''),
+        dailyExample: String(parsedExp.dailyExample || ''),
+      };
+    }
+  } catch {
+    // fallback handled above
+  }
+
+  return {
+    id: row.id,
+    createdBy: row.created_by,
+    createdByName: row.created_by_name,
+    isPublic: Boolean(row.is_public),
+    isCustom: true,
+    grade: Number(row.grade),
+    semester: row.semester,
+    subject: row.subject,
+    unitId: row.unit_id,
+    unitTitle: row.unit_title,
+    editionName: row.edition_name,
+    volumeLabel: row.volume_label,
+    pageRange: row.page_range,
+    textbookPdfPath: row.textbook_pdf_path,
+    chinaTextbookPath: row.china_textbook_path,
+    chinaTextbookUrl: row.china_textbook_url,
+    difficulty: row.difficulty,
+    type: row.type,
+    stem: row.stem,
+    ...(options ? { options } : {}),
+    answer: row.answer,
+    ...(acceptedAnswers ? { acceptedAnswers } : {}),
+    explanation,
+    knowledgeTag: row.knowledge_tag,
+    createdAt: row.created_at,
+    updatedAt: row.updated_at,
+  };
+}
+
+/**
+ * Validate and normalize incoming custom question payloads for POST/PUT.
+ * @param {Record<string, unknown>} raw
+ * @param {Record<string, unknown> | null} existingRow
+ * @param {{ defaultPublic?: boolean }} [opts]
+ * @returns {{ ok: true, data: Record<string, unknown> } | { ok: false, error: string }}
+ */
+export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {}) {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+    return { ok: false, error: '题目数据格式不正确' };
+  }
+
+  const gradeRaw = raw.grade !== undefined ? Number(raw.grade) : existingRow?.grade ?? 3;
+  if (!Number.isInteger(gradeRaw) || gradeRaw < 1 || gradeRaw > 6) {
+    return { ok: false, error: '年级必须是 1 至 6 的整数' };
+  }
+
+  const semester =
+    raw.semester !== undefined ? String(raw.semester).trim() : existingRow?.semester ?? 'upper';
+  if (semester !== 'upper' && semester !== 'lower') {
+    return { ok: false, error: '学期必须为 upper 或 lower' };
+  }
+
+  const subject =
+    raw.subject !== undefined ? String(raw.subject).trim() : existingRow?.subject ?? 'math';
+  if (!['chinese', 'math', 'english'].includes(subject)) {
+    return { ok: false, error: '学科必须为 chinese、math 或 english' };
+  }
+
+  const difficulty =
+    raw.difficulty !== undefined
+      ? String(raw.difficulty).trim()
+      : existingRow?.difficulty ?? 'standard';
+  if (!['basic', 'standard', 'advanced'].includes(difficulty)) {
+    return { ok: false, error: '难度必须为 basic、standard 或 advanced' };
+  }
+
+  const type = raw.type !== undefined ? String(raw.type).trim() : existingRow?.type ?? 'single';
+  if (!['single', 'boolean', 'fill'].includes(type)) {
+    return { ok: false, error: '题型必须为 single、boolean 或 fill' };
+  }
+
+  const stem = String(raw.stem !== undefined ? raw.stem : existingRow?.stem ?? '').trim();
+  const answer = String(raw.answer !== undefined ? raw.answer : existingRow?.answer ?? '').trim();
+  if (!stem || !answer) {
+    return { ok: false, error: '题干（stem）与参考答案（answer）不能为空' };
+  }
+
+  let options = null;
+  if (type === 'boolean') {
+    options = ['正确', '错误'];
+  } else if (type === 'single') {
+    let rawOptions = raw.options;
+    if (rawOptions === undefined && existingRow?.options_json) {
+      try {
+        rawOptions = JSON.parse(existingRow.options_json);
+      } catch {
+        rawOptions = [];
+      }
+    }
+    const cleaned = Array.isArray(rawOptions)
+      ? rawOptions.map((o) => String(o ?? '').trim()).filter(Boolean)
+      : [];
+    if (cleaned.length < 2) {
+      return { ok: false, error: '单选题至少需要提供 2 个有效选项' };
+    }
+    options = cleaned;
+  }
+
+  let acceptedAnswers = null;
+  if (raw.acceptedAnswers !== undefined) {
+    if (Array.isArray(raw.acceptedAnswers)) {
+      const cleanedAcc = raw.acceptedAnswers.map((a) => String(a ?? '').trim()).filter(Boolean);
+      if (cleanedAcc.length > 0) acceptedAnswers = cleanedAcc;
+    }
+  } else if (existingRow?.accepted_answers_json) {
+    try {
+      const parsedAcc = JSON.parse(existingRow.accepted_answers_json);
+      if (Array.isArray(parsedAcc) && parsedAcc.length > 0) acceptedAnswers = parsedAcc;
+    } catch {
+      acceptedAnswers = null;
+    }
+  }
+
+  const subjectMeta = SUBJECT_DEFAULTS[subject];
+  const gradeLabel = GRADE_LABELS[gradeRaw];
+  const semesterLabel = semester === 'upper' ? '上册' : '下册';
+  const unitId = String(
+    raw.unitId !== undefined ? raw.unitId : existingRow?.unit_id ?? `g${gradeRaw}-${semester}-${subject}-u1`
+  ).trim();
+  const unitTitle = String(
+    raw.unitTitle !== undefined ? raw.unitTitle : existingRow?.unit_title ?? `${gradeLabel}${semesterLabel}同步单元`
+  ).trim();
+  const editionName = String(
+    raw.editionName !== undefined
+      ? raw.editionName
+      : existingRow?.edition_name ??
+        (subject === 'english' && gradeRaw <= 2 ? '广州教科版（口语启蒙）' : subjectMeta.editionName)
+  ).trim();
+  const volumeLabel = String(
+    raw.volumeLabel !== undefined
+      ? raw.volumeLabel
+      : existingRow?.volume_label ?? `${gradeLabel}${semesterLabel}`
+  ).trim();
+  const pageRange = String(
+    raw.pageRange !== undefined ? raw.pageRange : existingRow?.page_range ?? 'p.1-12'
+  ).trim();
+
+  const defaultPdfPath = `${subjectMeta.dir}/义务教育教科书·${subjectMeta.name}${volumeLabel}.pdf`;
+  const textbookPdfPath = String(
+    raw.textbookPdfPath !== undefined
+      ? raw.textbookPdfPath
+      : existingRow?.textbook_pdf_path ?? defaultPdfPath
+  ).trim();
+  const chinaTextbookPath = String(
+    raw.chinaTextbookPath !== undefined
+      ? raw.chinaTextbookPath
+      : existingRow?.china_textbook_path ?? textbookPdfPath.split('#')[0]
+  ).trim();
+  const chinaTextbookUrl = String(
+    raw.chinaTextbookUrl !== undefined
+      ? raw.chinaTextbookUrl
+      : existingRow?.china_textbook_url ?? buildChinaTextbookUrl(textbookPdfPath)
+  ).trim();
+
+  const knowledgeTag = String(
+    raw.knowledgeTag !== undefined
+      ? raw.knowledgeTag
+      : existingRow?.knowledge_tag ?? subjectMeta.defaultTag
+  ).trim();
+
+  let existingExp = null;
+  if (existingRow?.explanation_json) {
+    try {
+      existingExp = JSON.parse(existingRow.explanation_json);
+    } catch {
+      existingExp = null;
+    }
+  }
+  const rawExp = raw.explanation;
+  let explanation;
+  if (rawExp && typeof rawExp === 'object' && !Array.isArray(rawExp)) {
+    explanation = {
+      keyPointHint:
+        String(rawExp.keyPointHint ?? '').trim() ||
+        `本题重点考查【${knowledgeTag}】，结合课本对应章节思考更清晰。`,
+      stepByStep:
+        String(rawExp.stepByStep ?? '').trim() || '对照题干条件一步步梳理思路即可得出答案。',
+      dailyExample:
+        String(rawExp.dailyExample ?? '').trim() ||
+        '试着在日常生活中找一个类似小场景，讲给爸爸妈妈听！',
+    };
+  } else if (typeof rawExp === 'string' && rawExp.trim()) {
+    explanation = {
+      keyPointHint: `本题重点考查【${knowledgeTag}】，先抓核心关键词再作答。`,
+      stepByStep: rawExp.trim(),
+      dailyExample: '试着把这道题的方法用到平时作业与生活场景中！',
+    };
+  } else if (existingExp) {
+    explanation = existingExp;
+  } else {
+    explanation = {
+      keyPointHint: `本题重点考查【${knowledgeTag}】，紧扣广州同步教材知识点。`,
+      stepByStep: '审清题意条件，逐步验证答案即可顺利做对。',
+      dailyExample: '结合身边日常场景多练一两道同类题，印象更深刻！',
+    };
+  }
+
+  const isPublic =
+    raw.isPublic !== undefined
+      ? Boolean(raw.isPublic)
+      : opts.defaultPublic !== undefined
+        ? Boolean(opts.defaultPublic)
+        : existingRow
+          ? Boolean(existingRow.is_public)
+          : true;
+
+  return {
+    ok: true,
+    data: {
+      is_public: isPublic ? 1 : 0,
+      grade: gradeRaw,
+      semester,
+      subject,
+      unit_id: unitId,
+      unit_title: unitTitle,
+      edition_name: editionName,
+      volume_label: volumeLabel,
+      page_range: pageRange,
+      textbook_pdf_path: textbookPdfPath,
+      china_textbook_path: chinaTextbookPath,
+      china_textbook_url: chinaTextbookUrl,
+      difficulty,
+      type,
+      stem,
+      options_json: options ? JSON.stringify(options) : null,
+      answer,
+      accepted_answers_json: acceptedAnswers ? JSON.stringify(acceptedAnswers) : null,
+      explanation_json: JSON.stringify(explanation),
+      knowledge_tag: knowledgeTag,
+    },
+  };
+}
+
+function buildXiaomanSampleState() {
+  const today = getTodayKey();
+  const qMath1 = {
+    id: 'g3-upper-math-u1-q1',
+    grade: 3,
+    semester: 'upper',
+    subject: 'math',
+    unitId: 'g3-upper-math-u1',
+    unitTitle: '第1单元 时、分、秒',
+    editionName: '人教版',
+    volumeLabel: '三年级上册',
+    pageRange: 'p.2-8',
+    textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8',
+    chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
+    chinaTextbookUrl: buildChinaTextbookUrl('小学/数学/人教版/义务教育教科书·数学三年级上册.pdf'),
+    type: 'single',
+    difficulty: 'basic',
+    stem: '时间单位换算：2 分 15 秒 = ？ 秒。',
+    options: ['A. 215', 'B. 135', 'C. 125', 'D. 195'],
+    answer: 'B. 135',
+    explanation: {
+      keyPointHint:
+        '本题重点考查【时分秒与年月日换算】（60 进制时间换算）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！',
+      stepByStep: '1 分 = 60 秒（不是 100 秒哦！），2 × 60 + 15 = 135 秒！',
+      dailyExample:
+        '坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！',
+    },
+    knowledgeTag: 'MA-UNIT-TIME',
+  };
+
+  const qMath2 = {
+    id: 'g3-upper-math-u2-q2',
+    grade: 3,
+    semester: 'upper',
+    subject: 'math',
+    unitId: 'g3-upper-math-u2',
+    unitTitle: '第2单元 万以内的加法和减法（一）',
+    editionName: '人教版',
+    volumeLabel: '三年级上册',
+    pageRange: 'p.9-20',
+    textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=9-20',
+    chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
+    chinaTextbookUrl: buildChinaTextbookUrl('小学/数学/人教版/义务教育教科书·数学三年级上册.pdf'),
+    type: 'single',
+    difficulty: 'basic',
+    stem: '连续退位减法专练：604 - 232 = ？',
+    options: ['A. 372', 'B. 382', 'C. 362', 'D. 472'],
+    answer: 'A. 372',
+    explanation: {
+      keyPointHint:
+        '本题重点考查【万以内加减与连续退位笔算】。相同数位对齐，个位或十位不够减时要向前一位借 1 当 10。',
+      stepByStep: '相同数位对齐从个位减起，哪一位不够减向前一位借 1 当 10，604 - 232 = 372！',
+      dailyExample: '和爸妈逛超市算满减差价，列竖式记得点上小退位点，就不会算错啦！',
+    },
+    knowledgeTag: 'MA-CALC-SUB-BORROW',
+  };
+
+  const qMath3 = {
+    id: 'g3-upper-math-u3-q1',
+    grade: 3,
+    semester: 'upper',
+    subject: 'math',
+    unitId: 'g3-upper-math-u3',
+    unitTitle: '第3单元 测量（毫米·分米·千米·吨）',
+    editionName: '人教版',
+    volumeLabel: '三年级上册',
+    pageRange: 'p.21-35',
+    textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=21-35',
+    chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
+    chinaTextbookUrl: buildChinaTextbookUrl('小学/数学/人教版/义务教育教科书·数学三年级上册.pdf'),
+    type: 'fill',
+    difficulty: 'basic',
+    stem: '质量单位换算：3 吨 50 千克 = ____ 千克。',
+    answer: '3050',
+    explanation: {
+      keyPointHint:
+        '本题重点考查【长度、质量与人民币单位换算】（吨与千克进率）。1 吨 = 1000 千克。',
+      stepByStep: '1 吨 = 1000 千克，3 × 1000 + 50 = 3050 千克！',
+      dailyExample: '去超市称水果看电子秤上的“克/千克”，货车载重看“吨”，单位感知立刻变清晰！',
+    },
+    knowledgeTag: 'MA-UNIT-MEASURE',
+  };
+
+  const qChinese1 = {
+    id: 'g3-upper-chinese-u2-q1',
+    grade: 3,
+    semester: 'upper',
+    subject: 'chinese',
+    unitId: 'g3-upper-chinese-u2',
+    unitTitle: '第二单元 古诗三首·铺满金色巴掌的水泥道·秋天的雨',
+    editionName: '统编/人教版',
+    volumeLabel: '三年级上册',
+    pageRange: 'p.14-26',
+    textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26',
+    chinaTextbookPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf',
+    chinaTextbookUrl: buildChinaTextbookUrl('小学/语文/统编版/义务教育教科书·语文三年级上册.pdf'),
+    type: 'single',
+    difficulty: 'standard',
+    stem: '苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？',
+    options: ['A. 深秋初冬', 'B. 早春二月', 'C. 盛夏七月', 'D. 寒冬腊月'],
+    answer: 'A. 深秋初冬',
+    explanation: {
+      keyPointHint:
+        '本题重点考查【古诗词默写与意境赏析】（古诗季节与情感）。先在脑海里画出诗句的画面，再记准关键字词。',
+      stepByStep: '橙黄橘绿正是深秋初冬硕果累累的好时节，诗人以此勉励朋友乐观向上。',
+      dailyExample: '周末去白云山赏秋或珠江边散步时，试着把眼前的风景配上学过的古诗念出来！',
+    },
+    knowledgeTag: 'CH-POEM-RECITE',
+  };
+
+  const qEnglish1 = {
+    id: 'g3-upper-english-u1-q2',
+    grade: 3,
+    semester: 'upper',
+    subject: 'english',
+    unitId: 'g3-upper-english-u1',
+    unitTitle: 'Module 1 Greetings (Unit 1-2 Hello & Good morning)',
+    editionName: '广州教科版',
+    volumeLabel: '三年级上册',
+    pageRange: 'p.2-13',
+    textbookPdfPath:
+      '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13',
+    chinaTextbookPath:
+      '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf',
+    chinaTextbookUrl: buildChinaTextbookUrl(
+      '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf'
+    ),
+    type: 'single',
+    difficulty: 'standard',
+    stem: '把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.',
+    options: ['A. this', 'B. it', 'C. you', 'D. I'],
+    answer: 'A. this',
+    explanation: {
+      keyPointHint:
+        '本题重点考查【日常问候与情景交际】（This is 介绍人物）。介绍他人固定用 This is...。',
+      stepByStep: '介绍身边的人固定使用 “This is ...” 句型！',
+      dailyExample: '把同班同学介绍给爸爸妈妈认识时，大声用英文说一句 “This is my friend!” 吧！',
+    },
+    knowledgeTag: 'EN-ORAL-GREETING',
+  };
+
+  return {
+    streakDays: 7,
+    todayAnsweredCount: 15,
+    lastPracticeDate: today,
+    parentSettings: createDefaultParentSettings(3),
+    weeklyTrend: [
+      { dateLabel: 'Day 1', dayLabel: '周一', chinese: 88, math: 82, english: 90, overall: 86, count: 20 },
+      { dateLabel: 'Day 2', dayLabel: '周二', chinese: 92, math: 88, english: 94, overall: 91, count: 25 },
+      { dateLabel: 'Day 3', dayLabel: '周三', chinese: 85, math: 90, english: 88, overall: 88, count: 15 },
+      { dateLabel: 'Day 4', dayLabel: '周四', chinese: 95, math: 94, english: 96, overall: 95, count: 30 },
+      { dateLabel: 'Day 5', dayLabel: '周五', chinese: 90, math: 84, english: 92, overall: 88, count: 20 },
+      { dateLabel: 'Day 6', dayLabel: '周六', chinese: 100, math: 100, english: 98, overall: 99, count: 35 },
+      { dateLabel: 'Day 7', dayLabel: '周日', chinese: 94, math: 92, english: 95, overall: 94, count: 15 },
+    ],
+    records: [
+      {
+        id: 'rec-demo-1',
+        createdAt: '2026-11-29T19:20:00+08:00',
+        grade: 3,
+        semester: 'upper',
+        subject: 'math',
+        editionName: '人教版',
+        volumeLabel: '三年级上册',
+        unitTitles: ['第1单元 时、分、秒', '第2单元 万以内的加法和减法（一）', '第3单元 测量'],
+        difficulty: 'standard',
+        mode: 'sync',
+        practiceMode: 'instant',
+        totalCount: 3,
+        correctCount: 2,
+        score: 67,
+        durationSeconds: 185,
+        items: [
+          { question: qMath1, userAnswer: qMath1.answer, isCorrect: true },
+          { question: qMath2, userAnswer: 'B. 382', isCorrect: false },
+          { question: qMath3, userAnswer: qMath3.answer, isCorrect: true },
+        ],
+      },
+      {
+        id: 'rec-demo-2',
+        createdAt: '2026-11-28T16:40:00+08:00',
+        grade: 3,
+        semester: 'upper',
+        subject: 'chinese',
+        editionName: '统编/人教版',
+        volumeLabel: '三年级上册',
+        unitTitles: ['第二单元 古诗三首·铺满金色巴掌的水泥道·秋天的雨'],
+        difficulty: 'standard',
+        mode: 'sync',
+        practiceMode: 'exam',
+        totalCount: 1,
+        correctCount: 1,
+        score: 100,
+        durationSeconds: 95,
+        items: [{ question: qChinese1, userAnswer: qChinese1.answer, isCorrect: true }],
+      },
+    ],
+    mistakes: [
+      {
+        questionId: qMath2.id,
+        question: qMath2,
+        wrongCount: 2,
+        lastWrongAnswer: 'B. 382',
+        lastWrongAt: '2026-11-29T19:20:00+08:00',
+        mastered: false,
+      },
+      {
+        questionId: qEnglish1.id,
+        question: qEnglish1,
+        wrongCount: 1,
+        lastWrongAnswer: 'B. it',
+        lastWrongAt: '2026-11-27T18:10:00+08:00',
+        mastered: false,
+      },
+    ],
+  };
+}
+
+function buildStarterCustomQuestions(adminId, adminName) {
+  const now = new Date().toISOString();
+  const rawStarters = [
+    {
+      id: 'starter-cq-g3-math-time',
+      grade: 3,
+      semester: 'upper',
+      subject: 'math',
+      unitId: 'g3-upper-math-u1',
+      unitTitle: '第1单元 时、分、秒',
+      editionName: '人教版',
+      volumeLabel: '三年级上册',
+      pageRange: 'p.2-8',
+      textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8',
+      chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
+      difficulty: 'standard',
+      type: 'single',
+      stem: '小满从家步行到广州图书馆需要 18 分钟，图书馆 9:00 开门，他最晚什么时候出发刚好不迟到？',
+      options: ['A. 8:32', 'B. 8:42', 'C. 8:48', 'D. 8:52'],
+      answer: 'B. 8:42',
+      explanation: {
+        keyPointHint: '本题重点考查【时分秒与年月日换算】中的逆推经过时间。1 小时 = 60 分。',
+        stepByStep: '9 时 00 分向前退 18 分钟：借 1 小时变成 8 时 60 分，60 - 18 = 42 分，所以是 8:42。',
+        dailyExample: '周末搭广州地铁去图书馆或少年宫前，提前按 60 进制倒推一下出发时间吧！',
+      },
+      knowledgeTag: 'MA-UNIT-TIME',
+    },
+    {
+      id: 'starter-cq-g3-chinese-poem',
+      grade: 3,
+      semester: 'upper',
+      subject: 'chinese',
+      unitId: 'g3-upper-chinese-u2',
+      unitTitle: '第二单元 古诗三首·铺满金色巴掌的水泥道·秋天的雨',
+      editionName: '统编/人教版',
+      volumeLabel: '三年级上册',
+      pageRange: 'p.14-26',
+      textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26',
+      chinaTextbookPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf',
+      difficulty: 'basic',
+      type: 'fill',
+      stem: '默写叶绍翁《夜书所见》后两句中的前一句：知有儿童挑促织，____。',
+      answer: '夜深篱落一灯明',
+      acceptedAnswers: ['夜深篱落一灯明', '夜深篱落一灯明。'],
+      explanation: {
+        keyPointHint: '本题重点考查【古诗词默写与意境赏析】，注意“篱落”（竹篱笆）的写法不要写错别字。',
+        stepByStep: '“知有儿童挑促织，夜深篱落一灯明”，夜间看到篱笆旁一盏灯火亮着，猜想是孩子在捉蟋蟀。',
+        dailyExample: '傍晚在小区院子里听见虫鸣时，试着背出这首写童年秋夜的小诗！',
+      },
+      knowledgeTag: 'CH-POEM-RECITE',
+    },
+    {
+      id: 'starter-cq-g3-english-intro',
+      grade: 3,
+      semester: 'upper',
+      subject: 'english',
+      unitId: 'g3-upper-english-u2',
+      unitTitle: 'Module 2 Introductions (Unit 3-4 This is my friend)',
+      editionName: '广州教科版',
+      volumeLabel: '三年级上册',
+      pageRange: 'p.14-25',
+      textbookPdfPath:
+        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25',
+      chinaTextbookPath:
+        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf',
+      difficulty: 'basic',
+      type: 'single',
+      stem: '在广州小学英语课堂上，想问“她是谁？”应该这样用英语提问：',
+      options: [
+        'A. Who is she?',
+        'B. What is your name?',
+        'C. Where is she?',
+        'D. How are you?',
+      ],
+      answer: 'A. Who is she?',
+      explanation: {
+        keyPointHint: '本题重点考查【疑问词与一般疑问句答语】，对人物“谁”提问用疑问词 Who。',
+        stepByStep: 'Who 问“是谁”，she 表示女性“她”，合起来就是 “Who is she?”。',
+        dailyExample: '翻看家庭相册或班级合影时，指着照片用 “Who is he/she?” 和同学练习对话！',
+      },
+      knowledgeTag: 'EN-GRAMMAR-QUESTION',
+    },
+    {
+      id: 'starter-cq-g4-math-angle',
+      grade: 4,
+      semester: 'upper',
+      subject: 'math',
+      unitId: 'g4-upper-math-u3',
+      unitTitle: '第3单元 角的度量',
+      editionName: '人教版',
+      volumeLabel: '四年级上册',
+      pageRange: 'p.38-46',
+      textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=38-46',
+      chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学四年级上册.pdf',
+      difficulty: 'standard',
+      type: 'boolean',
+      stem: '判断题：把一个 30° 的角放在 10 倍放大镜下观察，看到的角依然是 30°。',
+      options: ['正确', '错误'],
+      answer: '正确',
+      explanation: {
+        keyPointHint: '本题重点考查【平面图形周长、面积与三角形 / 角的性质】：角的大小只与两边张开的程度有关。',
+        stepByStep: '放大镜只能把角的两条边画得更长、更粗，但两边张开的幅度没有改变，因此角依然是 30°。',
+        dailyExample: '拿一把打开成 30° 的折扇靠近或远离眼睛看，扇骨张开的角度始终不变哦！',
+      },
+      knowledgeTag: 'MA-GEO-PLANE',
+    },
+    {
+      id: 'starter-cq-g5-chinese-peanut',
+      grade: 5,
+      semester: 'upper',
+      subject: 'chinese',
+      unitId: 'g5-upper-chinese-u1',
+      unitTitle: '第一单元 白鹭·落花生·桂花雨·珍珠鸟',
+      editionName: '统编/人教版',
+      volumeLabel: '五年级上册',
+      pageRange: 'p.2-15',
+      textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15',
+      chinaTextbookPath: '小学/语文/统编版/义务教育教科书·语文五年级上册.pdf',
+      difficulty: 'standard',
+      type: 'single',
+      stem: '《落花生》一文中，父亲借花生的特点告诉孩子们要做怎样的人？',
+      options: [
+        'A. 只讲外表体面、受人夸奖的人',
+        'B. 做有用的人，不讲虚荣体面',
+        'C. 像桃子苹果一样挂在枝头展示自己',
+        'D. 只顾着自己埋头玩耍的人',
+      ],
+      answer: 'B. 做有用的人，不讲虚荣体面',
+      explanation: {
+        keyPointHint: '本题重点考查【课文中心句与主旨理解】与“借物喻人”的写作方法。',
+        stepByStep: '课文点明主旨：“人要做有用的人，不要做只讲体面，而对别人没有好处的人。”',
+        dailyExample: '就像校园里默默擦黑板、整理图书角的同学，踏实帮到大家最可贵！',
+      },
+      knowledgeTag: 'CH-READ-CENTRAL',
+    },
+    {
+      id: 'starter-cq-g6-english-gz',
+      grade: 6,
+      semester: 'upper',
+      subject: 'english',
+      unitId: 'g6-upper-english-u2',
+      unitTitle: 'Module 2 City Life (Unit 3-4 Where are you from? Guangzhou)',
+      editionName: '广州教科版',
+      volumeLabel: '六年级上册',
+      pageRange: 'p.14-25',
+      textbookPdfPath:
+        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25',
+      chinaTextbookPath:
+        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf',
+      difficulty: 'advanced',
+      type: 'fill',
+      stem: '用英语补全广州城市名片句：Guangzhou is also called the ____ City because there are flowers all year round.（填一个首字母大写的英文单词）',
+      answer: 'Flower',
+      acceptedAnswers: ['Flower', 'flower'],
+      explanation: {
+        keyPointHint: '本题重点考查【广州特色文化与英语寓言】：广州又称“花城”（Flower City）。',
+        stepByStep: '“花城”在广州教科版六年级教材中对应固定表达 “Flower City”，注意首字母大写。',
+        dailyExample: '逛花城广场或迎春花市时，可以自豪地向外国朋友介绍 “Welcome to Guangzhou, the Flower City!”',
+      },
+      knowledgeTag: 'EN-CULTURE-GZ',
+    },
+  ];
+
+  return rawStarters.map((item) => ({
+    id: item.id,
+    created_by: adminId,
+    created_by_name: adminName,
+    is_public: 1,
+    grade: item.grade,
+    semester: item.semester,
+    subject: item.subject,
+    unit_id: item.unitId,
+    unit_title: item.unitTitle,
+    edition_name: item.editionName,
+    volume_label: item.volumeLabel,
+    page_range: item.pageRange,
+    textbook_pdf_path: item.textbookPdfPath,
+    china_textbook_path: item.chinaTextbookPath,
+    china_textbook_url: buildChinaTextbookUrl(item.textbookPdfPath),
+    difficulty: item.difficulty,
+    type: item.type,
+    stem: item.stem,
+    options_json: item.options ? JSON.stringify(item.options) : null,
+    answer: item.answer,
+    accepted_answers_json: item.acceptedAnswers ? JSON.stringify(item.acceptedAnswers) : null,
+    explanation_json: JSON.stringify(item.explanation),
+    knowledge_tag: item.knowledgeTag,
+    created_at: now,
+    updated_at: now,
+  }));
+}
+
+function seedInitialData(db) {
+  const row = db.prepare('SELECT COUNT(*) AS cnt FROM users').get();
+  if (Number(row?.cnt || 0) > 0) {
+    return;
+  }
+
+  const now = new Date().toISOString();
+  const adminUsername = String(process.env.ADMIN_USERNAME || 'admin').trim() || 'admin';
+  const adminPassword = String(process.env.ADMIN_PASSWORD || 'GzStudy@2026');
+  const adminId = 'acc-admin';
+  const adminName = '教研管理员';
+
+  const insertUser = db.prepare(
+    `INSERT INTO users (
+       id, username, password_hash, name, grade, role, avatar_emoji, disabled, state_json, created_at
+     ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+  );
+
+  const insertQuestion = db.prepare(
+    `INSERT INTO custom_questions (
+       id, created_by, created_by_name, is_public, grade, semester, subject,
+       unit_id, unit_title, edition_name, volume_label, page_range,
+       textbook_pdf_path, china_textbook_path, china_textbook_url,
+       difficulty, type, stem, options_json, answer, accepted_answers_json,
+       explanation_json, knowledge_tag, created_at, updated_at
+     ) VALUES (
+       ?, ?, ?, ?, ?, ?, ?,
+       ?, ?, ?, ?, ?,
+       ?, ?, ?,
+       ?, ?, ?, ?, ?, ?,
+       ?, ?, ?, ?
+     )`
+  );
+
+  db.exec('BEGIN');
+  try {
+    // 1. Default Admin
+    insertUser.run(
+      adminId,
+      adminUsername,
+      hashPassword(adminPassword),
+      adminName,
+      3,
+      'admin',
+      '管',
+      0,
+      JSON.stringify(createDefaultState(3)),
+      now
+    );
+
+    // 2. Demo Student
+    insertUser.run(
+      'acc-xiaoman',
+      'xiaoman',
+      hashPassword('123456'),
+      '林小满',
+      3,
+      'student',
+      '林',
+      0,
+      JSON.stringify(buildXiaomanSampleState()),
+      now
+    );
+
+    // 3. Demo Parent
+    insertUser.run(
+      'acc-parent-lin',
+      'parent_lin',
+      hashPassword('123456'),
+      '林家长',
+      3,
+      'parent',
+      '家',
+      0,
+      JSON.stringify(createDefaultState(3)),
+      now
+    );
+
+    // 4. Starter custom questions
+    const starters = buildStarterCustomQuestions(adminId, adminName);
+    for (const q of starters) {
+      insertQuestion.run(
+        q.id,
+        q.created_by,
+        q.created_by_name,
+        q.is_public,
+        q.grade,
+        q.semester,
+        q.subject,
+        q.unit_id,
+        q.unit_title,
+        q.edition_name,
+        q.volume_label,
+        q.page_range,
+        q.textbook_pdf_path,
+        q.china_textbook_path,
+        q.china_textbook_url,
+        q.difficulty,
+        q.type,
+        q.stem,
+        q.options_json,
+        q.answer,
+        q.accepted_answers_json,
+        q.explanation_json,
+        q.knowledge_tag,
+        q.created_at,
+        q.updated_at
+      );
+    }
+
+    db.exec('COMMIT');
+  } catch (err) {
+    db.exec('ROLLBACK');
+    throw err;
+  }
+}
+
+/**
+ * Initialize SQLite database, create tables/indexes, and seed starter data on empty DB.
+ * @param {string} [customDbPath]
+ * @returns {{ db: DatabaseSync, dbPath: string }}
+ */
+export function initDatabase(customDbPath) {
+  const dbPath =
+    customDbPath ||
+    process.env.DB_PATH ||
+    path.resolve(process.cwd(), 'data/gz-study.db');
+
+  if (dbPath !== ':memory:') {
+    fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+  }
+
+  const db = new DatabaseSync(dbPath);
+  try {
+    db.exec('PRAGMA journal_mode = WAL;');
+  } catch {
+    // Ignore WAL failure for in-memory DBs
+  }
+  db.exec('PRAGMA foreign_keys = ON;');
+  db.exec('PRAGMA busy_timeout = 5000;');
+
+  db.exec(`
+    CREATE TABLE IF NOT EXISTS users (
+      id TEXT PRIMARY KEY,
+      username TEXT UNIQUE NOT NULL,
+      password_hash TEXT NOT NULL,
+      name TEXT NOT NULL,
+      grade INTEGER NOT NULL DEFAULT 3 CHECK (grade BETWEEN 1 AND 6),
+      role TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('student', 'parent', 'admin')),
+      avatar_emoji TEXT NOT NULL DEFAULT '学',
+      disabled INTEGER NOT NULL DEFAULT 0,
+      state_json TEXT NOT NULL,
+      created_at TEXT NOT NULL
+    );
+
+    CREATE TABLE IF NOT EXISTS sessions (
+      token TEXT PRIMARY KEY,
+      user_id TEXT NOT NULL,
+      created_at TEXT NOT NULL,
+      expires_at TEXT NOT NULL,
+      FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+    );
+
+    CREATE INDEX IF NOT EXISTS idx_sessions_user_id ON sessions(user_id);
+
+    CREATE TABLE IF NOT EXISTS custom_questions (
+      id TEXT PRIMARY KEY,
+      created_by TEXT NOT NULL,
+      created_by_name TEXT NOT NULL,
+      is_public INTEGER NOT NULL DEFAULT 1,
+      grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 6),
+      semester TEXT NOT NULL CHECK (semester IN ('upper', 'lower')),
+      subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english')),
+      unit_id TEXT NOT NULL,
+      unit_title TEXT NOT NULL,
+      edition_name TEXT NOT NULL,
+      volume_label TEXT NOT NULL,
+      page_range TEXT NOT NULL,
+      textbook_pdf_path TEXT NOT NULL,
+      china_textbook_path TEXT NOT NULL,
+      china_textbook_url TEXT NOT NULL,
+      difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
+      type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill')),
+      stem TEXT NOT NULL,
+      options_json TEXT,
+      answer TEXT NOT NULL,
+      accepted_answers_json TEXT,
+      explanation_json TEXT NOT NULL,
+      knowledge_tag TEXT NOT NULL,
+      created_at TEXT NOT NULL,
+      updated_at TEXT NOT NULL
+    );
+
+    CREATE INDEX IF NOT EXISTS idx_custom_questions_visibility
+      ON custom_questions(is_public, created_by);
+    CREATE INDEX IF NOT EXISTS idx_custom_questions_filter
+      ON custom_questions(grade, semester, subject);
+  `);
+
+  seedInitialData(db);
+
+  return { db, dbPath };
+}
+
+export function generateQuestionId() {
+  return `cq-${Date.now()}-${crypto.randomBytes(4).toString('hex')}`;
+}
+
+export function generateUserId() {
+  return `usr-${Date.now()}-${crypto.randomBytes(4).toString('hex')}`;
+}

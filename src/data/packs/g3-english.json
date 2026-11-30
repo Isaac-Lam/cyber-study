@@ -1,0 +1,1904 @@
+{
+  "packId": "g3-english",
+  "grade": 3,
+  "subject": "english",
+  "editionName": "广州教科版",
+  "units": {
+    "g3-upper-english-u1": [
+      {
+        "id": "g3-upper-english-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（some + 可数名词复数）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q7",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      }
+    ],
+    "g3-upper-english-u2": [
+      {
+        "id": "g3-upper-english-u2-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（some + 可数名词复数）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q5",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      }
+    ],
+    "g3-upper-english-u3": [
+      {
+        "id": "g3-upper-english-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（some + 可数名词复数）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q3",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      }
+    ],
+    "g3-upper-english-u4": [
+      {
+        "id": "g3-upper-english-u4-q1",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（问候与应答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（This is 介绍人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（some + 可数名词复数）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      }
+    ],
+    "g3-upper-english-u5": [
+      {
+        "id": "g3-upper-english-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（问候与应答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（This is 介绍人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（some + 可数名词复数）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q7",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-upper-english-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=50-61"
+      }
+    ],
+    "g3-upper-english-u6": [
+      {
+        "id": "g3-upper-english-u6-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（some + 可数名词复数）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q5",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-upper-english-u6-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=62-73"
+      }
+    ],
+    "g3-lower-english-u1": [
+      {
+        "id": "g3-lower-english-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（some + 可数名词复数）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q4",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-lower-english-u1-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=2-13"
+      }
+    ],
+    "g3-lower-english-u2": [
+      {
+        "id": "g3-lower-english-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（some + 可数名词复数）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q2",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-lower-english-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=14-25"
+      }
+    ],
+    "g3-lower-english-u3": [
+      {
+        "id": "g3-lower-english-u3-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（问候与应答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（This is 介绍人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（some + 可数名词复数）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-lower-english-u3-q8",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=26-37"
+      }
+    ],
+    "g3-lower-english-u4": [
+      {
+        "id": "g3-lower-english-u4-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（some + 可数名词复数）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q6",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-lower-english-u4-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=38-49"
+      }
+    ],
+    "g3-lower-english-u5": [
+      {
+        "id": "g3-lower-english-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（some + 可数名词复数）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q4",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（问候与应答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（This is 介绍人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g3-lower-english-u5-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=50-61"
+      }
+    ],
+    "g3-lower-english-u6": [
+      {
+        "id": "g3-lower-english-u6-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— May I have some ____?\n— Of course. Here you are.",
+        "options": [
+          "A. grapes",
+          "B. grape",
+          "C. a grape",
+          "D. an grape"
+        ],
+        "answer": "A. grapes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（some + 可数名词复数）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q2",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Is she your sister?”的肯定简略回答是 “Yes, she is.”，不能缩写为 “Yes, she's.”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般疑问句简略回答规范）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "英语肯定简略回答末尾的 is/am/are 不能与前面的主语缩写！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Do you have a toy bear?\n— No, I ____. I have a toy plane.",
+        "options": [
+          "A. don't",
+          "B. am not",
+          "C. isn't",
+          "D. aren't"
+        ],
+        "answer": "A. don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（助动词 do 否定回答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "Do you 问句的否定回答固定用 No, I don't.。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— How are you, Ben?\n— ____",
+        "options": [
+          "A. Fine, thank you.",
+          "B. Good afternoon.",
+          "C. Nice to meet you.",
+          "D. My name is Jiamin."
+        ],
+        "answer": "A. Fine, thank you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.",
+        "options": [
+          "A. this",
+          "B. it",
+          "C. you",
+          "D. I"
+        ],
+        "answer": "A. this",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（This is 介绍人物）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "介绍身边的人固定使用 “This is ...” 句型！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全特殊疑问词：— ____ is that lady?\n— She is my aunt.",
+        "answer": "Who",
+        "acceptedAnswers": [
+          "Who",
+          "who"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（Who 提问人物）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "回答是人（my aunt），提问“是谁”用 Who！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— Where is my toy car?\n— It is ____ the box.（在盒子里）",
+        "options": [
+          "A. in",
+          "B. on",
+          "C. under",
+          "D. near"
+        ],
+        "answer": "A. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（方位介词 in/on/under）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "in 在……里面，on 在……上面，under 在……下面，near 在……附近。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g3-lower-english-u6-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How old are you, Xiaoling?\n— ____",
+        "options": [
+          "A. I am nine.",
+          "B. It is purple.",
+          "C. Yes, I do.",
+          "D. Nice to meet you."
+        ],
+        "answer": "A. I am nine.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（年龄问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "How old 用来询问年龄，回答 I am + 数字。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级下册.pdf#page=62-73"
+      }
+    ]
+  }
+}

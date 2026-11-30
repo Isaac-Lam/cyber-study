@@ -1,0 +1,2108 @@
+{
+  "packId": "g1-math",
+  "grade": 1,
+  "subject": "math",
+  "editionName": "人教版",
+  "units": {
+    "g1-upper-math-u1": [
+      {
+        "id": "g1-upper-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【点数比较】口算小能手：3 + 2 等于多少？",
+        "options": [
+          "A. 4",
+          "B. 5",
+          "C. 6",
+          "D. 7"
+        ],
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（点数比较口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：3 + 2 = 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【点数比较】书包里有 18 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：18 - 6 = 12（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 9 + 6 和 6 + 9 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（点数比较）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：9 + 6 = 6 + 9 = 15。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【点数比较】口算小能手：4 + 8 等于多少？",
+        "options": [
+          "A. 11",
+          "B. 12",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（点数比较口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：4 + 8 = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【点数比较】书包里有 13 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：13 - 4 = 9（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 10 + 5 和 5 + 10 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（点数比较）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：10 + 5 = 5 + 10 = 15。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【点数比较】口算小能手：5 + 7 等于多少？",
+        "options": [
+          "A. 11",
+          "B. 12",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（点数比较口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：5 + 7 = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g1-upper-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【点数比较】书包里有 16 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：16 - 7 = 9（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=2-8"
+      }
+    ],
+    "g1-upper-math-u2": [
+      {
+        "id": "g1-upper-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【空间方位】口算小能手：10 + 2 等于多少？",
+        "options": [
+          "A. 11",
+          "B. 12",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（空间方位口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：10 + 2 = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【空间方位】书包里有 17 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：17 - 6 = 11（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 8 + 6 和 6 + 8 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（空间方位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：8 + 6 = 6 + 8 = 14。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【空间方位】口算小能手：3 + 8 等于多少？",
+        "options": [
+          "A. 10",
+          "B. 11",
+          "C. 12",
+          "D. 13"
+        ],
+        "answer": "B. 11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（空间方位口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：3 + 8 = 11！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【空间方位】书包里有 12 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：12 - 4 = 8（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 9 + 5 和 5 + 9 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（空间方位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：9 + 5 = 5 + 9 = 14。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【空间方位】口算小能手：4 + 7 等于多少？",
+        "options": [
+          "A. 10",
+          "B. 11",
+          "C. 12",
+          "D. 13"
+        ],
+        "answer": "B. 11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（空间方位口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：4 + 7 = 11！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      },
+      {
+        "id": "g1-upper-math-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【空间方位】书包里有 15 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：15 - 7 = 8（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=9-13"
+      }
+    ],
+    "g1-upper-math-u3": [
+      {
+        "id": "g1-upper-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【分与合】口算小能手：9 + 2 等于多少？",
+        "options": [
+          "A. 10",
+          "B. 11",
+          "C. 12",
+          "D. 13"
+        ],
+        "answer": "B. 11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分与合口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：9 + 2 = 11！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【分与合】书包里有 16 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：16 - 6 = 10（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 7 + 6 和 6 + 7 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分与合）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：7 + 6 = 6 + 7 = 13。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【分与合】口算小能手：10 + 8 等于多少？",
+        "options": [
+          "A. 17",
+          "B. 18",
+          "C. 19",
+          "D. 20"
+        ],
+        "answer": "B. 18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分与合口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：10 + 8 = 18！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【分与合】书包里有 11 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：11 - 4 = 7（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 8 + 5 和 5 + 8 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分与合）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：8 + 5 = 5 + 8 = 13。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【分与合】口算小能手：3 + 7 等于多少？",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 11",
+          "D. 12"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（分与合口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：3 + 7 = 10！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【分与合】书包里有 14 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：14 - 7 = 7（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      }
+    ],
+    "g1-upper-math-u4": [
+      {
+        "id": "g1-upper-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【长方体正方体】口算小能手：8 + 2 等于多少？",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 11",
+          "D. 12"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（长方体正方体口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：8 + 2 = 10！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【长方体正方体】书包里有 15 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：15 - 6 = 9（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 6 + 6 和 6 + 6 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（长方体正方体）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：6 + 6 = 6 + 6 = 12。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【长方体正方体】口算小能手：9 + 8 等于多少？",
+        "options": [
+          "A. 16",
+          "B. 17",
+          "C. 18",
+          "D. 19"
+        ],
+        "answer": "B. 17",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（长方体正方体口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：9 + 8 = 17！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【长方体正方体】书包里有 18 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：18 - 4 = 14（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 7 + 5 和 5 + 7 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（长方体正方体）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：7 + 5 = 5 + 7 = 12。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【长方体正方体】口算小能手：10 + 7 等于多少？",
+        "options": [
+          "A. 16",
+          "B. 17",
+          "C. 18",
+          "D. 19"
+        ],
+        "answer": "B. 17",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（长方体正方体口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：10 + 7 = 17！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【长方体正方体】书包里有 13 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：13 - 7 = 6（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      }
+    ],
+    "g1-upper-math-u5": [
+      {
+        "id": "g1-upper-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【连加连减】口算小能手：7 + 2 等于多少？",
+        "options": [
+          "A. 8",
+          "B. 9",
+          "C. 10",
+          "D. 11"
+        ],
+        "answer": "B. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（连加连减口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：7 + 2 = 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【连加连减】书包里有 14 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：14 - 6 = 8（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 5 + 6 和 6 + 5 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（连加连减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：5 + 6 = 6 + 5 = 11。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【连加连减】口算小能手：8 + 8 等于多少？",
+        "options": [
+          "A. 15",
+          "B. 16",
+          "C. 17",
+          "D. 18"
+        ],
+        "answer": "B. 16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（连加连减口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：8 + 8 = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【连加连减】书包里有 17 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：17 - 4 = 13（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 6 + 5 和 5 + 6 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（连加连减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：6 + 5 = 5 + 6 = 11。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【连加连减】口算小能手：9 + 7 等于多少？",
+        "options": [
+          "A. 15",
+          "B. 16",
+          "C. 17",
+          "D. 18"
+        ],
+        "answer": "B. 16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（连加连减口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：9 + 7 = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      },
+      {
+        "id": "g1-upper-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【连加连减】书包里有 12 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：12 - 7 = 5（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=39-72"
+      }
+    ],
+    "g1-upper-math-u6": [
+      {
+        "id": "g1-upper-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【十位个位】口算小能手：6 + 2 等于多少？",
+        "options": [
+          "A. 7",
+          "B. 8",
+          "C. 9",
+          "D. 10"
+        ],
+        "answer": "B. 8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（十位个位口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：6 + 2 = 8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【十位个位】书包里有 13 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：13 - 6 = 7（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 4 + 6 和 6 + 4 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（十位个位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：4 + 6 = 6 + 4 = 10。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【十位个位】口算小能手：7 + 8 等于多少？",
+        "options": [
+          "A. 14",
+          "B. 15",
+          "C. 16",
+          "D. 17"
+        ],
+        "answer": "B. 15",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（十位个位口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：7 + 8 = 15！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【十位个位】书包里有 16 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：16 - 4 = 12（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 5 + 5 和 5 + 5 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（十位个位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：5 + 5 = 5 + 5 = 10。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【十位个位】口算小能手：8 + 7 等于多少？",
+        "options": [
+          "A. 14",
+          "B. 15",
+          "C. 16",
+          "D. 17"
+        ],
+        "answer": "B. 15",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（十位个位口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：8 + 7 = 15！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      },
+      {
+        "id": "g1-upper-math-u6-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【十位个位】书包里有 11 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：11 - 7 = 4（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=73-83"
+      }
+    ],
+    "g1-upper-math-u7": [
+      {
+        "id": "g1-upper-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【整时认读】口算小能手：5 + 2 等于多少？",
+        "options": [
+          "A. 6",
+          "B. 7",
+          "C. 8",
+          "D. 9"
+        ],
+        "answer": "B. 7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（整时认读口算）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "用“凑十法”或接着数一数：5 + 2 = 7！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【整时认读】书包里有 12 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（20 以内减法应用）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "求“还剩多少”用减法：12 - 6 = 6（本）！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 3 + 6 和 6 + 3 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（整时认读）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "两个加数交换位置，和不变：3 + 6 = 6 + 3 = 9。",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【整时认读】口算小能手：6 + 8 等于多少？",
+        "options": [
+          "A. 13",
+          "B. 14",
+          "C. 15",
+          "D. 16"
+        ],
+        "answer": "B. 14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（整时认读口算）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "用“凑十法”或接着数一数：6 + 8 = 14！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【整时认读】书包里有 15 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（20 以内减法应用）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "求“还剩多少”用减法：15 - 4 = 11（本）！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 4 + 5 和 5 + 4 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（整时认读）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "两个加数交换位置，和不变：4 + 5 = 5 + 4 = 9。",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【整时认读】口算小能手：7 + 7 等于多少？",
+        "options": [
+          "A. 13",
+          "B. 14",
+          "C. 15",
+          "D. 16"
+        ],
+        "answer": "B. 14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（整时认读口算）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "用“凑十法”或接着数一数：7 + 7 = 14！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      },
+      {
+        "id": "g1-upper-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【整时认读】书包里有 18 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】（20 以内减法应用）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
+          "stepByStep": "求“还剩多少”用减法：18 - 7 = 11（本）！",
+          "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=84-87"
+      }
+    ],
+    "g1-upper-math-u8": [
+      {
+        "id": "g1-upper-math-u8-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【凑十法】口算小能手：4 + 2 等于多少？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7",
+          "D. 8"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（凑十法口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：4 + 2 = 6！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【凑十法】书包里有 11 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：11 - 6 = 5（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 10 + 6 和 6 + 10 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（凑十法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：10 + 6 = 6 + 10 = 16。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【凑十法】口算小能手：5 + 8 等于多少？",
+        "options": [
+          "A. 12",
+          "B. 13",
+          "C. 14",
+          "D. 15"
+        ],
+        "answer": "B. 13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（凑十法口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：5 + 8 = 13！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【凑十法】书包里有 14 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：14 - 4 = 10（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 3 + 5 和 5 + 3 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（凑十法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：3 + 5 = 5 + 3 = 8。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【凑十法】口算小能手：6 + 7 等于多少？",
+        "options": [
+          "A. 12",
+          "B. 13",
+          "C. 14",
+          "D. 15"
+        ],
+        "answer": "B. 13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（凑十法口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：6 + 7 = 13！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      },
+      {
+        "id": "g1-upper-math-u8-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【凑十法】书包里有 17 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：17 - 7 = 10（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=88-103"
+      }
+    ],
+    "g1-lower-math-u1": [
+      {
+        "id": "g1-lower-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【平面拼组】口算小能手：3 + 7 等于多少？",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 11",
+          "D. 12"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平面拼组口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：3 + 7 = 10！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【平面拼组】书包里有 18 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：18 - 6 = 12（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 9 + 4 和 4 + 9 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平面拼组）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：9 + 4 = 4 + 9 = 13。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【平面拼组】口算小能手：4 + 6 等于多少？",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 11",
+          "D. 12"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平面拼组口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：4 + 6 = 10！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【平面拼组】书包里有 13 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：13 - 4 = 9（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 10 + 3 和 3 + 10 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平面拼组）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：10 + 3 = 3 + 10 = 13。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【平面拼组】口算小能手：5 + 5 等于多少？",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 11",
+          "D. 12"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（平面拼组口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：5 + 5 = 10！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      },
+      {
+        "id": "g1-lower-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【平面拼组】书包里有 16 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：16 - 7 = 9（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=2-7"
+      }
+    ],
+    "g1-lower-math-u2": [
+      {
+        "id": "g1-lower-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【破十法】口算小能手：10 + 7 等于多少？",
+        "options": [
+          "A. 16",
+          "B. 17",
+          "C. 18",
+          "D. 19"
+        ],
+        "answer": "B. 17",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（破十法口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：10 + 7 = 17！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【破十法】书包里有 17 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：17 - 6 = 11（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 8 + 4 和 4 + 8 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（破十法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：8 + 4 = 4 + 8 = 12。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【破十法】口算小能手：3 + 6 等于多少？",
+        "options": [
+          "A. 8",
+          "B. 9",
+          "C. 10",
+          "D. 11"
+        ],
+        "answer": "B. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（破十法口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：3 + 6 = 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【破十法】书包里有 12 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：12 - 4 = 8（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 9 + 3 和 3 + 9 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（破十法）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：9 + 3 = 3 + 9 = 12。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【破十法】口算小能手：4 + 5 等于多少？",
+        "options": [
+          "A. 8",
+          "B. 9",
+          "C. 10",
+          "D. 11"
+        ],
+        "answer": "B. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（破十法口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：4 + 5 = 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      },
+      {
+        "id": "g1-lower-math-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【破十法】书包里有 15 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：15 - 7 = 8（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=8-26"
+      }
+    ],
+    "g1-lower-math-u3": [
+      {
+        "id": "g1-lower-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【标准分类】口算小能手：9 + 7 等于多少？",
+        "options": [
+          "A. 15",
+          "B. 16",
+          "C. 17",
+          "D. 18"
+        ],
+        "answer": "B. 16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（标准分类口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：9 + 7 = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【标准分类】书包里有 16 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：16 - 6 = 10（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 7 + 4 和 4 + 7 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（标准分类）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：7 + 4 = 4 + 7 = 11。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【标准分类】口算小能手：10 + 6 等于多少？",
+        "options": [
+          "A. 15",
+          "B. 16",
+          "C. 17",
+          "D. 18"
+        ],
+        "answer": "B. 16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（标准分类口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：10 + 6 = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【标准分类】书包里有 11 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：11 - 4 = 7（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 8 + 3 和 3 + 8 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（标准分类）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：8 + 3 = 3 + 8 = 11。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【标准分类】口算小能手：3 + 5 等于多少？",
+        "options": [
+          "A. 7",
+          "B. 8",
+          "C. 9",
+          "D. 10"
+        ],
+        "answer": "B. 8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（标准分类口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：3 + 5 = 8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      },
+      {
+        "id": "g1-lower-math-u3-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【标准分类】书包里有 14 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：14 - 7 = 7（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=27-32"
+      }
+    ],
+    "g1-lower-math-u4": [
+      {
+        "id": "g1-lower-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【读写比大小】口算小能手：8 + 7 等于多少？",
+        "options": [
+          "A. 14",
+          "B. 15",
+          "C. 16",
+          "D. 17"
+        ],
+        "answer": "B. 15",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（读写比大小口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：8 + 7 = 15！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【读写比大小】书包里有 15 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：15 - 6 = 9（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 6 + 4 和 4 + 6 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（读写比大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：6 + 4 = 4 + 6 = 10。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【读写比大小】口算小能手：9 + 6 等于多少？",
+        "options": [
+          "A. 14",
+          "B. 15",
+          "C. 16",
+          "D. 17"
+        ],
+        "answer": "B. 15",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（读写比大小口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：9 + 6 = 15！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【读写比大小】书包里有 18 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：18 - 4 = 14（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 7 + 3 和 3 + 7 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（读写比大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：7 + 3 = 3 + 7 = 10。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【读写比大小】口算小能手：10 + 5 等于多少？",
+        "options": [
+          "A. 14",
+          "B. 15",
+          "C. 16",
+          "D. 17"
+        ],
+        "answer": "B. 15",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（读写比大小口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：10 + 5 = 15！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      },
+      {
+        "id": "g1-lower-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【读写比大小】书包里有 13 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：13 - 7 = 6（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=33-51"
+      }
+    ],
+    "g1-lower-math-u5": [
+      {
+        "id": "g1-lower-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【元角分换算】口算小能手：7 + 7 等于多少？",
+        "options": [
+          "A. 13",
+          "B. 14",
+          "C. 15",
+          "D. 16"
+        ],
+        "answer": "B. 14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（元角分换算口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：7 + 7 = 14！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【元角分换算】书包里有 14 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：14 - 6 = 8（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "4 元钱可以正好换成 40 张 1 角的纸币。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（元角分换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 元 = 10 角，所以 4 元 = 40 角，判断正确！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【元角分换算】口算小能手：8 + 6 等于多少？",
+        "options": [
+          "A. 13",
+          "B. 14",
+          "C. 15",
+          "D. 16"
+        ],
+        "answer": "B. 14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（元角分换算口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：8 + 6 = 14！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【元角分换算】书包里有 17 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：17 - 4 = 13（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "3 元钱可以正好换成 30 张 1 角的纸币。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（元角分换算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "1 元 = 10 角，所以 3 元 = 30 角，判断正确！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【元角分换算】口算小能手：9 + 5 等于多少？",
+        "options": [
+          "A. 13",
+          "B. 14",
+          "C. 15",
+          "D. 16"
+        ],
+        "answer": "B. 14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（元角分换算口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：9 + 5 = 14！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      },
+      {
+        "id": "g1-lower-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【元角分换算】书包里有 12 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：12 - 7 = 5（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=52-60"
+      }
+    ],
+    "g1-lower-math-u6": [
+      {
+        "id": "g1-lower-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【两位数口算】口算小能手：6 + 7 等于多少？",
+        "options": [
+          "A. 12",
+          "B. 13",
+          "C. 14",
+          "D. 15"
+        ],
+        "answer": "B. 13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（两位数口算口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：6 + 7 = 13！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【两位数口算】书包里有 13 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：13 - 6 = 7（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 4 + 4 和 4 + 4 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（两位数口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：4 + 4 = 4 + 4 = 8。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【两位数口算】口算小能手：7 + 6 等于多少？",
+        "options": [
+          "A. 12",
+          "B. 13",
+          "C. 14",
+          "D. 15"
+        ],
+        "answer": "B. 13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（两位数口算口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：7 + 6 = 13！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【两位数口算】书包里有 16 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：16 - 4 = 12（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 5 + 3 和 3 + 5 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（两位数口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：5 + 3 = 3 + 5 = 8。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【两位数口算】口算小能手：8 + 5 等于多少？",
+        "options": [
+          "A. 12",
+          "B. 13",
+          "C. 14",
+          "D. 15"
+        ],
+        "answer": "B. 13",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（两位数口算口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：8 + 5 = 13！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      },
+      {
+        "id": "g1-lower-math-u6-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【两位数口算】书包里有 11 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：11 - 7 = 4（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=61-84"
+      }
+    ],
+    "g1-lower-math-u7": [
+      {
+        "id": "g1-lower-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【图形数字规律】口算小能手：5 + 7 等于多少？",
+        "options": [
+          "A. 11",
+          "B. 12",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形数字规律口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：5 + 7 = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【图形数字规律】书包里有 12 本绘本，借给同学 6 本，还剩 ____ 本。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：12 - 6 = 6（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "算式 3 + 4 和 4 + 3 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形数字规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：3 + 4 = 4 + 3 = 7。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【图形数字规律】口算小能手：6 + 6 等于多少？",
+        "options": [
+          "A. 11",
+          "B. 12",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形数字规律口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：6 + 6 = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【图形数字规律】书包里有 15 本绘本，借给同学 4 本，还剩 ____ 本。",
+        "answer": "11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：15 - 4 = 11（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "算式 4 + 3 和 3 + 4 的得数完全一样。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形数字规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两个加数交换位置，和不变：4 + 3 = 3 + 4 = 7。",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【图形数字规律】口算小能手：7 + 5 等于多少？",
+        "options": [
+          "A. 11",
+          "B. 12",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形数字规律口算）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "用“凑十法”或接着数一数：7 + 5 = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      },
+      {
+        "id": "g1-lower-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【图形数字规律】书包里有 18 本绘本，借给同学 7 本，还剩 ____ 本。",
+        "answer": "11",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "求“还剩多少”用减法：18 - 7 = 11（本）！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf#page=85-91"
+      }
+    ]
+  }
+}

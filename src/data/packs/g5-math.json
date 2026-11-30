@@ -1,0 +1,2078 @@
+{
+  "packId": "g5-math",
+  "grade": 5,
+  "subject": "math",
+  "editionName": "人教版",
+  "units": {
+    "g5-upper-math-u1": [
+      {
+        "id": "g5-upper-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【小数点定位】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【小数点定位】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【小数点定位】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【小数点定位】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【小数点定位】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【小数点定位】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【小数点定位】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【小数点定位】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（小数点定位）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      }
+    ],
+    "g5-upper-math-u2": [
+      {
+        "id": "g5-upper-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数对坐标】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【数对坐标】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数对坐标】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数对坐标】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【数对坐标】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数对坐标】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【数对坐标】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      },
+      {
+        "id": "g5-upper-math-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【数对坐标】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数对坐标）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=19-23"
+      }
+    ],
+    "g5-upper-math-u3": [
+      {
+        "id": "g5-upper-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【商的近似数】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【商的近似数】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【商的近似数】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【商的近似数】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【商的近似数】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【商的近似数】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【商的近似数】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      },
+      {
+        "id": "g5-upper-math-u3-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【商的近似数】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（商的近似数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=24-43"
+      }
+    ],
+    "g5-upper-math-u4": [
+      {
+        "id": "g5-upper-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【随机大小】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【随机大小】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【随机大小】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【随机大小】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【随机大小】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【随机大小】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【随机大小】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      },
+      {
+        "id": "g5-upper-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【随机大小】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（随机大小）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=44-51"
+      }
+    ],
+    "g5-upper-math-u5": [
+      {
+        "id": "g5-upper-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "解简易方程：3x + 9 = 27，则 x = ？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 8",
+          "D. 10"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 9 得 3x = 18，再同时除以 3，解得 x = 6！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "解简易方程：4x + 12 = 44，则 x = ____",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 12 得 4x = 32，再同时除以 4，解得 x = 8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "解简易方程：5x + 15 = 65，则 x = ？",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 12",
+          "D. 14"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 15 得 5x = 50，再同时除以 5，解得 x = 10！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "解简易方程：2x + 18 = 42，则 x = ____",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 18 得 2x = 24，再同时除以 2，解得 x = 12！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "解简易方程：3x + 21 = 63，则 x = ？",
+        "options": [
+          "A. 13",
+          "B. 14",
+          "C. 16",
+          "D. 18"
+        ],
+        "answer": "B. 14",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 21 得 3x = 42，再同时除以 3，解得 x = 14！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "解简易方程：4x + 24 = 88，则 x = ____",
+        "answer": "16",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 24 得 4x = 64，再同时除以 4，解得 x = 16！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "解简易方程：5x + 27 = 117，则 x = ？",
+        "options": [
+          "A. 17",
+          "B. 18",
+          "C. 20",
+          "D. 22"
+        ],
+        "answer": "B. 18",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 27 得 5x = 90，再同时除以 5，解得 x = 18！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      },
+      {
+        "id": "g5-upper-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "解简易方程：2x + 30 = 70，则 x = ____",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（等式性质解方程）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "两边先同时减 30 得 2x = 40，再同时除以 2，解得 x = 20！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=52-85"
+      }
+    ],
+    "g5-upper-math-u6": [
+      {
+        "id": "g5-upper-math-u6-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个三角形的底是 8 厘米，高是 5 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 8 × 5 ÷ 2 = 20（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个三角形的底是 10 厘米，高是 6 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 10 × 6 ÷ 2 = 30（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个三角形的底是 12 厘米，高是 7 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "42",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 12 × 7 ÷ 2 = 42（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个三角形的底是 14 厘米，高是 8 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "56",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 14 × 8 ÷ 2 = 56（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个三角形的底是 16 厘米，高是 4 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "32",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 16 × 4 ÷ 2 = 32（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个三角形的底是 18 厘米，高是 5 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 18 × 5 ÷ 2 = 45（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一个三角形的底是 20 厘米，高是 6 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "60",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 20 × 6 ÷ 2 = 60（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      },
+      {
+        "id": "g5-upper-math-u6-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一个三角形的底是 22 厘米，高是 7 厘米，它的面积是 ____ 平方厘米。",
+        "answer": "77",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形面积公式）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "三角形面积 = 底 × 高 ÷ 2 = 22 × 7 ÷ 2 = 77（平方厘米），别忘了除以 2 哦！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=86-105"
+      }
+    ],
+    "g5-upper-math-u7": [
+      {
+        "id": "g5-upper-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【间隔规律】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【间隔规律】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【间隔规律】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【间隔规律】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【间隔规律】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【间隔规律】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【间隔规律】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      },
+      {
+        "id": "g5-upper-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【间隔规律】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（间隔规律）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=106-111"
+      }
+    ],
+    "g5-lower-math-u1": [
+      {
+        "id": "g5-lower-math-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【立体还原】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【立体还原】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【立体还原】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【立体还原】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【立体还原】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【立体还原】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【立体还原】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      },
+      {
+        "id": "g5-lower-math-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【立体还原】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（立体还原）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=2-4"
+      }
+    ],
+    "g5-lower-math-u2": [
+      {
+        "id": "g5-lower-math-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数论基础】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【数论基础】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【数论基础】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数论基础】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【数论基础】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【数论基础】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【数论基础】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      },
+      {
+        "id": "g5-lower-math-u2-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【数论基础】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（数论基础）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=5-17"
+      }
+    ],
+    "g5-lower-math-u3": [
+      {
+        "id": "g5-lower-math-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个正方体的棱长是 3 厘米，它的表面积是多少？",
+        "options": [
+          "A. 54 平方厘米",
+          "B. 27 平方厘米",
+          "C. 12 平方厘米",
+          "D. 9 平方厘米"
+        ],
+        "answer": "A. 54 平方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体表面积 = 6 × 棱长² = 6 × 9 = 54 平方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个正方体的棱长是 4 厘米，它的体积是多少？",
+        "options": [
+          "A. 64 立方厘米",
+          "B. 96 立方厘米",
+          "C. 48 立方厘米",
+          "D. 16 立方厘米"
+        ],
+        "answer": "A. 64 立方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体体积 = 棱长³ = 4 × 4 × 4 = 64 立方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个正方体的棱长是 5 厘米，它的表面积是多少？",
+        "options": [
+          "A. 150 平方厘米",
+          "B. 125 平方厘米",
+          "C. 20 平方厘米",
+          "D. 25 平方厘米"
+        ],
+        "answer": "A. 150 平方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体表面积 = 6 × 棱长² = 6 × 25 = 150 平方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个正方体的棱长是 6 厘米，它的体积是多少？",
+        "options": [
+          "A. 216 立方厘米",
+          "B. 216 立方厘米",
+          "C. 72 立方厘米",
+          "D. 36 立方厘米"
+        ],
+        "answer": "A. 216 立方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体体积 = 棱长³ = 6 × 6 × 6 = 216 立方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个正方体的棱长是 2 厘米，它的表面积是多少？",
+        "options": [
+          "A. 24 平方厘米",
+          "B. 8 平方厘米",
+          "C. 8 平方厘米",
+          "D. 4 平方厘米"
+        ],
+        "answer": "A. 24 平方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体表面积 = 6 × 棱长² = 6 × 4 = 24 平方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个正方体的棱长是 3 厘米，它的体积是多少？",
+        "options": [
+          "A. 27 立方厘米",
+          "B. 54 立方厘米",
+          "C. 36 立方厘米",
+          "D. 9 立方厘米"
+        ],
+        "answer": "A. 27 立方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体体积 = 棱长³ = 3 × 3 × 3 = 27 立方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个正方体的棱长是 4 厘米，它的表面积是多少？",
+        "options": [
+          "A. 96 平方厘米",
+          "B. 64 平方厘米",
+          "C. 16 平方厘米",
+          "D. 16 平方厘米"
+        ],
+        "answer": "A. 96 平方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体表面积 = 6 × 棱长² = 6 × 16 = 96 平方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      },
+      {
+        "id": "g5-lower-math-u3-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个正方体的棱长是 5 厘米，它的体积是多少？",
+        "options": [
+          "A. 125 立方厘米",
+          "B. 150 立方厘米",
+          "C. 60 立方厘米",
+          "D. 25 立方厘米"
+        ],
+        "answer": "A. 125 立方厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（正方体表面积与体积）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "正方体体积 = 棱长³ = 5 × 5 × 5 = 125 立方厘米！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=18-44"
+      }
+    ],
+    "g5-lower-math-u4": [
+      {
+        "id": "g5-lower-math-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【公因数公倍数】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【公因数公倍数】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【公因数公倍数】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【公因数公倍数】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【公因数公倍数】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【公因数公倍数】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【公因数公倍数】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      },
+      {
+        "id": "g5-lower-math-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【公因数公倍数】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（公因数公倍数）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=45-82"
+      }
+    ],
+    "g5-lower-math-u5": [
+      {
+        "id": "g5-lower-math-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【图形旋转】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【图形旋转】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【图形旋转】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【图形旋转】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【图形旋转】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【图形旋转】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【图形旋转】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      },
+      {
+        "id": "g5-lower-math-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【图形旋转】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（图形旋转）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=83-88"
+      }
+    ],
+    "g5-lower-math-u6": [
+      {
+        "id": "g5-lower-math-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【异分母加减】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【异分母加减】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【异分母加减】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【异分母加减】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【异分母加减】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【异分母加减】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【异分母加减】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      },
+      {
+        "id": "g5-lower-math-u6-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【异分母加减】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（异分母加减）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=89-103"
+      }
+    ],
+    "g5-lower-math-u7": [
+      {
+        "id": "g5-lower-math-u7-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【趋势分析】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【趋势分析】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【趋势分析】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【趋势分析】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【趋势分析】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【趋势分析】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【趋势分析】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      },
+      {
+        "id": "g5-lower-math-u7-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【趋势分析】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（趋势分析）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=104-110"
+      }
+    ],
+    "g5-lower-math-u8": [
+      {
+        "id": "g5-lower-math-u8-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【三分天平】小数运算：0.6 × 3 = ？",
+        "options": [
+          "A. 1.8",
+          "B. 18",
+          "C. 2",
+          "D. 0.18"
+        ],
+        "answer": "A. 1.8",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 1.8！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "【三分天平】小数运算：0.8 × 4 = ____",
+        "answer": "3.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 3.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "【三分天平】小数运算：1 × 5 = ？",
+        "options": [
+          "A. 5",
+          "B. 50",
+          "C. 5.2",
+          "D. 0.5"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 5！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【三分天平】小数运算：1.2 × 2 = ____",
+        "answer": "2.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 2.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "【三分天平】小数运算：1.4 × 3 = ？",
+        "options": [
+          "A. 4.2",
+          "B. 42",
+          "C. 4.4",
+          "D. 0.42"
+        ],
+        "answer": "A. 4.2",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4.2！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "【三分天平】小数运算：1.6 × 4 = ____",
+        "answer": "6.4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 6.4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "【三分天平】小数运算：1.8 × 5 = ？",
+        "options": [
+          "A. 9",
+          "B. 90",
+          "C. 9.2",
+          "D. 0.9"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 9！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      },
+      {
+        "id": "g5-lower-math-u8-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "【三分天平】小数运算：2 × 2 = ____",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三分天平）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
+          "stepByStep": "先按整数乘法算出积，再看因数共有几位小数并点好小数点，得 4！",
+          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级下册.pdf#page=111-114"
+      }
+    ]
+  }
+}

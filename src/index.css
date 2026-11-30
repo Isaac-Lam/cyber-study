@@ -1,0 +1,216 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --paper-surface: #ffffff;
+    --paper-canvas: #f6f2e9;
+    --ink-charcoal: #1e2220;
+    --ink-vermilion: #c84b31;
+    --ink-pine: #2a5c45;
+    --ink-grid: rgba(30, 34, 32, 0.12);
+    --ink-border: #dfd9ce;
+  }
+
+  .dark {
+    --paper-surface: #1f2522;
+    --paper-canvas: #171b19;
+    --ink-charcoal: #ede9e0;
+    --ink-vermilion: #f08a72;
+    --ink-pine: #4e9b77;
+    --ink-grid: rgba(237, 233, 224, 0.1);
+    --ink-border: #333c38;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior-y: none;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Physical Exercise Paper: subtle 1px dot/grid texture at 0.04 opacity */
+.paper-canvas {
+  background-image:
+    linear-gradient(to right, rgba(30, 34, 32, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 34, 32, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .paper-canvas {
+  background-image:
+    linear-gradient(to right, rgba(237, 233, 224, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(237, 233, 224, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Teacher Red-Pen Double Underline for Graded Scores */
+.red-pen-score {
+  position: relative;
+  display: inline-block;
+  border-bottom: 3px double #C84B31;
+  padding-bottom: 1px;
+}
+
+/* Tactile Physical Stationery Keycap Press */
+@layer components {
+  .stationery-sheet {
+    @apply rounded-lg border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface;
+  }
+
+  .stationery-btn-primary {
+    @apply rounded-md border-[1.5px] border-primary-hover bg-primary text-on-primary shadow-keycap-pine dark:shadow-keycap-dark transition-transform active:translate-x-[2px] active:translate-y-[2px] active:shadow-none hover:bg-primary-hover;
+  }
+
+  .stationery-btn-red {
+    @apply rounded-md border-[1.5px] border-warning bg-surface dark:bg-dark-surface text-warning shadow-keycap-red dark:shadow-keycap-dark transition-transform active:translate-x-[2px] active:translate-y-[2px] active:shadow-none hover:bg-warning-container dark:hover:bg-dark-warning-container;
+  }
+
+  .dark .stationery-btn-red {
+    @apply text-dark-warning;
+  }
+
+  .dark .text-success {
+    @apply text-dark-success;
+  }
+
+  .dark .text-warning {
+    @apply text-dark-warning;
+  }
+
+  .stationery-btn-outline {
+    @apply rounded-md border-[1.5px] border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface shadow-keycap-soft dark:shadow-keycap-dark transition-transform active:translate-x-[2px] active:translate-y-[2px] active:shadow-none hover:border-primary;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Zen Focus Mode for /quiz: hides outer global chrome cleanly */
+body.quiz-focus-mode .app-top-nav,
+body.quiz-focus-mode footer,
+body.quiz-focus-mode nav[aria-label='移动端底部导航'] {
+  display: none !important;
+}
+
+body.quiz-focus-mode main {
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+}
+
+/* A4 Paper Worksheet Print Preservation */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body,
+  .dark,
+  .dark body,
+  .paper-canvas,
+  .dark .paper-canvas {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #1e2220 !important;
+    color-scheme: light !important;
+  }
+
+  .app-top-nav,
+  nav[aria-label='移动端底部导航'],
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .stationery-sheet,
+  .dark .stationery-sheet,
+  article {
+    background: #ffffff !important;
+    color: #1e2220 !important;
+    border-color: #dfd9ce !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .dark .text-on-surface,
+  .dark .dark\:text-dark-on-surface {
+    color: #1e2220 !important;
+  }
+
+  .dark .text-on-surface-variant,
+  .dark .dark\:text-dark-on-surface-variant {
+    color: #6b6a65 !important;
+  }
+
+  .dark .text-success {
+    color: #2e7d5b !important;
+  }
+
+  .dark .text-warning,
+  .dark .stationery-btn-red {
+    color: #c84b31 !important;
+  }
+
+  .dark .bg-surface,
+  .dark .dark\:bg-dark-surface,
+  .dark .bg-background,
+  .dark .dark\:bg-dark-background,
+  .dark .bg-surface-muted,
+  .dark .dark\:bg-dark-surface-muted {
+    background-color: #ffffff !important;
+  }
+
+  .stationery-btn-primary,
+  .stationery-btn-red,
+  .stationery-btn-outline {
+    box-shadow: none !important;
+  }
+
+  [role='dialog'] {
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  [role='dialog'] > div {
+    max-height: none !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  [role='dialog'] .overflow-y-auto {
+    overflow: visible !important;
+  }
+}

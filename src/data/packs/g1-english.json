@@ -1,0 +1,1880 @@
+{
+  "packId": "g1-english",
+  "grade": 1,
+  "subject": "english",
+  "editionName": "广州教科版（口语启蒙）",
+  "units": {
+    "g1-upper-english-u1": [
+      {
+        "id": "g1-upper-english-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（英文数字 1-5）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（身体五官词汇）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（常见水果词汇）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（I have 表达拥有）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（英文数字 6-10）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      }
+    ],
+    "g1-upper-english-u2": [
+      {
+        "id": "g1-upper-english-u2-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（颜色词汇）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（身体五官词汇）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q4",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（常见水果词汇）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（I have 表达拥有）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（英文数字 6-10）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（日常问候口语）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（英文数字 1-5）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      }
+    ],
+    "g1-upper-english-u3": [
+      {
+        "id": "g1-upper-english-u3-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q2",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q4",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q6",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      }
+    ],
+    "g1-upper-english-u4": [
+      {
+        "id": "g1-upper-english-u4-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q2",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-q8",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      }
+    ],
+    "g1-upper-english-u5": [
+      {
+        "id": "g1-upper-english-u5-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-upper-english-u5-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=34-41"
+      }
+    ],
+    "g1-upper-english-u6": [
+      {
+        "id": "g1-upper-english-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q4",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-upper-english-u6-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=42-49"
+      }
+    ],
+    "g1-lower-english-u1": [
+      {
+        "id": "g1-lower-english-u1-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q3",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-lower-english-u1-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=2-9"
+      }
+    ],
+    "g1-lower-english-u2": [
+      {
+        "id": "g1-lower-english-u2-q1",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-lower-english-u2-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=10-17"
+      }
+    ],
+    "g1-lower-english-u3": [
+      {
+        "id": "g1-lower-english-u3-q1",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（英文数字 6-10）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（英文数字 1-5）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（身体五官词汇）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q7",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（常见水果词汇）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-lower-english-u3-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（I have 表达拥有）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=18-25"
+      }
+    ],
+    "g1-lower-english-u4": [
+      {
+        "id": "g1-lower-english-u4-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（英文数字 1-5）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（颜色词汇）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（身体五官词汇）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q5",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（常见水果词汇）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（I have 表达拥有）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（英文数字 6-10）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-lower-english-u4-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（日常问候口语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=26-33"
+      }
+    ],
+    "g1-lower-english-u5": [
+      {
+        "id": "g1-lower-english-u5-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（身体五官词汇）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q3",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（常见水果词汇）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（I have 表达拥有）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（英文数字 6-10）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（日常问候口语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（英文数字 1-5）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      },
+      {
+        "id": "g1-lower-english-u5-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（颜色词汇）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=34-41"
+      }
+    ],
+    "g1-lower-english-u6": [
+      {
+        "id": "g1-lower-english-u6-q1",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“apple”表示苹果，“banana”表示香蕉，“orange”表示橙子。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "三种常见水果英语表达完全正确！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想表达“我有一只可爱的小猫”，应该选哪一句？",
+        "options": [
+          "A. I have a cute cat.",
+          "B. I am a dog.",
+          "C. This is a blue bus.",
+          "D. Touch your ear."
+        ],
+        "answer": "A. I have a cute cat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（I have 表达拥有）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "I have ... 表示“我有……”，cute 是可爱的，cat 是小猫。",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全数字序列：six, seven, eight, ____, ten。",
+        "answer": "nine",
+        "acceptedAnswers": [
+          "nine",
+          "Nine"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 6-10）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "6 到 10 依次是 six, seven, eight, nine, ten！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早上在广州的校门口见到英语老师，礼貌打招呼应该说：",
+        "options": [
+          "A. Good morning!",
+          "B. Good night!",
+          "C. Goodbye!",
+          "D. See you!"
+        ],
+        "answer": "A. Good morning!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（日常问候口语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "“Good morning!”是“早上好！”，下午用 Good afternoon，晚上道别睡觉才用 Good night。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数一数英文数字：one, two, three, ____, five。",
+        "answer": "four",
+        "acceptedAnswers": [
+          "four",
+          "Four"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（英文数字 1-5）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "数字 1 到 5 是 one, two, three, four, five！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广州市花木棉花是火红的，“红色”对应的英文单词是？",
+        "options": [
+          "A. red",
+          "B. blue",
+          "C. yellow",
+          "D. green"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（颜色词汇）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "red 红色，blue 蓝色，yellow 黄色，green 绿色。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is your name?\n— ____",
+        "options": [
+          "A. My name is Xiaoman.",
+          "B. I am red.",
+          "C. Good morning.",
+          "D. It is a cat."
+        ],
+        "answer": "A. My name is Xiaoman.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（询问姓名问答）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "What is your name? 询问“你叫什么名字？”，回答用 My name is ... 或 I'm ...。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      },
+      {
+        "id": "g1-lower-english-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语单词 “nose” 指的是脸上的哪个部位？",
+        "options": [
+          "A. 鼻子",
+          "B. 眼睛",
+          "C. 嘴巴",
+          "D. 耳朵"
+        ],
+        "answer": "A. 鼻子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（身体五官词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "eye 眼睛、ear 耳朵、nose 鼻子、mouth 嘴巴！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级下册.pdf#page=42-49"
+      }
+    ]
+  }
+}

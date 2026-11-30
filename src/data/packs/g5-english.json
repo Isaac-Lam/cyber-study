@@ -1,0 +1,1892 @@
+{
+  "packId": "g5-english",
+  "grade": 5,
+  "subject": "english",
+  "editionName": "广州教科版",
+  "units": {
+    "g5-upper-english-u1": [
+      {
+        "id": "g5-upper-english-u1-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q4",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      }
+    ],
+    "g5-upper-english-u2": [
+      {
+        "id": "g5-upper-english-u2-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      }
+    ],
+    "g5-upper-english-u3": [
+      {
+        "id": "g5-upper-english-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-q8",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      }
+    ],
+    "g5-upper-english-u4": [
+      {
+        "id": "g5-upper-english-u4-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（否定祈使句安全警示）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（问路固定搭配）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（动名词表达爱好）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（情态动词 can + 动词原形）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般现在时三单变化）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q6",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（礼貌点餐交际用语）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（广州气候天气表达）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般将来时 will）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      }
+    ],
+    "g5-upper-english-u5": [
+      {
+        "id": "g5-upper-english-u5-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q4",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-upper-english-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=50-61"
+      }
+    ],
+    "g5-upper-english-u6": [
+      {
+        "id": "g5-upper-english-u6-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-upper-english-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=62-73"
+      }
+    ],
+    "g5-lower-english-u1": [
+      {
+        "id": "g5-lower-english-u1-q1",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-lower-english-u1-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=2-13"
+      }
+    ],
+    "g5-lower-english-u2": [
+      {
+        "id": "g5-lower-english-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-lower-english-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=14-25"
+      }
+    ],
+    "g5-lower-english-u3": [
+      {
+        "id": "g5-lower-english-u3-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q5",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-lower-english-u3-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=26-37"
+      }
+    ],
+    "g5-lower-english-u4": [
+      {
+        "id": "g5-lower-english-u4-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（情态动词 can + 动词原形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（礼貌点餐交际用语）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（广州气候天气表达）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（否定祈使句安全警示）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（问路固定搭配）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-lower-english-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（动名词表达爱好）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=38-49"
+      }
+    ],
+    "g5-lower-english-u5": [
+      {
+        "id": "g5-lower-english-u5-q1",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g5-lower-english-u5-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=50-61"
+      }
+    ],
+    "g5-lower-english-u6": [
+      {
+        "id": "g5-lower-english-u6-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
+        "options": [
+          "A. will",
+          "B. did",
+          "C. are",
+          "D. does"
+        ],
+        "answer": "A. will",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
+        "options": [
+          "A. Don't",
+          "B. Doesn't",
+          "C. Not",
+          "D. Isn't"
+        ],
+        "answer": "A. Don't",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
+        "options": [
+          "A. to",
+          "B. for",
+          "C. on",
+          "D. at"
+        ],
+        "answer": "A. to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My hobby is ____ stamps and reading storybooks.",
+        "options": [
+          "A. collecting",
+          "B. collect",
+          "C. collects",
+          "D. collected"
+        ],
+        "answer": "A. collecting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州教科版五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Robots can ____ English and help people do housework.",
+        "options": [
+          "A. speak",
+          "B. speaks",
+          "C. speaking",
+          "D. to speak"
+        ],
+        "answer": "A. speak",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
+        "answer": "goes",
+        "acceptedAnswers": [
+          "goes"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g5-lower-english-u6-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
+        "options": [
+          "A. wet",
+          "B. snowy",
+          "C. freezing",
+          "D. icy"
+        ],
+        "answer": "A. wet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级下册.pdf#page=62-73"
+      }
+    ]
+  }
+}

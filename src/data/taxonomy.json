@@ -1,0 +1,240 @@
+{
+  "version": "1.0.0",
+  "sourceReference": "goralcao/china-skill-taxonomy",
+  "tags": {
+    "CH-CHAR-BASIC": {
+      "code": "CH-CHAR-BASIC",
+      "label": "象形会意与形声识字",
+      "subject": "chinese",
+      "domain": "识字与写字",
+      "grades": [1, 2],
+      "tip": "偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！"
+    },
+    "CH-PINYIN-RULE": {
+      "code": "CH-PINYIN-RULE",
+      "label": "汉语拼音与拼读规则",
+      "subject": "chinese",
+      "domain": "识字与写字",
+      "grades": [1, 2, 3],
+      "tip": "牢记整体认读音节和 j q x 与 ü 相拼去两点的口诀。"
+    },
+    "CH-DICT-LOOKUP": {
+      "code": "CH-DICT-LOOKUP",
+      "label": "音序与部首查字法",
+      "subject": "chinese",
+      "domain": "识字与写字",
+      "grades": [1, 2, 3],
+      "tip": "音序查首字母大写，部首查字先定部首再数剩余笔画。"
+    },
+    "CH-POEM-RECITE": {
+      "code": "CH-POEM-RECITE",
+      "label": "古诗词默写与意境赏析",
+      "subject": "chinese",
+      "domain": "古诗文积累",
+      "grades": [1, 2, 3, 4, 5, 6],
+      "tip": "先在脑海里画出诗句的画面，再记准关键字词不写错别字。"
+    },
+    "CH-WORD-USAGE": {
+      "code": "CH-WORD-USAGE",
+      "label": "近反义词、量词与多音字",
+      "subject": "chinese",
+      "domain": "词语运用",
+      "grades": [1, 2, 3, 4],
+      "tip": "把词语放回具体句子里读一读，根据语境定读音和搭配。"
+    },
+    "CH-READ-CENTRAL": {
+      "code": "CH-READ-CENTRAL",
+      "label": "课文中心句与主旨理解",
+      "subject": "chinese",
+      "domain": "阅读理解",
+      "grades": [2, 3, 4, 5, 6],
+      "tip": "先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。"
+    },
+    "CH-RHETORIC-SENTENCE": {
+      "code": "CH-RHETORIC-SENTENCE",
+      "label": "修辞手法、关联词与病句修改",
+      "subject": "chinese",
+      "domain": "句子与表达",
+      "grades": [2, 3, 4, 5, 6],
+      "tip": "比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。"
+    },
+    "CH-EXPLAIN-METHOD": {
+      "code": "CH-EXPLAIN-METHOD",
+      "label": "说明方法与科普阅读",
+      "subject": "chinese",
+      "domain": "阅读理解",
+      "grades": [4, 5, 6],
+      "tip": "看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。"
+    },
+    "CH-CLASSICAL-TEXT": {
+      "code": "CH-CLASSICAL-TEXT",
+      "label": "文言文字义与名著常识",
+      "subject": "chinese",
+      "domain": "古诗文积累",
+      "grades": [3, 4, 5, 6],
+      "tip": "善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。"
+    },
+    "CH-CULTURE-FABLE": {
+      "code": "CH-CULTURE-FABLE",
+      "label": "传统文化与寓言哲理",
+      "subject": "chinese",
+      "domain": "文化素养",
+      "grades": [1, 2, 3, 4, 5, 6],
+      "tip": "读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。"
+    },
+
+    "MA-NUM-CALC20": {
+      "code": "MA-NUM-CALC20",
+      "label": "20以内进位加与退位减",
+      "subject": "math",
+      "domain": "数与运算",
+      "grades": [1],
+      "tip": "加法用“凑十法”，减法用“破十法”或想加算减，又快又准！"
+    },
+    "MA-NUM-CALC100": {
+      "code": "MA-NUM-CALC100",
+      "label": "100以内加减与表内乘除",
+      "subject": "math",
+      "domain": "数与运算",
+      "grades": [1, 2],
+      "tip": "竖式计算相同数位对齐，熟背九九口诀并注意余数必须比除数小。"
+    },
+    "MA-CALC-SUB-BORROW": {
+      "code": "MA-CALC-SUB-BORROW",
+      "label": "万以内加减与连续退位笔算",
+      "subject": "math",
+      "domain": "数与运算",
+      "grades": [3],
+      "tip": "个位不够减向前借 1 当 10，别忘了被借位上的小退位点哦！"
+    },
+    "MA-CALC-MULT-DIV": {
+      "code": "MA-CALC-MULT-DIV",
+      "label": "多位数乘除法与积商规律",
+      "subject": "math",
+      "domain": "数与运算",
+      "grades": [3, 4],
+      "tip": "因数末尾的 0 先放一边算完再添回，算完可用逆运算验算。"
+    },
+    "MA-CALC-LAW": {
+      "code": "MA-CALC-LAW",
+      "label": "四则运算律与简便计算",
+      "subject": "math",
+      "domain": "数与运算",
+      "grades": [4],
+      "tip": "看见 25 找 4，看见 125 找 8，乘法分配律记住“分别相乘再相加”。"
+    },
+    "MA-UNIT-TIME": {
+      "code": "MA-UNIT-TIME",
+      "label": "时分秒与年月日换算",
+      "subject": "math",
+      "domain": "常见的量",
+      "grades": [1, 2, 3],
+      "tip": "时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！"
+    },
+    "MA-UNIT-MEASURE": {
+      "code": "MA-UNIT-MEASURE",
+      "label": "长度、质量与人民币单位换算",
+      "subject": "math",
+      "domain": "常见的量",
+      "grades": [1, 2, 3, 4],
+      "tip": "1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。"
+    },
+    "MA-GEO-PLANE": {
+      "code": "MA-GEO-PLANE",
+      "label": "平面图形周长、面积与三角形",
+      "subject": "math",
+      "domain": "图形与几何",
+      "grades": [3, 4, 5],
+      "tip": "周长围一圈、面积铺满面；三角形面积别忘除以 2，内角和恒为 180°。"
+    },
+    "MA-GEO-SOLID": {
+      "code": "MA-GEO-SOLID",
+      "label": "长方体、正方体与圆柱圆锥",
+      "subject": "math",
+      "domain": "图形与几何",
+      "grades": [5, 6],
+      "tip": "先分清求表面积还是体积；等底等高时，圆锥体积是圆柱的 1/3。"
+    },
+    "MA-GEO-CIRCLE": {
+      "code": "MA-GEO-CIRCLE",
+      "label": "圆的周长与面积计算",
+      "subject": "math",
+      "domain": "图形与几何",
+      "grades": [6],
+      "tip": "牢记 C = 2πr 与 S = πr²，先看题目给的是半径 r 还是直径 d！"
+    },
+    "MA-DECIMAL-EQUATION": {
+      "code": "MA-DECIMAL-EQUATION",
+      "label": "小数乘除与简易方程",
+      "subject": "math",
+      "domain": "数与代数",
+      "grades": [4, 5],
+      "tip": "小数乘法先按整数算再点小数点；解方程利用天平等式性质两边同加减乘除。"
+    },
+    "MA-FRACTION-PERCENT": {
+      "code": "MA-FRACTION-PERCENT",
+      "label": "分数、百分数与比例应用",
+      "subject": "math",
+      "domain": "数与代数",
+      "grades": [5, 6],
+      "tip": "先找准“单位 1”，打八折是按 80% 付款、便宜了 20%，看清题目问什么！"
+    },
+
+    "EN-ORAL-GREETING": {
+      "code": "EN-ORAL-GREETING",
+      "label": "日常问候与情景交际",
+      "subject": "english",
+      "domain": "情景交际",
+      "grades": [1, 2, 3, 4, 5, 6],
+      "tip": "根据早中晚时间与问答对象选择最礼貌地道的英文回应。"
+    },
+    "EN-VOCAB-DAILY": {
+      "code": "EN-VOCAB-DAILY",
+      "label": "数字、颜色、文具与家庭词汇",
+      "subject": "english",
+      "domain": "基础词汇",
+      "grades": [1, 2, 3, 4],
+      "tip": "结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。"
+    },
+    "EN-GRAMMAR-BE-PREP": {
+      "code": "EN-GRAMMAR-BE-PREP",
+      "label": "be动词、There be 与方位介词",
+      "subject": "english",
+      "domain": "核心语法",
+      "grades": [3, 4],
+      "tip": "There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。"
+    },
+    "EN-GRAMMAR-QUESTION": {
+      "code": "EN-GRAMMAR-QUESTION",
+      "label": "疑问词与一般疑问句答语",
+      "subject": "english",
+      "domain": "核心语法",
+      "grades": [2, 3, 4, 5],
+      "tip": "Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。"
+    },
+    "EN-GRAMMAR-TENSE": {
+      "code": "EN-GRAMMAR-TENSE",
+      "label": "动词时态（进行/将来/过去/三单）",
+      "subject": "english",
+      "domain": "核心语法",
+      "grades": [4, 5, 6],
+      "tip": "先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！"
+    },
+    "EN-GRAMMAR-MODAL-GERUND": {
+      "code": "EN-GRAMMAR-MODAL-GERUND",
+      "label": "情态动词、动名词与固定搭配",
+      "subject": "english",
+      "domain": "核心语法",
+      "grades": [4, 5, 6],
+      "tip": "can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。"
+    },
+    "EN-CULTURE-GZ": {
+      "code": "EN-CULTURE-GZ",
+      "label": "广州特色文化与英语寓言",
+      "subject": "english",
+      "domain": "文化阅读",
+      "grades": [5, 6],
+      "tip": "结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。"
+    }
+  }
+}

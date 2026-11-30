@@ -1,0 +1,1856 @@
+{
+  "packId": "g6-english",
+  "grade": 6,
+  "subject": "english",
+  "editionName": "广州教科版",
+  "units": {
+    "g6-upper-english-u1": [
+      {
+        "id": "g6-upper-english-u1-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      }
+    ],
+    "g6-upper-english-u2": [
+      {
+        "id": "g6-upper-english-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q4",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（文明礼仪动词短语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-q8",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      }
+    ],
+    "g6-upper-english-u3": [
+      {
+        "id": "g6-upper-english-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q2",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q6",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-upper-english-u3-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=26-37"
+      }
+    ],
+    "g6-upper-english-u4": [
+      {
+        "id": "g6-upper-english-u4-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（文明礼仪动词短语）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q4",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（plenty of 修饰范围）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（健康建议 should 用法）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（寓言谚语积累）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-q8",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      }
+    ],
+    "g6-upper-english-u5": [
+      {
+        "id": "g6-upper-english-u5-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q2",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q6",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-upper-english-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=50-61"
+      }
+    ],
+    "g6-upper-english-u6": [
+      {
+        "id": "g6-upper-english-u6-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q4",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-upper-english-u6-q8",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=62-73"
+      }
+    ],
+    "g6-lower-english-u1": [
+      {
+        "id": "g6-lower-english-u1-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-lower-english-u1-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=2-13"
+      }
+    ],
+    "g6-lower-english-u2": [
+      {
+        "id": "g6-lower-english-u2-q1",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q5",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-lower-english-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=14-25"
+      }
+    ],
+    "g6-lower-english-u3": [
+      {
+        "id": "g6-lower-english-u3-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q3",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q7",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      },
+      {
+        "id": "g6-lower-english-u3-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=26-37"
+      }
+    ],
+    "g6-lower-english-u4": [
+      {
+        "id": "g6-lower-english-u4-q1",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q5",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-lower-english-u4-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=38-49"
+      }
+    ],
+    "g6-lower-english-u5": [
+      {
+        "id": "g6-lower-english-u5-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（寓言谚语积累）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q3",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（文明礼仪动词短语）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q7",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（plenty of 修饰范围）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      },
+      {
+        "id": "g6-lower-english-u5-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（健康建议 should 用法）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=50-61"
+      }
+    ],
+    "g6-lower-english-u6": [
+      {
+        "id": "g6-lower-english-u6-q1",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用动词过去式填空：Dr Sun Yatsen ____ (try) to free the Chinese people and make their lives better.",
+        "answer": "tried",
+        "acceptedAnswers": [
+          "tried"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "In the past, the village ____ small and quiet, but now it is big and busy.",
+        "options": [
+          "A. was",
+          "B. is",
+          "C. were",
+          "D. are"
+        ],
+        "answer": "A. was",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（今昔对比时态切换）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "In the past（在过去）配单数主语 the village，用 be 动词过去式 was！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "It is impolite to ____ at others when they are in trouble.",
+        "options": [
+          "A. laugh",
+          "B. help",
+          "C. smile",
+          "D. look"
+        ],
+        "answer": "A. laugh",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（文明礼仪动词短语）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
+          "stepByStep": "六下 Module 4 Good Manners 核心短语：laugh at sb.（嘲笑某人）是不礼貌的！",
+          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Guangzhou is a modern city ____ plenty of delicious dim sum and beautiful parks.",
+        "options": [
+          "A. with",
+          "B. on",
+          "C. at",
+          "D. to"
+        ],
+        "answer": "A. with",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】（with 介词短语用法）。There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。",
+          "stepByStep": "广州教科版六上 Module 2 经典句型：介词 with 表示“带有、拥有”。",
+          "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q5",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "短语 “plenty of” 既可以修饰可数名词复数，也可以修饰不可数名词。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（plenty of 修饰范围）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "如 plenty of fresh air（不可数）和 plenty of trees（可数复数），非常实用！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What is the matter with you, Jiamin?\n— I have a fever.\n— You ____ take this medicine and drink plenty of water.",
+        "options": [
+          "A. should",
+          "B. shouldn't",
+          "C. mustn't",
+          "D. didn't"
+        ],
+        "answer": "A. should",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（健康建议 should 用法）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
+          "stepByStep": "提出健康建议用情态动词 should（应该）+ 动词原形！",
+          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用过去式填空：Yesterday I ____ (buy) a storybook at Guangzhou Book Center.",
+        "answer": "bought",
+        "acceptedAnswers": [
+          "bought"
+        ],
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（不规则动词过去式）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
+          "stepByStep": "Yesterday 提示一般过去时，buy 的不规则过去式是 bought！",
+          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      },
+      {
+        "id": "g6-lower-english-u6-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "From the fable \"The Hare and the Tortoise\", we learn: ____ and steady wins the race.",
+        "options": [
+          "A. Slow",
+          "B. Fast",
+          "C. Proud",
+          "D. Careless"
+        ],
+        "answer": "A. Slow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（寓言谚语积累）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
+          "stepByStep": "广州教科版六下 Unit 1 标题谚语：“Slow and steady wins the race（稳扎稳打赢得比赛）”。",
+          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级下册.pdf#page=62-73"
+      }
+    ]
+  }
+}

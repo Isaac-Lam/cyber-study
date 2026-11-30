@@ -1,0 +1,2418 @@
+{
+  "packId": "g5-chinese",
+  "grade": 5,
+  "subject": "chinese",
+  "editionName": "统编/人教版",
+  "units": {
+    "g5-upper-chinese-u1": [
+      {
+        "id": "g5-upper-chinese-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q7",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g5-upper-chinese-u1-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15"
+      }
+    ],
+    "g5-upper-chinese-u2": [
+      {
+        "id": "g5-upper-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q5",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q6",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      },
+      {
+        "id": "g5-upper-chinese-u2-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=16-32"
+      }
+    ],
+    "g5-upper-chinese-u3": [
+      {
+        "id": "g5-upper-chinese-u3-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q3",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      },
+      {
+        "id": "g5-upper-chinese-u3-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=33-47"
+      }
+    ],
+    "g5-upper-chinese-u4": [
+      {
+        "id": "g5-upper-chinese-u4-q1",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（汉字字体演变史）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q2",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（故事思维策略提炼）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（关联词逻辑关系）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借物喻人主旨）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q6",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（说明文说明方法）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      },
+      {
+        "id": "g5-upper-chinese-u4-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古典名著常识）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=48-63"
+      }
+    ],
+    "g5-upper-chinese-u5": [
+      {
+        "id": "g5-upper-chinese-u5-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（故事思维策略提炼）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（借物喻人主旨）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q4",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      },
+      {
+        "id": "g5-upper-chinese-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=64-75"
+      }
+    ],
+    "g5-upper-chinese-u6": [
+      {
+        "id": "g5-upper-chinese-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q7",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      },
+      {
+        "id": "g5-upper-chinese-u6-q8",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=76-90"
+      }
+    ],
+    "g5-upper-chinese-u7": [
+      {
+        "id": "g5-upper-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（说明文说明方法）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古典名著常识）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文句意翻译）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言人物语言赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q5",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（汉字字体演变史）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q6",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（故事思维策略提炼）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      },
+      {
+        "id": "g5-upper-chinese-u7-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（关联词逻辑关系）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=91-104"
+      }
+    ],
+    "g5-upper-chinese-u8": [
+      {
+        "id": "g5-upper-chinese-u8-q1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q3",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q4",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      },
+      {
+        "id": "g5-upper-chinese-u8-q8",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=105-118"
+      }
+    ],
+    "g5-lower-chinese-u1": [
+      {
+        "id": "g5-lower-chinese-u1-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古典名著常识）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文句意翻译）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言人物语言赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q4",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（汉字字体演变史）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（故事思维策略提炼）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（关联词逻辑关系）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      },
+      {
+        "id": "g5-lower-chinese-u1-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借物喻人主旨）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=2-17"
+      }
+    ],
+    "g5-lower-chinese-u2": [
+      {
+        "id": "g5-lower-chinese-u2-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q2",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      },
+      {
+        "id": "g5-lower-chinese-u2-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=18-39"
+      }
+    ],
+    "g5-lower-chinese-u3": [
+      {
+        "id": "g5-lower-chinese-u3-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      },
+      {
+        "id": "g5-lower-chinese-u3-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=40-52"
+      }
+    ],
+    "g5-lower-chinese-u4": [
+      {
+        "id": "g5-lower-chinese-u4-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（关联词逻辑关系）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（借物喻人主旨）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q3",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（说明文说明方法）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古典名著常识）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言文句意翻译）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（文言人物语言赏析）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      },
+      {
+        "id": "g5-lower-chinese-u4-q8",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（汉字字体演变史）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=53-68"
+      }
+    ],
+    "g5-lower-chinese-u5": [
+      {
+        "id": "g5-lower-chinese-u5-q1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q4",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q6",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q7",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      },
+      {
+        "id": "g5-lower-chinese-u5-q8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=69-82"
+      }
+    ],
+    "g5-lower-chinese-u6": [
+      {
+        "id": "g5-lower-chinese-u6-q1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q4",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q5",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q6",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      },
+      {
+        "id": "g5-lower-chinese-u6-q8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=83-94"
+      }
+    ],
+    "g5-lower-chinese-u7": [
+      {
+        "id": "g5-lower-chinese-u7-q1",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《杨氏之子》中，杨氏子回答“未闻孔雀是夫子家禽”，妙在哪里？",
+        "options": [
+          "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+          "B. 直接反驳孔君平说错了话",
+          "C. 说明杨家养了许多孔雀",
+          "D. 说明孩子不认识孔雀"
+        ],
+        "answer": "A. 既紧扣对方姓“孔”巧妙回敬，又用“未闻”保持了礼貌委婉",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言人物语言赏析）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "孔君平拿杨梅开姓杨的玩笑，杨氏子立刻联想到孔雀，既机智幽默又不失礼节！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q2",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "汉字字体的主要演变顺序大致是：甲骨文 → 金文 → 小篆 → 隶书 → 楷书。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（汉字字体演变史）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "五年级下册第三单元“遨游汉字王国”核心知识点，顺序完全正确！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q3",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（故事思维策略提炼）。先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "给同学复述一部好看的动画片时，你最先说出的那句“这集讲的是……”，就像课文里的中心句一样！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q5",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】（关联词逻辑关系）。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "写日记时把“天上的白云很白”写成“白云像一团团蓬松的棉花糖”，用上比喻句文章立刻变生动！"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】（借物喻人主旨）。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q7",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      },
+      {
+        "id": "g5-lower-chinese-u7-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普阅读】（说明文说明方法）。看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=95-108"
+      }
+    ],
+    "g5-lower-chinese-u8": [
+      {
+        "id": "g5-lower-chinese-u8-q1",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "张继《枫桥夜泊》：月落乌啼霜满天，____。",
+        "answer": "江枫渔火对愁眠",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（古诗名句默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "写出了深秋夜晚诗人泊船姑苏城外时孤寂清冷的意境。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q2",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "《田忌赛马》中孙膑帮田忌赢得比赛，核心运用的策略是？",
+        "options": [
+          "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+          "B. 给马喂了更好的草料",
+          "C. 换了三匹新买的好马",
+          "D. 让齐威王的马先跑"
+        ],
+        "answer": "A. 统筹调配出场顺序，以下等马对上等马，再以优势赢两局",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（故事思维策略提炼）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "三局两胜制中合理调配资源，正是打破常规的思维火花！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q3",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列关联词填入最恰当的是：“（ ）遇到多大困难，我们（ ）不会放弃。”",
+        "options": [
+          "A. 无论……都……",
+          "B. 因为……所以……",
+          "C. 虽然……但是……",
+          "D. 既然……就……"
+        ],
+        "answer": "A. 无论……都……",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（关联词逻辑关系）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "表示在任何条件下结果都不会改变，用无条件关系的“无论……都……”。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "许地山在《落花生》中借花生喻人，想告诉我们什么道理？",
+        "options": [
+          "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+          "B. 苹果和石榴比花生更珍贵",
+          "C. 种植花生非常简单",
+          "D. 外表好看最重要"
+        ],
+        "answer": "A. 要做有用的人，不要做只讲体面而对别人没有好处的人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（借物喻人主旨）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "这篇课文是“借物喻人”的典范，赞美默默奉献、朴实有用的品格。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q5",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "陆游《示儿》：王师北定中原日，____。",
+        "answer": "家祭无忘告乃翁",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（爱国诗词默写）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
+          "stepByStep": "“乃翁”指“你们的父亲”，展现诗人临终仍念念不忘祖国统一的深情。",
+          "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“太阳离我们约有一亿五千万千米远。到太阳上去，如果步行，日夜不停地走，差不多要走三千五百年。”运用的说明方法是？",
+        "options": [
+          "A. 列数字、举例子",
+          "B. 打比方、分类别",
+          "C. 作比较、下定义",
+          "D. 摹状貌、画图表"
+        ],
+        "answer": "A. 列数字、举例子",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（说明文说明方法）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "一亿五千万千米、三千五百年是“列数字”，拿步行去太阳作例子是“举例子”！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课文《草船借箭》节选自中国古典四大名著中的哪一部？",
+        "options": [
+          "A. 《三国演义》",
+          "B. 《水浒传》",
+          "C. 《西游记》",
+          "D. 《红楼梦》"
+        ],
+        "answer": "A. 《三国演义》",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古典名著常识）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "作者罗贯中，《草船借箭》精彩展现了诸葛亮知天文、懂人心的神机妙算。",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      },
+      {
+        "id": "g5-lower-chinese-u8-q8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "《自相矛盾》中“夫不可陷之盾与无不陷之矛，不可同世而立”的意思是？",
+        "options": [
+          "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+          "B. 盾牌和长矛必须放在一起卖",
+          "C. 盾牌比长矛更加坚固",
+          "D. 楚国人的武器非常锋利"
+        ],
+        "answer": "A. 什么都刺不破的盾和什么都能刺破的矛，不可能同时存在",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（文言文句意翻译）。善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。",
+          "stepByStep": "告诫我们说话做事要前后一致，不能自己打自己嘴巴！",
+          "dailyExample": "听故事会讲三国和成语典故时，记住“高山流水”的伯牙和“砸缸救人”的司马光，文言词一下子就记活了！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文五年级下册.pdf#page=109-120"
+      }
+    ]
+  }
+}
