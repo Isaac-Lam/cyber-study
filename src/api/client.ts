@@ -190,7 +190,12 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
     rawDiff === 'basic' || rawDiff === 'advanced' ? rawDiff : 'standard';
   const rawType = String(r.type ?? 'single');
   const type: QuestionType =
-    rawType === 'boolean' || rawType === 'fill' ? rawType : 'single';
+    rawType === 'boolean' ||
+    rawType === 'fill' ||
+    rawType === 'listening' ||
+    rawType === 'speaking'
+      ? rawType
+      : 'single';
 
   const parsedOptions = parseJsonField<unknown>(r.options ?? r.options_json, undefined);
   const options = Array.isArray(parsedOptions)
@@ -235,6 +240,13 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
         ? rawIsPublic !== 0
         : true;
 
+  const optStr = (camel: string, snake: string): string | undefined => {
+    const val = r[camel] ?? r[snake];
+    if (typeof val !== 'string') return undefined;
+    const trimmed = val.trim();
+    return trimmed.length > 0 ? trimmed : undefined;
+  };
+
   return {
     id,
     grade,
@@ -256,6 +268,13 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
     acceptedAnswers,
     explanation: normalizeExplanation(rawExplanation, knowledgeTag),
     knowledgeTag,
+    imageUrl: optStr('imageUrl', 'image_url'),
+    imageCaption: optStr('imageCaption', 'image_caption'),
+    svgPreset: optStr('svgPreset', 'svg_preset'),
+    audioUrl: optStr('audioUrl', 'audio_url'),
+    listeningText: optStr('listeningText', 'listening_text'),
+    speakingTarget: optStr('speakingTarget', 'speaking_target'),
+    speakingPhonetic: optStr('speakingPhonetic', 'speaking_phonetic'),
     isCustom: true,
     createdBy:
       typeof (r.createdBy ?? r.created_by) === 'string'
@@ -291,6 +310,12 @@ function normalizeAdminUser(raw: unknown): AdminUserSummary | null {
     recordCount: Number(r.recordCount ?? 0),
     mistakeCount: Number(r.mistakeCount ?? 0),
   };
+}
+
+let unauthorizedListener: (() => void) | null = null;
+
+export function setApiUnauthorizedHandler(handler: (() => void) | null): void {
+  unauthorizedListener = handler;
 }
 
 async function requestJson<T>(
@@ -332,6 +357,9 @@ async function requestJson<T>(
 
     const parsed = (await res.json()) as Record<string, unknown>;
     if (!res.ok) {
+      if ((res.status === 401 || res.status === 403) && token && unauthorizedListener) {
+        unauthorizedListener();
+      }
       const msg =
         (typeof parsed.error === 'string' && parsed.error) ||
         (typeof parsed.message === 'string' && parsed.message) ||
@@ -636,4 +664,64 @@ export async function updateAdminUserApi(
     status: res.status,
     data: { user },
   };
+}
+
+export interface MediaUploadResponse {
+  readonly ok: boolean;
+  readonly url?: string;
+  readonly kind?: 'image' | 'audio';
+  readonly size?: number;
+  readonly filename?: string;
+  readonly error?: string;
+}
+
+function readFileAsBase64(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const result = typeof reader.result === 'string' ? reader.result : '';
+      const commaIdx = result.indexOf(',');
+      resolve(commaIdx >= 0 ? result.slice(commaIdx + 1) : result);
+    };
+    reader.onerror = () => reject(reader.error ?? new Error('读取文件失败'));
+    reader.readAsDataURL(file);
+  });
+}
+
+export async function uploadMediaApi(
+  token: string,
+  file: File
+): Promise<MediaUploadResponse> {
+  try {
+    const dataBase64 = await readFileAsBase64(file);
+    const res = await requestJson<{
+      readonly url: string;
+      readonly kind: 'image' | 'audio';
+      readonly size: number;
+      readonly filename: string;
+    }>('/api/media/upload', {
+      method: 'POST',
+      token,
+      body: {
+        filename: file.name,
+        mimeType: file.type || 'application/octet-stream',
+        dataBase64,
+      },
+    });
+    if (!res.ok) {
+      return { ok: false, error: res.error };
+    }
+    return {
+      ok: true,
+      url: res.data.url,
+      kind: res.data.kind,
+      size: res.data.size,
+      filename: res.data.filename,
+    };
+  } catch (err) {
+    return {
+      ok: false,
+      error: err instanceof Error ? err.message : '读取媒体文件失败',
+    };
+  }
 }

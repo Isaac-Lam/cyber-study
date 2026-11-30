@@ -12,7 +12,7 @@ export interface QuizPageProps {
 export const QuizPage: React.FC<QuizPageProps> = ({ className = '' }) => {
   const { currentAccount, activeQuiz, startSyncQuiz } = useStudy();
 
-  const handleStart = (
+  const handleStart = async (
     subject: SubjectId,
     practiceMode: PracticeMode,
     count: 5 | 10 | 20
@@ -21,7 +21,7 @@ export const QuizPage: React.FC<QuizPageProps> = ({ className = '' }) => {
       ? currentAccount.parentSettings.defaultGrade
       : currentAccount.grade;
     const units = getUnitsForSelection(grade, 'upper', subject);
-    startSyncQuiz({
+    await startSyncQuiz({
       grade,
       semester: 'upper',
       subject,

@@ -158,6 +158,43 @@
         },
         "knowledgeTag": "EN-ORAL-GREETING",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-mm1",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音，选出小女孩早上向老师问候的句子。",
+        "listeningText": "Good morning, Miss Li! Nice to meet you.",
+        "options": [
+          "A. Good morning, Miss Li!",
+          "B. Good night, Mum!",
+          "C. Goodbye, Dad!",
+          "D. Thank you!"
+        ],
+        "answer": "A. Good morning, Miss Li!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】中的早上问候语 Good morning。",
+          "stepByStep": "录音里听到 \"Good morning, Miss Li!\"，表示“李老师早上好”，因此选 A。",
+          "dailyExample": "每天早上走进广州小学校门见到老师时，都可以微笑着说 Good morning!"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g1-upper-english-u1-mm3",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "跟读下面的早上问候语，注意发音清晰、语气热情：",
+        "speakingTarget": "Good morning, teacher!",
+        "speakingPhonetic": "/ɡʊd ˈmɔːnɪŋ, ˈtiːtʃə/",
+        "answer": "Good morning, teacher!",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】的口语表达。",
+          "stepByStep": "先听示范读音，注意 morning 重音在第一音节，teacher 末尾卷舌或轻读。",
+          "dailyExample": "明天早上见到英语老师，就用这句和老师打招呼吧！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=2-9"
       }
     ],
     "g1-upper-english-u2": [
@@ -313,6 +350,22 @@
           "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g1-upper-english-u2-mm4",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "大声跟读自我介绍句型：",
+        "speakingTarget": "Hello, my name is Amy.",
+        "speakingPhonetic": "/həˈləʊ, maɪ neɪm ɪz ˈeɪmi/",
+        "answer": "Hello, my name is Amy.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】中的姓名介绍。",
+          "stepByStep": "把 \"my name is\" 连贯读顺，注意 name 中的双元音 /eɪ/ 要发饱满。",
+          "dailyExample": "认识新同学时，可以先说 Hello，再用 My name is... 介绍自己。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=10-17"
       }
     ],
@@ -470,6 +523,28 @@
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g1-upper-english-u3-mm5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图选词：课桌上面摆放的蓝色物品是哪一种文具？",
+        "svgPreset": "en-classroom-desk",
+        "imageCaption": "课桌与文具示意图",
+        "options": [
+          "A. ruler",
+          "B. pencil",
+          "C. apple",
+          "D. tiger"
+        ],
+        "answer": "B. pencil",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】中的常见文具词。",
+          "stepByStep": "图中课桌上有书本、铅笔（pencil）和尺子（ruler），符合铅笔特征的是 pencil。",
+          "dailyExample": "整理书包时一边放进文具一边念出英文：book, pencil, ruler!"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=18-25"
       }
     ],
     "g1-upper-english-u4": [
@@ -623,6 +698,21 @@
           "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（常见水果词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
           "stepByStep": "三种常见水果英语表达完全正确！",
           "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"
+      },
+      {
+        "id": "g1-upper-english-u4-mm2",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听录音，写出你听到的英文数字单词（小写）。",
+        "listeningText": "I have seven red pencils in my bag.",
+        "answer": "seven",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】中的数字听辨。",
+          "stepByStep": "录音内容是 \"I have seven red pencils in my bag.\"，铅笔的数量是 seven（7）。",
+          "dailyExample": "数一数自己文具盒里有几支铅笔，用英语 one 到 ten 数一遍吧！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）一年级上册.pdf#page=26-33"

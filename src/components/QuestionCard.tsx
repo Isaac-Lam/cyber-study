@@ -12,8 +12,11 @@ import {
 import { DIFFICULTIES } from '../data/curriculumData';
 import { checkQuestionAnswer } from '../data/questionBank';
 import { getKnowledgeTagLabel } from '../data/taxonomy';
+import { QuestionIllustration } from './QuestionIllustration';
 import { TextbookMetaBadge } from './TextbookMetaBadge';
 import { ThreeStepExplanation } from './ThreeStepExplanation';
+import { ListeningPlayer } from './quiz/ListeningPlayer';
+import { SpeakingRecorder } from './quiz/SpeakingRecorder';
 import { useSpeechReader } from './quiz/useSpeechReader';
 import {
   buildSpeechText,
@@ -46,6 +49,8 @@ const TYPE_LABEL_MAP = {
   single: '单选题',
   boolean: '判断题',
   fill: '填空题',
+  listening: '听力题',
+  speaking: '跟读题',
 } as const;
 
 const TOOLBAR_BTN =
@@ -86,10 +91,14 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
     stopSpeech();
   }, [question.id, stopSpeech]);
 
+  const hasFillInput =
+    question.type === 'fill' ||
+    (question.type === 'listening' && !(question.options && question.options.length > 0));
+
   // Pointer-fine devices: drop the cursor straight into the fill-in blank
   useEffect(() => {
     if (
-      question.type === 'fill' &&
+      hasFillInput &&
       canAnswer &&
       typeof window.matchMedia === 'function' &&
       window.matchMedia('(pointer: fine)').matches
@@ -197,17 +206,42 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
         />
       </div>
 
-      {/* High-Readability Sans Question Stem */}
-      <div className="py-1">
+      {/* High-Readability Sans Question Stem & Illustration */}
+      <div className="py-1 space-y-3">
         <p
           className={`whitespace-pre-line font-body font-semibold text-on-surface dark:text-dark-on-surface ${scale.stem}`}
         >
           {question.stem}
         </p>
+
+        {(question.imageUrl || question.svgPreset) && (
+          <QuestionIllustration
+            imageUrl={question.imageUrl}
+            svgPreset={question.svgPreset}
+            imageCaption={question.imageCaption}
+          />
+        )}
+
+        {question.type === 'listening' && (
+          <ListeningPlayer
+            audioUrl={question.audioUrl}
+            listeningText={question.listeningText}
+            showResult={revealed}
+          />
+        )}
       </div>
 
-      {/* Tactile Stationery Answer Options / Fill Blank */}
-      {question.type === 'fill' ? (
+      {/* Tactile Stationery Answer Options / Fill Blank / Speaking Recorder */}
+      {question.type === 'speaking' ? (
+        <SpeakingRecorder
+          speakingTarget={question.speakingTarget || question.answer}
+          speakingPhonetic={question.speakingPhonetic}
+          audioUrl={question.audioUrl}
+          value={userAnswer}
+          disabled={!canAnswer}
+          onChangeAnswer={onChangeAnswer}
+        />
+      ) : hasFillInput ? (
         <div className="space-y-2.5">
           <label
             htmlFor={`fill-${question.id}`}

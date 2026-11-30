@@ -422,6 +422,28 @@
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
+      },
+      {
+        "id": "g1-upper-math-u3-mm1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看数轴算一算：小青蛙从 3 出发，向右跳 4 格，它会跳到哪个数？",
+        "svgPreset": "math-numberline-0-10",
+        "imageCaption": "0~10 数轴跳跃示意图",
+        "options": [
+          "A. 6",
+          "B. 7",
+          "C. 8",
+          "D. 9"
+        ],
+        "answer": "B. 7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【20以内进位加与退位减】中的数轴加法理解。",
+          "stepByStep": "在数轴上向右跳表示加法：3 + 4 = 7，所以小青蛙跳到 7。",
+          "dailyExample": "玩跳格子或看直尺刻度时，从 3 厘米往右数 4 厘米就是 7 厘米！"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=14-33"
       }
     ],
     "g1-upper-math-u4": [
@@ -561,6 +583,28 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
+      },
+      {
+        "id": "g1-upper-math-u4-mm2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看钟面认时间：图中钟面上的时针和分针表示的时刻是？",
+        "svgPreset": "math-clock-8-30",
+        "imageCaption": "8时30分整半点钟面图",
+        "options": [
+          "A. 8时",
+          "B. 8时30分",
+          "C. 6时40分",
+          "D. 9时30分"
+        ],
+        "answer": "B. 8时30分",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】中的整时与半时认识。",
+          "stepByStep": "分针指向 6 表示 30 分（半点），时针指在 8 和 9 中间，说明是 8时30分。",
+          "dailyExample": "早上 8 点半通常是学校第二节课或大课间的时间，认准分针指 6 就是半点！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学一年级上册.pdf#page=34-38"
       }
     ],

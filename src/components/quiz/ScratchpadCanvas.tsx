@@ -80,7 +80,10 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
 }) => {
   const wrapRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const bgLayerRef = useRef<HTMLCanvasElement | null>(null);
   const inkLayerRef = useRef<HTMLCanvasElement | null>(null);
+  const bgDirtyRef = useRef<boolean>(true);
+  const inkDirtyRef = useRef<boolean>(true);
   const paperProbeRef = useRef<HTMLSpanElement | null>(null);
   const gridProbeRef = useRef<HTMLSpanElement | null>(null);
   const pencilProbeRef = useRef<HTMLSpanElement | null>(null);
@@ -96,7 +99,13 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
 
   useEffect(() => {
     strokesRef.current = strokes;
+    inkDirtyRef.current = true;
   }, [strokes]);
+
+  useEffect(() => {
+    bgDirtyRef.current = true;
+    inkDirtyRef.current = true;
+  }, [size, paper, themeTick]);
 
   // Track container size
   useEffect(() => {
@@ -141,62 +150,100 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
     if (canvas.width !== pxW || canvas.height !== pxH) {
       canvas.width = pxW;
       canvas.height = pxH;
+      bgDirtyRef.current = true;
+      inkDirtyRef.current = true;
     }
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     const colors = readColors();
 
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, size.w, size.h);
-    ctx.fillStyle = colors.paper;
-    ctx.fillRect(0, 0, size.w, size.h);
-
-    // Grid / dot exercise paper
-    ctx.save();
-    ctx.strokeStyle = colors.grid;
-    ctx.fillStyle = colors.grid;
-    ctx.lineWidth = 1;
-    if (paper === 'grid') {
-      ctx.beginPath();
-      for (let x = GRID_STEP; x < size.w; x += GRID_STEP) {
-        ctx.moveTo(Math.round(x) + 0.5, 0);
-        ctx.lineTo(Math.round(x) + 0.5, size.h);
-      }
-      for (let y = GRID_STEP; y < size.h; y += GRID_STEP) {
-        ctx.moveTo(0, Math.round(y) + 0.5);
-        ctx.lineTo(size.w, Math.round(y) + 0.5);
-      }
-      ctx.stroke();
-    } else {
-      for (let x = GRID_STEP; x < size.w; x += GRID_STEP) {
-        for (let y = GRID_STEP; y < size.h; y += GRID_STEP) {
-          ctx.fillRect(Math.round(x) - 1, Math.round(y) - 1, 2, 2);
-        }
-      }
+    // Cached paper + grid/dot layer (only redrawn on resize, paper toggle, or theme flip)
+    let bg = bgLayerRef.current;
+    if (!bg) {
+      bg = document.createElement('canvas');
+      bgLayerRef.current = bg;
+      bgDirtyRef.current = true;
     }
-    ctx.restore();
+    if (bg.width !== pxW || bg.height !== pxH) {
+      bg.width = pxW;
+      bg.height = pxH;
+      bgDirtyRef.current = true;
+    }
+    if (bgDirtyRef.current) {
+      const bgCtx = bg.getContext('2d');
+      if (bgCtx) {
+        bgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        bgCtx.clearRect(0, 0, size.w, size.h);
+        bgCtx.fillStyle = colors.paper;
+        bgCtx.fillRect(0, 0, size.w, size.h);
 
-    // Ink layer (separate so the eraser never punches through the paper)
+        bgCtx.save();
+        bgCtx.strokeStyle = colors.grid;
+        bgCtx.fillStyle = colors.grid;
+        bgCtx.lineWidth = 1;
+        if (paper === 'grid') {
+          bgCtx.beginPath();
+          for (let x = GRID_STEP; x < size.w; x += GRID_STEP) {
+            bgCtx.moveTo(Math.round(x) + 0.5, 0);
+            bgCtx.lineTo(Math.round(x) + 0.5, size.h);
+          }
+          for (let y = GRID_STEP; y < size.h; y += GRID_STEP) {
+            bgCtx.moveTo(0, Math.round(y) + 0.5);
+            bgCtx.lineTo(size.w, Math.round(y) + 0.5);
+          }
+          bgCtx.stroke();
+        } else {
+          for (let x = GRID_STEP; x < size.w; x += GRID_STEP) {
+            for (let y = GRID_STEP; y < size.h; y += GRID_STEP) {
+              bgCtx.fillRect(Math.round(x) - 1, Math.round(y) - 1, 2, 2);
+            }
+          }
+        }
+        bgCtx.restore();
+      }
+      bgDirtyRef.current = false;
+    }
+
+    // Cached committed ink layer (only redrawn when strokes, size, or theme changes)
     let ink = inkLayerRef.current;
     if (!ink) {
       ink = document.createElement('canvas');
       inkLayerRef.current = ink;
+      inkDirtyRef.current = true;
     }
     if (ink.width !== pxW || ink.height !== pxH) {
       ink.width = pxW;
       ink.height = pxH;
+      inkDirtyRef.current = true;
     }
     const inkCtx = ink.getContext('2d');
     if (!inkCtx) return;
-    inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    inkCtx.clearRect(0, 0, size.w, size.h);
-    for (const stroke of strokesRef.current) {
-      drawStroke(inkCtx, stroke, size.w, colors);
+    if (inkDirtyRef.current) {
+      inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      inkCtx.clearRect(0, 0, size.w, size.h);
+      for (const stroke of strokesRef.current) {
+        drawStroke(inkCtx, stroke, size.w, colors);
+      }
+      inkDirtyRef.current = false;
     }
+
+    // Composite cached paper + committed ink, then draw only the active draft stroke
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, size.w, size.h);
+    ctx.drawImage(bg, 0, 0, size.w, size.h);
     if (draftRef.current) {
-      drawStroke(inkCtx, draftRef.current, size.w, colors);
+      if (draftRef.current.tool === 'eraser') {
+        // Eraser draft must punch through ink without punching through paper
+        drawStroke(inkCtx, draftRef.current, size.w, colors);
+        inkDirtyRef.current = true;
+        ctx.drawImage(ink, 0, 0, size.w, size.h);
+      } else {
+        ctx.drawImage(ink, 0, 0, size.w, size.h);
+        drawStroke(ctx, draftRef.current, size.w, colors);
+      }
+    } else {
+      ctx.drawImage(ink, 0, 0, size.w, size.h);
     }
-    ctx.drawImage(ink, 0, 0, size.w, size.h);
   }, [size, paper, readColors]);
 
   useEffect(() => {

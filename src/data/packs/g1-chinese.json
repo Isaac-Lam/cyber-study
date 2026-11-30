@@ -150,6 +150,28 @@
         },
         "knowledgeTag": "CH-DICT-LOOKUP",
         "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
+      },
+      {
+        "id": "g1-upper-chinese-u1-mm1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图识字：春天公园的图画里，下面哪个词语最适合描写图中的景象？",
+        "svgPreset": "cn-spring-park",
+        "imageCaption": "春天公园绿树红花风筝图",
+        "options": [
+          "A. 春暖花开",
+          "B. 冰天雪地",
+          "C. 落叶纷飞",
+          "D. 烈日炎炎"
+        ],
+        "answer": "A. 春暖花开",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】及看图积累四季词语。",
+          "stepByStep": "图中有温暖的太阳、绿树、红花和放风筝的小朋友，正是“春暖花开”的景象。",
+          "dailyExample": "春天去越秀公园或珠江公园踏青，看到百花齐放就能用上“春暖花开”！"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf#page=2-19"
       }
     ],
     "g1-upper-chinese-u2": [

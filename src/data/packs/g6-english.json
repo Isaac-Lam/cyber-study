@@ -156,6 +156,28 @@
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g6-upper-english-u1-mm5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图回答：游览动物园时，以下哪种做法既符合游园文明又用对了情态动词？",
+        "svgPreset": "en-zoo-animals",
+        "imageCaption": "动物园游览与动物保护示意图",
+        "options": [
+          "A. We should protect wild animals and not feed them.",
+          "B. We should throw stones at the elephant.",
+          "C. We can climb into the lion cage.",
+          "D. We must shout loudly at the birds."
+        ],
+        "answer": "A. We should protect wild animals and not feed them.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中的 should 提建议用法。",
+          "stepByStep": "should 后接动词原形，爱护动物应该保护它们且不随意投喂（not feed them），选 A。",
+          "dailyExample": "在动物园看到禁止投喂提示牌，英文就是 Do not feed the animals!"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=2-13"
       }
     ],
     "g6-upper-english-u2": [
@@ -309,6 +331,43 @@
           "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-mm1",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音，选出广州被称为“花城”的原因。",
+        "listeningText": "Guangzhou is a modern city in southern China. People call it the Flower City because flowers bloom all year round.",
+        "options": [
+          "A. Flowers bloom all year round.",
+          "B. It snows every winter.",
+          "C. It is a small village.",
+          "D. There are no parks there."
+        ],
+        "answer": "A. Flowers bloom all year round.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】的听力理解。",
+          "stepByStep": "录音提到 \"People call it the Flower City because flowers bloom all year round\"，意为四季花开，选 A。",
+          "dailyExample": "向外国朋友介绍家乡广州时，可以说 Guangzhou is famous as the Flower City!"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g6-upper-english-u2-mm3",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "跟读下面介绍广州文化地标的句子：",
+        "speakingTarget": "Guangzhou is famous for its delicious dim sum.",
+        "speakingPhonetic": "/ˌɡwæŋˈdʒəʊ ɪz ˈfeɪməs fɔːr ɪts dɪˈlɪʃəs dɪm sʌm/",
+        "answer": "Guangzhou is famous for its delicious dim sum.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】中的 be famous for 短语。",
+          "stepByStep": "be famous for 表示“以……闻名”，delicious 重音在第二音节，dim sum（点心）发音自然清晰。",
+          "dailyExample": "广州早茶点心（dim sum）享誉世界，这句话介绍广州美食最地道！"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25"
       }
     ],
@@ -615,6 +674,37 @@
           "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（规则动词过去式变形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
           "stepByStep": "介绍历史名人生平用一般过去时，try 变 y 为 i 加 ed -> tried！",
           "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-mm2",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听录音，写出说话人昨天下午去哪里了（填地点英文单词，如 library / park / zoo）。",
+        "listeningText": "Yesterday afternoon, I went to the library with my cousin and borrowed two storybooks.",
+        "answer": "library",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】中的一般过去时听力理解。",
+          "stepByStep": "录音中 \"went to the library\" 说明昨天去了图书馆，故填 library。",
+          "dailyExample": "注意 yesterday 是过去时标志词，go 的过去式是 went，borrow 的过去式是 borrowed。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g6-upper-english-u4-mm4",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "大声跟读下面描述过去经历的句子：",
+        "speakingTarget": "I visited Canton Tower with my parents yesterday.",
+        "speakingPhonetic": "/aɪ ˈvɪzɪtɪd ˈkæntɒn ˈtaʊə wɪð maɪ ˈpeərənts ˈjestədeɪ/",
+        "answer": "I visited Canton Tower with my parents yesterday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】与【广州特色文化与英语寓言】。",
+          "stepByStep": "visited 末尾 -ed 读 /ɪd/，Canton Tower 指广州塔（小蛮腰）。",
+          "dailyExample": "和爸妈游览珠江新城和广州塔后，试着用一般过去时写一篇英文日记！"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=38-49"

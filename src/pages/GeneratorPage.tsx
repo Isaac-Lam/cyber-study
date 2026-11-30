@@ -7,6 +7,7 @@ import {
   getUnitsForSelection,
   SUBJECT_EDITIONS,
 } from '../data/curriculumData';
+import { ensureGradePacksLoaded } from '../data/questionBank';
 import { useStudy } from '../context/StudyContext';
 import { formatDuration } from '../hooks/useQuizTimer';
 import { WelcomeGoalBanner } from '../components/WelcomeGoalBanner';
@@ -96,9 +97,13 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
     );
   };
 
-  const handleStartQuiz = () => {
+  useEffect(() => {
+    void ensureGradePacksLoaded(grade);
+  }, [grade]);
+
+  const handleStartQuiz = async () => {
     if (selectedUnitIds.length === 0) return;
-    startSyncQuiz({
+    const session = await startSyncQuiz({
       grade,
       semester,
       subject,
@@ -108,7 +113,9 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
       mode: 'sync',
       practiceMode,
     });
-    navigate('/quiz');
+    if (session) {
+      navigate('/quiz');
+    }
   };
 
   const handleQuickRetryMistakes = (mistakes: readonly MistakeEntry[]) => {
@@ -135,10 +142,12 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
     <div
       className={`space-y-6 text-on-surface dark:text-dark-on-surface ${className}`}
     >
-      <WelcomeGoalBanner
-        account={currentAccount}
-        onOpenParentModal={openParentModal}
-      />
+      <div className="no-print">
+        <WelcomeGoalBanner
+          account={currentAccount}
+          onOpenParentModal={openParentModal}
+        />
+      </div>
 
       {unfinishedQuiz && (
         <section
@@ -244,10 +253,12 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
         </div>
       </div>
 
-      <QuickDashboardStrip
-        account={currentAccount}
-        onQuickRetryMistakes={handleQuickRetryMistakes}
-      />
+      <div className="no-print">
+        <QuickDashboardStrip
+          account={currentAccount}
+          onQuickRetryMistakes={handleQuickRetryMistakes}
+        />
+      </div>
     </div>
   );
 };

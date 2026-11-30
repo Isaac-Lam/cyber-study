@@ -140,6 +140,28 @@
         },
         "knowledgeTag": "MA-UNIT-TIME",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8"
+      },
+      {
+        "id": "g3-upper-math-u1-mm2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图写分数：把一个圆平均分成 4 份，涂色部分占了 3 份，涂色部分用分数表示是？",
+        "svgPreset": "math-fraction-3-4",
+        "imageCaption": "平均分4份涂3份的圆",
+        "options": [
+          "A. 1/4",
+          "B. 3/4",
+          "C. 4/3",
+          "D. 1/3"
+        ],
+        "answer": "B. 3/4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【平面图形周长、面积与三角形】及分数的初步认识。",
+          "stepByStep": "平均分成 4 份作分母，涂色取其中的 3 份作分子，写作 3/4。",
+          "dailyExample": "一个披萨平均切 4 块，吃掉 3 块就是吃掉了 3/4。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8"
       }
     ],
     "g3-upper-math-u2": [
@@ -403,6 +425,22 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=21-35"
+      },
+      {
+        "id": "g3-upper-math-u3-mm1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "看图计算：图中长方形长 8 cm、宽 5 cm，它的周长是 ____ 厘米。",
+        "svgPreset": "math-rect-8x5",
+        "imageCaption": "长8cm、宽5cm的长方形",
+        "answer": "26",
+        "explanation": {
+          "keyPointHint": "本题重点考查【平面图形周长、面积与三角形】中的长方形周长公式。",
+          "stepByStep": "长方形周长 = (长 + 宽) × 2 = (8 + 5) × 2 = 13 × 2 = 26（厘米）。",
+          "dailyExample": "给长 8 厘米、宽 5 厘米的明信片四周贴花边，需要 26 厘米花边。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=21-35"
       }
     ],

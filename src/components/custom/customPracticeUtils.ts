@@ -40,12 +40,16 @@ export const QUESTION_TYPE_OPTIONS: readonly {
   { id: 'single', label: '单选题' },
   { id: 'boolean', label: '判断题' },
   { id: 'fill', label: '填空题' },
+  { id: 'listening', label: '英语听力题' },
+  { id: 'speaking', label: '英语跟读题' },
 ];
 
 export const QUESTION_TYPE_LABELS: Readonly<Record<QuestionType, string>> = {
   single: '单选',
   boolean: '判断',
   fill: '填空',
+  listening: '听力',
+  speaking: '跟读',
 };
 
 export const SUBJECT_FILTER_TABS: readonly {

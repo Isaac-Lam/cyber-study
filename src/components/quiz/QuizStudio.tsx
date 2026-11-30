@@ -1,5 +1,6 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, Check, Play, Pause } from 'lucide-react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { ChevronLeft, ChevronRight, Check, Play, Pause, RotateCcw } from 'lucide-react';
 import { SUBJECT_EDITIONS } from '../../data/curriculumData';
 import { checkQuestionAnswer } from '../../data/questionBank';
 import { useStudy } from '../../context/StudyContext';
@@ -31,11 +32,13 @@ export interface QuizStudioProps {
 const EMPTY_STROKES: readonly ScratchStroke[] = [];
 
 export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) => {
+  const navigate = useNavigate();
   const {
     setQuizAnswer,
     setQuizIndex,
-    tickQuizTimer,
+    setQuizElapsedSeconds,
     submitActiveQuiz,
+    discardActiveQuiz,
     startMistakeRetryQuiz,
     setQuizPracticeMode,
     toggleQuizFlag,
@@ -48,12 +51,14 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
   const [paused, setPaused] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<QuizReviewFilter>('all');
+  const [localElapsed, setLocalElapsed] = useState<number>(quiz.elapsedSeconds);
   const [strokesByKey, setStrokesByKey] = useState<
     Readonly<Record<string, readonly ScratchStroke[]>>
   >({});
 
   const shellRef = useRef<HTMLDivElement | null>(null);
   const keyHandlerRef = useRef<(e: KeyboardEvent) => void>(() => undefined);
+  const localElapsedRef = useRef<number>(quiz.elapsedSeconds);
   const isWide = useMediaQuery('(min-width: 1024px)');
 
   const practiceMode: PracticeMode =
@@ -64,7 +69,28 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
   const checkedIds = quiz.checkedIds ?? [];
   const effectivePaused = paused && isInstant && !submitted;
 
-  useQuizTimer(!submitted && !effectivePaused, tickQuizTimer);
+  const handleLocalTick = useCallback(() => {
+    setLocalElapsed((prev) => {
+      const next = prev + 1;
+      localElapsedRef.current = next;
+      return next;
+    });
+  }, []);
+
+  useQuizTimer(!submitted && !effectivePaused, handleLocalTick);
+
+  useEffect(() => {
+    if (submitted) {
+      localElapsedRef.current = quiz.elapsedSeconds;
+      setLocalElapsed(quiz.elapsedSeconds);
+    }
+  }, [submitted, quiz.elapsedSeconds]);
+
+  useEffect(() => {
+    return () => {
+      setQuizElapsedSeconds(localElapsedRef.current);
+    };
+  }, [setQuizElapsedSeconds]);
 
   const totalCount = quiz.questions.length;
   const currentQuestion = quiz.questions[quiz.currentIndex];
@@ -117,12 +143,22 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
       setConfirmOpen(true);
       return;
     }
-    submitActiveQuiz();
+    submitActiveQuiz(localElapsedRef.current);
   };
 
   const confirmSubmit = () => {
     setConfirmOpen(false);
-    submitActiveQuiz();
+    submitActiveQuiz(localElapsedRef.current);
+  };
+
+  const togglePause = () => {
+    setPaused((prev) => {
+      const next = !prev;
+      if (next) {
+        setQuizElapsedSeconds(localElapsedRef.current);
+      }
+      return next;
+    });
   };
 
   const handleModeChange = (mode: PracticeMode) => {
@@ -236,7 +272,7 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
 
     if (lower === 'p' && isInstant) {
       e.preventDefault();
-      setPaused((v) => !v);
+      togglePause();
       return;
     }
     if (effectivePaused) return;
@@ -278,7 +314,13 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
 
     // Option selection: A-D / 1-4
     const isChecked = checkedIds.includes(currentQuestion.id);
-    if (currentQuestion.type !== 'fill' && !(isInstant && isChecked)) {
+    const hasOptions = Boolean(currentQuestion.options && currentQuestion.options.length > 0);
+    if (
+      currentQuestion.type !== 'fill' &&
+      currentQuestion.type !== 'speaking' &&
+      hasOptions &&
+      !(isInstant && isChecked)
+    ) {
       let optIndex = -1;
       if (/^[1-9]$/.test(key)) optIndex = Number(key) - 1;
       else if (/^[a-d]$/.test(lower)) optIndex = lower.charCodeAt(0) - 97;
@@ -323,8 +365,21 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
 
   if (totalCount === 0 || !currentQuestion) {
     return (
-      <section className="stationery-sheet mx-auto max-w-2xl p-8 text-center text-sm text-on-surface-variant dark:text-dark-on-surface-variant">
-        当前题库暂无符合条件的题目，请返回练习册重新选择章节。
+      <section className="stationery-sheet mx-auto max-w-2xl p-8 text-center space-y-4">
+        <p className="text-sm text-on-surface-variant dark:text-dark-on-surface-variant">
+          当前题库暂无符合条件的题目，请返回练习册重新选择章节。
+        </p>
+        <button
+          type="button"
+          onClick={() => {
+            discardActiveQuiz();
+            navigate('/');
+          }}
+          className="stationery-btn-primary inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold"
+        >
+          <RotateCcw className="h-3.5 w-3.5" strokeWidth={1.5} />
+          <span>返回练习册重新组卷</span>
+        </button>
       </section>
     );
   }
@@ -371,9 +426,9 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
               title={title}
               practiceMode={practiceMode}
               onPracticeModeChange={handleModeChange}
-              elapsedSeconds={quiz.elapsedSeconds}
+              elapsedSeconds={localElapsed}
               paused={effectivePaused}
-              onTogglePause={() => setPaused((v) => !v)}
+              onTogglePause={togglePause}
               streak={streak.current}
               answeredCount={answeredCount}
               totalCount={totalCount}
@@ -386,7 +441,7 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
               onToggleFocus={() => setFocusMode((v) => !v)}
               submitted={submitted}
               onRequestSubmit={requestSubmit}
-              needsEyeBreak={quiz.elapsedSeconds >= 900}
+              needsEyeBreak={localElapsed >= 900}
             />
 
             {confirmOpen && !submitted && (
@@ -503,7 +558,7 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
                   score={quiz.score ?? 0}
                   correctCount={quiz.correctCount ?? 0}
                   totalCount={totalCount}
-                  elapsedSeconds={quiz.elapsedSeconds}
+                  elapsedSeconds={localElapsed}
                   wrongCount={wrongQuestions.length}
                   bestStreak={streak.best}
                   flaggedCount={flaggedIds.length}

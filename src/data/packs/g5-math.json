@@ -140,6 +140,44 @@
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-mm1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "看图计算：若图中长方形花坛长 8 米、宽 5 米，每平方米种 2 棵月季，一共可种 ____ 棵。",
+        "svgPreset": "math-rect-8x5",
+        "imageCaption": "长8m、宽5m的长方形示意图",
+        "answer": "80",
+        "explanation": {
+          "keyPointHint": "本题重点考查【平面图形周长、面积与三角形】中的长方形面积实际应用。",
+          "stepByStep": "先求面积：8 × 5 = 40（平方米），再乘每平方米棵数：40 × 2 = 80（棵）。",
+          "dailyExample": "计算房间铺地砖或花坛种花数量时，通常都是先算总面积。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g5-upper-math-u1-mm2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图计算：一个边长为 6 分米的正方形桌面，它的面积是多少平方分米？",
+        "svgPreset": "math-square-6",
+        "imageCaption": "边长6分米的正方形示意图",
+        "options": [
+          "A. 24 平方分米",
+          "B. 36 平方分米",
+          "C. 12 平方分米",
+          "D. 30 平方分米"
+        ],
+        "answer": "B. 36 平方分米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【平面图形周长、面积与三角形】中的正方形面积公式。",
+          "stepByStep": "正方形面积 = 边长 × 边长 = 6 × 6 = 36（平方分米）。",
+          "dailyExample": "铺一块 6 分米见方的桌布，面积就是 36 平方分米。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学五年级上册.pdf#page=2-18"
       }
     ],
     "g5-upper-math-u2": [

@@ -2,7 +2,7 @@ export type GradeNumber = 1 | 2 | 3 | 4 | 5 | 6;
 export type Semester = 'upper' | 'lower';
 export type SubjectId = 'chinese' | 'math' | 'english';
 export type DifficultyLevel = 'basic' | 'standard' | 'advanced';
-export type QuestionType = 'single' | 'boolean' | 'fill';
+export type QuestionType = 'single' | 'boolean' | 'fill' | 'listening' | 'speaking';
 export type UserRole = 'student' | 'parent' | 'admin';
 export type ThemeMode = 'light' | 'dark';
 export type PracticeMode = 'instant' | 'exam';
@@ -119,6 +119,13 @@ export interface ModularQuestionRecord {
   readonly explanation: StructuredExplanation;
   readonly knowledgeTag: string;
   readonly textbookPdfPath: string;
+  readonly imageUrl?: string;
+  readonly imageCaption?: string;
+  readonly svgPreset?: string;
+  readonly audioUrl?: string;
+  readonly listeningText?: string;
+  readonly speakingTarget?: string;
+  readonly speakingPhonetic?: string;
 }
 
 export interface ModularQuestionPack {

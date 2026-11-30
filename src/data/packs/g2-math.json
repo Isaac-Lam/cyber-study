@@ -140,6 +140,28 @@
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
+      },
+      {
+        "id": "g2-upper-math-u1-mm1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看路线图：乐乐从家出发，先走 300 米到公园，再走 500 米到学校，他一共走了多少米？",
+        "svgPreset": "math-route-school",
+        "imageCaption": "家—公园—学校路线示意图",
+        "options": [
+          "A. 200 米",
+          "B. 700 米",
+          "C. 800 米",
+          "D. 900 米"
+        ],
+        "answer": "C. 800 米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】及整百数加法。",
+          "stepByStep": "两段路程相加：300 + 500 = 800（米）。",
+          "dailyExample": "早上从家走去地铁站再步行到学校，把两段路加起来就是总路程。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=2-10"
       }
     ],
     "g2-upper-math-u2": [
@@ -277,6 +299,28 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
+      },
+      {
+        "id": "g2-upper-math-u2-mm2",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看钟面算经过时间：图上显示 3时15分，再过 25 分钟后是几时几分？",
+        "svgPreset": "math-clock-3-15",
+        "imageCaption": "3时15分钟面示意图",
+        "options": [
+          "A. 3时30分",
+          "B. 3时40分",
+          "C. 3时45分",
+          "D. 4时05分"
+        ],
+        "answer": "B. 3时40分",
+        "explanation": {
+          "keyPointHint": "本题重点考查【时分秒与年月日换算】中的分钟推算。",
+          "stepByStep": "时针还在 3 时内，分钟相加：15 + 25 = 40（分），所以是 3时40分。",
+          "dailyExample": "如果下午 3:15 开始写作业，25 分钟写完就是 3:40 哦！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学二年级上册.pdf#page=11-37"
       }
     ],

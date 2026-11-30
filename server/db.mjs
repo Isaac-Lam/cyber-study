@@ -2,7 +2,15 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { hashPassword } from './auth.mjs';
+import { hashPasswordSync } from './auth.mjs';
+
+export function parseStrictInt(value) {
+  if (typeof value === 'boolean' || value === null || value === undefined || value === '') {
+    return NaN;
+  }
+  const num = Number(value);
+  return Number.isInteger(num) ? num : NaN;
+}
 
 const CHINA_TEXTBOOK_REPO_URL =
   'https://github.com/TapXWorld/ChinaTextbook/tree/master';
@@ -97,8 +105,8 @@ export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null)
   const allowedGoals = [10, 15, 20, 30];
   const allowedDiffs = ['basic', 'standard', 'advanced'];
 
-  const nextDefaultGrade = Number(obj.defaultGrade);
-  const nextDailyGoal = Number(obj.dailyGoalCount);
+  const nextDefaultGrade = parseStrictInt(obj.defaultGrade);
+  const nextDailyGoal = parseStrictInt(obj.dailyGoalCount);
 
   return {
     pin:
@@ -171,7 +179,12 @@ export function toPublicUser(row) {
 }
 
 export function toAdminUserSummary(row) {
-  const state = parseUserState(row.state_json, Number(row.grade) || 3);
+  const hasCounts =
+    row.record_count !== undefined &&
+    row.record_count !== null &&
+    row.mistake_count !== undefined &&
+    row.mistake_count !== null;
+  const state = hasCounts ? null : parseUserState(row.state_json, Number(row.grade) || 3);
   return {
     id: row.id,
     username: row.username,
@@ -181,8 +194,8 @@ export function toAdminUserSummary(row) {
     avatarEmoji: row.avatar_emoji,
     disabled: Boolean(row.disabled),
     createdAt: row.created_at,
-    recordCount: state.records.length,
-    mistakeCount: state.mistakes.length,
+    recordCount: hasCounts ? Number(row.record_count) : state.records.length,
+    mistakeCount: hasCounts ? Number(row.mistake_count) : state.mistakes.length,
   };
 }
 
@@ -250,9 +263,28 @@ export function rowToCustomQuestion(row) {
     ...(acceptedAnswers ? { acceptedAnswers } : {}),
     explanation,
     knowledgeTag: row.knowledge_tag,
+    ...(row.image_url ? { imageUrl: row.image_url } : {}),
+    ...(row.image_caption ? { imageCaption: row.image_caption } : {}),
+    ...(row.svg_preset ? { svgPreset: row.svg_preset } : {}),
+    ...(row.audio_url ? { audioUrl: row.audio_url } : {}),
+    ...(row.listening_text ? { listeningText: row.listening_text } : {}),
+    ...(row.speaking_target ? { speakingTarget: row.speaking_target } : {}),
+    ...(row.speaking_phonetic ? { speakingPhonetic: row.speaking_phonetic } : {}),
     createdAt: row.created_at,
     updatedAt: row.updated_at,
   };
+}
+
+function validateMediaUrl(raw, allowDataImage) {
+  const val = String(raw || '').trim();
+  if (!val) return { ok: true, value: null };
+  if (val.startsWith('/api/media/') || /^https?:\/\//i.test(val)) {
+    return { ok: true, value: val };
+  }
+  if (allowDataImage && /^data:image\/(png|jpeg|jpg|webp|gif);base64,/i.test(val)) {
+    return { ok: true, value: val };
+  }
+  return { ok: false, error: '媒体链接格式不合法，仅支持 /api/media/、http(s):// 或图片 Data URL' };
 }
 
 /**
@@ -267,7 +299,8 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
     return { ok: false, error: '题目数据格式不正确' };
   }
 
-  const gradeRaw = raw.grade !== undefined ? Number(raw.grade) : existingRow?.grade ?? 3;
+  const gradeRaw =
+    raw.grade !== undefined ? parseStrictInt(raw.grade) : existingRow?.grade ?? 3;
   if (!Number.isInteger(gradeRaw) || gradeRaw < 1 || gradeRaw > 6) {
     return { ok: false, error: '年级必须是 1 至 6 的整数' };
   }
@@ -293,20 +326,99 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
   }
 
   const type = raw.type !== undefined ? String(raw.type).trim() : existingRow?.type ?? 'single';
-  if (!['single', 'boolean', 'fill'].includes(type)) {
-    return { ok: false, error: '题型必须为 single、boolean 或 fill' };
+  if (!['single', 'boolean', 'fill', 'listening', 'speaking'].includes(type)) {
+    return { ok: false, error: '题型必须为 single、boolean、fill、listening 或 speaking' };
   }
 
+  const rawImageUrl =
+    raw.imageUrl !== undefined
+      ? raw.imageUrl
+      : raw.image_url !== undefined
+        ? raw.image_url
+        : existingRow?.image_url ?? '';
+  const imageCheck = validateMediaUrl(rawImageUrl, true);
+  if (!imageCheck.ok) {
+    return { ok: false, error: imageCheck.error };
+  }
+  const imageUrl = imageCheck.value;
+
+  const rawAudioUrl =
+    raw.audioUrl !== undefined
+      ? raw.audioUrl
+      : raw.audio_url !== undefined
+        ? raw.audio_url
+        : existingRow?.audio_url ?? '';
+  const audioCheck = validateMediaUrl(rawAudioUrl, false);
+  if (!audioCheck.ok) {
+    return { ok: false, error: audioCheck.error };
+  }
+  const audioUrl = audioCheck.value;
+
+  const imageCaption =
+    String(
+      raw.imageCaption !== undefined
+        ? raw.imageCaption ?? ''
+        : raw.image_caption !== undefined
+          ? raw.image_caption ?? ''
+          : existingRow?.image_caption ?? ''
+    ).trim() || null;
+
+  const svgPreset =
+    String(
+      raw.svgPreset !== undefined
+        ? raw.svgPreset ?? ''
+        : raw.svg_preset !== undefined
+          ? raw.svg_preset ?? ''
+          : existingRow?.svg_preset ?? ''
+    ).trim() || null;
+
+  const listeningText =
+    String(
+      raw.listeningText !== undefined
+        ? raw.listeningText ?? ''
+        : raw.listening_text !== undefined
+          ? raw.listening_text ?? ''
+          : existingRow?.listening_text ?? ''
+    ).trim() || null;
+
+  const rawSpeakingTarget =
+    raw.speakingTarget !== undefined
+      ? raw.speakingTarget ?? ''
+      : raw.speaking_target !== undefined
+        ? raw.speaking_target ?? ''
+        : existingRow?.speaking_target ?? '';
+  let speakingTarget = String(rawSpeakingTarget).trim() || null;
+
+  const speakingPhonetic =
+    String(
+      raw.speakingPhonetic !== undefined
+        ? raw.speakingPhonetic ?? ''
+        : raw.speaking_phonetic !== undefined
+          ? raw.speaking_phonetic ?? ''
+          : existingRow?.speaking_phonetic ?? ''
+    ).trim() || null;
+
   const stem = String(raw.stem !== undefined ? raw.stem : existingRow?.stem ?? '').trim();
-  const answer = String(raw.answer !== undefined ? raw.answer : existingRow?.answer ?? '').trim();
-  if (!stem || !answer) {
+  let answer = String(raw.answer !== undefined ? raw.answer : existingRow?.answer ?? '').trim();
+
+  if (type === 'speaking') {
+    speakingTarget = speakingTarget || answer || null;
+    if (!stem || !speakingTarget) {
+      return { ok: false, error: '跟读题的题干（stem）与跟读目标句（speakingTarget）不能为空' };
+    }
+    answer = speakingTarget;
+  } else if (!stem || !answer) {
     return { ok: false, error: '题干（stem）与参考答案（answer）不能为空' };
+  }
+
+  if (type === 'listening' && !listeningText && !audioUrl) {
+    return { ok: false, error: '听力题必须提供听力原文（listeningText）或音频地址（audioUrl）' };
   }
 
   let options = null;
   if (type === 'boolean') {
     options = ['正确', '错误'];
-  } else if (type === 'single') {
+  } else if (type === 'single' || type === 'listening') {
     let rawOptions = raw.options;
     if (rawOptions === undefined && existingRow?.options_json) {
       try {
@@ -318,10 +430,20 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
     const cleaned = Array.isArray(rawOptions)
       ? rawOptions.map((o) => String(o ?? '').trim()).filter(Boolean)
       : [];
-    if (cleaned.length < 2) {
-      return { ok: false, error: '单选题至少需要提供 2 个有效选项' };
+    if (type === 'single') {
+      if (cleaned.length < 2) {
+        return { ok: false, error: '单选题至少需要提供 2 个有效选项' };
+      }
+      if (!cleaned.includes(answer)) {
+        return { ok: false, error: '单选题的参考答案必须与选项之一完全一致' };
+      }
+      options = cleaned;
+    } else if (cleaned.length >= 2) {
+      if (!cleaned.includes(answer)) {
+        return { ok: false, error: '听力选择题的参考答案必须与选项之一完全一致' };
+      }
+      options = cleaned;
     }
-    options = cleaned;
   }
 
   let acceptedAnswers = null;
@@ -455,6 +577,13 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
       accepted_answers_json: acceptedAnswers ? JSON.stringify(acceptedAnswers) : null,
       explanation_json: JSON.stringify(explanation),
       knowledge_tag: knowledgeTag,
+      image_url: imageUrl,
+      image_caption: imageCaption,
+      svg_preset: svgPreset,
+      audio_url: audioUrl,
+      listening_text: listeningText,
+      speaking_target: speakingTarget,
+      speaking_phonetic: speakingPhonetic,
     },
   };
 }
@@ -903,13 +1032,16 @@ function seedInitialData(db) {
      )`
   );
 
+  const seedDemoUsers =
+    process.env.NODE_ENV !== 'production' || process.env.SEED_DEMO_USERS === 'true';
+
   db.exec('BEGIN');
   try {
     // 1. Default Admin
     insertUser.run(
       adminId,
       adminUsername,
-      hashPassword(adminPassword),
+      hashPasswordSync(adminPassword),
       adminName,
       3,
       'admin',
@@ -919,33 +1051,35 @@ function seedInitialData(db) {
       now
     );
 
-    // 2. Demo Student
-    insertUser.run(
-      'acc-xiaoman',
-      'xiaoman',
-      hashPassword('123456'),
-      '林小满',
-      3,
-      'student',
-      '林',
-      0,
-      JSON.stringify(buildXiaomanSampleState()),
-      now
-    );
+    if (seedDemoUsers) {
+      // 2. Demo Student
+      insertUser.run(
+        'acc-xiaoman',
+        'xiaoman',
+        hashPasswordSync('123456'),
+        '林小满',
+        3,
+        'student',
+        '林',
+        0,
+        JSON.stringify(buildXiaomanSampleState()),
+        now
+      );
 
-    // 3. Demo Parent
-    insertUser.run(
-      'acc-parent-lin',
-      'parent_lin',
-      hashPassword('123456'),
-      '林家长',
-      3,
-      'parent',
-      '家',
-      0,
-      JSON.stringify(createDefaultState(3)),
-      now
-    );
+      // 3. Demo Parent
+      insertUser.run(
+        'acc-parent-lin',
+        'parent_lin',
+        hashPasswordSync('123456'),
+        '林家长',
+        3,
+        'parent',
+        '家',
+        0,
+        JSON.stringify(createDefaultState(3)),
+        now
+      );
+    }
 
     // 4. Starter custom questions
     const starters = buildStarterCustomQuestions(adminId, adminName);
@@ -981,7 +1115,11 @@ function seedInitialData(db) {
 
     db.exec('COMMIT');
   } catch (err) {
-    db.exec('ROLLBACK');
+    try {
+      db.exec('ROLLBACK');
+    } catch {
+      // Ignore rollback error if transaction was already aborted
+    }
     throw err;
   }
 }
@@ -1004,6 +1142,7 @@ export function initDatabase(customDbPath) {
   const db = new DatabaseSync(dbPath);
   try {
     db.exec('PRAGMA journal_mode = WAL;');
+    db.exec('PRAGMA synchronous = NORMAL;');
   } catch {
     // Ignore WAL failure for in-memory DBs
   }
@@ -1024,6 +1163,9 @@ export function initDatabase(customDbPath) {
       created_at TEXT NOT NULL
     );
 
+    CREATE UNIQUE INDEX IF NOT EXISTS idx_users_username_nocase
+      ON users(LOWER(username));
+
     CREATE TABLE IF NOT EXISTS sessions (
       token TEXT PRIMARY KEY,
       user_id TEXT NOT NULL,
@@ -1033,6 +1175,7 @@ export function initDatabase(customDbPath) {
     );
 
     CREATE INDEX IF NOT EXISTS idx_sessions_user_id ON sessions(user_id);
+    CREATE INDEX IF NOT EXISTS idx_sessions_expires_at ON sessions(expires_at);
 
     CREATE TABLE IF NOT EXISTS custom_questions (
       id TEXT PRIMARY KEY,
@@ -1051,13 +1194,20 @@ export function initDatabase(customDbPath) {
       china_textbook_path TEXT NOT NULL,
       china_textbook_url TEXT NOT NULL,
       difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
-      type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill')),
+      type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill', 'listening', 'speaking')),
       stem TEXT NOT NULL,
       options_json TEXT,
       answer TEXT NOT NULL,
       accepted_answers_json TEXT,
       explanation_json TEXT NOT NULL,
       knowledge_tag TEXT NOT NULL,
+      image_url TEXT,
+      image_caption TEXT,
+      svg_preset TEXT,
+      audio_url TEXT,
+      listening_text TEXT,
+      speaking_target TEXT,
+      speaking_phonetic TEXT,
       created_at TEXT NOT NULL,
       updated_at TEXT NOT NULL
     );
@@ -1068,9 +1218,110 @@ export function initDatabase(customDbPath) {
       ON custom_questions(grade, semester, subject);
   `);
 
+  migrateCustomQuestionsSchema(db);
   seedInitialData(db);
 
   return { db, dbPath };
+}
+
+function migrateCustomQuestionsSchema(db) {
+  const cols = db.prepare('PRAGMA table_info(custom_questions)').all();
+  const existingCols = new Set(cols.map((c) => c.name));
+  const newCols = [
+    'image_url',
+    'image_caption',
+    'svg_preset',
+    'audio_url',
+    'listening_text',
+    'speaking_target',
+    'speaking_phonetic',
+  ];
+
+  for (const col of newCols) {
+    if (!existingCols.has(col)) {
+      db.exec(`ALTER TABLE custom_questions ADD COLUMN ${col} TEXT;`);
+    }
+  }
+
+  const tableDef = db
+    .prepare("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'custom_questions'")
+    .get();
+  if (tableDef?.sql && !tableDef.sql.includes("'listening'")) {
+    db.exec('BEGIN');
+    try {
+      db.exec(`
+        CREATE TABLE custom_questions_migrated (
+          id TEXT PRIMARY KEY,
+          created_by TEXT NOT NULL,
+          created_by_name TEXT NOT NULL,
+          is_public INTEGER NOT NULL DEFAULT 1,
+          grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 6),
+          semester TEXT NOT NULL CHECK (semester IN ('upper', 'lower')),
+          subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english')),
+          unit_id TEXT NOT NULL,
+          unit_title TEXT NOT NULL,
+          edition_name TEXT NOT NULL,
+          volume_label TEXT NOT NULL,
+          page_range TEXT NOT NULL,
+          textbook_pdf_path TEXT NOT NULL,
+          china_textbook_path TEXT NOT NULL,
+          china_textbook_url TEXT NOT NULL,
+          difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
+          type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill', 'listening', 'speaking')),
+          stem TEXT NOT NULL,
+          options_json TEXT,
+          answer TEXT NOT NULL,
+          accepted_answers_json TEXT,
+          explanation_json TEXT NOT NULL,
+          knowledge_tag TEXT NOT NULL,
+          image_url TEXT,
+          image_caption TEXT,
+          svg_preset TEXT,
+          audio_url TEXT,
+          listening_text TEXT,
+          speaking_target TEXT,
+          speaking_phonetic TEXT,
+          created_at TEXT NOT NULL,
+          updated_at TEXT NOT NULL
+        );
+
+        INSERT INTO custom_questions_migrated (
+          id, created_by, created_by_name, is_public, grade, semester, subject,
+          unit_id, unit_title, edition_name, volume_label, page_range,
+          textbook_pdf_path, china_textbook_path, china_textbook_url,
+          difficulty, type, stem, options_json, answer, accepted_answers_json,
+          explanation_json, knowledge_tag,
+          image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
+          created_at, updated_at
+        )
+        SELECT
+          id, created_by, created_by_name, is_public, grade, semester, subject,
+          unit_id, unit_title, edition_name, volume_label, page_range,
+          textbook_pdf_path, china_textbook_path, china_textbook_url,
+          difficulty, type, stem, options_json, answer, accepted_answers_json,
+          explanation_json, knowledge_tag,
+          image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
+          created_at, updated_at
+        FROM custom_questions;
+
+        DROP TABLE custom_questions;
+        ALTER TABLE custom_questions_migrated RENAME TO custom_questions;
+
+        CREATE INDEX IF NOT EXISTS idx_custom_questions_visibility
+          ON custom_questions(is_public, created_by);
+        CREATE INDEX IF NOT EXISTS idx_custom_questions_filter
+          ON custom_questions(grade, semester, subject);
+      `);
+      db.exec('COMMIT');
+    } catch (err) {
+      try {
+        db.exec('ROLLBACK');
+      } catch {
+        // Ignore rollback error
+      }
+      throw err;
+    }
+  }
 }
 
 export function generateQuestionId() {

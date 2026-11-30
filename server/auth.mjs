@@ -1,25 +1,39 @@
 import crypto from 'node:crypto';
+import { promisify } from 'node:util';
 
+const scryptAsync = promisify(crypto.scrypt);
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 30; // 30 days
 
 /**
- * Hash a plaintext password with a 16-byte random hex salt using scrypt.
+ * Hash a plaintext password synchronously with a 16-byte random hex salt using scrypt.
+ * Intended only for one-time database seeding at startup.
  * @param {string} password
  * @returns {string}
  */
-export function hashPassword(password) {
+export function hashPasswordSync(password) {
   const salt = crypto.randomBytes(16).toString('hex');
   const derived = crypto.scryptSync(String(password), salt, 64).toString('hex');
   return `${salt}:${derived}`;
 }
 
 /**
- * Verify a plaintext password against a stored `${salt}:${hash}` string using timingSafeEqual.
+ * Hash a plaintext password asynchronously with a 16-byte random hex salt using scrypt.
+ * @param {string} password
+ * @returns {Promise<string>}
+ */
+export async function hashPassword(password) {
+  const salt = crypto.randomBytes(16).toString('hex');
+  const derived = await scryptAsync(String(password), salt, 64);
+  return `${salt}:${Buffer.from(derived).toString('hex')}`;
+}
+
+/**
+ * Verify a plaintext password asynchronously against a stored `${salt}:${hash}` string using timingSafeEqual.
  * @param {string} password
  * @param {string} storedHash
- * @returns {boolean}
+ * @returns {Promise<boolean>}
  */
-export function verifyPassword(password, storedHash) {
+export async function verifyPassword(password, storedHash) {
   if (typeof password !== 'string' || typeof storedHash !== 'string') {
     return false;
   }
@@ -30,7 +44,7 @@ export function verifyPassword(password, storedHash) {
 
   try {
     const expected = Buffer.from(keyHex, 'hex');
-    const actual = crypto.scryptSync(password, salt, expected.length);
+    const actual = Buffer.from(await scryptAsync(password, salt, expected.length));
     if (actual.length !== expected.length) return false;
     return crypto.timingSafeEqual(expected, actual);
   } catch {

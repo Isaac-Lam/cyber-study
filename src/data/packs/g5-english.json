@@ -159,6 +159,43 @@
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-mm1",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音，选出 Janet 的业余爱好是什么。",
+        "listeningText": "My name is Janet. My hobby is collecting stamps and reading books.",
+        "options": [
+          "A. Collecting stamps and reading books",
+          "B. Playing football",
+          "C. Swimming in the pool",
+          "D. Drawing cartoons"
+        ],
+        "answer": "A. Collecting stamps and reading books",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中的 hobby + doing 表达。",
+          "stepByStep": "录音清楚提到 \"My hobby is collecting stamps and reading books\"，因此选 A。",
+          "dailyExample": "谈论爱好时记得用 My hobby is + 动词-ing 形式。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g5-upper-english-u1-mm4",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "大声跟读下面谈论爱好的句子：",
+        "speakingTarget": "My hobby is taking photos of flowers.",
+        "speakingPhonetic": "/maɪ ˈhɒbi ɪz ˈteɪkɪŋ ˈfəʊtəʊz ɒv ˈflaʊəz/",
+        "answer": "My hobby is taking photos of flowers.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中动名词作表语的用法。",
+          "stepByStep": "taking photos 意为“拍照”，注意 photos 和 flowers 的复数尾音 /z/。",
+          "dailyExample": "花城广州四季鲜花盛开，去海心沙或云台花园拍照就可以用这句话！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=2-13"
       }
     ],
     "g5-upper-english-u2": [
@@ -313,6 +350,22 @@
           "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
           "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
           "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g5-upper-english-u2-mm3",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "跟读下面表达个人能力的句子：",
+        "speakingTarget": "I can swim very fast in the pool.",
+        "speakingPhonetic": "/aɪ kæn swɪm ˈveri fɑːst ɪn ðə puːl/",
+        "answer": "I can swim very fast in the pool.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中的 can + 动词原形。",
+          "stepByStep": "can 后接动词原形 swim，fast 读作 /fɑːst/，pool 长元音 /uː/ 拉饱满。",
+          "dailyExample": "用 I can... 向朋友介绍自己擅长的运动或才艺吧！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=14-25"
@@ -473,6 +526,28 @@
         },
         "knowledgeTag": "EN-CULTURE-GZ",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g5-upper-english-u3-mm5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图回答：图中呈现了怎样的天气？如果明天去公园，下列描述正确的是？",
+        "svgPreset": "en-weather-sunny",
+        "imageCaption": "晴朗天气示意图",
+        "options": [
+          "A. It is sunny and warm. We can fly a kite.",
+          "B. It is snowy and freezing.",
+          "C. It is rainy. Take an umbrella.",
+          "D. It is stormy at night."
+        ],
+        "answer": "A. It is sunny and warm. We can fly a kite.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】及天气词汇。",
+          "stepByStep": "图中太阳高照、晴空万里，表示晴朗温暖（sunny and warm），适合放风筝，选 A。",
+          "dailyExample": "出门前看看天气预报，用 It is sunny / cloudy / rainy 来练习天气表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=26-37"
       }
     ],
     "g5-upper-english-u4": [
@@ -629,6 +704,21 @@
           "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g5-upper-english-u4-mm2",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听录音，写出顾客想喝的饮品英文单词（如 coffee / tea / juice / milk）。",
+        "listeningText": "Waiter: What would you like to drink? Customer: A cup of hot tea, please.",
+        "answer": "tea",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】及点餐对话听辨。",
+          "stepByStep": "顾客回答 \"A cup of hot tea, please.\"，所以想喝的饮品是 tea。",
+          "dailyExample": "在广州喝早茶时，常会点一壶菊花茶或普洱茶（tea）配点心。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）五年级上册.pdf#page=38-49"
       }
     ],

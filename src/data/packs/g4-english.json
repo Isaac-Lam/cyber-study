@@ -159,6 +159,27 @@
         },
         "knowledgeTag": "EN-GRAMMAR-BE-PREP",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g4-upper-english-u1-mm1",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音，选出卧室里书桌的位置。",
+        "listeningText": "In my bedroom, there is a big desk near the window.",
+        "options": [
+          "A. Near the window",
+          "B. Under the bed",
+          "C. Behind the door",
+          "D. On the sofa"
+        ],
+        "answer": "A. Near the window",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】的听力理解。",
+          "stepByStep": "录音明确提到 \"there is a big desk near the window\"，near 表示在……附近，选 A。",
+          "dailyExample": "书桌放在窗边光线更好，用英语描述房间布局既实用又好记。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=2-13"
       }
     ],
     "g4-upper-english-u2": [
@@ -316,6 +337,22 @@
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g4-upper-english-u2-mm3",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "跟读下面欢迎朋友来家做客的句子：",
+        "speakingTarget": "Welcome to my house! Come in, please.",
+        "speakingPhonetic": "/ˈwelkəm tuː maɪ haʊs! kʌm ɪn, pliːz/",
+        "answer": "Welcome to my house! Come in, please.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】中的待客礼仪表达。",
+          "stepByStep": "Welcome to 连贯读出，house 结尾 /s/ 清辅音读清楚，Come in 可以连读。",
+          "dailyExample": "同学来家里玩时，热情地说一句 Welcome to my house!"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=14-25"
       }
     ],
     "g4-upper-english-u3": [
@@ -472,6 +509,59 @@
           "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-mm2",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听录音，写出新学校里一共有多少间教室（填写英文数字单词）。",
+        "listeningText": "Welcome to our new school! There are twenty classrooms in this building.",
+        "answer": "twenty",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】中的整十数字听写。",
+          "stepByStep": "录音说出 \"There are twenty classrooms in this building.\"，所以教室数量是 twenty。",
+          "dailyExample": "记住 20 是 twenty，30 是 thirty，注意拼写不要丢掉 w 或 y。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-mm4",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "大声跟读下面的校园介绍句：",
+        "speakingTarget": "Our library is next to the music room.",
+        "speakingPhonetic": "/ˈaʊə ˈlaɪbrəri ɪz nekst tuː ðə ˈmjuːzɪk ruːm/",
+        "answer": "Our library is next to the music room.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】中的 next to 表达。",
+          "stepByStep": "library 有三个音节 /ˈlaɪ-brə-ri/，next to 表示“紧挨着”。",
+          "dailyExample": "带客人参观校园时，可以用 next to、opposite 等介词指路。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g4-upper-english-u3-mm5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图造句：观察教室课桌示意图，下面哪句描述最符合画面？",
+        "svgPreset": "en-classroom-desk",
+        "imageCaption": "教室课桌与文具摆放图",
+        "options": [
+          "A. There is a book and a pencil on the desk.",
+          "B. There is an elephant under the desk.",
+          "C. There are five beds on the desk.",
+          "D. There is a car in the pencil."
+        ],
+        "answer": "A. There is a book and a pencil on the desk.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】中的就近原则与 on 的用法。",
+          "stepByStep": "图中有书本、铅笔和尺子放在课桌（desk）上，符合事实和语法的是 A。",
+          "dailyExample": "用 There is... on the desk 描述自己的书桌，练习就近原则！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）四年级上册.pdf#page=26-37"
       }
     ],

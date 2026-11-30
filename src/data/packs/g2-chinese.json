@@ -606,6 +606,28 @@
         },
         "knowledgeTag": "CH-POEM-RECITE",
         "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=43-56"
+      },
+      {
+        "id": "g2-upper-chinese-u4-mm1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图联诗：图中江面一叶小舟、远山连绵，最贴合下面哪句古诗的画面？",
+        "svgPreset": "cn-poem-boat",
+        "imageCaption": "江上小舟与远山诗意示意图",
+        "options": [
+          "A. 孤帆远影碧空尽，唯见长江天际流。",
+          "B. 墙角数枝梅，凌寒独自开。",
+          "C. 小荷才露尖尖角，早有蜻蜓立上头。",
+          "D. 忽如一夜春风来，千树万树梨花开。"
+        ],
+        "answer": "A. 孤帆远影碧空尽，唯见长江天际流。",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】的图文画面联想。",
+          "stepByStep": "画面中有孤单的帆船（孤帆）和江水天际，与李白《黄鹤楼送孟浩然之广陵》名句最契合。",
+          "dailyExample": "背古诗时在脑海里画一幅小画，记诗句又快又有画面感！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=43-56"
       }
     ],
     "g2-upper-chinese-u5": [

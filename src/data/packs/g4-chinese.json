@@ -150,6 +150,28 @@
         },
         "knowledgeTag": "CH-POEM-RECITE",
         "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
+      },
+      {
+        "id": "g4-upper-chinese-u1-mm1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图理解：观察校园图书馆阅读示意图，图中同学的做法体现了什么好习惯？",
+        "svgPreset": "cn-library-read",
+        "imageCaption": "校园图书馆静心阅读图",
+        "options": [
+          "A. 安静专心阅读，爱护公共图书",
+          "B. 在图书馆里大声喧哗追逐",
+          "C. 边吃零食边乱折书页",
+          "D. 只看封面不看内容"
+        ],
+        "answer": "A. 安静专心阅读，爱护公共图书",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】的图文主旨提炼。",
+          "stepByStep": "图中书架整齐、同学伏案静读，传达了安静专心阅读与爱护书籍的好习惯。",
+          "dailyExample": "周末去广州图书馆少儿部借书看书时，也要做到轻声慢步、专心阅读。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文四年级上册.pdf#page=2-15"
       }
     ],
     "g4-upper-chinese-u2": [

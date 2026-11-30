@@ -278,6 +278,28 @@
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=34-37"
+      },
+      {
+        "id": "g4-upper-math-u2-mm2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图计算：图中正方形的边长是 6 cm，它的周长是多少厘米？",
+        "svgPreset": "math-square-6",
+        "imageCaption": "边长6cm的正方形示意图",
+        "options": [
+          "A. 12 厘米",
+          "B. 24 厘米",
+          "C. 36 厘米",
+          "D. 18 厘米"
+        ],
+        "answer": "B. 24 厘米",
+        "explanation": {
+          "keyPointHint": "本题重点考查【平面图形周长、面积与三角形】中的正方形周长计算。",
+          "stepByStep": "正方形四条边相等，周长 = 边长 × 4 = 6 × 4 = 24（厘米）。",
+          "dailyExample": "注意分清周长（6×4=24 厘米）和面积（6×6=36 平方厘米），别算混啦！"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=34-37"
       }
     ],
     "g4-upper-math-u3": [
@@ -415,6 +437,22 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=38-46"
+      },
+      {
+        "id": "g4-upper-math-u3-mm1",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "看图求角：已知图中三角形的两个内角分别是 60° 和 50°，那么第三个角 ∠C = ____°。",
+        "svgPreset": "math-triangle-angle",
+        "imageCaption": "三角形内角和示意图",
+        "answer": "70",
+        "explanation": {
+          "keyPointHint": "本题重点考查【平面图形周长、面积与三角形】中的三角形内角和定理。",
+          "stepByStep": "三角形内角和是 180°，所以 ∠C = 180° - 60° - 50° = 70°。",
+          "dailyExample": "折一个三角尺或剪下三角形的三个角拼在一起，正好是一个 180° 的平角！"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=38-46"
       }
     ],

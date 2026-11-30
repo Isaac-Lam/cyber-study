@@ -225,7 +225,7 @@ export const CustomPracticePage: React.FC<CustomPracticePageProps> = ({
                 </span>
               </div>
               <p className="mt-1 text-xs text-on-surface-variant dark:text-dark-on-surface-variant">
-                汇集家长/教研在后台录入的云端自定义题目与本地导入的 JSON / CSV 题包，支持筛选随机抽题与手动点选组卷。
+                汇集家长/教研在后台录入的云端自定义题目与 AI 智能粘贴 / JSON / CSV 题包，支持按看图、听力、跟读等题型筛选抽题与手动组卷。
               </p>
             </div>
           </div>
@@ -258,7 +258,7 @@ export const CustomPracticePage: React.FC<CustomPracticePageProps> = ({
               className="stationery-btn-primary inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold"
             >
               <FolderUp className="h-3.5 w-3.5" strokeWidth={1.5} />
-              <span>导入 JSON/CSV</span>
+              <span>AI 模板 / 智能导入</span>
             </button>
           </div>
         </div>

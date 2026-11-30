@@ -47,7 +47,7 @@
       "label": "课文中心句与主旨理解",
       "subject": "chinese",
       "domain": "阅读理解",
-      "grades": [2, 3, 4, 5, 6],
+      "grades": [1, 2, 3, 4, 5, 6],
       "tip": "先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。"
     },
     "CH-RHETORIC-SENTENCE": {
@@ -63,7 +63,7 @@
       "label": "说明方法与科普阅读",
       "subject": "chinese",
       "domain": "阅读理解",
-      "grades": [4, 5, 6],
+      "grades": [1, 2, 4, 5, 6],
       "tip": "看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。"
     },
     "CH-CLASSICAL-TEXT": {
@@ -136,7 +136,7 @@
       "label": "长度、质量与人民币单位换算",
       "subject": "math",
       "domain": "常见的量",
-      "grades": [1, 2, 3, 4],
+      "grades": [1, 2, 3, 4, 5, 6],
       "tip": "1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。"
     },
     "MA-GEO-PLANE": {
@@ -193,7 +193,7 @@
       "label": "数字、颜色、文具与家庭词汇",
       "subject": "english",
       "domain": "基础词汇",
-      "grades": [1, 2, 3, 4],
+      "grades": [1, 2, 3, 4, 5, 6],
       "tip": "结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。"
     },
     "EN-GRAMMAR-BE-PREP": {
@@ -201,7 +201,7 @@
       "label": "be动词、There be 与方位介词",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [3, 4],
+      "grades": [2, 3, 4, 6],
       "tip": "There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。"
     },
     "EN-GRAMMAR-QUESTION": {
@@ -209,7 +209,7 @@
       "label": "疑问词与一般疑问句答语",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [2, 3, 4, 5],
+      "grades": [1, 2, 3, 4, 5],
       "tip": "Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。"
     },
     "EN-GRAMMAR-TENSE": {
@@ -225,7 +225,7 @@
       "label": "情态动词、动名词与固定搭配",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [4, 5, 6],
+      "grades": [1, 4, 5, 6],
       "tip": "can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。"
     },
     "EN-CULTURE-GZ": {
@@ -233,7 +233,7 @@
       "label": "广州特色文化与英语寓言",
       "subject": "english",
       "domain": "文化阅读",
-      "grades": [5, 6],
+      "grades": [1, 2, 5, 6],
       "tip": "结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。"
     }
   }

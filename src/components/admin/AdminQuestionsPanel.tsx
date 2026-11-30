@@ -6,6 +6,9 @@ import {
   Eye,
   EyeOff,
   FileUp,
+  Headphones,
+  Image as ImageIcon,
+  Mic,
   PencilLine,
   Plus,
   RefreshCw,
@@ -13,6 +16,7 @@ import {
   Tag,
   Trash2,
   UserCheck,
+  Volume2,
 } from 'lucide-react';
 import {
   DIFFICULTIES,
@@ -33,6 +37,7 @@ import type {
 export interface AdminQuestionsPanelProps {
   readonly questions: readonly QuestionItem[];
   readonly currentAccount: UserAccount;
+  readonly authToken?: string | null;
   readonly backendOnline: boolean;
   readonly isOfflineMode: boolean;
   readonly isRefreshing: boolean;
@@ -58,11 +63,14 @@ const QUESTION_TYPE_LABELS: Readonly<Record<QuestionItem['type'], string>> = {
   single: '单选',
   boolean: '判断',
   fill: '填空',
+  listening: '听力',
+  speaking: '跟读',
 };
 
 export const AdminQuestionsPanel: React.FC<AdminQuestionsPanelProps> = ({
   questions,
   currentAccount,
+  authToken,
   backendOnline,
   isOfflineMode,
   isRefreshing,
@@ -222,7 +230,7 @@ export const AdminQuestionsPanel: React.FC<AdminQuestionsPanelProps> = ({
             className="stationery-btn-primary inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold"
           >
             <FileUp className="h-3.5 w-3.5" strokeWidth={1.5} />
-            <span>批量导入 (JSON / CSV)</span>
+            <span>AI 模板 / 智能批量导入</span>
           </button>
 
           <button
@@ -262,6 +270,7 @@ export const AdminQuestionsPanel: React.FC<AdminQuestionsPanelProps> = ({
           <AdminQuestionForm
             editingQuestion={editingQuestion}
             defaultGrade={currentAccount.grade}
+            authToken={authToken}
             backendOnline={backendOnline}
             isAuthenticated={Boolean(currentAccount.isAuthenticated)}
             isSubmitting={isSubmittingForm}
@@ -403,6 +412,34 @@ export const AdminQuestionsPanel: React.FC<AdminQuestionsPanelProps> = ({
                       <span className="rounded-sm border border-surface-border dark:border-dark-surface-border bg-surface-muted/60 dark:bg-dark-surface-muted px-2 py-0.5 font-medium text-on-surface dark:text-dark-on-surface">
                         {QUESTION_TYPE_LABELS[q.type]} · {diffLabel}
                       </span>
+
+                      {(q.imageUrl || q.svgPreset) && (
+                        <span className="inline-flex items-center gap-1 rounded-sm border border-success/40 bg-success-container/60 dark:bg-dark-success-container/50 px-2 py-0.5 font-semibold text-success dark:text-dark-success">
+                          <ImageIcon className="h-3 w-3" strokeWidth={1.5} />
+                          <span>{q.imageUrl ? '配图' : '示意图'}</span>
+                        </span>
+                      )}
+
+                      {q.audioUrl && (
+                        <span className="inline-flex items-center gap-1 rounded-sm border border-primary/40 bg-primary-container/60 dark:bg-dark-primary-container/50 px-2 py-0.5 font-semibold text-primary dark:text-dark-success">
+                          <Volume2 className="h-3 w-3" strokeWidth={1.5} />
+                          <span>音频</span>
+                        </span>
+                      )}
+
+                      {q.type === 'listening' && !q.audioUrl && q.listeningText && (
+                        <span className="inline-flex items-center gap-1 rounded-sm border border-surface-border dark:border-dark-surface-border px-2 py-0.5 text-on-surface-variant dark:text-dark-on-surface-variant">
+                          <Headphones className="h-3 w-3" strokeWidth={1.5} />
+                          <span>语音朗读</span>
+                        </span>
+                      )}
+
+                      {q.type === 'speaking' && (
+                        <span className="inline-flex items-center gap-1 rounded-sm border border-primary/35 px-2 py-0.5 text-primary dark:text-dark-success">
+                          <Mic className="h-3 w-3" strokeWidth={1.5} />
+                          <span>口语跟读</span>
+                        </span>
+                      )}
 
                       <span className="inline-flex items-center gap-1 rounded-sm border border-surface-border dark:border-dark-surface-border px-2 py-0.5 text-on-surface-variant dark:text-dark-on-surface-variant">
                         <Tag

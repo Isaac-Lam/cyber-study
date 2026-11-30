@@ -10,6 +10,7 @@ import {
   loginApi,
   logoutApi,
   registerApi,
+  setApiUnauthorizedHandler,
   setStoredAuthToken,
   syncUserApi,
   updateCustomQuestionApi,
@@ -20,8 +21,13 @@ import {
   getVolumeLabel,
 } from '../data/curriculumData';
 import { getTodayKey, INITIAL_DEMO_ACCOUNTS } from '../data/mockData';
-import { checkQuestionAnswer, generateQuizQuestions } from '../data/questionBank';
+import {
+  checkQuestionAnswer,
+  ensureGradePacksLoaded,
+  generateQuizQuestionsAsync,
+} from '../data/questionBank';
 import type {
+  DailyAccuracyPoint,
   ExamRecord,
   GradeNumber,
   MistakeEntry,
@@ -132,6 +138,53 @@ function loadLocalCustomQuestions(): readonly QuestionItem[] {
   return [];
 }
 
+const WEEKDAY_LABELS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'] as const;
+
+function parseDateKeyUtcMs(key: string): number | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(key);
+  if (!m) return null;
+  return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+}
+
+function formatDateLabels(utcMs: number): { readonly dateLabel: string; readonly dayLabel: string } {
+  const d = new Date(utcMs);
+  const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
+  const dd = String(d.getUTCDate()).padStart(2, '0');
+  return {
+    dateLabel: `${mm}-${dd}`,
+    dayLabel: WEEKDAY_LABELS[d.getUTCDay()],
+  };
+}
+
+function rotateWeeklyTrend(
+  trend: readonly DailyAccuracyPoint[],
+  lastPracticeDate: string,
+  todayKey: string
+): readonly DailyAccuracyPoint[] {
+  if (lastPracticeDate === todayKey || trend.length === 0) return trend;
+  const todayMs = parseDateKeyUtcMs(todayKey);
+  const lastMs = parseDateKeyUtcMs(lastPracticeDate);
+  if (todayMs === null || lastMs === null || todayMs <= lastMs) return trend;
+
+  const diffDays = Math.min(7, Math.max(1, Math.round((todayMs - lastMs) / 86400000)));
+  const kept = trend.slice(diffDays);
+  const appended: DailyAccuracyPoint[] = [];
+  for (let i = diffDays - 1; i >= 0; i--) {
+    const slotMs = todayMs - i * 86400000;
+    const labels = formatDateLabels(slotMs);
+    appended.push({
+      dateLabel: labels.dateLabel,
+      dayLabel: labels.dayLabel,
+      chinese: 0,
+      math: 0,
+      english: 0,
+      overall: 0,
+      count: 0,
+    });
+  }
+  return [...kept, ...appended];
+}
+
 export function useStudyStore() {
   const [state, setState] = useState<StoredAccountsState>(() =>
     loadInitialAccountsState()
@@ -159,7 +212,15 @@ export function useStudyStore() {
   const cloudAccountRef = useRef<UserAccount | null>(null);
   const authTokenRef = useRef<string | null>(authToken);
   const backendOnlineRef = useRef<boolean>(false);
-  const syncInFlightCountRef = useRef<number>(0);
+  const authGenRef = useRef<number>(0);
+  const toastTimerRef = useRef<number | null>(null);
+  const pendingSyncRef = useRef<{ readonly account: UserAccount; readonly gen: number } | null>(null);
+  const syncLoopActiveRef = useRef<boolean>(false);
+  const activeQuizRef = useRef<QuizSession | null>(activeQuiz);
+
+  useEffect(() => {
+    activeQuizRef.current = activeQuiz;
+  }, [activeQuiz]);
 
   useEffect(() => {
     authTokenRef.current = authToken;
@@ -237,11 +298,44 @@ export function useStudyStore() {
   }, [localCustomQuestions]);
 
   const showToast = useCallback((msg: string) => {
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+    }
     setToastMessage(msg);
-    window.setTimeout(() => {
+    toastTimerRef.current = window.setTimeout(() => {
+      toastTimerRef.current = null;
       setToastMessage((curr) => (curr === msg ? null : curr));
     }, 3200);
   }, []);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
+    };
+  }, []);
+
+  const clearExpiredAuth = useCallback(() => {
+    if (!authTokenRef.current && !cloudAccountRef.current) return;
+    authGenRef.current += 1;
+    pendingSyncRef.current = null;
+    clearStoredAuthToken();
+    authTokenRef.current = null;
+    setAuthToken(null);
+    cloudAccountRef.current = null;
+    setCloudAccount(null);
+    showToast('云端登录凭证已失效，已切换回本地模式');
+  }, [showToast]);
+
+  useEffect(() => {
+    setApiUnauthorizedHandler(clearExpiredAuth);
+    return () => setApiUnauthorizedHandler(null);
+  }, [clearExpiredAuth]);
+
+  useEffect(() => {
+    void ensureGradePacksLoaded(currentAccount.grade);
+  }, [currentAccount.grade]);
 
   const refreshCustomQuestions = useCallback(
     async (tokenOverride?: string | null) => {
@@ -263,18 +357,21 @@ export function useStudyStore() {
     []
   );
 
-  // Probe backend health, custom questions, and current auth session on mount
+  // Probe backend health, custom questions, and current auth session in parallel on mount
   useEffect(() => {
     let cancelled = false;
     const bootstrapBackend = async () => {
       const storedToken = getStoredAuthToken();
-      const [healthRes, customRes] = await Promise.all([
+      const [healthRes, customRes, meRes] = await Promise.all([
         checkApiHealth(),
         fetchCustomQuestionsApi(storedToken),
+        storedToken ? fetchMeApi(storedToken) : Promise.resolve(null),
       ]);
       if (cancelled) return;
 
-      const online = Boolean((healthRes.ok && healthRes.data.ok) || customRes.ok);
+      const online = Boolean(
+        (healthRes.ok && healthRes.data.ok) || customRes.ok || (meRes && meRes.ok)
+      );
       backendOnlineRef.current = online;
       setBackendOnline(online);
 
@@ -282,13 +379,8 @@ export function useStudyStore() {
         setBackendCustomQuestions(customRes.data.questions);
       }
 
-      if (storedToken) {
-        const meRes = await fetchMeApi(storedToken);
-        if (cancelled) return;
-
+      if (meRes) {
         if (meRes.ok) {
-          backendOnlineRef.current = true;
-          setBackendOnline(true);
           cloudAccountRef.current = meRes.data.account;
           setCloudAccount(meRes.data.account);
           setActiveQuiz((curr) => curr ?? loadActiveQuizDraft(meRes.data.account.id));
@@ -312,34 +404,46 @@ export function useStudyStore() {
   }, []);
 
   const syncCloudAccount = useCallback(
-    async (accountToSync: UserAccount, tokenOverride?: string | null) => {
-      const token = tokenOverride ?? authTokenRef.current;
+    async (accountToSync: UserAccount) => {
+      const token = authTokenRef.current;
       if (!token) return;
 
-      syncInFlightCountRef.current += 1;
+      pendingSyncRef.current = { account: accountToSync, gen: authGenRef.current };
+      if (syncLoopActiveRef.current) return;
+
+      syncLoopActiveRef.current = true;
       setIsSyncing(true);
+      try {
+        while (pendingSyncRef.current) {
+          const next = pendingSyncRef.current;
+          pendingSyncRef.current = null;
+          const activeToken = authTokenRef.current;
+          if (!activeToken || next.gen !== authGenRef.current) {
+            continue;
+          }
 
-      const res = await syncUserApi(accountToSync, token);
+          const res = await syncUserApi(next.account, activeToken);
+          if (next.gen !== authGenRef.current) {
+            continue;
+          }
 
-      syncInFlightCountRef.current = Math.max(0, syncInFlightCountRef.current - 1);
-      setIsSyncing(syncInFlightCountRef.current > 0);
-
-      if (res.ok) {
-        backendOnlineRef.current = true;
-        setBackendOnline(true);
-      } else if (res.offline) {
-        backendOnlineRef.current = false;
-        setBackendOnline(false);
-      } else if (res.status === 401 || res.status === 403) {
-        clearStoredAuthToken();
-        authTokenRef.current = null;
-        setAuthToken(null);
-        cloudAccountRef.current = null;
-        setCloudAccount(null);
-        showToast('云端登录凭证已失效，已切换回本地模式');
+          if (res.ok) {
+            backendOnlineRef.current = true;
+            setBackendOnline(true);
+          } else if (res.offline) {
+            backendOnlineRef.current = false;
+            setBackendOnline(false);
+          } else if (res.status === 401 || res.status === 403) {
+            pendingSyncRef.current = null;
+            break;
+          }
+        }
+      } finally {
+        syncLoopActiveRef.current = false;
+        setIsSyncing(false);
       }
     },
-    [showToast]
+    []
   );
 
   const updateCurrentAccount = useCallback(
@@ -376,6 +480,8 @@ export function useStudyStore() {
       }
 
       const { token, account } = res.data;
+      authGenRef.current += 1;
+      pendingSyncRef.current = null;
       setStoredAuthToken(token);
       authTokenRef.current = token;
       setAuthToken(token);
@@ -413,6 +519,8 @@ export function useStudyStore() {
       }
 
       const { token, account } = res.data;
+      authGenRef.current += 1;
+      pendingSyncRef.current = null;
       setStoredAuthToken(token);
       authTokenRef.current = token;
       setAuthToken(token);
@@ -431,6 +539,8 @@ export function useStudyStore() {
   );
 
   const logoutAccount = useCallback(async () => {
+    authGenRef.current += 1;
+    pendingSyncRef.current = null;
     const existingToken = authTokenRef.current;
     if (existingToken) {
       void logoutApi(existingToken);
@@ -565,7 +675,11 @@ export function useStudyStore() {
       const isBackendQuestion = backendCustomQuestions.some(
         (q) => q.id === questionId
       );
-      if (isBackendQuestion && backendOnlineRef.current) {
+      if (isBackendQuestion) {
+        if (!backendOnlineRef.current) {
+          showToast('当前处于离线模式，暂无法删除云端题库题目');
+          return;
+        }
         const token = authTokenRef.current;
         if (!token) {
           showToast('请先登录家长或管理员账号后再删除云端题目');
@@ -576,17 +690,17 @@ export function useStudyStore() {
           if (res.offline) {
             backendOnlineRef.current = false;
             setBackendOnline(false);
+            showToast('当前处于离线模式，暂无法删除云端题库题目');
           } else {
             showToast(res.error);
-            return;
           }
-        } else {
-          setBackendCustomQuestions((prev) =>
-            prev.filter((q) => q.id !== questionId)
-          );
-          showToast('已从云端题库删除该题目');
           return;
         }
+        setBackendCustomQuestions((prev) =>
+          prev.filter((q) => q.id !== questionId)
+        );
+        showToast('已从云端题库删除该题目');
+        return;
       }
 
       setLocalCustomQuestions((prev) => prev.filter((q) => q.id !== questionId));
@@ -606,6 +720,8 @@ export function useStudyStore() {
 
   const switchAccount = useCallback(
     (accountId: string) => {
+      authGenRef.current += 1;
+      pendingSyncRef.current = null;
       if (cloudAccountRef.current) {
         const existingToken = authTokenRef.current;
         if (existingToken) {
@@ -637,6 +753,8 @@ export function useStudyStore() {
       readonly role: UserRole;
       readonly avatarEmoji: string;
     }) => {
+      authGenRef.current += 1;
+      pendingSyncRef.current = null;
       if (cloudAccountRef.current) {
         clearStoredAuthToken();
         authTokenRef.current = null;
@@ -711,10 +829,14 @@ export function useStudyStore() {
   );
 
   const startSyncQuiz = useCallback(
-    (config: QuizConfig) => {
+    async (config: QuizConfig): Promise<QuizSession | null> => {
       const practiceMode: PracticeMode = config.practiceMode ?? 'instant';
       const normalizedConfig: QuizConfig = { ...config, practiceMode };
-      const questions = generateQuizQuestions(normalizedConfig, customQuestions);
+      const questions = await generateQuizQuestionsAsync(normalizedConfig, customQuestions);
+      if (questions.length === 0) {
+        showToast('当前所选章节暂无可用题目，请重新选择章节或导入自定义题目');
+        return null;
+      }
       const session: QuizSession = {
         id: `quiz-${Date.now()}`,
         config: normalizedConfig,
@@ -729,10 +851,11 @@ export function useStudyStore() {
         checkedIds: [],
       };
       submittedQuizIdRef.current = null;
+      activeQuizRef.current = session;
       setActiveQuiz(session);
       return session;
     },
-    [customQuestions]
+    [customQuestions, showToast]
   );
 
   const startMistakeRetryQuiz = useCallback(
@@ -870,145 +993,161 @@ export function useStudyStore() {
     showToast('已放弃未完成的答卷草稿');
   }, [showToast]);
 
-  const tickQuizTimer = useCallback(() => {
+  const setQuizElapsedSeconds = useCallback((elapsedSeconds: number) => {
+    const safeSeconds = Math.max(0, Math.floor(elapsedSeconds));
     setActiveQuiz((prev) => {
-      if (!prev || prev.submitted) return prev;
-      return { ...prev, elapsedSeconds: prev.elapsedSeconds + 1 };
+      if (!prev || prev.submitted || prev.elapsedSeconds === safeSeconds) return prev;
+      return { ...prev, elapsedSeconds: safeSeconds };
     });
   }, []);
 
-  const submitActiveQuiz = useCallback(() => {
-    if (!activeQuiz || activeQuiz.submitted) return;
-    if (submittedQuizIdRef.current === activeQuiz.id) return;
-    submittedQuizIdRef.current = activeQuiz.id;
+  const submitActiveQuiz = useCallback(
+    (elapsedSecondsOverride?: number) => {
+      const quiz = activeQuizRef.current;
+      if (!quiz || quiz.submitted) return;
+      if (submittedQuizIdRef.current === quiz.id) return;
+      submittedQuizIdRef.current = quiz.id;
 
-    const gradedItems = activeQuiz.questions.map((q) => {
-      const userAnswer = activeQuiz.answers[q.id] ?? '';
-      const isCorrect = checkQuestionAnswer(q, userAnswer);
-      return { question: q, userAnswer, isCorrect };
-    });
+      const finalElapsedSeconds = Math.max(
+        1,
+        Math.floor(elapsedSecondsOverride ?? quiz.elapsedSeconds)
+      );
 
-    const correctCount = gradedItems.filter((item) => item.isCorrect).length;
-    const totalCount = gradedItems.length;
-    const score = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : 0;
-    const nowIso = new Date().toISOString();
-
-    const unitTitles = Array.from(
-      new Set(
-        activeQuiz.config.unitIds
-          .map((id) => getUnitById(id)?.title)
-          .filter((t): t is string => Boolean(t))
-      )
-    );
-
-    const newRecord: ExamRecord = {
-      id: `rec-${Date.now()}`,
-      createdAt: nowIso,
-      grade: activeQuiz.config.grade,
-      semester: activeQuiz.config.semester,
-      subject: activeQuiz.config.subject,
-      editionName: getSubjectEditionForGrade(
-        activeQuiz.config.subject,
-        activeQuiz.config.grade
-      ),
-      volumeLabel: getVolumeLabel(
-        activeQuiz.config.grade,
-        activeQuiz.config.semester
-      ),
-      unitTitles:
-        unitTitles.length > 0
-          ? unitTitles
-          : Array.from(new Set(activeQuiz.questions.map((q) => q.unitTitle))),
-      difficulty: activeQuiz.config.difficulty,
-      mode: activeQuiz.config.mode,
-      practiceMode:
-        activeQuiz.practiceMode ?? activeQuiz.config.practiceMode ?? 'instant',
-      totalCount,
-      correctCount,
-      score,
-      durationSeconds: Math.max(1, activeQuiz.elapsedSeconds),
-      items: gradedItems,
-    };
-
-    setActiveQuiz((prev) =>
-      prev
-        ? {
-            ...prev,
-            submitted: true,
-            submittedAt: Date.now(),
-            score,
-            correctCount,
-          }
-        : null
-    );
-
-    updateCurrentAccount((acc) => {
-      const todayKey = getTodayKey();
-      const mistakeMap = new Map<string, MistakeEntry>();
-      for (const m of acc.mistakes) {
-        mistakeMap.set(m.questionId, m);
-      }
-
-      for (const item of gradedItems) {
-        if (!item.isCorrect) {
-          const existing = mistakeMap.get(item.question.id);
-          mistakeMap.set(item.question.id, {
-            questionId: item.question.id,
-            question: item.question,
-            wrongCount: (existing?.wrongCount ?? 0) + 1,
-            lastWrongAnswer: item.userAnswer || '未作答',
-            lastWrongAt: nowIso,
-            mastered: false,
-          });
-        }
-      }
-
-      const updatedTrend = acc.weeklyTrend.map((point, idx) => {
-        if (idx !== acc.weeklyTrend.length - 1) return point;
-        const subjectKey = activeQuiz.config.subject;
-        const prevVal = point[subjectKey];
-        const nextSubjectVal =
-          prevVal > 0 ? Math.round((prevVal + score) / 2) : score;
-        const nextPoint = {
-          ...point,
-          [subjectKey]: nextSubjectVal,
-          count: point.count + totalCount,
-        };
-        const activeVals = [nextPoint.chinese, nextPoint.math, nextPoint.english].filter(
-          (v) => v > 0
-        );
-        const overall =
-          activeVals.length > 0
-            ? Math.round(activeVals.reduce((s, v) => s + v, 0) / activeVals.length)
-            : score;
-        return { ...nextPoint, overall };
+      const gradedItems = quiz.questions.map((q) => {
+        const userAnswer = quiz.answers[q.id] ?? '';
+        const isCorrect = checkQuestionAnswer(q, userAnswer);
+        return { question: q, userAnswer, isCorrect };
       });
 
-      const isNewDay = acc.lastPracticeDate !== todayKey;
+      const correctCount = gradedItems.filter((item) => item.isCorrect).length;
+      const totalCount = gradedItems.length;
+      const score = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : 0;
+      const nowIso = new Date().toISOString();
 
-      return {
-        ...acc,
-        streakDays: isNewDay ? acc.streakDays + 1 : Math.max(1, acc.streakDays),
-        todayAnsweredCount: isNewDay
-          ? totalCount
-          : acc.todayAnsweredCount + totalCount,
-        lastPracticeDate: todayKey,
-        records: [newRecord, ...acc.records],
-        mistakes: Array.from(mistakeMap.values()).sort(
-          (a, b) =>
-            new Date(b.lastWrongAt).getTime() - new Date(a.lastWrongAt).getTime()
+      const unitTitles = Array.from(
+        new Set(
+          quiz.config.unitIds
+            .map((id) => getUnitById(id)?.title)
+            .filter((t): t is string => Boolean(t))
+        )
+      );
+
+      const newRecord: ExamRecord = {
+        id: `rec-${Date.now()}`,
+        createdAt: nowIso,
+        grade: quiz.config.grade,
+        semester: quiz.config.semester,
+        subject: quiz.config.subject,
+        editionName: getSubjectEditionForGrade(
+          quiz.config.subject,
+          quiz.config.grade
         ),
-        weeklyTrend: updatedTrend,
+        volumeLabel: getVolumeLabel(
+          quiz.config.grade,
+          quiz.config.semester
+        ),
+        unitTitles:
+          unitTitles.length > 0
+            ? unitTitles
+            : Array.from(new Set(quiz.questions.map((q) => q.unitTitle))),
+        difficulty: quiz.config.difficulty,
+        mode: quiz.config.mode,
+        practiceMode:
+          quiz.practiceMode ?? quiz.config.practiceMode ?? 'instant',
+        totalCount,
+        correctCount,
+        score,
+        durationSeconds: finalElapsedSeconds,
+        items: gradedItems,
       };
-    });
 
-    const wrongCount = totalCount - correctCount;
-    if (wrongCount > 0) {
-      showToast(`批改完成！本次 ${score} 分，${wrongCount} 道错题已自动收进错题本`);
-    } else {
-      showToast(`太棒啦！全对满分 ${score} 分！`);
-    }
-  }, [activeQuiz, updateCurrentAccount, showToast]);
+      setActiveQuiz((prev) =>
+        prev
+          ? {
+              ...prev,
+              elapsedSeconds: finalElapsedSeconds,
+              submitted: true,
+              submittedAt: Date.now(),
+              score,
+              correctCount,
+            }
+          : null
+      );
+
+      updateCurrentAccount((acc) => {
+        const todayKey = getTodayKey();
+        const mistakeMap = new Map<string, MistakeEntry>();
+        for (const m of acc.mistakes) {
+          mistakeMap.set(m.questionId, m);
+        }
+
+        for (const item of gradedItems) {
+          if (!item.isCorrect) {
+            const existing = mistakeMap.get(item.question.id);
+            mistakeMap.set(item.question.id, {
+              questionId: item.question.id,
+              question: item.question,
+              wrongCount: (existing?.wrongCount ?? 0) + 1,
+              lastWrongAnswer: item.userAnswer || '未作答',
+              lastWrongAt: nowIso,
+              mastered: false,
+            });
+          }
+        }
+
+        const rotatedTrend = rotateWeeklyTrend(
+          acc.weeklyTrend,
+          acc.lastPracticeDate,
+          todayKey
+        );
+        const updatedTrend = rotatedTrend.map((point, idx) => {
+          if (idx !== rotatedTrend.length - 1) return point;
+          const subjectKey = quiz.config.subject;
+          const prevVal = point[subjectKey];
+          const nextSubjectVal =
+            prevVal > 0 ? Math.round((prevVal + score) / 2) : score;
+          const nextPoint = {
+            ...point,
+            [subjectKey]: nextSubjectVal,
+            count: point.count + totalCount,
+          };
+          const activeVals = [nextPoint.chinese, nextPoint.math, nextPoint.english].filter(
+            (v) => v > 0
+          );
+          const overall =
+            activeVals.length > 0
+              ? Math.round(activeVals.reduce((s, v) => s + v, 0) / activeVals.length)
+              : score;
+          return { ...nextPoint, overall };
+        });
+
+        const isNewDay = acc.lastPracticeDate !== todayKey;
+
+        return {
+          ...acc,
+          streakDays: isNewDay ? acc.streakDays + 1 : Math.max(1, acc.streakDays),
+          todayAnsweredCount: isNewDay
+            ? totalCount
+            : acc.todayAnsweredCount + totalCount,
+          lastPracticeDate: todayKey,
+          records: [newRecord, ...acc.records],
+          mistakes: Array.from(mistakeMap.values()).sort(
+            (a, b) =>
+              new Date(b.lastWrongAt).getTime() - new Date(a.lastWrongAt).getTime()
+          ),
+          weeklyTrend: updatedTrend,
+        };
+      });
+
+      const wrongCount = totalCount - correctCount;
+      if (wrongCount > 0) {
+        showToast(`批改完成！本次 ${score} 分，${wrongCount} 道错题已自动收进错题本`);
+      } else {
+        showToast(`太棒啦！全对满分 ${score} 分！`);
+      }
+    },
+    [updateCurrentAccount, showToast]
+  );
 
   const markMistakeMastered = useCallback(
     (questionId: string) => {
@@ -1053,7 +1192,7 @@ export function useStudyStore() {
     toggleQuizFlag,
     markQuizQuestionChecked,
     discardActiveQuiz,
-    tickQuizTimer,
+    setQuizElapsedSeconds,
     submitActiveQuiz,
     markMistakeMastered,
   } as const;

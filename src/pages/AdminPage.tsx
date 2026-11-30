@@ -373,6 +373,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
           <AdminQuestionsPanel
             questions={customQuestions}
             currentAccount={currentAccount}
+            authToken={authToken}
             backendOnline={backendOnline}
             isOfflineMode={isOfflineLocalSession}
             isRefreshing={isRefreshingQuestions}

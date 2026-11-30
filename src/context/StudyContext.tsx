@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { createContext, useCallback, useContext, useMemo, useState } from 'react';
 import { useStudyStore } from '../hooks/useStudyStore';
 import { useTheme } from '../hooks/useTheme';
 
@@ -30,19 +30,41 @@ export const StudyProvider: React.FC<StudyProviderProps> = ({ children }) => {
   const [isAccountModalOpen, setAccountModalOpen] = useState(false);
   const [isImportModalOpen, setImportModalOpen] = useState(false);
 
-  const value: StudyContextValue = {
-    ...store,
-    ...themeState,
-    isParentModalOpen,
-    openParentModal: () => setParentModalOpen(true),
-    closeParentModal: () => setParentModalOpen(false),
-    isAccountModalOpen,
-    openAccountModal: () => setAccountModalOpen(true),
-    closeAccountModal: () => setAccountModalOpen(false),
-    isImportModalOpen,
-    openImportModal: () => setImportModalOpen(true),
-    closeImportModal: () => setImportModalOpen(false),
-  };
+  const openParentModal = useCallback(() => setParentModalOpen(true), []);
+  const closeParentModal = useCallback(() => setParentModalOpen(false), []);
+  const openAccountModal = useCallback(() => setAccountModalOpen(true), []);
+  const closeAccountModal = useCallback(() => setAccountModalOpen(false), []);
+  const openImportModal = useCallback(() => setImportModalOpen(true), []);
+  const closeImportModal = useCallback(() => setImportModalOpen(false), []);
+
+  const value = useMemo<StudyContextValue>(
+    () => ({
+      ...store,
+      ...themeState,
+      isParentModalOpen,
+      openParentModal,
+      closeParentModal,
+      isAccountModalOpen,
+      openAccountModal,
+      closeAccountModal,
+      isImportModalOpen,
+      openImportModal,
+      closeImportModal,
+    }),
+    [
+      store,
+      themeState,
+      isParentModalOpen,
+      openParentModal,
+      closeParentModal,
+      isAccountModalOpen,
+      openAccountModal,
+      closeAccountModal,
+      isImportModalOpen,
+      openImportModal,
+      closeImportModal,
+    ]
+  );
 
   return <StudyContext.Provider value={value}>{children}</StudyContext.Provider>;
 };

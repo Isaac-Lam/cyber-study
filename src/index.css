@@ -156,8 +156,23 @@ body.quiz-focus-mode main {
     color: #1e2220 !important;
     border-color: #dfd9ce !important;
     box-shadow: none !important;
+  }
+
+  article,
+  .print-card {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  figure {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  figure img,
+  figure svg {
+    max-height: 55mm;
+    width: auto;
   }
 
   .dark .text-on-surface,
@@ -194,7 +209,11 @@ body.quiz-focus-mode main {
     box-shadow: none !important;
   }
 
-  [role='dialog'] {
+  [role='dialog']:not([data-print-modal='true']) {
+    display: none !important;
+  }
+
+  [role='dialog'][data-print-modal='true'] {
     position: static !important;
     inset: auto !important;
     background: #ffffff !important;
@@ -202,7 +221,7 @@ body.quiz-focus-mode main {
     display: block !important;
   }
 
-  [role='dialog'] > div {
+  [role='dialog'][data-print-modal='true'] > div {
     max-height: none !important;
     max-width: 100% !important;
     overflow: visible !important;
@@ -210,7 +229,7 @@ body.quiz-focus-mode main {
     border: none !important;
   }
 
-  [role='dialog'] .overflow-y-auto {
+  [role='dialog'][data-print-modal='true'] .overflow-y-auto {
     overflow: visible !important;
   }
 }

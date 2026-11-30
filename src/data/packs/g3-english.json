@@ -160,6 +160,22 @@
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
+      },
+      {
+        "id": "g3-upper-english-u1-mm3",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "跟读下面礼貌问候的句子：",
+        "speakingTarget": "How are you today?",
+        "speakingPhonetic": "/haʊ ɑː juː təˈdeɪ/",
+        "answer": "How are you today?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】的流利口语。",
+          "stepByStep": "读出一般疑问/特殊疑问的自然语调，today 重音在第二音节 /deɪ/。",
+          "dailyExample": "见到好朋友时问一句 How are you today?，对方可以回答 Fine, thank you!"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13"
       }
     ],
     "g3-upper-english-u2": [
@@ -317,6 +333,49 @@
           "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
         },
         "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-mm1",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音，选出 Ben 向妈妈介绍的新朋友是谁。",
+        "listeningText": "Mum, this is my new friend, Mike. He is from Guangzhou.",
+        "options": [
+          "A. Mike",
+          "B. Ben",
+          "C. Amy",
+          "D. Tom"
+        ],
+        "answer": "A. Mike",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】中的介绍用语 This is...。",
+          "stepByStep": "录音说 \"this is my new friend, Mike\"，说明新朋友的名字是 Mike。",
+          "dailyExample": "带好朋友回家做客时，可以用 Mum, this is my friend... 向家人介绍。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
+      },
+      {
+        "id": "g3-upper-english-u2-mm5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图选词：水果篮里红彤彤的圆形水果是什么？",
+        "svgPreset": "en-fruit-basket",
+        "imageCaption": "水果篮英文词汇示意图",
+        "options": [
+          "A. apple",
+          "B. banana",
+          "C. grape",
+          "D. pear"
+        ],
+        "answer": "A. apple",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】中的常见水果词汇。",
+          "stepByStep": "图片篮子里有红色的苹果（apple）和黄色的香蕉等，红彤彤的水果是 apple。",
+          "dailyExample": "去广州超市买水果时，试着用英文说出 apple, banana, orange 的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25"
       }
     ],
@@ -476,6 +535,22 @@
         },
         "knowledgeTag": "EN-GRAMMAR-BE-PREP",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
+      },
+      {
+        "id": "g3-upper-english-u3-mm4",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "大声跟读下面的指令句：",
+        "speakingTarget": "Touch your nose and wash your hands.",
+        "speakingPhonetic": "/tʌtʃ jɔː nəʊz ænd wɒʃ jɔː hændz/",
+        "answer": "Touch your nose and wash your hands.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】中的祈使句表达。",
+          "stepByStep": "注意 touch 和 wash 的发音区别，以及 hands 结尾的 /dz/ 复数音。",
+          "dailyExample": "饭前洗手时，可以边做动作边念 Wash your hands!"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=26-37"
       }
     ],
     "g3-upper-english-u4": [
@@ -631,6 +706,27 @@
           "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（some + 可数名词复数）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
           "stepByStep": "some 后面接可数名词复数（grapes）或不可数名词！",
           "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"
+      },
+      {
+        "id": "g3-upper-english-u4-mm2",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听录音，选出对 \"Who is that lady?\" 的正确回答。",
+        "listeningText": "Who is that lady in red? She is my English teacher, Miss White.",
+        "options": [
+          "A. She is my English teacher.",
+          "B. He is my brother.",
+          "C. It is a pencil.",
+          "D. I am nine."
+        ],
+        "answer": "A. She is my English teacher.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】中的 Who 问句。",
+          "stepByStep": "问句用 Who 询问女士（lady）的身份，录音回答她是英语老师 Miss White，选 A。",
+          "dailyExample": "看到不认识的阿姨或老师，可用 Who is that lady? 礼貌询问。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=38-49"

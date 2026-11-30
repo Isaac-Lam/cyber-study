@@ -59,9 +59,7 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
 
   useEffect(() => {
     const paramTag = searchParams.get('tag');
-    if (paramTag) {
-      setTagFilter(paramTag);
-    }
+    setTagFilter(paramTag ?? 'all');
   }, [searchParams]);
 
   const availableUnits = useMemo(() => {

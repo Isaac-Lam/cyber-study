@@ -298,6 +298,28 @@
         },
         "knowledgeTag": "CH-POEM-RECITE",
         "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
+      },
+      {
+        "id": "g3-upper-chinese-u2-mm1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图选词：金秋丰收图里，最适合用来形容图上谷物饱满景象的四字词语是？",
+        "svgPreset": "cn-autumn-harvest",
+        "imageCaption": "金秋稻谷丰收示意图",
+        "options": [
+          "A. 五谷丰登",
+          "B. 桃红柳绿",
+          "C. 鹅毛大雪",
+          "D. 骄阳似火"
+        ],
+        "answer": "A. 五谷丰登",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】中的四季成语积累。",
+          "stepByStep": "金黄的稻穗和丰收场景对应描写秋天的成语“五谷丰登”，故选 A。",
+          "dailyExample": "写秋游作文时，用上“五谷丰登、秋高气爽”，文章会更有文采。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26"
       }
     ],
     "g3-upper-chinese-u3": [

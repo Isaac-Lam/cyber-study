@@ -24,6 +24,7 @@ export const RecordReviewModal: React.FC<RecordReviewModalProps> = ({
       role="dialog"
       aria-modal="true"
       aria-label="原卷与解析回看"
+      data-print-modal="true"
       className="fixed inset-0 z-50 flex items-center justify-center bg-on-surface/50 dark:bg-dark-background/80 p-3 md:p-6"
     >
       <div className="flex max-h-[90vh] w-full max-w-4xl flex-col overflow-hidden rounded-lg border-[1.5px] border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-background shadow-keycap dark:shadow-keycap-dark animate-ink-fade">

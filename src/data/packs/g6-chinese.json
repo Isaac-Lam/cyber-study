@@ -588,6 +588,28 @@
         },
         "knowledgeTag": "CH-READ-CENTRAL",
         "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=53-68"
+      },
+      {
+        "id": "g6-upper-chinese-u4-mm1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图阅读：在写人记事的习作中，插入这样一幅金秋丰收的环境描写，最常见的作用是？",
+        "svgPreset": "cn-autumn-harvest",
+        "imageCaption": "金秋丰收环境描写示意图",
+        "options": [
+          "A. 烘托人物辛勤劳动后的喜悦心情，渲染丰收氛围",
+          "B. 纯粹为了凑字数，与人物无关",
+          "C. 暗示故事即将发生洪水灾害",
+          "D. 说明主人公非常讨厌秋天"
+        ],
+        "answer": "A. 烘托人物辛勤劳动后的喜悦心情，渲染丰收氛围",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】中的环境描写作用分析。",
+          "stepByStep": "明亮温暖的金秋丰收景物能衬托劳动者的喜悦，推动情感表达，故选 A。",
+          "dailyExample": "阅读六年级课文时，遇到景物描写都要想一想：它烘托了人物怎样的心情？"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "小学/语文/统编版/义务教育教科书·语文六年级上册.pdf#page=53-68"
       }
     ],
     "g6-upper-chinese-u5": [

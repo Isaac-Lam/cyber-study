@@ -23,7 +23,9 @@ COPY --from=builder /app/dist ./dist
 COPY package.json ./
 COPY server ./server
 
-RUN mkdir -p /app/data
+RUN mkdir -p /app/data && chown -R node:node /app
+
+USER node
 
 EXPOSE 3001
 

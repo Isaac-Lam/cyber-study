@@ -160,6 +160,27 @@
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=2-9"
+      },
+      {
+        "id": "g2-upper-english-u1-mm1",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音，选出书包里有什么物品。",
+        "listeningText": "Look! There is a blue ruler and two books in my schoolbag.",
+        "options": [
+          "A. A blue ruler and two books",
+          "B. A red pen and a cat",
+          "C. Three apples",
+          "D. A yellow hat"
+        ],
+        "answer": "A. A blue ruler and two books",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】及 There be 句型听辨。",
+          "stepByStep": "录音提到 \"a blue ruler and two books\"，意为一把蓝色尺子和两本书，选 A。",
+          "dailyExample": "睡前收拾书包时，可以用 There is/are... 说出书包里的文具。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=2-9"
       }
     ],
     "g2-upper-english-u2": [
@@ -315,6 +336,59 @@
           "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（家庭成员词汇）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
           "stepByStep": "father(dad) 爸爸，mother(mum) 妈妈。",
           "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g2-upper-english-u2-mm2",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听录音，判断小狗在盒子的哪个位置（填介词 on / in / under）。",
+        "listeningText": "Where is the cute puppy? Oh, it is under the chair.",
+        "answer": "under",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】的听力辨析。",
+          "stepByStep": "录音最后一句是 \"it is under the chair\"，表示在椅子下面，所以填 under。",
+          "dailyExample": "找东西时记住顺口溜：in 里面、on 上面、under 下面。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g2-upper-english-u2-mm3",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "跟读下面描述小动物的句子：",
+        "speakingTarget": "Look at the cute dog.",
+        "speakingPhonetic": "/lʊk æt ðə kjuːt dɒɡ/",
+        "answer": "Look at the cute dog.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】与短句连读。",
+          "stepByStep": "注意 \"Look at\" 可以自然连读，cute 发 /kjuːt/，dog 末尾 /ɡ/ 轻读。",
+          "dailyExample": "在公园见到可爱的小狗或小猫时，可以用 Look at the cute... 来赞美它！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=10-17"
+      },
+      {
+        "id": "g2-upper-english-u2-mm5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看图回答：动物园示意图中，长鼻子的大动物英文是？",
+        "svgPreset": "en-zoo-animals",
+        "imageCaption": "动物园动物示意图",
+        "options": [
+          "A. elephant",
+          "B. monkey",
+          "C. duck",
+          "D. fish"
+        ],
+        "answer": "A. elephant",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】中的动物名词。",
+          "stepByStep": "大象的英文是 elephant，长鼻子和扇风大耳朵是它的典型特征。",
+          "dailyExample": "周末去广州长隆野生动物世界时，见到大象可以大声说出 elephant!"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=10-17"
@@ -475,6 +549,22 @@
           "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
         },
         "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=18-25"
+      },
+      {
+        "id": "g2-upper-english-u3-mm4",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "大声跟读下面的数字询问与回答：",
+        "speakingTarget": "I can see twelve stars.",
+        "speakingPhonetic": "/aɪ kæn siː twelv stɑːz/",
+        "answer": "I can see twelve stars.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】中的数字 11-20 表达。",
+          "stepByStep": "重点读准 twelve /twelv/ 和 stars 的复数尾音 /z/。",
+          "dailyExample": "晚上抬头看天空或数贴纸时，试着用 I can see... 数出个数。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "小学/英语/教科版（广州）/义务教育教科书·英语（口语启蒙）二年级上册.pdf#page=18-25"
       }
     ],

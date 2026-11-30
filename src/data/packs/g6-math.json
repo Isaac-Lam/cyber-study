@@ -140,6 +140,28 @@
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
+      },
+      {
+        "id": "g6-upper-math-u1-mm1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图应用：图中涂色部分占整个圆的 3/4，如果整个圆代表 120 本图书，涂色部分代表多少本？",
+        "svgPreset": "math-fraction-3-4",
+        "imageCaption": "3/4圆分数比例示意图",
+        "options": [
+          "A. 30 本",
+          "B. 60 本",
+          "C. 90 本",
+          "D. 100 本"
+        ],
+        "answer": "C. 90 本",
+        "explanation": {
+          "keyPointHint": "本题重点考查【分数、百分数与比例应用】中的求一个数的几分之几。",
+          "stepByStep": "单位“1”是 120 本，涂色部分 = 120 × 3/4 = 90（本），也可理解成 75%。",
+          "dailyExample": "班级图书角共有 120 本书，借出 3/4 也就是借出了 90 本。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=2-18"
       }
     ],
     "g6-upper-math-u2": [
@@ -277,6 +299,22 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
+      },
+      {
+        "id": "g6-upper-math-u2-mm2",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "看路线图：从家到学校全程共 1000 米，小明从家走到公园已走了全程的 40%，他还要再走 ____ 米才能到学校。",
+        "svgPreset": "math-route-school",
+        "imageCaption": "家—公园—学校路线百分比示意图",
+        "answer": "600",
+        "explanation": {
+          "keyPointHint": "本题重点考查【分数、百分数与比例应用】中的百分数剩余量计算。",
+          "stepByStep": "已走 40%，还剩 1 - 40% = 60%，1000 × 60% = 600（米）。",
+          "dailyExample": "手机电量显示还剩 60% 时，和路程进度条的百分数道理是一样的。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "小学/数学/人教版/义务教育教科书·数学六年级上册.pdf#page=19-27"
       }
     ],

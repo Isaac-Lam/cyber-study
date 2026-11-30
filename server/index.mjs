@@ -1,5 +1,7 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -18,6 +20,7 @@ import {
   initDatabase,
   normalizeCustomQuestionInput,
   normalizeParentSettings,
+  parseStrictInt,
   parseUserState,
   rowToCustomQuestion,
   toAdminUserSummary,
@@ -25,7 +28,72 @@ import {
 } from './db.mjs';
 
 const MAX_BODY_BYTES = 2 * 1024 * 1024; // 2 MB
+const MAX_UPLOAD_BODY_BYTES = 16 * 1024 * 1024; // 16 MB (base64 overhead for 10MB audio)
+const MAX_IMAGE_BYTES = 5 * 1024 * 1024; // 5 MB
+const MAX_AUDIO_BYTES = 10 * 1024 * 1024; // 10 MB
 const USERNAME_PATTERN = /^[a-zA-Z0-9_]{3,24}$/;
+const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
+const MEDIA_FILENAME_PATTERN = /^[a-zA-Z0-9._-]+$/;
+
+const IMAGE_MIME_EXT = {
+  'image/png': '.png',
+  'image/jpeg': '.jpg',
+  'image/jpg': '.jpg',
+  'image/webp': '.webp',
+  'image/gif': '.gif',
+};
+
+const AUDIO_MIME_EXT = {
+  'audio/mpeg': '.mp3',
+  'audio/mp3': '.mp3',
+  'audio/wav': '.wav',
+  'audio/x-wav': '.wav',
+  'audio/mp4': '.m4a',
+  'audio/x-m4a': '.m4a',
+  'audio/ogg': '.ogg',
+  'audio/webm': '.webm',
+};
+
+function safeDecodeParam(raw) {
+  try {
+    return decodeURIComponent(raw);
+  } catch {
+    const err = new Error('无效的 URL 参数编码');
+    err.statusCode = 400;
+    throw err;
+  }
+}
+
+function isPlainObject(value) {
+  return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
+function createAuthRateLimiter() {
+  const windowMs = 60_000;
+  const maxRequests = Math.max(1, Number(process.env.AUTH_RATE_LIMIT_MAX || 60));
+  const buckets = new Map();
+
+  return (req, keyPrefix) => {
+    const ip = req.socket?.remoteAddress || 'unknown';
+    const key = `${keyPrefix}:${ip}`;
+    const now = Date.now();
+
+    if (buckets.size > 5000) {
+      for (const [k, entry] of buckets) {
+        if (entry.resetAt <= now) buckets.delete(k);
+      }
+    }
+
+    const existing = buckets.get(key);
+    if (!existing || existing.resetAt <= now) {
+      buckets.set(key, { count: 1, resetAt: now + windowMs });
+      return true;
+    }
+
+    existing.count += 1;
+    return existing.count <= maxRequests;
+  };
+}
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -37,6 +105,13 @@ const MIME_TYPES = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.gif': 'image/gif',
+  '.mp3': 'audio/mpeg',
+  '.wav': 'audio/wav',
+  '.m4a': 'audio/mp4',
+  '.ogg': 'audio/ogg',
+  '.webm': 'audio/webm',
   '.ico': 'image/x-icon',
   '.woff2': 'font/woff2',
   '.woff': 'font/woff',
@@ -63,7 +138,7 @@ function sendError(res, statusCode, message) {
   sendJson(res, statusCode, { error: message });
 }
 
-function readJsonBody(req) {
+function readJsonBody(req, maxBytes = MAX_BODY_BYTES) {
   return new Promise((resolve, reject) => {
     const chunks = [];
     let totalBytes = 0;
@@ -72,9 +147,10 @@ function readJsonBody(req) {
     req.on('data', (chunk) => {
       if (settled) return;
       totalBytes += chunk.length;
-      if (totalBytes > MAX_BODY_BYTES) {
+      if (totalBytes > maxBytes) {
         settled = true;
-        const err = new Error('请求体超出 2MB 限制');
+        const limitMb = Math.round(maxBytes / (1024 * 1024));
+        const err = new Error(`请求体超出 ${limitMb}MB 限制`);
         err.statusCode = 413;
         reject(err);
         req.destroy();
@@ -93,7 +169,7 @@ function readJsonBody(req) {
       }
       try {
         const parsed = JSON.parse(raw);
-        if (!parsed || typeof parsed !== 'object') {
+        if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
           const err = new Error('JSON 请求体必须为对象');
           err.statusCode = 400;
           reject(err);
@@ -128,7 +204,7 @@ function requireAuth(db, req, res) {
   return auth;
 }
 
-function serveStaticFile(req, res, filePath, isAsset) {
+function serveStaticFile(req, res, filePath, isAsset, fileSize) {
   const ext = path.extname(filePath).toLowerCase();
   const mime = MIME_TYPES[ext] || 'application/octet-stream';
   applySecurityHeaders(res);
@@ -140,6 +216,7 @@ function serveStaticFile(req, res, filePath, isAsset) {
       : ext === '.html'
         ? 'no-cache'
         : 'public, max-age=3600',
+    ...(typeof fileSize === 'number' ? { 'Content-Length': String(fileSize) } : {}),
   };
 
   if (req.method === 'HEAD') {
@@ -149,6 +226,11 @@ function serveStaticFile(req, res, filePath, isAsset) {
   }
 
   const stream = fs.createReadStream(filePath);
+  res.on('close', () => {
+    if (!stream.destroyed) {
+      stream.destroy();
+    }
+  });
   stream.on('open', () => {
     res.writeHead(200, headers);
   });
@@ -195,7 +277,7 @@ function handleStaticRequest(req, res, pathname, distDir) {
     const stat = fs.statSync(candidate);
     if (stat.isFile()) {
       const isAsset = decodedPath.startsWith('/assets/');
-      serveStaticFile(req, res, candidate, isAsset);
+      serveStaticFile(req, res, candidate, isAsset, stat.size);
       return;
     }
   }
@@ -207,7 +289,8 @@ function handleStaticRequest(req, res, pathname, distDir) {
     return;
   }
 
-  serveStaticFile(req, res, indexHtml, false);
+  const indexStat = fs.statSync(indexHtml);
+  serveStaticFile(req, res, indexHtml, false, indexStat.size);
 }
 
 /**
@@ -217,13 +300,24 @@ function handleStaticRequest(req, res, pathname, distDir) {
 export function createAppServer(options = {}) {
   const { db, dbPath } = initDatabase(options.dbPath);
   const distDir = path.resolve(options.distDir || path.resolve(process.cwd(), 'dist'));
+  const uploadsDir =
+    dbPath === ':memory:'
+      ? path.join(os.tmpdir(), 'gz-study-uploads')
+      : path.join(path.dirname(dbPath), 'uploads');
+  const checkAuthRateLimit = createAuthRateLimiter();
 
   const server = http.createServer(async (req, res) => {
     const method = (req.method || 'GET').toUpperCase();
-    const parsedUrl = new URL(req.url || '/', `http://${req.headers.host || '127.0.0.1'}`);
-    const pathname = parsedUrl.pathname;
 
     try {
+      let parsedUrl;
+      try {
+        parsedUrl = new URL(req.url || '/', `http://${req.headers.host || '127.0.0.1'}`);
+      } catch {
+        sendError(res, 400, '无效的请求 URL');
+        return;
+      }
+      const pathname = parsedUrl.pathname;
       // Static SPA & asset serving for non-/api GET/HEAD requests
       if ((method === 'GET' || method === 'HEAD') && !pathname.startsWith('/api/') && pathname !== '/api') {
         handleStaticRequest(req, res, pathname, distDir);
@@ -239,6 +333,10 @@ export function createAppServer(options = {}) {
 
       // POST /api/auth/register
       if (method === 'POST' && pathname === '/api/auth/register') {
+        if (!checkAuthRateLimit(req, 'register')) {
+          sendError(res, 429, '注册请求过于频繁，请稍后再试');
+          return;
+        }
         const body = await readJsonBody(req);
         const username = typeof body.username === 'string' ? body.username.trim() : '';
         const password = typeof body.password === 'string' ? body.password : '';
@@ -266,7 +364,7 @@ export function createAppServer(options = {}) {
         }
 
         const grade =
-          body.grade === undefined || body.grade === null ? 3 : Number(body.grade);
+          body.grade === undefined || body.grade === null ? 3 : parseStrictInt(body.grade);
         if (!Number.isInteger(grade) || grade < 1 || grade > 6) {
           sendError(res, 400, '年级必须为 1 至 6 的整数');
           return;
@@ -288,7 +386,7 @@ export function createAppServer(options = {}) {
 
         const id = generateUserId();
         const createdAt = new Date().toISOString();
-        const passwordHash = hashPassword(password);
+        const passwordHash = await hashPassword(password);
         const initialState = createDefaultState(grade);
 
         db.prepare(
@@ -320,6 +418,10 @@ export function createAppServer(options = {}) {
 
       // POST /api/auth/login
       if (method === 'POST' && pathname === '/api/auth/login') {
+        if (!checkAuthRateLimit(req, 'login')) {
+          sendError(res, 429, '登录请求过于频繁，请稍后再试');
+          return;
+        }
         const body = await readJsonBody(req);
         const username = typeof body.username === 'string' ? body.username.trim() : '';
         const password = typeof body.password === 'string' ? body.password : '';
@@ -330,10 +432,10 @@ export function createAppServer(options = {}) {
         }
 
         const row = db
-          .prepare('SELECT * FROM users WHERE username = ?')
+          .prepare('SELECT * FROM users WHERE LOWER(username) = LOWER(?)')
           .get(username);
 
-        if (!row || !verifyPassword(password, row.password_hash)) {
+        if (!row || !(await verifyPassword(password, row.password_hash))) {
           sendError(res, 401, '用户名或密码错误');
           return;
         }
@@ -387,7 +489,7 @@ export function createAppServer(options = {}) {
 
         let nextGrade = currentGrade;
         if (body.grade !== undefined) {
-          const parsedGrade = Number(body.grade);
+          const parsedGrade = parseStrictInt(body.grade);
           if (!Number.isInteger(parsedGrade) || parsedGrade < 1 || parsedGrade > 6) {
             sendError(res, 400, '年级必须为 1 至 6 的整数');
             return;
@@ -410,6 +512,52 @@ export function createAppServer(options = {}) {
             ? body.state
             : body;
 
+        let nextLastPracticeDate = currentState.lastPracticeDate;
+        if (incoming.lastPracticeDate !== undefined && incoming.lastPracticeDate !== null) {
+          if (
+            typeof incoming.lastPracticeDate !== 'string' ||
+            !DATE_KEY_PATTERN.test(incoming.lastPracticeDate.trim())
+          ) {
+            sendError(res, 400, 'lastPracticeDate 格式必须为 YYYY-MM-DD');
+            return;
+          }
+          nextLastPracticeDate = incoming.lastPracticeDate.trim();
+        }
+
+        if (incoming.records !== undefined) {
+          if (
+            !Array.isArray(incoming.records) ||
+            incoming.records.length > 2000 ||
+            !incoming.records.every(isPlainObject)
+          ) {
+            sendError(res, 400, 'records 必须为对象数组且不超过 2000 条');
+            return;
+          }
+        }
+
+        if (incoming.mistakes !== undefined) {
+          if (
+            !Array.isArray(incoming.mistakes) ||
+            incoming.mistakes.length > 2000 ||
+            !incoming.mistakes.every(isPlainObject)
+          ) {
+            sendError(res, 400, 'mistakes 必须为对象数组且不超过 2000 条');
+            return;
+          }
+        }
+
+        if (incoming.weeklyTrend !== undefined) {
+          if (
+            !Array.isArray(incoming.weeklyTrend) ||
+            incoming.weeklyTrend.length === 0 ||
+            incoming.weeklyTrend.length > 31 ||
+            !incoming.weeklyTrend.every(isPlainObject)
+          ) {
+            sendError(res, 400, 'weeklyTrend 必须为 1 至 31 条对象数组');
+            return;
+          }
+        }
+
         const nextState = {
           streakDays:
             Number.isInteger(incoming.streakDays) && incoming.streakDays >= 0
@@ -419,10 +567,7 @@ export function createAppServer(options = {}) {
             Number.isInteger(incoming.todayAnsweredCount) && incoming.todayAnsweredCount >= 0
               ? incoming.todayAnsweredCount
               : currentState.todayAnsweredCount,
-          lastPracticeDate:
-            typeof incoming.lastPracticeDate === 'string' && incoming.lastPracticeDate.trim()
-              ? incoming.lastPracticeDate.trim()
-              : currentState.lastPracticeDate,
+          lastPracticeDate: nextLastPracticeDate,
           parentSettings:
             incoming.parentSettings && typeof incoming.parentSettings === 'object'
               ? normalizeParentSettings(
@@ -470,8 +615,12 @@ export function createAppServer(options = {}) {
       // GET /api/questions/custom
       if (method === 'GET' && pathname === '/api/questions/custom') {
         const auth = authenticateRequest(db, req);
+        if (auth.error) {
+          sendError(res, auth.error.status, auth.error.message);
+          return;
+        }
         let rows;
-        if (auth.user && !auth.error) {
+        if (auth.user) {
           if (auth.user.role === 'admin') {
             rows = db
               .prepare('SELECT * FROM custom_questions ORDER BY created_at DESC, rowid DESC')
@@ -497,6 +646,88 @@ export function createAppServer(options = {}) {
         return;
       }
 
+      // POST /api/media/upload
+      if (method === 'POST' && pathname === '/api/media/upload') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+
+        if (auth.user.role !== 'parent' && auth.user.role !== 'admin') {
+          sendError(res, 403, '仅家长或管理员账号可上传媒体文件');
+          return;
+        }
+
+        const body = await readJsonBody(req, MAX_UPLOAD_BODY_BYTES);
+        const mimeType = typeof body.mimeType === 'string' ? body.mimeType.trim().toLowerCase() : '';
+        const isImage = Object.prototype.hasOwnProperty.call(IMAGE_MIME_EXT, mimeType);
+        const isAudio = Object.prototype.hasOwnProperty.call(AUDIO_MIME_EXT, mimeType);
+
+        if (!isImage && !isAudio) {
+          sendError(res, 400, '不支持的媒体格式，仅支持常见图片（PNG/JPG/WebP/GIF）或音频（MP3/WAV/M4A/OGG/WebM）');
+          return;
+        }
+
+        const rawBase64 = typeof body.dataBase64 === 'string' ? body.dataBase64.trim() : '';
+        if (!rawBase64) {
+          sendError(res, 400, '缺少文件内容（dataBase64）');
+          return;
+        }
+        const strippedBase64 = rawBase64.replace(/^data:[^;]+;base64,/i, '').replace(/\s+/g, '');
+        if (!strippedBase64 || !/^[A-Za-z0-9+/=]+$/.test(strippedBase64)) {
+          sendError(res, 400, '无效的 Base64 文件数据');
+          return;
+        }
+
+        const buffer = Buffer.from(strippedBase64, 'base64');
+        const maxSize = isImage ? MAX_IMAGE_BYTES : MAX_AUDIO_BYTES;
+        if (buffer.length === 0) {
+          sendError(res, 400, '上传文件不能为空');
+          return;
+        }
+        if (buffer.length > maxSize) {
+          sendError(res, 413, isImage ? '图片大小不能超过 5MB' : '音频大小不能超过 10MB');
+          return;
+        }
+
+        const ext = isImage ? IMAGE_MIME_EXT[mimeType] : AUDIO_MIME_EXT[mimeType];
+        const rawName = typeof body.filename === 'string' ? path.basename(body.filename, path.extname(body.filename)) : '';
+        const safeStem = rawName.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 24) || (isImage ? 'img' : 'audio');
+        const safeFilename = `${safeStem}-${Date.now()}-${crypto.randomBytes(4).toString('hex')}${ext}`;
+
+        fs.mkdirSync(uploadsDir, { recursive: true });
+        fs.writeFileSync(path.join(uploadsDir, safeFilename), buffer);
+
+        sendJson(res, 201, {
+          ok: true,
+          url: `/api/media/${safeFilename}`,
+          kind: isImage ? 'image' : 'audio',
+          size: buffer.length,
+          filename: safeFilename,
+        });
+        return;
+      }
+
+      // GET / HEAD /api/media/:filename
+      const mediaMatch = pathname.match(/^\/api\/media\/([^/]+)$/);
+      if (mediaMatch && (method === 'GET' || method === 'HEAD')) {
+        const filename = safeDecodeParam(mediaMatch[1]);
+        if (!MEDIA_FILENAME_PATTERN.test(filename)) {
+          sendError(res, 400, '无效的媒体文件名');
+          return;
+        }
+        const targetFile = path.resolve(uploadsDir, filename);
+        if (!targetFile.startsWith(uploadsDir + path.sep) || !fs.existsSync(targetFile)) {
+          sendError(res, 404, '未找到该媒体文件');
+          return;
+        }
+        const stat = fs.statSync(targetFile);
+        if (!stat.isFile()) {
+          sendError(res, 404, '未找到该媒体文件');
+          return;
+        }
+        serveStaticFile(req, res, targetFile, true, stat.size);
+        return;
+      }
+
       // POST /api/questions/custom
       if (method === 'POST' && pathname === '/api/questions/custom') {
         const auth = requireAuth(db, req, res);
@@ -513,7 +744,7 @@ export function createAppServer(options = {}) {
           body.isPublic !== undefined ? Boolean(body.isPublic) : undefined;
         const rawList = isBatch
           ? body.items
-          : [body.item && typeof body.item === 'object' ? body.item : body];
+          : [body.item && typeof body.item === 'object' && !Array.isArray(body.item) ? body.item : body];
 
         if (rawList.length === 0) {
           sendError(res, 400, '题目列表不能为空');
@@ -545,13 +776,17 @@ export function createAppServer(options = {}) {
              unit_id, unit_title, edition_name, volume_label, page_range,
              textbook_pdf_path, china_textbook_path, china_textbook_url,
              difficulty, type, stem, options_json, answer, accepted_answers_json,
-             explanation_json, knowledge_tag, created_at, updated_at
+             explanation_json, knowledge_tag,
+             image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
+             created_at, updated_at
            ) VALUES (
              ?, ?, ?, ?, ?, ?, ?,
              ?, ?, ?, ?, ?,
              ?, ?, ?,
              ?, ?, ?, ?, ?, ?,
-             ?, ?, ?, ?
+             ?, ?,
+             ?, ?, ?, ?, ?, ?, ?,
+             ?, ?
            )`
         );
 
@@ -584,6 +819,13 @@ export function createAppServer(options = {}) {
               item.accepted_answers_json,
               item.explanation_json,
               item.knowledge_tag,
+              item.image_url,
+              item.image_caption,
+              item.svg_preset,
+              item.audio_url,
+              item.listening_text,
+              item.speaking_target,
+              item.speaking_phonetic,
               now,
               now
             );
@@ -591,7 +833,11 @@ export function createAppServer(options = {}) {
           }
           db.exec('COMMIT');
         } catch (err) {
-          db.exec('ROLLBACK');
+          try {
+            db.exec('ROLLBACK');
+          } catch {
+            // Ignore rollback error if transaction was already aborted
+          }
           throw err;
         }
 
@@ -608,7 +854,7 @@ export function createAppServer(options = {}) {
       // PUT / DELETE /api/questions/custom/:id
       const questionMatch = pathname.match(/^\/api\/questions\/custom\/([^/]+)$/);
       if (questionMatch) {
-        const questionId = decodeURIComponent(questionMatch[1]);
+        const questionId = safeDecodeParam(questionMatch[1]);
 
         if (method === 'PUT') {
           const auth = requireAuth(db, req, res);
@@ -647,7 +893,10 @@ export function createAppServer(options = {}) {
                  unit_id = ?, unit_title = ?, edition_name = ?, volume_label = ?, page_range = ?,
                  textbook_pdf_path = ?, china_textbook_path = ?, china_textbook_url = ?,
                  difficulty = ?, type = ?, stem = ?, options_json = ?, answer = ?,
-                 accepted_answers_json = ?, explanation_json = ?, knowledge_tag = ?, updated_at = ?
+                 accepted_answers_json = ?, explanation_json = ?, knowledge_tag = ?,
+                 image_url = ?, image_caption = ?, svg_preset = ?, audio_url = ?,
+                 listening_text = ?, speaking_target = ?, speaking_phonetic = ?,
+                 updated_at = ?
              WHERE id = ?`
           ).run(
             d.is_public,
@@ -670,6 +919,13 @@ export function createAppServer(options = {}) {
             d.accepted_answers_json,
             d.explanation_json,
             d.knowledge_tag,
+            d.image_url,
+            d.image_caption,
+            d.svg_preset,
+            d.audio_url,
+            d.listening_text,
+            d.speaking_target,
+            d.speaking_phonetic,
             updatedAt,
             questionId
           );
@@ -752,12 +1008,17 @@ export function createAppServer(options = {}) {
           );
         }
 
-        const userRows = db.prepare('SELECT grade, state_json FROM users').all();
-        let totalRecords = 0;
-        for (const u of userRows) {
-          const parsed = parseUserState(u.state_json, Number(u.grade) || 3);
-          totalRecords += parsed.records.length;
-        }
+        const totalRecords = Number(
+          db
+            .prepare(
+              `SELECT COALESCE(SUM(
+                 CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
+                      THEN json_array_length(state_json, '$.records')
+                      ELSE 0 END
+               ), 0) AS total_records FROM users`
+            )
+            .get()?.total_records || 0
+        );
 
         sendJson(res, 200, {
           totalUsers,
@@ -781,7 +1042,15 @@ export function createAppServer(options = {}) {
 
         const rows = db
           .prepare(
-            'SELECT id, username, name, grade, role, avatar_emoji, disabled, state_json, created_at FROM users ORDER BY created_at ASC'
+            `SELECT id, username, name, grade, role, avatar_emoji, disabled, created_at,
+                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
+                         THEN json_array_length(state_json, '$.records')
+                         ELSE 0 END AS record_count,
+                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.mistakes') = 'array'
+                         THEN json_array_length(state_json, '$.mistakes')
+                         ELSE 0 END AS mistake_count
+             FROM users
+             ORDER BY created_at ASC`
           )
           .all();
 
@@ -802,7 +1071,7 @@ export function createAppServer(options = {}) {
           return;
         }
 
-        const targetId = decodeURIComponent(adminUserMatch[1]);
+        const targetId = safeDecodeParam(adminUserMatch[1]);
         const target = db.prepare('SELECT * FROM users WHERE id = ?').get(targetId);
         if (!target) {
           sendError(res, 404, '未找到目标用户');
@@ -832,7 +1101,7 @@ export function createAppServer(options = {}) {
 
         let nextGrade = Number(target.grade);
         if (body.grade !== undefined) {
-          const g = Number(body.grade);
+          const g = parseStrictInt(body.grade);
           if (!Number.isInteger(g) || g < 1 || g > 6) {
             sendError(res, 400, '年级必须为 1 至 6 的整数');
             return;
@@ -850,7 +1119,8 @@ export function createAppServer(options = {}) {
         }
 
         let nextPasswordHash = target.password_hash;
-        if (body.newPassword !== undefined) {
+        const passwordReset = body.newPassword !== undefined;
+        if (passwordReset) {
           if (
             typeof body.newPassword !== 'string' ||
             body.newPassword.length < 6 ||
@@ -859,7 +1129,7 @@ export function createAppServer(options = {}) {
             sendError(res, 400, '新密码长度需在 6 至 128 位之间');
             return;
           }
-          nextPasswordHash = hashPassword(body.newPassword);
+          nextPasswordHash = await hashPassword(body.newPassword);
         }
 
         // Protect the last active admin from being disabled or demoted
@@ -892,13 +1162,21 @@ export function createAppServer(options = {}) {
           targetId
         );
 
-        if (nextDisabled) {
+        const roleChanged = nextRole !== target.role;
+        if (nextDisabled || passwordReset || roleChanged) {
           deleteUserSessions(db, targetId);
         }
 
         const updatedRow = db
           .prepare(
-            'SELECT id, username, name, grade, role, avatar_emoji, disabled, state_json, created_at FROM users WHERE id = ?'
+            `SELECT id, username, name, grade, role, avatar_emoji, disabled, created_at,
+                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.records') = 'array'
+                         THEN json_array_length(state_json, '$.records')
+                         ELSE 0 END AS record_count,
+                    CASE WHEN json_valid(state_json) AND json_type(state_json, '$.mistakes') = 'array'
+                         THEN json_array_length(state_json, '$.mistakes')
+                         ELSE 0 END AS mistake_count
+             FROM users WHERE id = ?`
           )
           .get(targetId);
 
@@ -951,6 +1229,7 @@ if (isMainEntry) {
       }
       process.exit(0);
     });
+    server.closeIdleConnections?.();
   };
 
   process.on('SIGINT', shutdown);

@@ -1,7 +1,20 @@
 import React from 'react';
-import { BookOpen, Check, Eye, EyeOff, Lock, Tag, UserCheck } from 'lucide-react';
+import {
+  BookOpen,
+  Check,
+  Eye,
+  EyeOff,
+  Headphones,
+  Image as ImageIcon,
+  Lock,
+  Mic,
+  Tag,
+  UserCheck,
+  Volume2,
+} from 'lucide-react';
 import { SUBJECT_EDITIONS } from '../../data/curriculumData';
 import { getKnowledgeTagLabel } from '../../data/taxonomy';
+import { QuestionIllustration } from '../QuestionIllustration';
 import { ThreeStepExplanation } from '../ThreeStepExplanation';
 import type { QuestionItem } from '../../types/study';
 import {
@@ -103,6 +116,34 @@ export const CustomQuestionRow: React.FC<CustomQuestionRowProps> = ({
                 {QUESTION_TYPE_LABELS[question.type]}
               </span>
 
+              {(question.imageUrl || question.svgPreset) && (
+                <span className="inline-flex items-center gap-0.5 rounded-sm border border-success/40 bg-success-container/60 dark:bg-dark-success-container/50 px-1.5 py-0.5 font-semibold text-success dark:text-dark-success">
+                  <ImageIcon className="h-3 w-3" strokeWidth={1.5} />
+                  {question.imageUrl ? '看图' : '示意图'}
+                </span>
+              )}
+
+              {question.audioUrl && (
+                <span className="inline-flex items-center gap-0.5 rounded-sm border border-primary/40 bg-primary-container/50 dark:bg-dark-primary-container/50 px-1.5 py-0.5 font-semibold text-primary dark:text-dark-success">
+                  <Volume2 className="h-3 w-3" strokeWidth={1.5} />
+                  音频
+                </span>
+              )}
+
+              {question.type === 'listening' && !question.audioUrl && (
+                <span className="inline-flex items-center gap-0.5 rounded-sm border border-primary/35 px-1.5 py-0.5 font-medium text-primary dark:text-dark-success">
+                  <Headphones className="h-3 w-3" strokeWidth={1.5} />
+                  语音听力
+                </span>
+              )}
+
+              {question.type === 'speaking' && (
+                <span className="inline-flex items-center gap-0.5 rounded-sm border border-primary/35 px-1.5 py-0.5 font-medium text-primary dark:text-dark-success">
+                  <Mic className="h-3 w-3" strokeWidth={1.5} />
+                  口语跟读
+                </span>
+              )}
+
               <span className="rounded-sm border border-surface-border dark:border-dark-surface-border bg-surface-muted/60 dark:bg-dark-surface-muted px-1.5 py-0.5 font-medium text-on-surface-variant dark:text-dark-on-surface-variant">
                 {difficultyLabel}
               </span>
@@ -165,6 +206,35 @@ export const CustomQuestionRow: React.FC<CustomQuestionRowProps> = ({
           {/* Optional Answer & 3-Step Explanation Preview */}
           {answerRevealed && (
             <div className="mt-2 space-y-3 pt-2.5 border-t border-dashed border-rule-divider dark:border-dark-rule-divider animate-ink-fade">
+              {(question.imageUrl || question.svgPreset) && (
+                <div className="max-w-xs">
+                  <QuestionIllustration
+                    imageUrl={question.imageUrl}
+                    svgPreset={question.svgPreset}
+                    imageCaption={question.imageCaption}
+                  />
+                </div>
+              )}
+
+              {question.listeningText && (
+                <div className="rounded-md border border-primary/30 bg-primary-container/20 dark:bg-dark-primary-container/25 px-3 py-2 text-xs text-on-surface dark:text-dark-on-surface">
+                  <span className="font-semibold text-primary dark:text-dark-success">
+                    听力原文：
+                  </span>
+                  {question.listeningText}
+                </div>
+              )}
+
+              {question.speakingTarget && (
+                <div className="rounded-md border border-primary/30 bg-primary-container/20 dark:bg-dark-primary-container/25 px-3 py-2 text-xs text-on-surface dark:text-dark-on-surface">
+                  <span className="font-semibold text-primary dark:text-dark-success">
+                    跟读目标句：
+                  </span>
+                  {question.speakingTarget}
+                  {question.speakingPhonetic ? ` (${question.speakingPhonetic})` : ''}
+                </div>
+              )}
+
               {question.options && question.options.length > 0 && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs">
                   {question.options.map((opt, optIdx) => {
