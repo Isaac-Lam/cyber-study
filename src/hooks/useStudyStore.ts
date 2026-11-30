@@ -20,23 +20,13 @@ import {
   updateProfileApi,
   verifyParentPinApi,
 } from '../api/client';
+import { getTodayKey } from '../data/mockData';
 import {
-  ALL_SUBJECT_IDS,
-  getSubjectEditionForGrade,
-  getUnitById,
-  getVolumeLabel,
-} from '../data/curriculumData';
-import { getTodayKey, INITIAL_DEMO_ACCOUNTS } from '../data/mockData';
-import {
-  checkQuestionAnswer,
   ensureGradePacksLoaded,
   generateQuizQuestionsAsync,
 } from '../data/questionBank';
 import type {
-  DailyAccuracyPoint,
-  ExamRecord,
   GradeNumber,
-  MistakeEntry,
   ParentSettings,
   PracticeMode,
   QuestionItem,
@@ -45,151 +35,23 @@ import type {
   UserAccount,
   UserRole,
 } from '../types/study';
-
-const ACCOUNTS_KEY = 'gz_study_accounts_v3';
-const ACTIVE_ACCOUNT_KEY = 'gz_study_active_account_v3';
-const CUSTOM_QUESTIONS_KEY = 'gz_study_custom_questions_v2';
-const ACTIVE_QUIZ_KEY = 'gz_study_active_quiz_v1';
-
-interface StoredAccountsState {
-  readonly accounts: readonly UserAccount[];
-  readonly activeAccountId: string;
-}
-
-interface StoredQuizDraft {
-  readonly accountId: string;
-  readonly session: QuizSession;
-}
-
-function loadActiveQuizDraft(accountId: string): QuizSession | null {
-  try {
-    const raw = window.localStorage.getItem(ACTIVE_QUIZ_KEY);
-    if (!raw) return null;
-    const parsed = JSON.parse(raw) as StoredQuizDraft;
-    if (
-      !parsed ||
-      parsed.accountId !== accountId ||
-      !parsed.session ||
-      !Array.isArray(parsed.session.questions) ||
-      parsed.session.questions.length === 0 ||
-      parsed.session.submitted
-    ) {
-      return null;
-    }
-    const mode: PracticeMode =
-      parsed.session.practiceMode ??
-      parsed.session.config?.practiceMode ??
-      'instant';
-    return {
-      ...parsed.session,
-      practiceMode: mode,
-      config: {
-        ...parsed.session.config,
-        practiceMode: mode,
-      },
-      flaggedIds: Array.isArray(parsed.session.flaggedIds)
-        ? parsed.session.flaggedIds
-        : [],
-      checkedIds: Array.isArray(parsed.session.checkedIds)
-        ? parsed.session.checkedIds
-        : [],
-      currentIndex: Math.max(
-        0,
-        Math.min(
-          parsed.session.questions.length - 1,
-          typeof parsed.session.currentIndex === 'number'
-            ? parsed.session.currentIndex
-            : 0
-        )
-      ),
-    };
-  } catch {
-    return null;
-  }
-}
-
-function loadInitialAccountsState(): StoredAccountsState {
-  try {
-    const rawAccounts = window.localStorage.getItem(ACCOUNTS_KEY);
-    const rawActiveId = window.localStorage.getItem(ACTIVE_ACCOUNT_KEY);
-    if (rawAccounts) {
-      const parsed = JSON.parse(rawAccounts) as UserAccount[];
-      if (Array.isArray(parsed) && parsed.length > 0) {
-        const activeId =
-          rawActiveId && parsed.some((a) => a.id === rawActiveId)
-            ? rawActiveId
-            : parsed[0].id;
-        return { accounts: parsed, activeAccountId: activeId };
-      }
-    }
-  } catch {
-    // Fall back to seeded demo accounts
-  }
-  return {
-    accounts: INITIAL_DEMO_ACCOUNTS,
-    activeAccountId: INITIAL_DEMO_ACCOUNTS[0].id,
-  };
-}
-
-function loadLocalCustomQuestions(): readonly QuestionItem[] {
-  try {
-    const raw = window.localStorage.getItem(CUSTOM_QUESTIONS_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw) as QuestionItem[];
-      if (Array.isArray(parsed)) return parsed;
-    }
-  } catch {
-    // Ignore parse errors
-  }
-  return [];
-}
-
-const WEEKDAY_LABELS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'] as const;
-
-function parseDateKeyUtcMs(key: string): number | null {
-  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(key);
-  if (!m) return null;
-  return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-}
-
-function formatDateLabels(utcMs: number): { readonly dateLabel: string; readonly dayLabel: string } {
-  const d = new Date(utcMs);
-  const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
-  const dd = String(d.getUTCDate()).padStart(2, '0');
-  return {
-    dateLabel: `${mm}-${dd}`,
-    dayLabel: WEEKDAY_LABELS[d.getUTCDay()],
-  };
-}
-
-function rotateWeeklyTrend(
-  trend: readonly DailyAccuracyPoint[],
-  lastPracticeDate: string,
-  todayKey: string
-): readonly DailyAccuracyPoint[] {
-  if (lastPracticeDate === todayKey || trend.length === 0) return trend;
-  const todayMs = parseDateKeyUtcMs(todayKey);
-  const lastMs = parseDateKeyUtcMs(lastPracticeDate);
-  if (todayMs === null || lastMs === null || todayMs <= lastMs) return trend;
-
-  const diffDays = Math.min(7, Math.max(1, Math.round((todayMs - lastMs) / 86400000)));
-  const kept = trend.slice(diffDays);
-  const appended: DailyAccuracyPoint[] = [];
-  for (let i = diffDays - 1; i >= 0; i--) {
-    const slotMs = todayMs - i * 86400000;
-    const labels = formatDateLabels(slotMs);
-    appended.push({
-      dateLabel: labels.dateLabel,
-      dayLabel: labels.dayLabel,
-      chinese: 0,
-      math: 0,
-      english: 0,
-      overall: 0,
-      count: 0,
-    });
-  }
-  return [...kept, ...appended];
-}
+import {
+  applyGradedQuizToAccount,
+  createQuizSession,
+  gradeQuizSession,
+  pickQuizCount,
+} from './studyStore/quizSession';
+import {
+  ACCOUNTS_KEY,
+  ACTIVE_ACCOUNT_KEY,
+  ACTIVE_QUIZ_KEY,
+  CUSTOM_QUESTIONS_KEY,
+  loadActiveQuizDraft,
+  loadInitialAccountsState,
+  loadLocalCustomQuestions,
+  type StoredAccountsState,
+  type StoredQuizDraft,
+} from './studyStore/storage';
 
 export function useStudyStore() {
   const [state, setState] = useState<StoredAccountsState>(() =>
@@ -1003,19 +865,12 @@ export function useStudyStore() {
         showToast('当前所选章节暂无可用题目，请重新选择章节或导入自定义题目');
         return null;
       }
-      const session: QuizSession = {
+      const session = createQuizSession({
         id: `quiz-${Date.now()}`,
         config: normalizedConfig,
         questions,
-        answers: {},
-        currentIndex: 0,
-        startedAt: Date.now(),
-        elapsedSeconds: 0,
-        submitted: false,
         practiceMode,
-        flaggedIds: [],
-        checkedIds: [],
-      };
+      });
       submittedQuizIdRef.current = null;
       activeQuizRef.current = session;
       setActiveQuiz(session);
@@ -1028,7 +883,7 @@ export function useStudyStore() {
     (questions: readonly QuestionItem[], practiceMode: PracticeMode = 'instant') => {
       if (questions.length === 0) return null;
       const first = questions[0];
-      const session: QuizSession = {
+      const session = createQuizSession({
         id: `retry-${Date.now()}`,
         config: {
           grade: first.grade,
@@ -1036,20 +891,13 @@ export function useStudyStore() {
           subject: first.subject,
           unitIds: Array.from(new Set(questions.map((q) => q.unitId))),
           difficulty: first.difficulty,
-          count: (questions.length <= 5 ? 5 : questions.length <= 10 ? 10 : 20) as 5 | 10 | 20,
+          count: pickQuizCount(questions.length),
           mode: 'mistake-retry',
           practiceMode,
         },
         questions,
-        answers: {},
-        currentIndex: 0,
-        startedAt: Date.now(),
-        elapsedSeconds: 0,
-        submitted: false,
         practiceMode,
-        flaggedIds: [],
-        checkedIds: [],
-      };
+      });
       submittedQuizIdRef.current = null;
       setActiveQuiz(session);
       return session;
@@ -1061,10 +909,7 @@ export function useStudyStore() {
     (questions: readonly QuestionItem[], practiceMode: PracticeMode = 'instant') => {
       if (questions.length === 0) return null;
       const first = questions[0];
-      const countVal = (
-        questions.length <= 5 ? 5 : questions.length <= 10 ? 10 : 20
-      ) as 5 | 10 | 20;
-      const session: QuizSession = {
+      const session = createQuizSession({
         id: `custom-quiz-${Date.now()}`,
         config: {
           grade: first.grade,
@@ -1072,20 +917,13 @@ export function useStudyStore() {
           subject: first.subject,
           unitIds: Array.from(new Set(questions.map((q) => q.unitId))),
           difficulty: first.difficulty,
-          count: countVal,
+          count: pickQuizCount(questions.length),
           mode: 'custom',
           practiceMode,
         },
         questions,
-        answers: {},
-        currentIndex: 0,
-        startedAt: Date.now(),
-        elapsedSeconds: 0,
-        submitted: false,
         practiceMode,
-        flaggedIds: [],
-        checkedIds: [],
-      };
+      });
       submittedQuizIdRef.current = null;
       setActiveQuiz(session);
       return session;
@@ -1174,58 +1012,8 @@ export function useStudyStore() {
       if (submittedQuizIdRef.current === quiz.id) return;
       submittedQuizIdRef.current = quiz.id;
 
-      const finalElapsedSeconds = Math.max(
-        1,
-        Math.floor(elapsedSecondsOverride ?? quiz.elapsedSeconds)
-      );
-
-      const gradedItems = quiz.questions.map((q) => {
-        const userAnswer = quiz.answers[q.id] ?? '';
-        const isCorrect = checkQuestionAnswer(q, userAnswer);
-        return { question: q, userAnswer, isCorrect };
-      });
-
-      const correctCount = gradedItems.filter((item) => item.isCorrect).length;
-      const totalCount = gradedItems.length;
-      const score = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : 0;
-      const nowIso = new Date().toISOString();
-
-      const unitTitles = Array.from(
-        new Set(
-          quiz.config.unitIds
-            .map((id) => getUnitById(id)?.title)
-            .filter((t): t is string => Boolean(t))
-        )
-      );
-
-      const newRecord: ExamRecord = {
-        id: `rec-${Date.now()}`,
-        createdAt: nowIso,
-        grade: quiz.config.grade,
-        semester: quiz.config.semester,
-        subject: quiz.config.subject,
-        editionName: getSubjectEditionForGrade(
-          quiz.config.subject,
-          quiz.config.grade
-        ),
-        volumeLabel: getVolumeLabel(
-          quiz.config.grade,
-          quiz.config.semester
-        ),
-        unitTitles:
-          unitTitles.length > 0
-            ? unitTitles
-            : Array.from(new Set(quiz.questions.map((q) => q.unitTitle))),
-        difficulty: quiz.config.difficulty,
-        mode: quiz.config.mode,
-        practiceMode:
-          quiz.practiceMode ?? quiz.config.practiceMode ?? 'instant',
-        totalCount,
-        correctCount,
-        score,
-        durationSeconds: finalElapsedSeconds,
-        items: gradedItems,
-      };
+      const graded = gradeQuizSession(quiz, elapsedSecondsOverride);
+      const { correctCount, totalCount, score, finalElapsedSeconds } = graded;
 
       setActiveQuiz((prev) =>
         prev
@@ -1240,70 +1028,7 @@ export function useStudyStore() {
           : null
       );
 
-      updateCurrentAccount((acc) => {
-        const todayKey = getTodayKey();
-        const mistakeMap = new Map<string, MistakeEntry>();
-        for (const m of acc.mistakes) {
-          mistakeMap.set(m.questionId, m);
-        }
-
-        for (const item of gradedItems) {
-          if (!item.isCorrect) {
-            const existing = mistakeMap.get(item.question.id);
-            mistakeMap.set(item.question.id, {
-              questionId: item.question.id,
-              question: item.question,
-              wrongCount: (existing?.wrongCount ?? 0) + 1,
-              lastWrongAnswer: item.userAnswer || '未作答',
-              lastWrongAt: nowIso,
-              mastered: false,
-            });
-          }
-        }
-
-        const rotatedTrend = rotateWeeklyTrend(
-          acc.weeklyTrend,
-          acc.lastPracticeDate,
-          todayKey
-        );
-        const updatedTrend = rotatedTrend.map((point, idx) => {
-          if (idx !== rotatedTrend.length - 1) return point;
-          const subjectKey = quiz.config.subject;
-          const prevVal = point[subjectKey] ?? 0;
-          const nextSubjectVal =
-            prevVal > 0 ? Math.round((prevVal + score) / 2) : score;
-          const nextPoint = {
-            ...point,
-            [subjectKey]: nextSubjectVal,
-            count: point.count + totalCount,
-          };
-          const activeVals = ALL_SUBJECT_IDS.map((id) => nextPoint[id]).filter(
-            (v): v is number => typeof v === 'number' && v > 0
-          );
-          const overall =
-            activeVals.length > 0
-              ? Math.round(activeVals.reduce((s, v) => s + v, 0) / activeVals.length)
-              : score;
-          return { ...nextPoint, overall };
-        });
-
-        const isNewDay = acc.lastPracticeDate !== todayKey;
-
-        return {
-          ...acc,
-          streakDays: isNewDay ? acc.streakDays + 1 : Math.max(1, acc.streakDays),
-          todayAnsweredCount: isNewDay
-            ? totalCount
-            : acc.todayAnsweredCount + totalCount,
-          lastPracticeDate: todayKey,
-          records: [newRecord, ...acc.records],
-          mistakes: Array.from(mistakeMap.values()).sort(
-            (a, b) =>
-              new Date(b.lastWrongAt).getTime() - new Date(a.lastWrongAt).getTime()
-          ),
-          weeklyTrend: updatedTrend,
-        };
-      });
+      updateCurrentAccount((acc) => applyGradedQuizToAccount(acc, quiz, graded));
 
       const wrongCount = totalCount - correctCount;
       if (wrongCount > 0) {

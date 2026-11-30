@@ -1,0 +1,185 @@
+import {
+  ALL_SUBJECT_IDS,
+  getSubjectEditionForGrade,
+  getUnitById,
+  getVolumeLabel,
+} from '../../data/curriculumData';
+import { getTodayKey } from '../../data/mockData';
+import { checkQuestionAnswer } from '../../data/questionBank';
+import type {
+  ExamRecord,
+  MistakeEntry,
+  PracticeMode,
+  QuestionItem,
+  QuizConfig,
+  QuizSession,
+  UserAccount,
+} from '../../types/study';
+import { rotateWeeklyTrend } from './storage';
+
+export function createQuizSession(input: {
+  readonly id: string;
+  readonly config: QuizConfig;
+  readonly questions: readonly QuestionItem[];
+  readonly practiceMode: PracticeMode;
+}): QuizSession {
+  return {
+    id: input.id,
+    config: input.config,
+    questions: input.questions,
+    answers: {},
+    currentIndex: 0,
+    startedAt: Date.now(),
+    elapsedSeconds: 0,
+    submitted: false,
+    practiceMode: input.practiceMode,
+    flaggedIds: [],
+    checkedIds: [],
+  };
+}
+
+export function pickQuizCount(questionCount: number): 5 | 10 | 20 {
+  if (questionCount <= 5) return 5;
+  if (questionCount <= 10) return 10;
+  return 20;
+}
+
+export function gradeQuizSession(
+  quiz: QuizSession,
+  elapsedSecondsOverride?: number
+): {
+  readonly record: ExamRecord;
+  readonly gradedItems: ReadonlyArray<{
+    readonly question: QuestionItem;
+    readonly userAnswer: string;
+    readonly isCorrect: boolean;
+  }>;
+  readonly correctCount: number;
+  readonly totalCount: number;
+  readonly score: number;
+  readonly finalElapsedSeconds: number;
+  readonly nowIso: string;
+} {
+  const finalElapsedSeconds = Math.max(
+    1,
+    Math.floor(elapsedSecondsOverride ?? quiz.elapsedSeconds)
+  );
+
+  const gradedItems = quiz.questions.map((q) => {
+    const userAnswer = quiz.answers[q.id] ?? '';
+    const isCorrect = checkQuestionAnswer(q, userAnswer);
+    return { question: q, userAnswer, isCorrect };
+  });
+
+  const correctCount = gradedItems.filter((item) => item.isCorrect).length;
+  const totalCount = gradedItems.length;
+  const score = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : 0;
+  const nowIso = new Date().toISOString();
+
+  const unitTitles = Array.from(
+    new Set(
+      quiz.config.unitIds
+        .map((id) => getUnitById(id)?.title)
+        .filter((t): t is string => Boolean(t))
+    )
+  );
+
+  const record: ExamRecord = {
+    id: `rec-${Date.now()}`,
+    createdAt: nowIso,
+    grade: quiz.config.grade,
+    semester: quiz.config.semester,
+    subject: quiz.config.subject,
+    editionName: getSubjectEditionForGrade(quiz.config.subject, quiz.config.grade),
+    volumeLabel: getVolumeLabel(quiz.config.grade, quiz.config.semester),
+    unitTitles:
+      unitTitles.length > 0
+        ? unitTitles
+        : Array.from(new Set(quiz.questions.map((q) => q.unitTitle))),
+    difficulty: quiz.config.difficulty,
+    mode: quiz.config.mode,
+    practiceMode: quiz.practiceMode ?? quiz.config.practiceMode ?? 'instant',
+    totalCount,
+    correctCount,
+    score,
+    durationSeconds: finalElapsedSeconds,
+    items: gradedItems,
+  };
+
+  return {
+    record,
+    gradedItems,
+    correctCount,
+    totalCount,
+    score,
+    finalElapsedSeconds,
+    nowIso,
+  };
+}
+
+export function applyGradedQuizToAccount(
+  account: UserAccount,
+  quiz: QuizSession,
+  graded: ReturnType<typeof gradeQuizSession>
+): UserAccount {
+  const { record, gradedItems, totalCount, score, nowIso } = graded;
+  const todayKey = getTodayKey();
+
+  const mistakeMap = new Map<string, MistakeEntry>();
+  for (const m of account.mistakes) {
+    mistakeMap.set(m.questionId, m);
+  }
+
+  for (const item of gradedItems) {
+    if (!item.isCorrect) {
+      const existing = mistakeMap.get(item.question.id);
+      mistakeMap.set(item.question.id, {
+        questionId: item.question.id,
+        question: item.question,
+        wrongCount: (existing?.wrongCount ?? 0) + 1,
+        lastWrongAnswer: item.userAnswer || '未作答',
+        lastWrongAt: nowIso,
+        mastered: false,
+      });
+    }
+  }
+
+  const rotatedTrend = rotateWeeklyTrend(
+    account.weeklyTrend,
+    account.lastPracticeDate,
+    todayKey
+  );
+  const updatedTrend = rotatedTrend.map((point, idx) => {
+    if (idx !== rotatedTrend.length - 1) return point;
+    const subjectKey = quiz.config.subject;
+    const prevVal = point[subjectKey] ?? 0;
+    const nextSubjectVal = prevVal > 0 ? Math.round((prevVal + score) / 2) : score;
+    const nextPoint = {
+      ...point,
+      [subjectKey]: nextSubjectVal,
+      count: point.count + totalCount,
+    };
+    const activeVals = ALL_SUBJECT_IDS.map((id) => nextPoint[id]).filter(
+      (v): v is number => typeof v === 'number' && v > 0
+    );
+    const overall =
+      activeVals.length > 0
+        ? Math.round(activeVals.reduce((s, v) => s + v, 0) / activeVals.length)
+        : score;
+    return { ...nextPoint, overall };
+  });
+
+  const isNewDay = account.lastPracticeDate !== todayKey;
+
+  return {
+    ...account,
+    streakDays: isNewDay ? account.streakDays + 1 : Math.max(1, account.streakDays),
+    todayAnsweredCount: isNewDay ? totalCount : account.todayAnsweredCount + totalCount,
+    lastPracticeDate: todayKey,
+    records: [record, ...account.records],
+    mistakes: Array.from(mistakeMap.values()).sort(
+      (a, b) => new Date(b.lastWrongAt).getTime() - new Date(a.lastWrongAt).getTime()
+    ),
+    weeklyTrend: updatedTrend,
+  };
+}
