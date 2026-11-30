@@ -6,6 +6,7 @@ import { TopNavBar } from './components/TopNavBar';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { ParentModeModal } from './components/ParentModeModal';
 import { AccountModal } from './components/AccountModal';
+import { AuthGatePage } from './components/AuthGatePage';
 import { QuestionImportModal } from './components/QuestionImportModal';
 import { ToastNotice } from './components/ToastNotice';
 import { GeneratorPage } from './pages/GeneratorPage';
@@ -35,9 +36,11 @@ export interface AppShellProps {
 
 const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
   const {
-    accounts,
     currentAccount,
     customQuestions,
+    authToken,
+    authChecked,
+    pinUnlocked,
     backendOnline,
     isParentModalOpen,
     openParentModal,
@@ -47,15 +50,41 @@ const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
     isImportModalOpen,
     closeImportModal,
     updateParentSettings,
-    switchAccount,
-    setUserRole,
+    unlockPin,
+    updateChildProfile,
     loginWithPassword,
     registerWithPassword,
+    refreshCustomQuestions,
     logoutAccount,
     importCustomQuestions,
     deleteCustomQuestion,
     clearCustomQuestions,
   } = useStudy();
+
+  if (!authChecked) {
+    return (
+      <div
+        className={`min-h-screen flex items-center justify-center paper-canvas bg-background dark:bg-dark-background text-on-surface dark:text-dark-on-surface ${className}`}
+      >
+        <RouteFallback label="正在核验家庭登录凭证..." />
+      </div>
+    );
+  }
+
+  if (!authToken || !currentAccount.isAuthenticated) {
+    return (
+      <>
+        <AuthGatePage
+          className={className}
+          backendOnline={backendOnline}
+          onLogin={loginWithPassword}
+          onRegisterParent={registerWithPassword}
+          onRetryConnection={() => refreshCustomQuestions(null)}
+        />
+        <ToastNotice />
+      </>
+    );
+  }
 
   return (
     <div
@@ -83,20 +112,18 @@ const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
         isOpen={isParentModalOpen}
         settings={currentAccount.parentSettings}
         studentName={currentAccount.name}
+        pinUnlocked={pinUnlocked}
+        onUnlockPin={unlockPin}
         onSave={updateParentSettings}
         onClose={closeParentModal}
       />
 
       <AccountModal
         isOpen={isAccountModalOpen}
-        accounts={accounts}
         currentAccount={currentAccount}
         backendOnline={backendOnline}
-        onSwitchAccount={switchAccount}
-        onSetRole={setUserRole}
+        onUpdateProfile={updateChildProfile}
         onOpenParentControl={openParentModal}
-        onLoginWithPassword={loginWithPassword}
-        onRegisterWithPassword={registerWithPassword}
         onLogoutAccount={logoutAccount}
         onClose={closeAccountModal}
       />

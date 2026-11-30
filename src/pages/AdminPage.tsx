@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   BookMarked,
   BookOpen,
+  KeyRound,
   Lock,
   LogOut,
   RefreshCw,
@@ -12,7 +13,6 @@ import {
   Users,
 } from 'lucide-react';
 import { fetchAdminOverviewApi } from '../api/client';
-import { AdminLoginGate } from '../components/admin/AdminLoginGate';
 import { AdminOverviewStrip } from '../components/admin/AdminOverviewStrip';
 import { AdminParentSettingsPanel } from '../components/admin/AdminParentSettingsPanel';
 import { AdminQuestionsPanel } from '../components/admin/AdminQuestionsPanel';
@@ -31,11 +31,11 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
     currentAccount,
     customQuestions,
     authToken,
+    pinUnlocked,
     backendOnline,
     isSyncing,
     showToast,
-    loginWithPassword,
-    registerWithPassword,
+    unlockPin,
     logoutAccount,
     refreshCustomQuestions,
     createBackendCustomQuestion,
@@ -47,8 +47,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
   } = useStudy();
 
   const [activeTab, setActiveTab] = useState<AdminTab>('questions');
-  const [offlineParentUnlocked, setOfflineParentUnlocked] =
-    useState<boolean>(false);
+  const [pinInput, setPinInput] = useState<string>('');
+  const [pinError, setPinError] = useState<string>('');
   const [overview, setOverview] = useState<AdminOverview | null>(null);
   const [isLoadingOverview, setIsLoadingOverview] = useState<boolean>(false);
   const [isRefreshingQuestions, setIsRefreshingQuestions] =
@@ -58,14 +58,11 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
   const hasCloudAdminRole =
     isAuthenticated &&
     (currentAccount.role === 'parent' || currentAccount.role === 'admin');
-  const isOfflineLocalSession = !backendOnline && offlineParentUnlocked;
-  const canAccessConsole = hasCloudAdminRole || isOfflineLocalSession;
-
-  useEffect(() => {
-    if (backendOnline && offlineParentUnlocked) {
-      setOfflineParentUnlocked(false);
-    }
-  }, [backendOnline, offlineParentUnlocked]);
+  const isOfflineLocalSession = false;
+  const needsPinGate =
+    currentAccount.role !== 'admin' &&
+    Boolean(currentAccount.parentSettings.pinEnabled) &&
+    !pinUnlocked;
 
   const loadOverview = useCallback(async () => {
     if (!hasCloudAdminRole || !backendOnline || !authToken) {
@@ -142,31 +139,67 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
   };
 
   const handleLogoutOrExit = async () => {
-    if (isOfflineLocalSession) {
-      setOfflineParentUnlocked(false);
-      showToast('已退出离线本地管理模式');
-      return;
-    }
     await logoutAccount();
   };
 
-  if (!canAccessConsole) {
+  if (needsPinGate) {
     return (
-      <div className={`py-2 ${className}`}>
-        <AdminLoginGate
-          backendOnline={backendOnline}
-          currentAccount={currentAccount}
-          isAuthenticated={isAuthenticated}
-          onLoginWithPassword={loginWithPassword}
-          onRegisterParent={registerWithPassword}
-          onLogout={logoutAccount}
-          onRetryConnection={handleRetryConnection}
-          onEnterOfflineParentMode={() => {
-            setOfflineParentUnlocked(true);
-            setActiveTab('questions');
-            showToast('已进入离线本地题库与家长设置管理模式');
+      <div className={`py-8 max-w-md mx-auto ${className}`}>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (pinInput === currentAccount.parentSettings.pin) {
+              unlockPin();
+              setPinError('');
+              setPinInput('');
+            } else {
+              setPinError('PIN 码不正确，请重新输入');
+            }
           }}
-        />
+          className="stationery-sheet p-6 space-y-5"
+        >
+          <div className="flex items-center gap-2.5 border-b border-rule-divider dark:border-dark-rule-divider pb-3">
+            <Lock className="h-5 w-5 text-primary" strokeWidth={1.5} />
+            <div>
+              <h1 className="font-serif text-lg font-bold text-on-surface dark:text-dark-on-surface">
+                后台管理 · 家长 PIN 验证
+              </h1>
+              <p className="text-xs text-on-surface-variant dark:text-dark-on-surface-variant">
+                已开启 4 位家长守护 PIN 锁，验证后即可进入后台出题与设置
+              </p>
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <label className="block text-xs font-semibold text-on-surface dark:text-dark-on-surface">
+              4 位数字 PIN 码
+            </label>
+            <input
+              type="password"
+              inputMode="numeric"
+              maxLength={4}
+              value={pinInput}
+              onChange={(e) => {
+                setPinInput(e.target.value.replace(/\D/g, '').slice(0, 4));
+                setPinError('');
+              }}
+              placeholder="••••"
+              autoFocus
+              className="w-full rounded-md border-[1.5px] border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-4 py-3.5 text-center font-mono text-2xl font-bold tracking-[0.75em] text-on-surface dark:text-dark-on-surface tabular-nums focus:border-primary focus:outline-none"
+            />
+            {pinError && (
+              <p className="text-xs font-semibold text-warning">{pinError}</p>
+            )}
+          </div>
+
+          <button
+            type="submit"
+            className="stationery-btn-primary w-full flex items-center justify-center gap-2 py-3 text-sm font-bold"
+          >
+            <KeyRound className="h-4 w-4" strokeWidth={1.5} />
+            验证并进入后台管理
+          </button>
+        </form>
       </div>
     );
   }

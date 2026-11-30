@@ -11,6 +11,8 @@ export interface ParentModeModalProps {
   readonly isOpen: boolean;
   readonly settings: ParentSettings;
   readonly studentName: string;
+  readonly pinUnlocked: boolean;
+  readonly onUnlockPin: () => void;
   readonly onSave: (next: ParentSettings) => void;
   readonly onClose: () => void;
 }
@@ -21,12 +23,13 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
   isOpen,
   settings,
   studentName,
+  pinUnlocked,
+  onUnlockPin,
   onSave,
   onClose,
 }) => {
   const [pinInput, setPinInput] = useState('');
   const [pinError, setPinError] = useState('');
-  const [unlocked, setUnlocked] = useState(false);
 
   const [draft, setDraft] = useState<ParentSettings>(settings);
   const [newPin, setNewPin] = useState('');
@@ -36,20 +39,21 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
       setDraft(settings);
       setPinInput('');
       setPinError('');
-      setUnlocked(false);
       setNewPin('');
     }
   }, [isOpen, settings]);
 
   if (!isOpen) return null;
 
+  const needsPinGate = Boolean(settings.pinEnabled) && !pinUnlocked;
+
   const handleVerifyPin = (e: React.FormEvent) => {
     e.preventDefault();
     if (pinInput === settings.pin) {
-      setUnlocked(true);
+      onUnlockPin();
       setPinError('');
     } else {
-      setPinError('PIN 码不正确，请重试（演示默认 PIN：1234）');
+      setPinError('PIN 码不正确，请重新输入');
     }
   };
 
@@ -93,13 +97,10 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
           </button>
         </div>
 
-        {!unlocked ? (
+        {needsPinGate ? (
           <form onSubmit={handleVerifyPin} className="p-6 space-y-5">
             <div className="rounded-md border border-rule-divider dark:border-dark-rule-divider bg-background dark:bg-dark-surface-muted p-4 text-xs leading-relaxed text-on-surface-variant dark:text-dark-on-surface-variant">
-              请输入 4 位家长守护 PIN 码以解锁年级锁定、刷题难度设定和每日目标配置。
-              <span className="mt-1 block font-mono font-bold text-primary">
-                演示默认 PIN 码：{settings.pin}
-              </span>
+              已开启 4 位家长守护 PIN 锁，请输入 PIN 码以解锁年级锁定、刷题难度设定和每日目标配置。
             </div>
 
             <div className="space-y-2">
@@ -262,22 +263,50 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
               </div>
             </div>
 
-            {/* Optional Change PIN */}
-            <div className="space-y-1.5">
-              <label className="block text-xs font-semibold text-on-surface dark:text-dark-on-surface">
-                修改 4 位家长 PIN 码（可选，留空保持不变）
-              </label>
-              <input
-                type="password"
-                inputMode="numeric"
-                maxLength={4}
-                value={newPin}
-                onChange={(e) =>
-                  setNewPin(e.target.value.replace(/\D/g, '').slice(0, 4))
-                }
-                placeholder="输入新的 4 位数字"
-                className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2 font-mono text-sm font-bold text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
-              />
+            {/* Optional 4-Digit PIN Lock Toggle & Custom PIN */}
+            <div className="border-t border-rule-divider dark:border-dark-rule-divider pt-4 space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <div>
+                  <span className="block text-sm font-semibold text-on-surface dark:text-dark-on-surface">
+                    开启 4 位 PIN 防孩子误操作锁
+                  </span>
+                  <span className="block text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
+                    默认关闭；开启后进入家长设置与后台管理需输入 PIN 码
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={Boolean(draft.pinEnabled)}
+                  onClick={() =>
+                    setDraft((d) => ({ ...d, pinEnabled: !d.pinEnabled }))
+                  }
+                  className={`rounded-sm border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                    draft.pinEnabled
+                      ? 'border-primary bg-primary text-on-primary'
+                      : 'border-surface-border dark:border-dark-surface-border text-on-surface-variant dark:text-dark-on-surface-variant'
+                  }`}
+                >
+                  {draft.pinEnabled ? '已开启' : '未开启'}
+                </button>
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="block text-xs font-semibold text-on-surface dark:text-dark-on-surface">
+                  自定义 4 位家长 PIN 码（可选，留空保持当前 PIN）
+                </label>
+                <input
+                  type="password"
+                  inputMode="numeric"
+                  maxLength={4}
+                  value={newPin}
+                  onChange={(e) =>
+                    setNewPin(e.target.value.replace(/\D/g, '').slice(0, 4))
+                  }
+                  placeholder="输入新的 4 位数字"
+                  className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2 font-mono text-sm font-bold text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
+                />
+              </div>
             </div>
 
             <div className="flex items-center gap-3 pt-2">

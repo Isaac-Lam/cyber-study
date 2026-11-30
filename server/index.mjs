@@ -341,10 +341,11 @@ export function createAppServer(options = {}) {
         const username = typeof body.username === 'string' ? body.username.trim() : '';
         const password = typeof body.password === 'string' ? body.password : '';
         const rawRole = body.role;
-        const role =
-          rawRole === undefined || rawRole === null || rawRole === ''
-            ? 'student'
-            : String(rawRole).trim();
+        if (String(rawRole ?? '').trim() === 'admin') {
+          sendError(res, 403, '不允许直接注册管理员账号');
+          return;
+        }
+        const role = 'parent';
 
         if (!USERNAME_PATTERN.test(username)) {
           sendError(res, 400, '用户名需为 3–24 位字母、数字或下划线');
@@ -352,14 +353,6 @@ export function createAppServer(options = {}) {
         }
         if (password.length < 6 || password.length > 128) {
           sendError(res, 400, '密码长度需在 6 至 128 位之间');
-          return;
-        }
-        if (role === 'admin') {
-          sendError(res, 403, '不允许直接注册管理员账号，仅支持学生或家长身份注册');
-          return;
-        }
-        if (role !== 'student' && role !== 'parent') {
-          sendError(res, 400, '身份仅支持 student 或 parent');
           return;
         }
 
@@ -370,8 +363,9 @@ export function createAppServer(options = {}) {
           return;
         }
 
+        const rawChildName = typeof body.childName === 'string' ? body.childName.trim() : '';
         const rawName = typeof body.name === 'string' ? body.name.trim() : '';
-        const name = (rawName || username).slice(0, 32);
+        const name = (rawChildName || rawName || username).slice(0, 32);
         const rawAvatar =
           typeof body.avatarEmoji === 'string' ? body.avatarEmoji.trim() : '';
         const avatarEmoji = (rawAvatar || name.slice(0, 1) || '学').slice(0, 8);
@@ -473,6 +467,62 @@ export function createAppServer(options = {}) {
         sendJson(res, 200, {
           user: toPublicUser(auth.user),
           state,
+        });
+        return;
+      }
+
+      // PATCH /api/auth/profile
+      if (method === 'PATCH' && pathname === '/api/auth/profile') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+
+        const body = await readJsonBody(req);
+        const currentUser = auth.user;
+        const currentGrade = Number(currentUser.grade) || 3;
+        const currentState = parseUserState(currentUser.state_json, currentGrade);
+
+        let nextName = currentUser.name;
+        const hasChildName = body.childName !== undefined;
+        const hasName = body.name !== undefined;
+        if (hasChildName || hasName) {
+          const rawVal = hasChildName ? body.childName : body.name;
+          if (typeof rawVal !== 'string' || !rawVal.trim()) {
+            sendError(res, 400, '孩子姓名不能为空');
+            return;
+          }
+          nextName = rawVal.trim().slice(0, 32);
+        }
+
+        let nextGrade = currentGrade;
+        if (body.grade !== undefined) {
+          const parsedGrade = parseStrictInt(body.grade);
+          if (!Number.isInteger(parsedGrade) || parsedGrade < 1 || parsedGrade > 6) {
+            sendError(res, 400, '年级必须为 1 至 6 的整数');
+            return;
+          }
+          nextGrade = parsedGrade;
+        }
+
+        const nextState = {
+          ...currentState,
+          parentSettings: {
+            ...currentState.parentSettings,
+            defaultGrade: nextGrade,
+          },
+        };
+
+        db.prepare(
+          `UPDATE users
+           SET name = ?, grade = ?, state_json = ?
+           WHERE id = ?`
+        ).run(nextName, nextGrade, JSON.stringify(nextState), currentUser.id);
+
+        const updatedRow = db
+          .prepare('SELECT * FROM users WHERE id = ?')
+          .get(currentUser.id);
+
+        sendJson(res, 200, {
+          user: toPublicUser(updatedRow),
         });
         return;
       }

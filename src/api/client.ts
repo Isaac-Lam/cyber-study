@@ -34,10 +34,15 @@ export type ApiResponse<T> =
 export interface RegisterPayload {
   readonly username: string;
   readonly password: string;
-  readonly name: string;
+  readonly childName: string;
+  readonly name?: string;
   readonly grade: GradeNumber;
-  readonly role: 'student' | 'parent';
-  readonly avatarEmoji: string;
+  readonly avatarEmoji?: string;
+}
+
+export interface ProfilePatchPayload {
+  readonly childName: string;
+  readonly grade: GradeNumber;
 }
 
 export interface AdminUserPatch {
@@ -114,6 +119,7 @@ function normalizeParentSettings(
 
   return {
     pin: typeof obj.pin === 'string' && /^\d{4}$/.test(obj.pin) ? obj.pin : '1234',
+    pinEnabled: Boolean(obj.pinEnabled),
     lockGrade: Boolean(obj.lockGrade),
     defaultGrade: clampGrade(obj.defaultGrade ?? fallbackGrade),
     lockDifficulty: Boolean(obj.lockDifficulty),
@@ -421,6 +427,7 @@ export async function loginApi(
 export async function registerApi(
   input: RegisterPayload
 ): Promise<ApiResponse<{ readonly token: string; readonly account: UserAccount }>> {
+  const childName = (input.childName || input.name || '').trim();
   const res = await requestJson<{
     readonly token: string;
     readonly user: unknown;
@@ -430,10 +437,10 @@ export async function registerApi(
     body: {
       username: input.username.trim(),
       password: input.password,
-      name: input.name.trim(),
+      childName,
+      name: childName,
       grade: input.grade,
-      role: input.role === 'parent' ? 'parent' : 'student',
-      avatarEmoji: input.avatarEmoji,
+      avatarEmoji: input.avatarEmoji ?? (childName.slice(0, 1) || '家'),
     },
     token: null,
   });
@@ -450,6 +457,22 @@ export async function registerApi(
       account: buildUserAccountFromAuth(res.data.user, res.data.state),
     },
   };
+}
+
+export async function updateProfileApi(
+  input: ProfilePatchPayload,
+  token?: string | null
+): Promise<ApiResponse<{ readonly user: unknown }>> {
+  const childName = input.childName.trim();
+  return requestJson<{ readonly user: unknown }>('/api/auth/profile', {
+    method: 'PATCH',
+    token,
+    body: {
+      childName,
+      name: childName,
+      grade: input.grade,
+    },
+  });
 }
 
 export async function logoutApi(

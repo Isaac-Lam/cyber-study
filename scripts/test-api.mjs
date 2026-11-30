@@ -171,19 +171,22 @@ async function main() {
     });
 
     let parentToken = '';
-    let studentToken = '';
-    let studentId = '';
+    let user2Token = '';
+    let user2Id = '';
 
-    await test('POST /api/auth/register creates parent & student and rejects case-insensitive duplicate', async () => {
+    await test('POST /api/auth/register always creates parent role with childName & pinEnabled=false, and rejects case-insensitive duplicate', async () => {
       const rp = await requestJson(baseUrl, 'POST', '/api/auth/register', {
         username: 'TestParent1',
         password: 'password123',
-        role: 'parent',
+        childName: '小测孩子',
         grade: 4,
-        name: '测试家长',
       });
       assert.equal(rp.status, 201);
       assert.ok(rp.json?.token);
+      assert.equal(rp.json.user.role, 'parent');
+      assert.equal(rp.json.user.name, '小测孩子');
+      assert.equal(rp.json.user.grade, 4);
+      assert.equal(rp.json.state.parentSettings.pinEnabled, false);
       parentToken = rp.json.token;
 
       const rs = await requestJson(baseUrl, 'POST', '/api/auth/register', {
@@ -193,14 +196,37 @@ async function main() {
         grade: 3,
       });
       assert.equal(rs.status, 201);
-      studentToken = rs.json.token;
-      studentId = rs.json.user.id;
+      assert.equal(rs.json.user.role, 'parent');
+      user2Token = rs.json.token;
+      user2Id = rs.json.user.id;
 
       const rDup = await requestJson(baseUrl, 'POST', '/api/auth/register', {
         username: 'teststudent1',
         password: 'password123',
       });
       assert.equal(rDup.status, 409);
+    });
+
+    await test('PATCH /api/auth/profile updates childName and grade', async () => {
+      const rProf = await requestJson(
+        baseUrl,
+        'PATCH',
+        '/api/auth/profile',
+        { childName: '新名字', grade: 6 },
+        user2Token
+      );
+      assert.equal(rProf.status, 200);
+      assert.equal(rProf.json.user.name, '新名字');
+      assert.equal(rProf.json.user.grade, 6);
+
+      const rBadProf = await requestJson(
+        baseUrl,
+        'PATCH',
+        '/api/auth/profile',
+        { childName: '   ', grade: 7 },
+        user2Token
+      );
+      assert.equal(rBadProf.status, 400);
     });
 
     await test('POST /api/auth/login supports case-insensitive username, /me, and /logout', async () => {
@@ -222,7 +248,7 @@ async function main() {
       assert.equal(rMeAfter.status, 401);
     });
 
-    await test('POST /api/user/sync updates valid state and rejects invalid payloads', async () => {
+    await test('POST /api/user/sync updates valid state (including pinEnabled) and rejects invalid payloads', async () => {
       const rSync = await requestJson(
         baseUrl,
         'POST',
@@ -235,6 +261,7 @@ async function main() {
             todayAnsweredCount: 10,
             lastPracticeDate: '2026-11-30',
             parentSettings: {
+              pinEnabled: true,
               pin: '5678',
               lockGrade: true,
               defaultGrade: 5,
@@ -246,13 +273,14 @@ async function main() {
             mistakes: [{ questionId: 'q1', wrongCount: 1 }],
           },
         },
-        studentToken
+        user2Token
       );
       assert.equal(rSync.status, 200);
       assert.equal(rSync.json.user.grade, 5);
+      assert.equal(rSync.json.state.parentSettings.pinEnabled, true);
       assert.equal(rSync.json.state.parentSettings.pin, '5678');
 
-      const rArr = await requestJson(baseUrl, 'POST', '/api/user/sync', '[]', studentToken);
+      const rArr = await requestJson(baseUrl, 'POST', '/api/user/sync', '[]', user2Token);
       assert.equal(rArr.status, 400);
 
       const rBadDate = await requestJson(
@@ -260,7 +288,7 @@ async function main() {
         'POST',
         '/api/user/sync',
         { state: { lastPracticeDate: 'not-a-date' } },
-        studentToken
+        user2Token
       );
       assert.equal(rBadDate.status, 400);
 
@@ -269,7 +297,7 @@ async function main() {
         'POST',
         '/api/user/sync',
         { state: { records: ['bad-item'] } },
-        studentToken
+        user2Token
       );
       assert.equal(rBadRecords.status, 400);
 
@@ -278,7 +306,7 @@ async function main() {
         'POST',
         '/api/user/sync',
         { grade: true },
-        studentToken
+        user2Token
       );
       assert.equal(rBoolGrade.status, 400);
     });
@@ -298,23 +326,7 @@ async function main() {
       assert.equal(rBadTok.status, 401);
     });
 
-    await test('Custom questions CRUD, RBAC, validation, and malformed URI param handling', async () => {
-      const rStuPost = await requestJson(
-        baseUrl,
-        'POST',
-        '/api/questions/custom',
-        {
-          grade: 3,
-          semester: 'upper',
-          subject: 'math',
-          type: 'fill',
-          stem: '1+1=?',
-          answer: '2',
-        },
-        studentToken
-      );
-      assert.equal(rStuPost.status, 403);
-
+    await test('Custom questions CRUD, visibility, validation, and malformed URI param handling', async () => {
       const rMismatchAns = await requestJson(
         baseUrl,
         'POST',
@@ -351,16 +363,16 @@ async function main() {
       assert.equal(rParPost.status, 201);
       const qId = rParPost.json.items[0].id;
 
-      const rStuGet = await requestJson(
+      const rOtherGet = await requestJson(
         baseUrl,
         'GET',
         '/api/questions/custom',
         undefined,
-        studentToken
+        user2Token
       );
-      assert.equal(rStuGet.status, 200);
+      assert.equal(rOtherGet.status, 200);
       assert.equal(
-        rStuGet.json.questions.some((q) => q.id === qId),
+        rOtherGet.json.questions.some((q) => q.id === qId),
         false
       );
 
@@ -401,7 +413,7 @@ async function main() {
       const samplePng = Buffer.from('89504e470d0a1a0a0000000d49484452', 'hex');
       const sampleMp3 = Buffer.from('49443303000000000000', 'hex');
 
-      const rStuUpload = await requestJson(
+      const rUser2Upload = await requestJson(
         baseUrl,
         'POST',
         '/api/media/upload',
@@ -410,9 +422,9 @@ async function main() {
           mimeType: 'image/png',
           dataBase64: samplePng.toString('base64'),
         },
-        studentToken
+        user2Token
       );
-      assert.equal(rStuUpload.status, 403);
+      assert.equal(rUser2Upload.status, 201);
 
       const rBadMime = await requestJson(
         baseUrl,
@@ -573,23 +585,23 @@ async function main() {
       assert.equal(rAdm.status, 200);
       const adminToken = rAdm.json.token;
 
-      const rStuOv = await requestJson(
+      const rParentUsers = await requestJson(
         baseUrl,
         'GET',
-        '/api/admin/overview',
+        '/api/admin/users',
         undefined,
-        studentToken
+        user2Token
       );
-      assert.equal(rStuOv.status, 403);
+      assert.equal(rParentUsers.status, 403);
 
       const rOv = await requestJson(baseUrl, 'GET', '/api/admin/overview', undefined, adminToken);
       assert.equal(rOv.status, 200);
-      assert.ok(rOv.json.totalUsers >= 5);
-      assert.ok(rOv.json.totalRecords >= 3);
+      assert.ok(rOv.json.totalUsers >= 3);
+      assert.ok(rOv.json.totalRecords >= 1);
 
       const rUsers = await requestJson(baseUrl, 'GET', '/api/admin/users', undefined, adminToken);
       assert.equal(rUsers.status, 200);
-      assert.ok(rUsers.json.users.length >= 5);
+      assert.ok(rUsers.json.users.length >= 3);
 
       const rLastAdm = await requestJson(
         baseUrl,
@@ -609,57 +621,79 @@ async function main() {
       );
       assert.equal(rMalformed.status, 400);
 
-      // Disable student revokes session
+      // Disable user2 revokes session
       const rDis = await requestJson(
         baseUrl,
         'PATCH',
-        `/api/admin/users/${studentId}`,
+        `/api/admin/users/${user2Id}`,
         { disabled: true },
         adminToken
       );
       assert.equal(rDis.status, 200);
-      const rStuMe = await requestJson(baseUrl, 'GET', '/api/auth/me', undefined, studentToken);
-      assert.equal(rStuMe.status, 401);
+      const rUser2Me = await requestJson(baseUrl, 'GET', '/api/auth/me', undefined, user2Token);
+      assert.equal(rUser2Me.status, 401);
 
-      // Password reset revokes session
-      const rLinLogin = await requestJson(baseUrl, 'POST', '/api/auth/login', {
-        username: 'parent_lin',
-        password: '123456',
+      // Register a fresh user for password reset & role change session revocation checks
+      const rFresh = await requestJson(baseUrl, 'POST', '/api/auth/register', {
+        username: 'reset_target',
+        password: 'password123',
+        childName: '重置测试',
+        grade: 2,
       });
-      assert.equal(rLinLogin.status, 200);
-      const linToken = rLinLogin.json.token;
+      assert.equal(rFresh.status, 201);
+      const targetId = rFresh.json.user.id;
+      const targetToken1 = rFresh.json.token;
 
       const rReset = await requestJson(
         baseUrl,
         'PATCH',
-        '/api/admin/users/acc-parent-lin',
+        `/api/admin/users/${targetId}`,
         { newPassword: 'newpassword456' },
         adminToken
       );
       assert.equal(rReset.status, 200);
 
-      const rLinMeAfterReset = await requestJson(baseUrl, 'GET', '/api/auth/me', undefined, linToken);
-      assert.equal(rLinMeAfterReset.status, 401);
+      const rMeAfterReset = await requestJson(baseUrl, 'GET', '/api/auth/me', undefined, targetToken1);
+      assert.equal(rMeAfterReset.status, 401);
 
-      // Role change revokes session
-      const rLinLogin2 = await requestJson(baseUrl, 'POST', '/api/auth/login', {
-        username: 'parent_lin',
+      // Role change revokes session & student role is forbidden from custom question creation / admin overview
+      const rLogin2 = await requestJson(baseUrl, 'POST', '/api/auth/login', {
+        username: 'reset_target',
         password: 'newpassword456',
       });
-      assert.equal(rLinLogin2.status, 200);
-      const linToken2 = rLinLogin2.json.token;
+      assert.equal(rLogin2.status, 200);
+      const targetToken2 = rLogin2.json.token;
 
       const rRole = await requestJson(
         baseUrl,
         'PATCH',
-        '/api/admin/users/acc-parent-lin',
+        `/api/admin/users/${targetId}`,
         { role: 'student' },
         adminToken
       );
       assert.equal(rRole.status, 200);
 
-      const rLinMeAfterRole = await requestJson(baseUrl, 'GET', '/api/auth/me', undefined, linToken2);
-      assert.equal(rLinMeAfterRole.status, 401);
+      const rMeAfterRole = await requestJson(baseUrl, 'GET', '/api/auth/me', undefined, targetToken2);
+      assert.equal(rMeAfterRole.status, 401);
+
+      const rStuLogin = await requestJson(baseUrl, 'POST', '/api/auth/login', {
+        username: 'reset_target',
+        password: 'newpassword456',
+      });
+      assert.equal(rStuLogin.status, 200);
+      const stuTok = rStuLogin.json.token;
+
+      const rStuPost = await requestJson(
+        baseUrl,
+        'POST',
+        '/api/questions/custom',
+        { grade: 3, semester: 'upper', subject: 'math', type: 'fill', stem: '1+1=?', answer: '2' },
+        stuTok
+      );
+      assert.equal(rStuPost.status, 403);
+
+      const rStuOv = await requestJson(baseUrl, 'GET', '/api/admin/overview', undefined, stuTok);
+      assert.equal(rStuOv.status, 403);
     });
   } finally {
     await stopServer(proc);
@@ -667,13 +701,13 @@ async function main() {
     fs.rmSync(tempDir, { recursive: true, force: true });
   }
 
-  // Verify NODE_ENV=production skips demo user seeding
+  // Verify fresh DB only seeds acc-admin by default (without SEED_DEMO_USERS=true)
   const prodPort = await getFreePort();
   const prodBaseUrl = `http://127.0.0.1:${prodPort}`;
-  const prodSrv = startServer(prodPort, prodDb, { NODE_ENV: 'production' });
+  const prodSrv = startServer(prodPort, prodDb);
   try {
     await waitForHealth(prodBaseUrl, prodSrv.getLogs);
-    await test('NODE_ENV=production skips seeding demo xiaoman/parent_lin accounts', async () => {
+    await test('Default DB seeding skips demo xiaoman/parent_lin accounts unless SEED_DEMO_USERS=true', async () => {
       const rAdm = await requestJson(prodBaseUrl, 'POST', '/api/auth/login', {
         username: process.env.ADMIN_USERNAME || 'admin',
         password: process.env.ADMIN_PASSWORD || 'GzStudy@2026',

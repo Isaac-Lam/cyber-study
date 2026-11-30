@@ -14,6 +14,7 @@ import {
   setStoredAuthToken,
   syncUserApi,
   updateCustomQuestionApi,
+  updateProfileApi,
 } from '../api/client';
 import {
   getSubjectEditionForGrade,
@@ -194,6 +195,8 @@ export function useStudyStore() {
     getStoredAuthToken()
   );
   const [backendOnline, setBackendOnline] = useState<boolean>(false);
+  const [authChecked, setAuthChecked] = useState<boolean>(false);
+  const [pinUnlocked, setPinUnlocked] = useState<boolean>(false);
   const [isSyncing, setIsSyncing] = useState<boolean>(false);
 
   const [localCustomQuestions, setLocalCustomQuestions] = useState<
@@ -325,7 +328,8 @@ export function useStudyStore() {
     setAuthToken(null);
     cloudAccountRef.current = null;
     setCloudAccount(null);
-    showToast('云端登录凭证已失效，已切换回本地模式');
+    setPinUnlocked(false);
+    showToast('云端登录凭证已失效，请重新登录');
   }, [showToast]);
 
   useEffect(() => {
@@ -395,6 +399,7 @@ export function useStudyStore() {
           setBackendOnline(false);
         }
       }
+      setAuthChecked(true);
     };
 
     void bootstrapBackend();
@@ -489,6 +494,7 @@ export function useStudyStore() {
       setBackendOnline(true);
       cloudAccountRef.current = account;
       setCloudAccount(account);
+      setPinUnlocked(false);
       submittedQuizIdRef.current = null;
       setActiveQuiz(loadActiveQuizDraft(account.id));
 
@@ -503,10 +509,9 @@ export function useStudyStore() {
     async (input: {
       readonly username: string;
       readonly password: string;
-      readonly name: string;
+      readonly childName: string;
       readonly grade: GradeNumber;
-      readonly role: 'student' | 'parent';
-      readonly avatarEmoji: string;
+      readonly avatarEmoji?: string;
     }) => {
       const res = await registerApi(input);
       if (!res.ok) {
@@ -528,6 +533,7 @@ export function useStudyStore() {
       setBackendOnline(true);
       cloudAccountRef.current = account;
       setCloudAccount(account);
+      setPinUnlocked(false);
       submittedQuizIdRef.current = null;
       setActiveQuiz(null);
 
@@ -537,6 +543,45 @@ export function useStudyStore() {
     },
     [refreshCustomQuestions, showToast]
   );
+
+  const updateChildProfile = useCallback(
+    async (childName: string, grade: GradeNumber) => {
+      const token = authTokenRef.current;
+      const trimmed = childName.trim();
+      if (!trimmed) {
+        const error = '请输入孩子姓名';
+        showToast(error);
+        return { ok: false as const, error };
+      }
+      if (!token) {
+        const error = '请先登录家庭账号';
+        showToast(error);
+        return { ok: false as const, error };
+      }
+      const res = await updateProfileApi({ childName: trimmed, grade }, token);
+      if (!res.ok) {
+        if (res.offline) {
+          backendOnlineRef.current = false;
+          setBackendOnline(false);
+        }
+        showToast(res.error);
+        return { ok: false as const, error: res.error };
+      }
+      updateCurrentAccount((acc) => ({
+        ...acc,
+        name: trimmed,
+        grade,
+        avatarEmoji: trimmed.slice(0, 1) || acc.avatarEmoji,
+      }));
+      showToast(`已更新孩子信息：${trimmed}（${grade}年级）`);
+      return { ok: true as const };
+    },
+    [showToast, updateCurrentAccount]
+  );
+
+  const unlockPin = useCallback(() => {
+    setPinUnlocked(true);
+  }, []);
 
   const logoutAccount = useCallback(async () => {
     authGenRef.current += 1;
@@ -550,10 +595,11 @@ export function useStudyStore() {
     setAuthToken(null);
     cloudAccountRef.current = null;
     setCloudAccount(null);
+    setPinUnlocked(false);
     submittedQuizIdRef.current = null;
     setActiveQuiz(null);
     void refreshCustomQuestions(null);
-    showToast('已退出云端账号，切换为本地离线体验');
+    showToast('已退出登录');
   }, [refreshCustomQuestions, showToast]);
 
   const createBackendCustomQuestion = useCallback(
@@ -1167,11 +1213,15 @@ export function useStudyStore() {
     activeQuiz,
     toastMessage,
     authToken,
+    authChecked,
+    pinUnlocked,
     backendOnline,
     isSyncing,
     showToast,
     loginWithPassword,
     registerWithPassword,
+    updateChildProfile,
+    unlockPin,
     logoutAccount,
     refreshCustomQuestions,
     createBackendCustomQuestion,

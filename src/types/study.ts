@@ -217,6 +217,7 @@ export interface MistakeEntry {
 
 export interface ParentSettings {
   readonly pin: string;
+  readonly pinEnabled?: boolean;
   readonly lockGrade: boolean;
   readonly defaultGrade: GradeNumber;
   readonly lockDifficulty: boolean;

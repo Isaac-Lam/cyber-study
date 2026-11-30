@@ -38,9 +38,7 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ className = '' }) => {
       ).length
     : 0;
   const unfinishedTotal = unfinishedQuiz?.questions.length ?? 0;
-  const isParentLocked =
-    currentAccount.parentSettings.lockGrade ||
-    currentAccount.parentSettings.lockDifficulty;
+  const isParentLocked = Boolean(currentAccount.parentSettings.pinEnabled);
   const isAdminOrParent =
     currentAccount.role === 'parent' || currentAccount.role === 'admin';
   const isAdminRoute = location.pathname.startsWith('/admin');
@@ -194,16 +192,20 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ className = '' }) => {
           <button
             type="button"
             onClick={openParentModal}
-            title="家长模式（4位 PIN 锁）"
-            aria-label="家长锁"
+            title={isParentLocked ? '家长设置（已开启 4 位 PIN 锁）' : '家长设置'}
+            aria-label="家长设置"
             className={`hidden sm:flex h-9 items-center gap-1.5 rounded-md border px-2.5 text-xs font-medium transition-colors ${
               isParentLocked
                 ? 'border-primary bg-primary-container dark:bg-dark-primary-container text-primary dark:text-on-primary'
                 : 'border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface hover:border-primary'
             }`}
           >
-            <Lock className="h-4 w-4 shrink-0" strokeWidth={1.5} />
-            <span className="hidden xl:inline">家长锁</span>
+            {isParentLocked ? (
+              <Lock className="h-4 w-4 shrink-0" strokeWidth={1.5} />
+            ) : (
+              <ShieldCheck className="h-4 w-4 shrink-0" strokeWidth={1.5} />
+            )}
+            <span className="hidden xl:inline">家长设置</span>
           </button>
 
           {/* Square Vermilion Hanko Stamp Account Button */}

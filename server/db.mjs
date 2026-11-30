@@ -77,6 +77,7 @@ export function createEmptyWeeklyTrend() {
 
 export function createDefaultParentSettings(grade = 3) {
   return {
+    pinEnabled: false,
     pin: '1234',
     lockGrade: false,
     defaultGrade: grade,
@@ -109,6 +110,8 @@ export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null)
   const nextDailyGoal = parseStrictInt(obj.dailyGoalCount);
 
   return {
+    pinEnabled:
+      typeof obj.pinEnabled === 'boolean' ? obj.pinEnabled : Boolean(base.pinEnabled),
     pin:
       typeof obj.pin === 'string' && /^\d{4}$/.test(obj.pin.trim())
         ? obj.pin.trim()
@@ -1032,8 +1035,7 @@ function seedInitialData(db) {
      )`
   );
 
-  const seedDemoUsers =
-    process.env.NODE_ENV !== 'production' || process.env.SEED_DEMO_USERS === 'true';
+  const seedDemoUsers = process.env.SEED_DEMO_USERS === 'true';
 
   db.exec('BEGIN');
   try {

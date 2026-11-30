@@ -299,13 +299,31 @@ export const AdminParentSettingsPanel: React.FC<
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setShowCurrentPin((prev) => !prev)}
-            className="rounded-md border border-surface-border dark:border-dark-surface-border px-2.5 py-1 font-mono text-xs text-on-surface-variant dark:text-dark-on-surface-variant hover:border-primary"
-          >
-            {showCurrentPin ? `当前 PIN：${draft.pin}` : '查看当前 PIN'}
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              role="switch"
+              aria-checked={Boolean(draft.pinEnabled)}
+              onClick={() =>
+                setDraft((d) => ({ ...d, pinEnabled: !d.pinEnabled }))
+              }
+              className={`rounded-md border px-2.5 py-1 text-xs font-semibold transition-colors ${
+                draft.pinEnabled
+                  ? 'border-primary bg-primary text-on-primary'
+                  : 'border-surface-border dark:border-dark-surface-border text-on-surface-variant dark:text-dark-on-surface-variant'
+              }`}
+            >
+              {draft.pinEnabled ? 'PIN 锁已开启' : 'PIN 锁已关闭'}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setShowCurrentPin((prev) => !prev)}
+              className="rounded-md border border-surface-border dark:border-dark-surface-border px-2.5 py-1 font-mono text-xs text-on-surface-variant dark:text-dark-on-surface-variant hover:border-primary"
+            >
+              {showCurrentPin ? `当前 PIN：${draft.pin}` : '查看当前 PIN'}
+            </button>
+          </div>
         </div>
 
         <div className="max-w-xs space-y-1.5">

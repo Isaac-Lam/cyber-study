@@ -83,18 +83,6 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
   const [offlinePinInput, setOfflinePinInput] = useState('');
   const [offlinePinError, setOfflinePinError] = useState('');
 
-  const handleFillDemo = (
-    demoUser: string,
-    demoPass: string,
-    label: string
-  ) => {
-    setGateTab('login');
-    setUsername(demoUser);
-    setPassword(demoPass);
-    setLoginError('');
-    setLoginHint(`已填入${label}凭据，点击下方按钮即可验证登录`);
-  };
-
   const handleLoginSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoginError('');
@@ -367,46 +355,6 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
 
         {gateTab === 'login' ? (
           <form onSubmit={handleLoginSubmit} className="p-6 space-y-5">
-            {/* Demo Credentials Hint Chips */}
-            <div className="rounded-md border border-rule-divider dark:border-dark-rule-divider bg-background/70 dark:bg-dark-surface-muted/60 p-4 space-y-2.5">
-              <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-semibold text-on-surface dark:text-dark-on-surface">
-                  快速演示凭据（点击一键填入）
-                </span>
-                <span className="font-mono text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
-                  SQLite 预置账号
-                </span>
-              </div>
-
-              <div className="flex flex-wrap gap-2">
-                <button
-                  type="button"
-                  onClick={() =>
-                    handleFillDemo('admin', 'GzStudy@2026', '默认教研管理员')
-                  }
-                  className="inline-flex items-center gap-2 rounded-md border border-warning/45 bg-warning-container/60 dark:bg-dark-warning-container/60 px-3 py-1.5 text-xs font-semibold text-warning dark:text-dark-warning hover:border-warning transition-colors"
-                >
-                  <span>默认管理员</span>
-                  <span className="font-mono text-[11px] tabular-nums">
-                    admin / GzStudy@2026
-                  </span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() =>
-                    handleFillDemo('parent_lin', '123456', '示范家长')
-                  }
-                  className="inline-flex items-center gap-2 rounded-md border border-primary/40 bg-primary-container dark:bg-dark-primary-container px-3 py-1.5 text-xs font-semibold text-primary dark:text-dark-success hover:border-primary transition-colors"
-                >
-                  <span>示范家长</span>
-                  <span className="font-mono text-[11px] tabular-nums">
-                    parent_lin / 123456
-                  </span>
-                </button>
-              </div>
-            </div>
-
             <div className="space-y-4">
               <div className="space-y-1.5">
                 <label
