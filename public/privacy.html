@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>隐私说明 · Cyber智学</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f2e9;
+        --ink: #1e2220;
+        --muted: #6b6a65;
+        --pine: #2a5c45;
+        --border: #dfd9ce;
+      }
+      body {
+        margin: 0;
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.7;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      h1 {
+        font-family: "Noto Serif SC", "Songti SC", serif;
+        font-size: 1.75rem;
+        margin: 0 0 0.5rem;
+      }
+      h2 {
+        font-family: "Noto Serif SC", "Songti SC", serif;
+        font-size: 1.1rem;
+        margin: 1.75rem 0 0.6rem;
+        color: var(--pine);
+      }
+      p,
+      li {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      .meta {
+        font-size: 0.8rem;
+        color: var(--muted);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 1rem;
+        margin-bottom: 1rem;
+      }
+      a {
+        color: var(--pine);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Cyber智学 · 隐私说明</h1>
+      <p class="meta">面向家庭自托管部署的最小隐私告知 · 更新日期：2026-11-30</p>
+
+      <h2>1. 谁在使用</h2>
+      <p>
+        本产品由监护人（家长）注册与管理。孩子不作为独立公网账号注册对象。部署者（通常是家长本人）对服务器与数据负有保管责任。
+      </p>
+
+      <h2>2. 我们收集什么</h2>
+      <ul>
+        <li>家长用户名与密码哈希（scrypt）</li>
+        <li>孩子昵称、年级、头像字</li>
+        <li>练习记录、错题本、正确率趋势、家长设定（含 PIN 哈希，不含明文 PIN）</li>
+        <li>家长主动上传的题目配图 / 听力音频文件</li>
+      </ul>
+
+      <h2>3. 我们不主动做什么</h2>
+      <ul>
+        <li>不向第三方出售学习数据</li>
+        <li>不嵌入广告追踪 SDK</li>
+        <li>不要求孩子提供真实身份证件信息</li>
+      </ul>
+
+      <h2>4. 您可以做什么</h2>
+      <ul>
+        <li>在账号弹窗导出本人学习数据（JSON）</li>
+        <li>在确认密码后自助注销账号并删除关联题库与媒体登记</li>
+        <li>自行备份 / 删除服务器上的 <code>./data</code> 目录</li>
+      </ul>
+
+      <h2>5. 安全提示</h2>
+      <p>
+        公网部署前请修改管理员密码、启用 HTTPS，并勿把含真实孩子信息的数据库公开分享。英语跟读功能需要浏览器麦克风权限，仅在本地设备处理语音识别结果。
+      </p>
+
+      <p><a href="/">返回 Cyber智学</a></p>
+    </main>
+  </body>
+</html>

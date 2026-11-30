@@ -50,12 +50,14 @@ const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
     isImportModalOpen,
     closeImportModal,
     updateParentSettings,
-    unlockPin,
+    verifyAndUnlockPin,
     updateChildProfile,
     loginWithPassword,
     registerWithPassword,
     refreshCustomQuestions,
     logoutAccount,
+    exportAccountData,
+    deleteOwnAccount,
     importCustomQuestions,
     deleteCustomQuestion,
     clearCustomQuestions,
@@ -113,7 +115,7 @@ const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
         settings={currentAccount.parentSettings}
         studentName={currentAccount.name}
         pinUnlocked={pinUnlocked}
-        onUnlockPin={unlockPin}
+        onUnlockPin={verifyAndUnlockPin}
         onSave={updateParentSettings}
         onClose={closeParentModal}
       />
@@ -125,6 +127,8 @@ const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
         onUpdateProfile={updateChildProfile}
         onOpenParentControl={openParentModal}
         onLogoutAccount={logoutAccount}
+        onExportData={exportAccountData}
+        onDeleteAccount={deleteOwnAccount}
         onClose={closeAccountModal}
       />
 

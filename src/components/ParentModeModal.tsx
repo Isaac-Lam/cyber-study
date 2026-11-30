@@ -12,8 +12,13 @@ export interface ParentModeModalProps {
   readonly settings: ParentSettings;
   readonly studentName: string;
   readonly pinUnlocked: boolean;
-  readonly onUnlockPin: () => void;
-  readonly onSave: (next: ParentSettings) => void;
+  readonly onUnlockPin: (
+    pin: string
+  ) => Promise<{ readonly ok: boolean; readonly error?: string }>;
+  readonly onSave: (
+    next: ParentSettings,
+    options?: { readonly newPin?: string; readonly currentPin?: string }
+  ) => Promise<{ readonly ok: boolean; readonly error?: string } | void>;
   readonly onClose: () => void;
 }
 
@@ -47,22 +52,36 @@ export const ParentModeModal: React.FC<ParentModeModalProps> = ({
 
   const needsPinGate = Boolean(settings.pinEnabled) && !pinUnlocked;
 
-  const handleVerifyPin = (e: React.FormEvent) => {
+  const handleVerifyPin = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (pinInput === settings.pin) {
-      onUnlockPin();
+    if (!/^\d{4}$/.test(pinInput)) {
+      setPinError('请输入 4 位数字 PIN');
+      return;
+    }
+    const res = await onUnlockPin(pinInput);
+    if (res.ok) {
       setPinError('');
+      setPinInput('');
     } else {
-      setPinError('PIN 码不正确，请重新输入');
+      setPinError(res.error || 'PIN 码不正确，请重新输入');
     }
   };
 
-  const handleSaveSettings = (e: React.FormEvent) => {
+  const handleSaveSettings = async (e: React.FormEvent) => {
     e.preventDefault();
-    const cleanedPin = /^\d{4}$/.test(newPin.trim())
-      ? newPin.trim()
-      : draft.pin;
-    onSave({ ...draft, pin: cleanedPin });
+    const cleanedPin = /^\d{4}$/.test(newPin.trim()) ? newPin.trim() : undefined;
+    if (draft.pinEnabled && !settings.pinSet && !cleanedPin) {
+      setPinError('开启 PIN 锁前请先设置 4 位数字 PIN');
+      return;
+    }
+    const res = await onSave(
+      { ...draft, pin: undefined },
+      cleanedPin ? { newPin: cleanedPin } : undefined
+    );
+    if (res && 'ok' in res && !res.ok) {
+      setPinError(res.error || '保存失败');
+      return;
+    }
     onClose();
   };
 

@@ -80,7 +80,7 @@ cyber-study/
 
 | 角色 | 用户名 | 默认密码 | 生效环境与说明 |
 | --- | --- | --- | --- |
-| 教研管理员 (`admin`) | `admin` | `GzStudy@2026`（或 `.env` 中 `ADMIN_PASSWORD`） | 首次初始化数据库时自动创建；**公网部署前请务必在 `.env` 中修改强密码** |
+| 教研管理员 (`admin`) | `admin`（或 `ADMIN_USERNAME`） | **仅 `.env` 中的 `ADMIN_PASSWORD`（必填，≥8 位，禁止文档默认口令）** | 首次初始化数据库时自动创建；未设置强密码时生产/Compose 会拒绝启动 |
 | 示范学生 (`student`) | `xiaoman` | `123456` | 仅本地开发或 `.env` 设置 `SEED_DEMO_USERS=true` 时创建 |
 | 示范家长 (`parent`) | `parent_lin` | `123456` | 仅本地开发或 `.env` 设置 `SEED_DEMO_USERS=true` 时创建 |
 
@@ -124,9 +124,19 @@ npm run dev:full
 
 ```bash
 npm run typecheck   # TypeScript 类型检查
+npm run lint        # ESLint（前端）
+npm run test        # Vitest 单元测试
 npm run build       # 构建前端静态产物至 dist/
-npm run server      # 启动 Node 后端（同时托管 dist/ 与 /api/*）
+npm run server      # 启动 Node 后端（需已设置 ADMIN_PASSWORD；同时托管 dist/ 与 /api/*）
 npm run dev:full    # 同时启动前后端本地开发服务
-npm run test:data   # 校验全部 18 个题库包、教材目录与知识点映射
+npm run test:data   # 校验全部 18 个题库包、教材目录与知识点映射（含质量 WARN）
 npm run test:api    # 运行后端全套 API 冒烟、鉴权与媒体上传回归测试
 ```
+
+本地首次启动后端示例：
+
+```bash
+export ADMIN_PASSWORD='ReplaceWithYourOwnStrongPass#2026'
+npm run server
+```
+

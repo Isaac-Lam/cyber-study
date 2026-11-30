@@ -238,7 +238,10 @@ export interface MistakeEntry {
 }
 
 export interface ParentSettings {
-  readonly pin: string;
+  /** @deprecated plaintext PIN is never returned by the API; kept optional for local drafts */
+  readonly pin?: string;
+  /** True when server has a hashed PIN on file */
+  readonly pinSet?: boolean;
   readonly pinEnabled?: boolean;
   readonly lockGrade: boolean;
   readonly defaultGrade: GradeNumber;
@@ -286,9 +289,9 @@ export interface AdminUserSummary {
 }
 
 export interface AdminOverview {
-  readonly totalUsers: number;
+  readonly totalUsers: number | null;
   readonly totalCustomQuestions: number;
-  readonly totalRecords: number;
+  readonly totalRecords: number | null;
   readonly recentCustomCount: number;
   readonly userRole?: UserRole;
 }

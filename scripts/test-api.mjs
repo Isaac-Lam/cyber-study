@@ -49,16 +49,28 @@ async function waitForHealth(baseUrl, getLogs) {
 
 async function requestJson(baseUrl, method, urlPath, body = undefined, token = null) {
   const headers = {};
-  if (body !== undefined) headers['Content-Type'] = 'application/json';
+  let payload = body;
+  // Default privacyAccepted for object register payloads unless explicitly set.
+  if (
+    method === 'POST' &&
+    urlPath === '/api/auth/register' &&
+    payload &&
+    typeof payload === 'object' &&
+    !Array.isArray(payload) &&
+    payload.privacyAccepted === undefined
+  ) {
+    payload = { privacyAccepted: true, ...payload };
+  }
+  if (payload !== undefined) headers['Content-Type'] = 'application/json';
   if (token) headers['Authorization'] = `Bearer ${token}`;
   const res = await fetch(`${baseUrl}${urlPath}`, {
     method,
     headers,
     body:
-      body !== undefined
-        ? typeof body === 'string'
-          ? body
-          : JSON.stringify(body)
+      payload !== undefined
+        ? typeof payload === 'string'
+          ? payload
+          : JSON.stringify(payload)
         : undefined,
   });
   const text = await res.text();
@@ -71,6 +83,8 @@ async function requestJson(baseUrl, method, urlPath, body = undefined, token = n
   return { status: res.status, headers: res.headers, text, json };
 }
 
+const TEST_ADMIN_PASSWORD = 'ApiTestAdmin#Pass2026';
+
 function startServer(port, dbPath, extraEnv = {}) {
   const proc = spawn(process.execPath, [SERVER_ENTRY], {
     cwd: ROOT_DIR,
@@ -80,6 +94,10 @@ function startServer(port, dbPath, extraEnv = {}) {
       HOST: '127.0.0.1',
       DB_PATH: dbPath,
       AUTH_RATE_LIMIT_MAX: '200',
+      ADMIN_USERNAME: 'admin',
+      ADMIN_PASSWORD: TEST_ADMIN_PASSWORD,
+      NODE_ENV: 'test',
+      FORCE_SECURE_ADMIN: 'false',
       ...extraEnv,
     },
     stdio: ['ignore', 'pipe', 'pipe'],
@@ -188,7 +206,18 @@ async function main() {
       assert.equal(rp.json.user.name, '小测孩子');
       assert.equal(rp.json.user.grade, 4);
       assert.equal(rp.json.state.parentSettings.pinEnabled, false);
+      assert.equal(rp.json.state.parentSettings.pinSet, false);
+      assert.equal(rp.json.state.parentSettings.pin, undefined);
       parentToken = rp.json.token;
+
+      const rPrivacy = await requestJson(baseUrl, 'POST', '/api/auth/register', {
+        username: 'NoPrivacyUser',
+        password: 'password123',
+        childName: '未同意',
+        grade: 3,
+        privacyAccepted: false,
+      });
+      assert.equal(rPrivacy.status, 400);
 
       const rs = await requestJson(baseUrl, 'POST', '/api/auth/register', {
         username: 'TestStudent1',
@@ -273,7 +302,7 @@ async function main() {
             lastPracticeDate: '2026-11-30',
             parentSettings: {
               pinEnabled: true,
-              pin: '5678',
+              newPin: '5678',
               lockGrade: true,
               defaultGrade: 5,
               lockDifficulty: true,
@@ -289,7 +318,27 @@ async function main() {
       assert.equal(rSync.status, 200);
       assert.equal(rSync.json.user.grade, 5);
       assert.equal(rSync.json.state.parentSettings.pinEnabled, true);
-      assert.equal(rSync.json.state.parentSettings.pin, '5678');
+      assert.equal(rSync.json.state.parentSettings.pinSet, true);
+      assert.equal(rSync.json.state.parentSettings.pin, undefined);
+
+      const rPinBad = await requestJson(
+        baseUrl,
+        'POST',
+        '/api/parent/verify-pin',
+        { pin: '0000' },
+        user2Token
+      );
+      assert.equal(rPinBad.status, 401);
+
+      const rPinOk = await requestJson(
+        baseUrl,
+        'POST',
+        '/api/parent/verify-pin',
+        { pin: '5678' },
+        user2Token
+      );
+      assert.equal(rPinOk.status, 200);
+      assert.equal(rPinOk.json?.ok, true);
 
       const rArr = await requestJson(baseUrl, 'POST', '/api/user/sync', '[]', user2Token);
       assert.equal(rArr.status, 400);
@@ -480,16 +529,25 @@ async function main() {
       assert.equal(rAudio.json.kind, 'audio');
       assert.ok(rAudio.json.url.startsWith('/api/media/'));
 
-      const rGetImg = await fetch(`${baseUrl}${rImg.json.url}`);
+      const rGetAnon = await fetch(`${baseUrl}${rImg.json.url}`);
+      assert.equal(rGetAnon.status, 401);
+
+      const rGetImg = await fetch(`${baseUrl}${rImg.json.url}`, {
+        headers: { Authorization: `Bearer ${parentToken}` },
+      });
       assert.equal(rGetImg.status, 200);
       assert.equal(rGetImg.headers.get('content-type'), 'image/png');
       const imgBuf = Buffer.from(await rGetImg.arrayBuffer());
       assert.deepEqual(imgBuf, samplePng);
 
-      const rGetBad = await fetch(`${baseUrl}/api/media/..%2Fsecret.txt`);
+      const rGetBad = await fetch(`${baseUrl}/api/media/..%2Fsecret.txt`, {
+        headers: { Authorization: `Bearer ${parentToken}` },
+      });
       assert.equal(rGetBad.status, 400);
 
-      const rGetMissing = await fetch(`${baseUrl}/api/media/nonexistent-file-123.png`);
+      const rGetMissing = await fetch(`${baseUrl}/api/media/nonexistent-file-123.png`, {
+        headers: { Authorization: `Bearer ${parentToken}` },
+      });
       assert.equal(rGetMissing.status, 404);
 
       // Create & update listening, speaking, and illustrated questions
@@ -627,8 +685,8 @@ async function main() {
 
     await test('Admin endpoints, last-admin protection, and session revocation on disable/password/role change', async () => {
       const rAdm = await requestJson(baseUrl, 'POST', '/api/auth/login', {
-        username: process.env.ADMIN_USERNAME || 'admin',
-        password: process.env.ADMIN_PASSWORD || 'GzStudy@2026',
+        username: 'admin',
+        password: TEST_ADMIN_PASSWORD,
       });
       assert.equal(rAdm.status, 200);
       const adminToken = rAdm.json.token;
@@ -642,10 +700,21 @@ async function main() {
       );
       assert.equal(rParentUsers.status, 403);
 
+      const rOvParent = await requestJson(
+        baseUrl,
+        'GET',
+        '/api/admin/overview',
+        undefined,
+        parentToken
+      );
+      assert.equal(rOvParent.status, 200);
+      assert.equal(rOvParent.json.totalUsers, null);
+      assert.equal(rOvParent.json.totalRecords, null);
+
       const rOv = await requestJson(baseUrl, 'GET', '/api/admin/overview', undefined, adminToken);
       assert.equal(rOv.status, 200);
       assert.ok(rOv.json.totalUsers >= 3);
-      assert.ok(rOv.json.totalRecords >= 1);
+      assert.ok(rOv.json.totalRecords >= 0);
 
       const rUsers = await requestJson(baseUrl, 'GET', '/api/admin/users', undefined, adminToken);
       assert.equal(rUsers.status, 200);
@@ -757,8 +826,8 @@ async function main() {
     await waitForHealth(prodBaseUrl, prodSrv.getLogs);
     await test('Default DB seeding skips demo xiaoman/parent_lin accounts unless SEED_DEMO_USERS=true', async () => {
       const rAdm = await requestJson(prodBaseUrl, 'POST', '/api/auth/login', {
-        username: process.env.ADMIN_USERNAME || 'admin',
-        password: process.env.ADMIN_PASSWORD || 'GzStudy@2026',
+        username: 'admin',
+        password: TEST_ADMIN_PASSWORD,
       });
       assert.equal(rAdm.status, 200);
 

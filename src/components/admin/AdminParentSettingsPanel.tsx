@@ -21,7 +21,10 @@ export interface AdminParentSettingsPanelProps {
   readonly backendOnline: boolean;
   readonly isAuthenticated: boolean;
   readonly isOfflineMode: boolean;
-  readonly onSaveSettings: (next: ParentSettings) => void;
+  readonly onSaveSettings: (
+    next: ParentSettings,
+    options?: { readonly newPin?: string }
+  ) => void | Promise<unknown>;
   readonly className?: string;
 }
 
@@ -40,7 +43,6 @@ export const AdminParentSettingsPanel: React.FC<
 }) => {
   const [draft, setDraft] = useState<ParentSettings>(settings);
   const [newPin, setNewPin] = useState('');
-  const [showCurrentPin, setShowCurrentPin] = useState(false);
   const [pinError, setPinError] = useState('');
   const [savedNotice, setSavedNotice] = useState('');
 
@@ -60,19 +62,29 @@ export const AdminParentSettingsPanel: React.FC<
       setPinError('家长守护 PIN 码必须为 4 位数字');
       return;
     }
+    if (draft.pinEnabled && !settings.pinSet && trimmedPin.length !== 4) {
+      setPinError('开启 PIN 锁前请先设置 4 位数字 PIN');
+      return;
+    }
 
     const nextSettings: ParentSettings = {
       ...draft,
-      pin: trimmedPin.length === 4 ? trimmedPin : draft.pin,
+      pin: undefined,
     };
 
-    onSaveSettings(nextSettings);
-    setNewPin('');
-    setSavedNotice(
-      backendOnline && isAuthenticated && !isOfflineMode
-        ? '孩子学习目标与锁级设置已保存并同步至云端 SQLite'
-        : '孩子学习目标与锁级设置已保存到本地账号'
-    );
+    void Promise.resolve(
+      onSaveSettings(
+        nextSettings,
+        trimmedPin.length === 4 ? { newPin: trimmedPin } : undefined
+      )
+    ).then(() => {
+      setNewPin('');
+      setSavedNotice(
+        backendOnline && isAuthenticated && !isOfflineMode
+          ? '孩子学习目标与锁级设置已保存并同步至云端 SQLite'
+          : '孩子学习目标与锁级设置已保存到本地账号'
+      );
+    });
   };
 
   const handleReset = () => {
@@ -294,7 +306,8 @@ export const AdminParentSettingsPanel: React.FC<
                 4 位家长守护 PIN 码
               </p>
               <p className="text-xs text-on-surface-variant dark:text-dark-on-surface-variant">
-                用于顶部导航栏「家长锁」快速弹窗验证（留空表示保持原 PIN 码不变）
+                PIN 仅以哈希保存在服务端，界面永不回显；留空表示保持原 PIN 不变
+                {settings.pinSet ? '（已设置）' : '（尚未设置）'}
               </p>
             </div>
           </div>
@@ -314,14 +327,6 @@ export const AdminParentSettingsPanel: React.FC<
               }`}
             >
               {draft.pinEnabled ? 'PIN 锁已开启' : 'PIN 锁已关闭'}
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setShowCurrentPin((prev) => !prev)}
-              className="rounded-md border border-surface-border dark:border-dark-surface-border px-2.5 py-1 font-mono text-xs text-on-surface-variant dark:text-dark-on-surface-variant hover:border-primary"
-            >
-              {showCurrentPin ? `当前 PIN：${draft.pin}` : '查看当前 PIN'}
             </button>
           </div>
         </div>

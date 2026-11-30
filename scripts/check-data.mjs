@@ -270,9 +270,56 @@ for (const [unitId, unit] of treeUnits.entries()) {
   }
 }
 
+// Soft quality signals (warnings): explanation template reuse + multimedia coverage.
+const dailyExampleCounts = new Map();
+let listeningCount = 0;
+let speakingCount = 0;
+let svgCount = 0;
+for (const file of packFiles) {
+  const pack = JSON.parse(fs.readFileSync(path.join(packsDir, file), 'utf8'));
+  for (const questions of Object.values(pack.units || {})) {
+    for (const q of questions) {
+      if (q.type === 'listening') listeningCount += 1;
+      if (q.type === 'speaking') speakingCount += 1;
+      if (q.svgPreset) svgCount += 1;
+      const daily = q.explanation?.dailyExample;
+      if (typeof daily === 'string' && daily.trim()) {
+        dailyExampleCounts.set(daily, (dailyExampleCounts.get(daily) || 0) + 1);
+      }
+    }
+  }
+}
+const topDupes = [...dailyExampleCounts.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 3);
+const maxDup = topDupes[0]?.[1] || 0;
+const uniqueDaily = dailyExampleCounts.size;
+const warnings = [];
+if (maxDup > 100) {
+  warnings.push(
+    `explanation.dailyExample heavily reused (top count=${maxDup}, unique=${uniqueDaily}/${totalQuestions}) — consider diversifying templates`
+  );
+}
+if (listeningCount < Math.max(18, packFiles.length)) {
+  warnings.push(
+    `listening coverage low: ${listeningCount} listening questions across ${packFiles.length} packs`
+  );
+}
+if (speakingCount < Math.max(18, packFiles.length)) {
+  warnings.push(
+    `speaking coverage low: ${speakingCount} speaking questions across ${packFiles.length} packs`
+  );
+}
+if (svgCount < 30) {
+  warnings.push(`svgPreset coverage low: only ${svgCount} illustrated questions`);
+}
+
 console.log(
-  `Data check: ${packFiles.length} packs, ${totalQuestions} questions, ${treeUnits.size} units, ${Object.keys(taxonomyTags).length} tags, ${freepepCatalog.books.length} FreePEP books, ${zeroQuestionUnits} zero-question units, ${underMinUnits} under-min units, ${errors.length} errors.`
+  `Data check: ${packFiles.length} packs, ${totalQuestions} questions, ${treeUnits.size} units, ${Object.keys(taxonomyTags).length} tags, ${freepepCatalog.books.length} FreePEP books, ${zeroQuestionUnits} zero-question units, ${underMinUnits} under-min units, listening=${listeningCount}, speaking=${speakingCount}, svg=${svgCount}, ${errors.length} errors, ${warnings.length} warnings.`
 );
+for (const w of warnings) {
+  console.warn(`WARN: ${w}`);
+}
 
 if (errors.length > 0) {
   console.error('Errors (showing up to 20):');

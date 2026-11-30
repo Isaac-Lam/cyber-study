@@ -41,28 +41,28 @@ export default {
       },
       fontFamily: {
         serif: [
-          '"Noto Serif SC"',
           '"Songti SC"',
           '"STSong"',
           '"SimSun"',
+          '"Noto Serif SC"',
           'serif',
         ],
         display: [
-          '"Noto Serif SC"',
           '"Songti SC"',
           '"STSong"',
           '"SimSun"',
+          '"Noto Serif SC"',
           'serif',
         ],
         body: [
-          '"Noto Sans SC"',
           '"PingFang SC"',
           '"Hiragino Sans GB"',
           '"Microsoft YaHei"',
           'system-ui',
+          '"Noto Sans SC"',
           'sans-serif',
         ],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        mono: ['ui-monospace', 'SFMono-Regular', '"JetBrains Mono"', 'monospace'],
       },
       borderRadius: {
         sm: '4px',

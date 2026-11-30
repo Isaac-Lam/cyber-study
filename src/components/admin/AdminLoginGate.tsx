@@ -165,14 +165,10 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
 
   const handleOfflinePinVerify = (e: React.FormEvent) => {
     e.preventDefault();
-    if (offlinePinInput === currentAccount.parentSettings.pin) {
-      setOfflinePinError('');
-      onEnterOfflineParentMode();
-    } else {
-      setOfflinePinError(
-        `PIN 码不正确（当前账号默认 PIN：${currentAccount.parentSettings.pin}）`
-      );
-    }
+    // Offline PIN verification is intentionally disabled: PIN hashes live on the server.
+    setOfflinePinError(
+      '离线模式下无法验证家长 PIN。请先启动后端并联网，或使用家长/管理员账号登录后进入后台。'
+    );
   };
 
   return (
@@ -239,10 +235,7 @@ export const AdminLoginGate: React.FC<AdminLoginGateProps> = ({
             >
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                 <span className="font-semibold text-on-surface dark:text-dark-on-surface">
-                  验证本地 4 位家长守护 PIN 码以进入离线管理台
-                </span>
-                <span className="font-mono text-[11px] text-primary dark:text-dark-success tabular-nums">
-                  演示默认 PIN：{currentAccount.parentSettings.pin}
+                  离线管理需联网验证 PIN（不再回显或使用默认 PIN）
                 </span>
               </div>
               <div className="flex items-center gap-2">

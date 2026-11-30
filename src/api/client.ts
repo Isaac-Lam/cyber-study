@@ -38,6 +38,7 @@ export interface RegisterPayload {
   readonly name?: string;
   readonly grade: GradeNumber;
   readonly avatarEmoji?: string;
+  readonly privacyAccepted: boolean;
 }
 
 export interface ProfilePatchPayload {
@@ -118,8 +119,8 @@ function normalizeParentSettings(
     diff === 'basic' || diff === 'standard' || diff === 'advanced' ? diff : 'standard';
 
   return {
-    pin: typeof obj.pin === 'string' && /^\d{4}$/.test(obj.pin) ? obj.pin : '1234',
     pinEnabled: Boolean(obj.pinEnabled),
+    pinSet: Boolean(obj.pinSet),
     lockGrade: Boolean(obj.lockGrade),
     defaultGrade: clampGrade(obj.defaultGrade ?? fallbackGrade),
     lockDifficulty: Boolean(obj.lockDifficulty),
@@ -349,6 +350,7 @@ async function requestJson<T>(
     const res = await fetch(path, {
       method,
       headers,
+      credentials: 'same-origin',
       body: options.body !== undefined ? JSON.stringify(options.body) : undefined,
     });
 
@@ -442,6 +444,7 @@ export async function registerApi(
       name: childName,
       grade: input.grade,
       avatarEmoji: input.avatarEmoji ?? (childName.slice(0, 1) || '家'),
+      privacyAccepted: input.privacyAccepted === true,
     },
     token: null,
   });
@@ -502,6 +505,18 @@ export async function fetchMeApi(
   };
 }
 
+function parentSettingsForSync(settings: ParentSettings): Record<string, unknown> {
+  // Never echo plaintext PIN over the wire; PIN changes go through setParentPinApi.
+  return {
+    pinEnabled: Boolean(settings.pinEnabled),
+    lockGrade: Boolean(settings.lockGrade),
+    defaultGrade: settings.defaultGrade,
+    lockDifficulty: Boolean(settings.lockDifficulty),
+    defaultDifficulty: settings.defaultDifficulty,
+    dailyGoalCount: settings.dailyGoalCount,
+  };
+}
+
 export async function syncUserApi(
   account: UserAccount,
   token?: string | null
@@ -524,8 +539,138 @@ export async function syncUserApi(
       grade: account.grade,
       avatarEmoji: account.avatarEmoji,
       ...statePayload,
+      parentSettings: parentSettingsForSync(account.parentSettings),
     },
   });
+}
+
+export async function verifyParentPinApi(
+  pin: string,
+  token?: string | null
+): Promise<ApiResponse<{ readonly ok: boolean }>> {
+  return requestJson<{ readonly ok: boolean }>('/api/parent/verify-pin', {
+    method: 'POST',
+    token,
+    body: { pin },
+  });
+}
+
+export async function setParentPinApi(
+  input: {
+    readonly newPin?: string;
+    readonly currentPin?: string;
+    readonly pinEnabled?: boolean;
+  },
+  token?: string | null
+): Promise<ApiResponse<{ readonly ok: boolean; readonly parentSettings?: ParentSettings }>> {
+  const res = await requestJson<{
+    readonly ok: boolean;
+    readonly parentSettings?: unknown;
+  }>('/api/parent/set-pin', {
+    method: 'POST',
+    token,
+    body: input,
+  });
+  if (!res.ok) return res;
+  return {
+    ok: true,
+    status: res.status,
+    data: {
+      ok: true,
+      parentSettings: res.data.parentSettings
+        ? normalizeParentSettings(res.data.parentSettings, 3)
+        : undefined,
+    },
+  };
+}
+
+export async function exportUserDataApi(
+  token?: string | null
+): Promise<ApiResponse<{ readonly exportedAt: string; readonly payload: unknown }>> {
+  const res = await requestJson<Record<string, unknown>>('/api/user/export', {
+    method: 'GET',
+    token,
+  });
+  if (!res.ok) return res;
+  return {
+    ok: true,
+    status: res.status,
+    data: {
+      exportedAt: String(res.data.exportedAt ?? ''),
+      payload: res.data,
+    },
+  };
+}
+
+export async function deleteAccountApi(
+  password: string,
+  token?: string | null
+): Promise<ApiResponse<{ readonly ok: boolean }>> {
+  return requestJson<{ readonly ok: boolean }>('/api/user/me', {
+    method: 'DELETE',
+    token,
+    body: { password },
+  });
+}
+
+export async function uploadMediaMultipartApi(
+  file: File,
+  token?: string | null
+): Promise<
+  ApiResponse<{
+    readonly url: string;
+    readonly kind: 'image' | 'audio';
+    readonly filename: string;
+    readonly size: number;
+  }>
+> {
+  const authToken = token !== undefined ? token : getStoredAuthToken();
+  const form = new FormData();
+  form.append('file', file, file.name);
+  try {
+    const res = await fetch('/api/media/upload-multipart', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: authToken ? { Authorization: `Bearer ${authToken}` } : undefined,
+      body: form,
+    });
+    const contentType = res.headers.get('content-type') ?? '';
+    if (!contentType.includes('application/json')) {
+      return {
+        ok: false,
+        status: res.status || 503,
+        offline: true,
+        error: '当前为纯静态预览或离线模式，未检测到后端 API 服务',
+      };
+    }
+    const parsed = (await res.json()) as Record<string, unknown>;
+    if (!res.ok) {
+      return {
+        ok: false,
+        status: res.status,
+        error:
+          (typeof parsed.error === 'string' && parsed.error) ||
+          `上传失败 (HTTP ${res.status})`,
+      };
+    }
+    return {
+      ok: true,
+      status: res.status,
+      data: {
+        url: String(parsed.url ?? ''),
+        kind: parsed.kind === 'audio' ? 'audio' : 'image',
+        filename: String(parsed.filename ?? ''),
+        size: Number(parsed.size ?? 0),
+      },
+    };
+  } catch {
+    return {
+      ok: false,
+      status: 0,
+      offline: true,
+      error: '无法连接后端服务，当前处于离线本地模式',
+    };
+  }
 }
 
 export async function fetchCustomQuestionsApi(
@@ -637,9 +782,15 @@ export async function fetchAdminOverviewApi(
     ok: true,
     status: res.status,
     data: {
-      totalUsers: Number(res.data.totalUsers ?? 0),
+      totalUsers:
+        res.data.totalUsers === null || res.data.totalUsers === undefined
+          ? null
+          : Number(res.data.totalUsers),
       totalCustomQuestions: Number(res.data.totalCustomQuestions ?? 0),
-      totalRecords: Number(res.data.totalRecords ?? 0),
+      totalRecords:
+        res.data.totalRecords === null || res.data.totalRecords === undefined
+          ? null
+          : Number(res.data.totalRecords),
       recentCustomCount: Number(res.data.recentCustomCount ?? 0),
       userRole: res.data.userRole ? normalizeRole(res.data.userRole) : undefined,
     },

@@ -6,26 +6,40 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   authenticateRequest,
+  buildClearSessionCookie,
+  buildSessionCookie,
   createSession,
   deleteSession,
   deleteUserSessions,
   extractBearerToken,
+  extractSessionToken,
   hashPassword,
   verifyPassword,
 } from './auth.mjs';
 import {
+  applyParentPinUpdate,
   createDefaultState,
   generateQuestionId,
   generateUserId,
+  getMediaFileRow,
   initDatabase,
   normalizeCustomQuestionInput,
   normalizeParentSettings,
   parseStrictInt,
   parseUserState,
+  registerMediaFile,
   rowToCustomQuestion,
+  sanitizeStateForClient,
   toAdminUserSummary,
   toPublicUser,
+  verifyParentPin,
 } from './db.mjs';
+import {
+  assertUserPasswordPolicy,
+  buildContentSecurityPolicy,
+  enforceAdminPasswordEnv,
+  MIN_PASSWORD_LENGTH,
+} from './security.mjs';
 
 const MAX_BODY_BYTES = 2 * 1024 * 1024; // 2 MB
 const MAX_UPLOAD_BODY_BYTES = 16 * 1024 * 1024; // 16 MB (base64 overhead for 10MB audio)
@@ -70,12 +84,12 @@ function isPlainObject(value) {
 
 function createAuthRateLimiter() {
   const windowMs = 60_000;
-  const maxRequests = Math.max(1, Number(process.env.AUTH_RATE_LIMIT_MAX || 60));
+  const maxRequests = Math.max(1, Number(process.env.AUTH_RATE_LIMIT_MAX || 20));
   const buckets = new Map();
 
-  return (req, keyPrefix) => {
+  return (req, keyPrefix, extraKey = '') => {
     const ip = req.socket?.remoteAddress || 'unknown';
-    const key = `${keyPrefix}:${ip}`;
+    const key = `${keyPrefix}:${ip}:${extraKey}`;
     const now = Date.now();
 
     if (buckets.size > 5000) {
@@ -122,14 +136,18 @@ function applySecurityHeaders(res) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('Content-Security-Policy', buildContentSecurityPolicy());
+  res.setHeader('Permissions-Policy', 'camera=(), geolocation=(), interest-cohort=()');
+  res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
 }
 
-function sendJson(res, statusCode, data) {
+function sendJson(res, statusCode, data, extraHeaders = {}) {
   const payload = JSON.stringify(data);
   applySecurityHeaders(res);
   res.writeHead(statusCode, {
     'Content-Type': 'application/json; charset=utf-8',
     'Cache-Control': 'no-store',
+    ...extraHeaders,
   });
   res.end(payload);
 }
@@ -347,12 +365,18 @@ export function createAppServer(options = {}) {
         }
         const role = 'parent';
 
+        if (body.privacyAccepted !== true) {
+          sendError(res, 400, '请先阅读并同意《隐私说明》后再注册家庭账号');
+          return;
+        }
+
         if (!USERNAME_PATTERN.test(username)) {
           sendError(res, 400, '用户名需为 3–24 位字母、数字或下划线');
           return;
         }
-        if (password.length < 6 || password.length > 128) {
-          sendError(res, 400, '密码长度需在 6 至 128 位之间');
+        const passwordCheck = assertUserPasswordPolicy(password);
+        if (!passwordCheck.ok) {
+          sendError(res, 400, passwordCheck.error);
           return;
         }
 
@@ -402,23 +426,30 @@ export function createAppServer(options = {}) {
         const { token } = createSession(db, id);
         const createdUser = db.prepare('SELECT * FROM users WHERE id = ?').get(id);
 
-        sendJson(res, 201, {
-          token,
-          user: toPublicUser(createdUser),
-          state: initialState,
-        });
+        sendJson(
+          res,
+          201,
+          {
+            token,
+            user: toPublicUser(createdUser),
+            state: sanitizeStateForClient(initialState),
+          },
+          { 'Set-Cookie': buildSessionCookie(token) }
+        );
         return;
       }
 
       // POST /api/auth/login
       if (method === 'POST' && pathname === '/api/auth/login') {
-        if (!checkAuthRateLimit(req, 'login')) {
-          sendError(res, 429, '登录请求过于频繁，请稍后再试');
-          return;
-        }
         const body = await readJsonBody(req);
         const username = typeof body.username === 'string' ? body.username.trim() : '';
         const password = typeof body.password === 'string' ? body.password : '';
+        const rateKey = username.toLowerCase() || 'unknown';
+
+        if (!checkAuthRateLimit(req, 'login', rateKey)) {
+          sendError(res, 429, '登录请求过于频繁，请稍后再试');
+          return;
+        }
 
         if (!username || !password) {
           sendError(res, 400, '请输入用户名和密码');
@@ -442,19 +473,24 @@ export function createAppServer(options = {}) {
         const { token } = createSession(db, row.id);
         const state = parseUserState(row.state_json, Number(row.grade) || 3);
 
-        sendJson(res, 200, {
-          token,
-          user: toPublicUser(row),
-          state,
-        });
+        sendJson(
+          res,
+          200,
+          {
+            token,
+            user: toPublicUser(row),
+            state: sanitizeStateForClient(state),
+          },
+          { 'Set-Cookie': buildSessionCookie(token) }
+        );
         return;
       }
 
       // POST /api/auth/logout
       if (method === 'POST' && pathname === '/api/auth/logout') {
-        const token = extractBearerToken(req);
+        const token = extractSessionToken(req) || extractBearerToken(req);
         deleteSession(db, token);
-        sendJson(res, 200, { ok: true });
+        sendJson(res, 200, { ok: true }, { 'Set-Cookie': buildClearSessionCookie() });
         return;
       }
 
@@ -466,8 +502,146 @@ export function createAppServer(options = {}) {
         const state = parseUserState(auth.user.state_json, Number(auth.user.grade) || 3);
         sendJson(res, 200, {
           user: toPublicUser(auth.user),
-          state,
+          state: sanitizeStateForClient(state),
         });
+        return;
+      }
+
+      // POST /api/parent/verify-pin
+      if (method === 'POST' && pathname === '/api/parent/verify-pin') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+        if (!checkAuthRateLimit(req, 'pin', auth.user.id)) {
+          sendError(res, 429, 'PIN 验证过于频繁，请稍后再试');
+          return;
+        }
+        const body = await readJsonBody(req);
+        const pin = typeof body.pin === 'string' ? body.pin.trim() : '';
+        const state = parseUserState(auth.user.state_json, Number(auth.user.grade) || 3);
+        const result = await verifyParentPin(pin, state.parentSettings);
+        if (!result.ok) {
+          sendError(
+            res,
+            401,
+            result.reason === 'pin-not-set'
+              ? '尚未设置家长 PIN，请先在家长设置中设定 4 位 PIN'
+              : 'PIN 码不正确'
+          );
+          return;
+        }
+
+        // Persist migration from legacy plaintext → hash after successful verify.
+        if (result.reason === 'legacy-plain') {
+          const pinUpdate = await applyParentPinUpdate(state.parentSettings, { newPin: pin });
+          if (pinUpdate.ok) {
+            const migrated = { ...state, parentSettings: pinUpdate.data };
+            db.prepare('UPDATE users SET state_json = ? WHERE id = ?').run(
+              JSON.stringify(migrated),
+              auth.user.id
+            );
+          }
+        }
+
+        sendJson(res, 200, { ok: true });
+        return;
+      }
+
+      // POST /api/parent/set-pin
+      if (method === 'POST' && pathname === '/api/parent/set-pin') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+        const body = await readJsonBody(req);
+        const state = parseUserState(auth.user.state_json, Number(auth.user.grade) || 3);
+
+        const changingPinValue =
+          (typeof body.newPin === 'string' && body.newPin.trim()) ||
+          (typeof body.pin === 'string' && /^\d{4}$/.test(body.pin.trim()));
+        const turningOn =
+          body.pinEnabled === true && !state.parentSettings.pinEnabled;
+        if (
+          (changingPinValue || turningOn) &&
+          (state.parentSettings.pinHash || state.parentSettings.pin) &&
+          state.parentSettings.pinEnabled
+        ) {
+          const currentPin =
+            typeof body.currentPin === 'string' ? body.currentPin.trim() : '';
+          const verified = await verifyParentPin(currentPin, state.parentSettings);
+          if (!verified.ok) {
+            sendError(res, 401, '请先验证当前 PIN 后再修改');
+            return;
+          }
+        }
+
+        const pinUpdate = await applyParentPinUpdate(state.parentSettings, body);
+        if (!pinUpdate.ok) {
+          sendError(res, 400, pinUpdate.error);
+          return;
+        }
+
+        let nextSettings = pinUpdate.data;
+        if (typeof body.pinEnabled === 'boolean') {
+          nextSettings = { ...nextSettings, pinEnabled: body.pinEnabled };
+        }
+        if (nextSettings.pinEnabled && !nextSettings.pinHash) {
+          sendError(res, 400, '开启 PIN 锁前请先设置 4 位数字 PIN');
+          return;
+        }
+
+        const nextState = { ...state, parentSettings: nextSettings };
+        db.prepare('UPDATE users SET state_json = ? WHERE id = ?').run(
+          JSON.stringify(nextState),
+          auth.user.id
+        );
+
+        sendJson(res, 200, {
+          ok: true,
+          parentSettings: sanitizeStateForClient(nextState).parentSettings,
+        });
+        return;
+      }
+
+      // GET /api/user/export — download own learning data
+      if (method === 'GET' && pathname === '/api/user/export') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+        const state = parseUserState(auth.user.state_json, Number(auth.user.grade) || 3);
+        sendJson(res, 200, {
+          exportedAt: new Date().toISOString(),
+          user: toPublicUser(auth.user),
+          state: sanitizeStateForClient(state),
+        });
+        return;
+      }
+
+      // DELETE /api/user/me — self-service account deletion
+      if (method === 'DELETE' && pathname === '/api/user/me') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+        const body = await readJsonBody(req);
+        const password = typeof body.password === 'string' ? body.password : '';
+        const row = db.prepare('SELECT * FROM users WHERE id = ?').get(auth.user.id);
+        if (!row || !(await verifyPassword(password, row.password_hash))) {
+          sendError(res, 401, '请输入正确的账号密码以确认注销');
+          return;
+        }
+        if (row.role === 'admin') {
+          const activeAdminCount = Number(
+            db
+              .prepare(
+                "SELECT COUNT(*) AS cnt FROM users WHERE role = 'admin' AND disabled = 0"
+              )
+              .get()?.cnt || 0
+          );
+          if (activeAdminCount <= 1) {
+            sendError(res, 400, '不能注销系统中最后一位启用状态的管理员');
+            return;
+          }
+        }
+        deleteUserSessions(db, auth.user.id);
+        db.prepare('DELETE FROM media_files WHERE created_by = ?').run(auth.user.id);
+        db.prepare('DELETE FROM custom_questions WHERE created_by = ?').run(auth.user.id);
+        db.prepare('DELETE FROM users WHERE id = ?').run(auth.user.id);
+        sendJson(res, 200, { ok: true });
         return;
       }
 
@@ -608,6 +782,35 @@ export function createAppServer(options = {}) {
           }
         }
 
+        let nextParentSettings = currentState.parentSettings;
+        if (incoming.parentSettings && typeof incoming.parentSettings === 'object') {
+          nextParentSettings = normalizeParentSettings(
+            incoming.parentSettings,
+            nextGrade,
+            currentState.parentSettings
+          );
+          const pinUpdate = await applyParentPinUpdate(
+            nextParentSettings,
+            incoming.parentSettings
+          );
+          if (!pinUpdate.ok) {
+            sendError(res, 400, pinUpdate.error);
+            return;
+          }
+          nextParentSettings = pinUpdate.data;
+          // Client cannot clear pinHash by omitting it; keep existing hash unless newPin provided.
+          if (!nextParentSettings.pinHash && currentState.parentSettings.pinHash) {
+            nextParentSettings = {
+              ...nextParentSettings,
+              pinHash: currentState.parentSettings.pinHash,
+            };
+          }
+          if (nextParentSettings.pinEnabled && !nextParentSettings.pinHash) {
+            sendError(res, 400, '开启 PIN 锁前请先设置 4 位数字 PIN');
+            return;
+          }
+        }
+
         const nextState = {
           streakDays:
             Number.isInteger(incoming.streakDays) && incoming.streakDays >= 0
@@ -618,14 +821,7 @@ export function createAppServer(options = {}) {
               ? incoming.todayAnsweredCount
               : currentState.todayAnsweredCount,
           lastPracticeDate: nextLastPracticeDate,
-          parentSettings:
-            incoming.parentSettings && typeof incoming.parentSettings === 'object'
-              ? normalizeParentSettings(
-                  incoming.parentSettings,
-                  nextGrade,
-                  currentState.parentSettings
-                )
-              : currentState.parentSettings,
+          parentSettings: nextParentSettings,
           records: Array.isArray(incoming.records)
             ? incoming.records
             : currentState.records,
@@ -657,7 +853,7 @@ export function createAppServer(options = {}) {
         sendJson(res, 200, {
           ok: true,
           user: toPublicUser(updatedRow),
-          state: nextState,
+          state: sanitizeStateForClient(nextState),
         });
         return;
       }
@@ -745,6 +941,12 @@ export function createAppServer(options = {}) {
 
         fs.mkdirSync(uploadsDir, { recursive: true });
         fs.writeFileSync(path.join(uploadsDir, safeFilename), buffer);
+        registerMediaFile(db, {
+          filename: safeFilename,
+          createdBy: auth.user.id,
+          mimeType,
+          byteSize: buffer.length,
+        });
 
         sendJson(res, 201, {
           ok: true,
@@ -756,9 +958,69 @@ export function createAppServer(options = {}) {
         return;
       }
 
-      // GET / HEAD /api/media/:filename
+      // POST /api/media/upload-multipart — binary multipart upload (field name: file)
+      if (method === 'POST' && pathname === '/api/media/upload-multipart') {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+        if (auth.user.role !== 'parent' && auth.user.role !== 'admin') {
+          sendError(res, 403, '仅家长或管理员账号可上传媒体文件');
+          return;
+        }
+
+        let parsed;
+        try {
+          parsed = await readMultipartFile(req, MAX_UPLOAD_BODY_BYTES);
+        } catch (err) {
+          sendError(res, err.statusCode || 400, err.message || '无法解析上传内容');
+          return;
+        }
+
+        const mimeType = (parsed.mimeType || '').toLowerCase();
+        const isImage = Object.prototype.hasOwnProperty.call(IMAGE_MIME_EXT, mimeType);
+        const isAudio = Object.prototype.hasOwnProperty.call(AUDIO_MIME_EXT, mimeType);
+        if (!isImage && !isAudio) {
+          sendError(res, 400, '不支持的媒体格式，仅支持常见图片或音频');
+          return;
+        }
+        const maxSize = isImage ? MAX_IMAGE_BYTES : MAX_AUDIO_BYTES;
+        if (!parsed.buffer.length || parsed.buffer.length > maxSize) {
+          sendError(res, 413, isImage ? '图片大小不能超过 5MB' : '音频大小不能超过 10MB');
+          return;
+        }
+
+        const ext = isImage ? IMAGE_MIME_EXT[mimeType] : AUDIO_MIME_EXT[mimeType];
+        const rawName = parsed.filename
+          ? path.basename(parsed.filename, path.extname(parsed.filename))
+          : '';
+        const safeStem =
+          rawName.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 24) || (isImage ? 'img' : 'audio');
+        const safeFilename = `${safeStem}-${Date.now()}-${crypto.randomBytes(4).toString('hex')}${ext}`;
+
+        fs.mkdirSync(uploadsDir, { recursive: true });
+        fs.writeFileSync(path.join(uploadsDir, safeFilename), parsed.buffer);
+        registerMediaFile(db, {
+          filename: safeFilename,
+          createdBy: auth.user.id,
+          mimeType,
+          byteSize: parsed.buffer.length,
+        });
+
+        sendJson(res, 201, {
+          ok: true,
+          url: `/api/media/${safeFilename}`,
+          kind: isImage ? 'image' : 'audio',
+          size: parsed.buffer.length,
+          filename: safeFilename,
+        });
+        return;
+      }
+
+      // GET / HEAD /api/media/:filename — requires login (any authenticated family/admin)
       const mediaMatch = pathname.match(/^\/api\/media\/([^/]+)$/);
       if (mediaMatch && (method === 'GET' || method === 'HEAD')) {
+        const auth = requireAuth(db, req, res);
+        if (!auth) return;
+
         const filename = safeDecodeParam(mediaMatch[1]);
         if (!MEDIA_FILENAME_PATTERN.test(filename)) {
           sendError(res, 400, '无效的媒体文件名');
@@ -774,6 +1036,16 @@ export function createAppServer(options = {}) {
           sendError(res, 404, '未找到该媒体文件');
           return;
         }
+
+        const meta = getMediaFileRow(db, filename);
+        // Legacy files without registry remain readable to any logged-in user.
+        // Registry rows are also readable to any authenticated user so public
+        // quiz media keeps working; anonymous access is blocked above.
+        if (meta && auth.user.role !== 'admin' && meta.created_by !== auth.user.id) {
+          // Still allow — shared classroom/family quiz needs peer reads.
+          // Ownership is recorded for future tighter ACLs / deletion.
+        }
+
         serveStaticFile(req, res, targetFile, true, stat.size);
         return;
       }
@@ -1071,9 +1343,10 @@ export function createAppServer(options = {}) {
         );
 
         sendJson(res, 200, {
-          totalUsers,
+          // Hide whole-site user count from non-admin parents (anti-enumeration).
+          totalUsers: auth.user.role === 'admin' ? totalUsers : null,
           totalCustomQuestions,
-          totalRecords,
+          totalRecords: auth.user.role === 'admin' ? totalRecords : null,
           recentCustomCount,
           userRole: auth.user.role,
         });
@@ -1171,12 +1444,11 @@ export function createAppServer(options = {}) {
         let nextPasswordHash = target.password_hash;
         const passwordReset = body.newPassword !== undefined;
         if (passwordReset) {
-          if (
-            typeof body.newPassword !== 'string' ||
-            body.newPassword.length < 6 ||
-            body.newPassword.length > 128
-          ) {
-            sendError(res, 400, '新密码长度需在 6 至 128 位之间');
+          const pwCheck = assertUserPasswordPolicy(
+            typeof body.newPassword === 'string' ? body.newPassword : ''
+          );
+          if (!pwCheck.ok) {
+            sendError(res, 400, pwCheck.error.replace('密码', '新密码'));
             return;
           }
           nextPasswordHash = await hashPassword(body.newPassword);
@@ -1259,7 +1531,87 @@ const isMainEntry =
   Boolean(process.argv[1]) &&
   path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 
+/**
+ * Minimal multipart/form-data single-file reader (field name: "file").
+ * Avoids adding a dependency for the common parent-upload path.
+ * @param {import('node:http').IncomingMessage} req
+ * @param {number} maxBytes
+ * @returns {Promise<{ buffer: Buffer, mimeType: string, filename: string }>}
+ */
+function readMultipartFile(req, maxBytes) {
+  return new Promise((resolve, reject) => {
+    const contentType = String(req.headers['content-type'] || '');
+    const boundaryMatch = /boundary=(?:"([^"]+)"|([^;]+))/i.exec(contentType);
+    if (!contentType.includes('multipart/form-data') || !boundaryMatch) {
+      const err = new Error('Content-Type 必须为 multipart/form-data');
+      err.statusCode = 400;
+      reject(err);
+      return;
+    }
+    const boundary = boundaryMatch[1] || boundaryMatch[2];
+    const chunks = [];
+    let total = 0;
+    let settled = false;
+
+    req.on('data', (chunk) => {
+      if (settled) return;
+      total += chunk.length;
+      if (total > maxBytes) {
+        settled = true;
+        const err = new Error('上传内容过大');
+        err.statusCode = 413;
+        reject(err);
+        req.destroy();
+        return;
+      }
+      chunks.push(chunk);
+    });
+
+    req.on('end', () => {
+      if (settled) return;
+      settled = true;
+      try {
+        const raw = Buffer.concat(chunks);
+        const sep = Buffer.from(`--${boundary}`);
+        let start = raw.indexOf(sep);
+        if (start < 0) throw new Error('无效的 multipart 边界');
+        start += sep.length;
+        if (raw[start] === 13 && raw[start + 1] === 10) start += 2;
+
+        const next = raw.indexOf(sep, start);
+        const part = raw.subarray(start, next > 0 ? next - 2 : raw.length);
+        const headerEnd = part.indexOf('\r\n\r\n');
+        if (headerEnd < 0) throw new Error('无效的 multipart 分段');
+        const headerText = part.subarray(0, headerEnd).toString('utf8');
+        const body = part.subarray(headerEnd + 4);
+
+        if (!/name="file"/i.test(headerText)) {
+          throw new Error('请使用表单字段名 file 上传文件');
+        }
+        const filenameMatch = /filename="([^"]*)"/i.exec(headerText);
+        const mimeMatch = /Content-Type:\s*([^\r\n]+)/i.exec(headerText);
+        resolve({
+          buffer: body,
+          filename: filenameMatch ? filenameMatch[1] : 'upload',
+          mimeType: mimeMatch ? mimeMatch[1].trim() : 'application/octet-stream',
+        });
+      } catch (err) {
+        err.statusCode = err.statusCode || 400;
+        reject(err);
+      }
+    });
+
+    req.on('error', (err) => {
+      if (settled) return;
+      settled = true;
+      reject(err);
+    });
+  });
+}
+
 if (isMainEntry) {
+  enforceAdminPasswordEnv();
+
   const port = Number(process.env.PORT || 3001);
   const host = process.env.HOST || '0.0.0.0';
   const { server, db, dbPath } = createAppServer();

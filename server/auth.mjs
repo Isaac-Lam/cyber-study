@@ -91,6 +91,8 @@ export function deleteUserSessions(db, userId) {
   db.prepare('DELETE FROM sessions WHERE user_id = ?').run(userId);
 }
 
+export const SESSION_COOKIE_NAME = 'gz_study_session';
+
 /**
  * Extract a Bearer token from the Authorization header.
  * @param {import('node:http').IncomingMessage} req
@@ -106,13 +108,76 @@ export function extractBearerToken(req) {
 }
 
 /**
+ * Read session token from HttpOnly cookie (used by <img>/<audio> same-origin fetches).
+ * @param {import('node:http').IncomingMessage} req
+ * @returns {string | null}
+ */
+export function extractCookieToken(req) {
+  const raw = req.headers.cookie;
+  if (typeof raw !== 'string' || !raw) return null;
+  const parts = raw.split(';');
+  for (const part of parts) {
+    const idx = part.indexOf('=');
+    if (idx <= 0) continue;
+    const key = part.slice(0, idx).trim();
+    if (key !== SESSION_COOKIE_NAME) continue;
+    const value = part.slice(idx + 1).trim();
+    return value.length > 0 ? value : null;
+  }
+  return null;
+}
+
+/**
+ * Prefer Authorization Bearer, fall back to session cookie.
+ * @param {import('node:http').IncomingMessage} req
+ * @returns {string | null}
+ */
+export function extractSessionToken(req) {
+  return extractBearerToken(req) || extractCookieToken(req);
+}
+
+/**
+ * @param {string} token
+ * @param {{ maxAgeSec?: number }} [opts]
+ */
+export function buildSessionCookie(token, opts = {}) {
+  const maxAgeSec = opts.maxAgeSec ?? 60 * 60 * 24 * 30;
+  const parts = [
+    `${SESSION_COOKIE_NAME}=${token}`,
+    'Path=/',
+    'HttpOnly',
+    'SameSite=Lax',
+    `Max-Age=${maxAgeSec}`,
+  ];
+  // Only set Secure when TLS is terminated in front (ENABLE_SECURE_COOKIES=true).
+  if (process.env.ENABLE_SECURE_COOKIES === 'true') {
+    parts.push('Secure');
+  }
+  return parts.join('; ');
+}
+
+export function buildClearSessionCookie() {
+  const parts = [
+    `${SESSION_COOKIE_NAME}=`,
+    'Path=/',
+    'HttpOnly',
+    'SameSite=Lax',
+    'Max-Age=0',
+  ];
+  if (process.env.ENABLE_SECURE_COOKIES === 'true') {
+    parts.push('Secure');
+  }
+  return parts.join('; ');
+}
+
+/**
  * Authenticate an incoming HTTP request using its Bearer token.
  * @param {import('node:sqlite').DatabaseSync} db
  * @param {import('node:http').IncomingMessage} req
  * @returns {{ user: Record<string, unknown> | null, token: string | null, error: { status: number, message: string } | null }}
  */
 export function authenticateRequest(db, req) {
-  const token = extractBearerToken(req);
+  const token = extractSessionToken(req);
   if (!token) {
     return { user: null, token: null, error: null };
   }

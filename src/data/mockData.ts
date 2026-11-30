@@ -73,7 +73,8 @@ export const INITIAL_DEMO_ACCOUNTS: readonly UserAccount[] = [
     todayAnsweredCount: 15,
     lastPracticeDate: getTodayKey(),
     parentSettings: {
-      pin: '1234',
+      pinEnabled: false,
+      pinSet: false,
       lockGrade: false,
       defaultGrade: 3,
       lockDifficulty: false,
@@ -195,7 +196,8 @@ export const INITIAL_DEMO_ACCOUNTS: readonly UserAccount[] = [
     todayAnsweredCount: 20,
     lastPracticeDate: getTodayKey(),
     parentSettings: {
-      pin: '1234',
+      pinEnabled: false,
+      pinSet: false,
       lockGrade: true,
       defaultGrade: 6,
       lockDifficulty: false,

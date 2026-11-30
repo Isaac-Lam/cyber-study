@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Cloud, LogOut, Save, ShieldCheck, X } from 'lucide-react';
+import { Cloud, Download, LogOut, Save, ShieldCheck, Trash2, X } from 'lucide-react';
 import { GRADES, getGradeLabel } from '../data/curriculumData';
 import type { GradeNumber, UserAccount } from '../types/study';
 
@@ -13,6 +13,10 @@ export interface AccountModalProps {
   ) => Promise<{ readonly ok: boolean; readonly error?: string }>;
   readonly onOpenParentControl: () => void;
   readonly onLogoutAccount: () => Promise<void> | void;
+  readonly onExportData?: () => Promise<unknown>;
+  readonly onDeleteAccount?: (
+    password: string
+  ) => Promise<{ readonly ok: boolean; readonly error?: string }>;
   readonly onClose: () => void;
 }
 
@@ -23,12 +27,16 @@ export const AccountModal: React.FC<AccountModalProps> = ({
   onUpdateProfile,
   onOpenParentControl,
   onLogoutAccount,
+  onExportData,
+  onDeleteAccount,
   onClose,
 }) => {
   const [childName, setChildName] = useState(currentAccount.name);
   const [grade, setGrade] = useState<GradeNumber>(currentAccount.grade);
   const [saving, setSaving] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [deletePassword, setDeletePassword] = useState('');
+  const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
 
   useEffect(() => {
     if (isOpen) {
@@ -163,6 +171,73 @@ export const AccountModal: React.FC<AccountModalProps> = ({
               <span>{saving ? '保存中...' : '保存孩子资料'}</span>
             </button>
           </form>
+
+          {/* Privacy / data actions */}
+          {backendOnline && (onExportData || onDeleteAccount) && (
+            <div className="space-y-2 border-t border-rule-divider dark:border-dark-rule-divider pt-4">
+              <p className="text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
+                数据权利：可导出练习记录，或确认密码后注销账号（删除云端关联数据）。详见{' '}
+                <a
+                  href="/privacy.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-semibold text-primary dark:text-dark-success underline-offset-2 hover:underline"
+                >
+                  《隐私说明》
+                </a>
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {onExportData && (
+                  <button
+                    type="button"
+                    onClick={() => void onExportData()}
+                    className="stationery-btn-outline inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold"
+                  >
+                    <Download className="h-3.5 w-3.5" strokeWidth={1.5} />
+                    <span>导出学习数据</span>
+                  </button>
+                )}
+                {onDeleteAccount && (
+                  <button
+                    type="button"
+                    onClick={() => setShowDeleteConfirm((v) => !v)}
+                    className="stationery-btn-outline inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-warning"
+                  >
+                    <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} />
+                    <span>注销账号</span>
+                  </button>
+                )}
+              </div>
+              {showDeleteConfirm && onDeleteAccount && (
+                <div className="space-y-2 rounded-md border border-warning/40 bg-warning-container/40 p-3">
+                  <p className="text-xs text-warning dark:text-dark-warning font-semibold">
+                    注销不可恢复。请输入登录密码确认：
+                  </p>
+                  <input
+                    type="password"
+                    value={deletePassword}
+                    onChange={(e) => setDeletePassword(e.target.value)}
+                    placeholder="登录密码"
+                    className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2 text-sm"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => {
+                      void (async () => {
+                        const res = await onDeleteAccount(deletePassword);
+                        if (res.ok) onClose();
+                        else setErrorMsg(res.error || '注销失败');
+                      })();
+                    }}
+                    className="stationery-btn-red inline-flex items-center gap-1.5 px-3 py-2 text-xs font-bold"
+                  >
+                    <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} />
+                    <span>确认注销并删除数据</span>
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
 
           {/* Actions Footer */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-rule-divider dark:border-dark-rule-divider pt-4">

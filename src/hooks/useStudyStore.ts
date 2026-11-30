@@ -3,7 +3,9 @@ import {
   checkApiHealth,
   clearStoredAuthToken,
   createCustomQuestionsApi,
+  deleteAccountApi,
   deleteCustomQuestionApi,
+  exportUserDataApi,
   fetchCustomQuestionsApi,
   fetchMeApi,
   getStoredAuthToken,
@@ -11,10 +13,12 @@ import {
   logoutApi,
   registerApi,
   setApiUnauthorizedHandler,
+  setParentPinApi,
   setStoredAuthToken,
   syncUserApi,
   updateCustomQuestionApi,
   updateProfileApi,
+  verifyParentPinApi,
 } from '../api/client';
 import {
   ALL_SUBJECT_IDS,
@@ -513,6 +517,7 @@ export function useStudyStore() {
       readonly childName: string;
       readonly grade: GradeNumber;
       readonly avatarEmoji?: string;
+      readonly privacyAccepted: boolean;
     }) => {
       const res = await registerApi(input);
       if (!res.ok) {
@@ -583,6 +588,25 @@ export function useStudyStore() {
   const unlockPin = useCallback(() => {
     setPinUnlocked(true);
   }, []);
+
+  const verifyAndUnlockPin = useCallback(
+    async (pin: string) => {
+      const token = authTokenRef.current;
+      if (!token || !backendOnlineRef.current) {
+        const error = '验证家长 PIN 需要联网，请确认后端在线后再试';
+        showToast(error);
+        return { ok: false as const, error };
+      }
+      const res = await verifyParentPinApi(pin, token);
+      if (!res.ok) {
+        showToast(res.error);
+        return { ok: false as const, error: res.error };
+      }
+      setPinUnlocked(true);
+      return { ok: true as const };
+    },
+    [showToast]
+  );
 
   const logoutAccount = useCallback(async () => {
     authGenRef.current += 1;
@@ -821,7 +845,8 @@ export function useStudyStore() {
         todayAnsweredCount: 0,
         lastPracticeDate: today,
         parentSettings: {
-          pin: '1234',
+          pinEnabled: false,
+          pinSet: false,
           lockGrade: false,
           defaultGrade: input.grade,
           lockDifficulty: false,
@@ -864,15 +889,109 @@ export function useStudyStore() {
   );
 
   const updateParentSettings = useCallback(
-    (nextSettings: ParentSettings) => {
+    async (
+      nextSettings: ParentSettings,
+      options?: { readonly newPin?: string; readonly currentPin?: string }
+    ) => {
+      const token = authTokenRef.current;
+      let mergedSettings: ParentSettings = {
+        ...nextSettings,
+        pin: undefined,
+      };
+
+      if (token && backendOnlineRef.current) {
+        const prev = cloudAccountRef.current?.parentSettings;
+        const pinEnabledChanged =
+          Boolean(prev?.pinEnabled) !== Boolean(nextSettings.pinEnabled);
+        const needsPinCall = Boolean(options?.newPin) || pinEnabledChanged;
+        if (needsPinCall) {
+          const pinRes = await setParentPinApi(
+            {
+              newPin: options?.newPin,
+              currentPin: options?.currentPin,
+              pinEnabled: nextSettings.pinEnabled,
+            },
+            token
+          );
+          if (!pinRes.ok) {
+            showToast(pinRes.error);
+            return { ok: false as const, error: pinRes.error };
+          }
+          if (pinRes.data.parentSettings) {
+            mergedSettings = {
+              ...mergedSettings,
+              ...pinRes.data.parentSettings,
+            };
+          } else {
+            mergedSettings = {
+              ...mergedSettings,
+              pinSet: Boolean(options?.newPin) || mergedSettings.pinSet,
+            };
+          }
+        }
+      } else if (options?.newPin) {
+        showToast('离线模式下无法安全设置云端 PIN，请联网后再试');
+        return { ok: false as const, error: 'offline-pin' };
+      }
+
       updateCurrentAccount((acc) => ({
         ...acc,
-        grade: nextSettings.lockGrade ? nextSettings.defaultGrade : acc.grade,
-        parentSettings: nextSettings,
+        grade: mergedSettings.lockGrade ? mergedSettings.defaultGrade : acc.grade,
+        parentSettings: mergedSettings,
       }));
       showToast('家长控制规则已保存生效');
+      return { ok: true as const };
     },
     [updateCurrentAccount, showToast]
+  );
+
+  const exportAccountData = useCallback(async () => {
+    const token = authTokenRef.current;
+    if (!token) {
+      showToast('请先登录后再导出数据');
+      return { ok: false as const, error: 'not-logged-in' };
+    }
+    const res = await exportUserDataApi(token);
+    if (!res.ok) {
+      showToast(res.error);
+      return { ok: false as const, error: res.error };
+    }
+    try {
+      const blob = new Blob([JSON.stringify(res.data.payload, null, 2)], {
+        type: 'application/json',
+      });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `gz-study-export-${Date.now()}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('学习数据已导出到本地文件');
+      return { ok: true as const };
+    } catch {
+      showToast('导出文件失败');
+      return { ok: false as const, error: 'download-failed' };
+    }
+  }, [showToast]);
+
+  const deleteOwnAccount = useCallback(
+    async (password: string) => {
+      const token = authTokenRef.current;
+      if (!token) {
+        const error = '请先登录';
+        showToast(error);
+        return { ok: false as const, error };
+      }
+      const res = await deleteAccountApi(password, token);
+      if (!res.ok) {
+        showToast(res.error);
+        return { ok: false as const, error: res.error };
+      }
+      await logoutAccount();
+      showToast('账号已注销，相关学习数据已删除');
+      return { ok: true as const };
+    },
+    [logoutAccount, showToast]
   );
 
   const startSyncQuiz = useCallback(
@@ -1223,6 +1342,9 @@ export function useStudyStore() {
     registerWithPassword,
     updateChildProfile,
     unlockPin,
+    verifyAndUnlockPin,
+    exportAccountData,
+    deleteOwnAccount,
     logoutAccount,
     refreshCustomQuestions,
     createBackendCustomQuestion,

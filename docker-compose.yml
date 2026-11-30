@@ -14,6 +14,8 @@ services:
       HOST: 0.0.0.0
       DB_PATH: /app/data/gz-study.db
       ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
-      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-GzStudy@2026}
+      # Required: refuse known defaults. Set in .env (see .env.example).
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set a strong ADMIN_PASSWORD in .env before starting}
       SEED_DEMO_USERS: ${SEED_DEMO_USERS:-false}
+      FORCE_SECURE_ADMIN: "true"
     restart: unless-stopped

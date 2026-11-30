@@ -79,13 +79,22 @@ nano .env
 | --- | --- | --- | --- |
 | `HOST_PORT` | `3001` | 可选 | 宿主机对外暴露端口，浏览器通过 `http://服务器IP:端口` 访问 |
 | `ADMIN_USERNAME` | `admin` | 建议保留或自定 | 首次建库时创建的超级管理员用户名 |
-| `ADMIN_PASSWORD` | `ChangeMeToStrongPassword@2026` | **强烈建议修改** | 首次建库时的管理员密码（至少 8 位含字母与数字） |
+| `ADMIN_PASSWORD` | （无默认值，**必填**） | **必须设置** | 首次建库管理员密码（≥8 位，禁止使用文档中出现过的默认口令）。Compose 未设置会直接拒绝启动 |
 | `SEED_DEMO_USERS` | `false` | 公网保持 `false` | 是否初始化演示账号 `xiaoman` / `parent_lin`（默认密码 `123456`）；公网暴露请保持 `false` |
 | `NODE_ENV` | `production` | 保持默认 | 生产环境标识 |
 | `PORT` | `3001` | 保持默认 | 容器内部监听端口 |
 | `DB_PATH` | `/app/data/gz-study.db` | 保持默认 | 容器内 SQLite 数据库文件路径 |
 
 > **注意**：`ADMIN_USERNAME` 与 `ADMIN_PASSWORD` 仅在 `./data/gz-study.db` **首次创建**时生效。若数据库已初始化完成，请登录网页 `/admin` 在用户管理中修改或重置密码。
+
+### 公网上线安全清单（务必勾选）
+
+1. `.env` 中设置强 `ADMIN_PASSWORD`，且 `SEED_DEMO_USERS=false`
+2. 反向代理启用 HTTPS；需要跟读麦克风时域名必须是 `https://`
+3. 可选：`ENABLE_SECURE_COOKIES=true`（仅在 TLS 终止后开启，避免纯 HTTP IP 访问丢 Cookie）
+4. 家长 PIN 已改为服务端哈希，界面不再回显；媒体 `/api/media/*` 需登录后访问
+5. 注册页需勾选同意 [`/privacy.html`](./public/privacy.html)《隐私说明》
+6. 定期备份 `./data`（见下文）
 
 ---
 

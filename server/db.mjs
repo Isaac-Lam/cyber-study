@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { hashPasswordSync } from './auth.mjs';
+import { assertStrongAdminPassword, hashPin, verifyPin } from './security.mjs';
 
 export function parseStrictInt(value) {
   if (typeof value === 'boolean' || value === null || value === undefined || value === '') {
@@ -139,12 +140,52 @@ export function createEmptyWeeklyTrend() {
 export function createDefaultParentSettings(grade = 3) {
   return {
     pinEnabled: false,
-    pin: '1234',
+    /** @type {string | null} scrypt hash; never sent to clients */
+    pinHash: null,
     lockGrade: false,
     defaultGrade: grade,
     lockDifficulty: false,
     defaultDifficulty: 'standard',
     dailyGoalCount: 20,
+  };
+}
+
+/**
+ * Strip secrets before returning parentSettings to any client.
+ * @param {Record<string, unknown> | null | undefined} settings
+ */
+export function sanitizeParentSettingsForClient(settings) {
+  const base = settings && typeof settings === 'object' ? settings : {};
+  const pinHash =
+    typeof base.pinHash === 'string' && base.pinHash.includes(':')
+      ? base.pinHash
+      : null;
+  return {
+    pinEnabled: Boolean(base.pinEnabled),
+    pinSet: Boolean(pinHash),
+    lockGrade: Boolean(base.lockGrade),
+    defaultGrade:
+      Number.isInteger(base.defaultGrade) && base.defaultGrade >= 1 && base.defaultGrade <= 6
+        ? base.defaultGrade
+        : 3,
+    lockDifficulty: Boolean(base.lockDifficulty),
+    defaultDifficulty: ['basic', 'standard', 'advanced'].includes(base.defaultDifficulty)
+      ? base.defaultDifficulty
+      : 'standard',
+    dailyGoalCount: [10, 15, 20, 30].includes(base.dailyGoalCount)
+      ? base.dailyGoalCount
+      : 20,
+  };
+}
+
+/**
+ * Prepare full user state for API responses (no PIN secrets).
+ * @param {ReturnType<typeof createDefaultState>} state
+ */
+export function sanitizeStateForClient(state) {
+  return {
+    ...state,
+    parentSettings: sanitizeParentSettingsForClient(state.parentSettings),
   };
 }
 
@@ -160,6 +201,11 @@ export function createDefaultState(grade = 3) {
   };
 }
 
+/**
+ * Normalize parent settings for persistence. PIN plaintext is never kept:
+ * use `pinHash` internally; accept one-shot `pin` / `newPin` only via
+ * {@link applyParentPinUpdate} (async).
+ */
 export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null) {
   const base = existing || createDefaultParentSettings(fallbackGrade);
   if (!raw || typeof raw !== 'object') return base;
@@ -170,13 +216,20 @@ export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null)
   const nextDefaultGrade = parseStrictInt(obj.defaultGrade);
   const nextDailyGoal = parseStrictInt(obj.dailyGoalCount);
 
+  let pinHash =
+    typeof base.pinHash === 'string' && base.pinHash.includes(':')
+      ? base.pinHash
+      : null;
+
+  // Migrate legacy plaintext pin fields still sitting in SQLite state_json.
+  if (!pinHash && typeof obj.pinHash === 'string' && obj.pinHash.includes(':')) {
+    pinHash = obj.pinHash;
+  }
+
   return {
     pinEnabled:
       typeof obj.pinEnabled === 'boolean' ? obj.pinEnabled : Boolean(base.pinEnabled),
-    pin:
-      typeof obj.pin === 'string' && /^\d{4}$/.test(obj.pin.trim())
-        ? obj.pin.trim()
-        : base.pin,
+    pinHash,
     lockGrade:
       typeof obj.lockGrade === 'boolean' ? obj.lockGrade : base.lockGrade,
     defaultGrade:
@@ -196,12 +249,83 @@ export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null)
   };
 }
 
+/**
+ * Apply optional PIN change from an authenticated request body.
+ * Accepts `newPin` (preferred) or legacy `pin` when it is exactly 4 digits.
+ * @param {ReturnType<typeof createDefaultParentSettings>} settings
+ * @param {Record<string, unknown>} raw
+ */
+export async function applyParentPinUpdate(settings, raw) {
+  const next = { ...settings };
+  const candidate =
+    typeof raw.newPin === 'string'
+      ? raw.newPin.trim()
+      : typeof raw.pin === 'string' && /^\d{4}$/.test(raw.pin.trim())
+        ? raw.pin.trim()
+        : null;
+
+  if (candidate !== null) {
+    if (!/^\d{4}$/.test(candidate)) {
+      return { ok: false, error: '家长守护 PIN 码必须为 4 位数字' };
+    }
+    next.pinHash = await hashPin(candidate);
+  }
+
+  // Drop any leftover plaintext if present on disk from older builds.
+  delete next.pin;
+
+  // Migrate legacy plaintext stored on the existing settings object.
+  if (
+    !next.pinHash &&
+    typeof settings.pin === 'string' &&
+    /^\d{4}$/.test(settings.pin)
+  ) {
+    next.pinHash = await hashPin(settings.pin);
+  }
+
+  return { ok: true, data: next };
+}
+
+/**
+ * @param {string} pin
+ * @param {ReturnType<typeof createDefaultParentSettings>} settings
+ */
+export async function verifyParentPin(pin, settings) {
+  if (!settings?.pinEnabled) {
+    return { ok: true, unlocked: true, reason: 'pin-disabled' };
+  }
+  // Migrate-on-verify for legacy plaintext.
+  if (typeof settings.pin === 'string' && /^\d{4}$/.test(settings.pin) && !settings.pinHash) {
+    const match = pin === settings.pin;
+    return { ok: match, unlocked: match, reason: match ? 'legacy-plain' : 'mismatch' };
+  }
+  if (!settings.pinHash) {
+    // Enabled but never set: treat default as unset → require set-pin first.
+    return { ok: false, unlocked: false, reason: 'pin-not-set' };
+  }
+  const match = await verifyPin(pin, settings.pinHash);
+  return { ok: match, unlocked: match, reason: match ? 'hash' : 'mismatch' };
+}
+
 export function parseUserState(rawJson, fallbackGrade = 3) {
   const base = createDefaultState(fallbackGrade);
   if (!rawJson || typeof rawJson !== 'string') return base;
   try {
     const parsed = JSON.parse(rawJson);
     if (!parsed || typeof parsed !== 'object') return base;
+    const rawParent =
+      parsed.parentSettings && typeof parsed.parentSettings === 'object'
+        ? { ...parsed.parentSettings }
+        : {};
+    // Preserve legacy plaintext briefly for migrate-on-write / verify.
+    const legacyPin =
+      typeof rawParent.pin === 'string' && /^\d{4}$/.test(rawParent.pin.trim())
+        ? rawParent.pin.trim()
+        : null;
+    const parentSettings = normalizeParentSettings(rawParent, fallbackGrade);
+    if (legacyPin && !parentSettings.pinHash) {
+      parentSettings.pin = legacyPin;
+    }
     return {
       streakDays:
         Number.isInteger(parsed.streakDays) && parsed.streakDays >= 0
@@ -215,7 +339,7 @@ export function parseUserState(rawJson, fallbackGrade = 3) {
         typeof parsed.lastPracticeDate === 'string' && parsed.lastPracticeDate
           ? parsed.lastPracticeDate
           : base.lastPracticeDate,
-      parentSettings: normalizeParentSettings(parsed.parentSettings, fallbackGrade),
+      parentSettings,
       records: Array.isArray(parsed.records) ? parsed.records : [],
       mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes : [],
       weeklyTrend:
@@ -1074,7 +1198,12 @@ function seedInitialData(db) {
 
   const now = new Date().toISOString();
   const adminUsername = String(process.env.ADMIN_USERNAME || 'admin').trim() || 'admin';
-  const adminPassword = String(process.env.ADMIN_PASSWORD || 'GzStudy@2026');
+  const adminPasswordRaw = process.env.ADMIN_PASSWORD;
+  const strength = assertStrongAdminPassword(adminPasswordRaw);
+  if (!strength.ok) {
+    throw new Error(`[gz-study] 无法初始化管理员：${strength.error}`);
+  }
+  const adminPassword = String(adminPasswordRaw);
   const adminId = 'acc-admin';
   const adminName = '教研管理员';
 
@@ -1283,6 +1412,18 @@ export function initDatabase(customDbPath) {
       ON custom_questions(is_public, created_by);
     CREATE INDEX IF NOT EXISTS idx_custom_questions_filter
       ON custom_questions(grade, semester, subject);
+
+    CREATE TABLE IF NOT EXISTS media_files (
+      filename TEXT PRIMARY KEY,
+      created_by TEXT NOT NULL,
+      mime_type TEXT NOT NULL,
+      byte_size INTEGER NOT NULL,
+      created_at TEXT NOT NULL,
+      FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE CASCADE
+    );
+
+    CREATE INDEX IF NOT EXISTS idx_media_files_created_by
+      ON media_files(created_by);
   `);
 
   migrateUsersSchema(db);
@@ -1341,6 +1482,27 @@ function migrateUsersSchema(db) {
   } finally {
     db.exec('PRAGMA foreign_keys = ON;');
   }
+}
+
+/**
+ * @param {import('node:sqlite').DatabaseSync} db
+ * @param {{ filename: string, createdBy: string, mimeType: string, byteSize: number }} meta
+ */
+export function registerMediaFile(db, meta) {
+  const createdAt = new Date().toISOString();
+  db.prepare(
+    `INSERT OR REPLACE INTO media_files (filename, created_by, mime_type, byte_size, created_at)
+     VALUES (?, ?, ?, ?, ?)`
+  ).run(meta.filename, meta.createdBy, meta.mimeType, meta.byteSize, createdAt);
+  return { filename: meta.filename, createdAt };
+}
+
+/**
+ * @param {import('node:sqlite').DatabaseSync} db
+ * @param {string} filename
+ */
+export function getMediaFileRow(db, filename) {
+  return db.prepare('SELECT * FROM media_files WHERE filename = ?').get(filename) || null;
 }
 
 function migrateCustomQuestionsSchema(db) {

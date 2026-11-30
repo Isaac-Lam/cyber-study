@@ -35,7 +35,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
     backendOnline,
     isSyncing,
     showToast,
-    unlockPin,
+    verifyAndUnlockPin,
     logoutAccount,
     refreshCustomQuestions,
     createBackendCustomQuestion,
@@ -148,13 +148,19 @@ export const AdminPage: React.FC<AdminPageProps> = ({ className = '' }) => {
         <form
           onSubmit={(e) => {
             e.preventDefault();
-            if (pinInput === currentAccount.parentSettings.pin) {
-              unlockPin();
-              setPinError('');
-              setPinInput('');
-            } else {
-              setPinError('PIN 码不正确，请重新输入');
-            }
+            void (async () => {
+              if (!/^\d{4}$/.test(pinInput)) {
+                setPinError('请输入 4 位数字 PIN');
+                return;
+              }
+              const res = await verifyAndUnlockPin(pinInput);
+              if (res.ok) {
+                setPinError('');
+                setPinInput('');
+              } else {
+                setPinError(res.error || 'PIN 码不正确，请重新输入');
+              }
+            })();
           }}
           className="stationery-sheet p-6 space-y-5"
         >

@@ -15,6 +15,7 @@ export interface AuthGatePageProps {
     readonly password: string;
     readonly childName: string;
     readonly grade: GradeNumber;
+    readonly privacyAccepted: boolean;
   }) => Promise<{ readonly ok: boolean; readonly error?: string }>;
   readonly onRetryConnection: () => Promise<unknown>;
   readonly className?: string;
@@ -35,6 +36,7 @@ export const AuthGatePage: React.FC<AuthGatePageProps> = ({
   const [submitting, setSubmitting] = useState(false);
   const [retrying, setRetrying] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [privacyAccepted, setPrivacyAccepted] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -52,12 +54,16 @@ export const AuthGatePage: React.FC<AuthGatePageProps> = ({
     }
 
     if (tab === 'register') {
-      if (password.length < 6) {
-        setErrorMsg('密码长度至少需要 6 位');
+      if (password.length < 8) {
+        setErrorMsg('密码长度至少需要 8 位');
         return;
       }
       if (!childName.trim()) {
         setErrorMsg('请输入孩子姓名');
+        return;
+      }
+      if (!privacyAccepted) {
+        setErrorMsg('请先阅读并勾选同意《隐私说明》');
         return;
       }
     }
@@ -71,6 +77,7 @@ export const AuthGatePage: React.FC<AuthGatePageProps> = ({
             password,
             childName: childName.trim(),
             grade,
+            privacyAccepted: true,
           });
     setSubmitting(false);
 
@@ -205,7 +212,7 @@ export const AuthGatePage: React.FC<AuthGatePageProps> = ({
                   setPassword(e.target.value);
                   setErrorMsg('');
                 }}
-                placeholder={tab === 'register' ? '请设置至少 6 位密码' : '请输入登录密码'}
+                placeholder={tab === 'register' ? '请设置至少 8 位密码' : '请输入登录密码'}
                 className="w-full rounded-md border-[1.5px] border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2.5 text-sm text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
               />
             </div>
@@ -253,6 +260,30 @@ export const AuthGatePage: React.FC<AuthGatePageProps> = ({
                     ))}
                   </div>
                 </div>
+
+                <label className="flex items-start gap-2.5 rounded-md border border-rule-divider dark:border-dark-rule-divider bg-background/70 dark:bg-dark-surface-muted/60 px-3 py-2.5 text-xs leading-relaxed text-on-surface-variant dark:text-dark-on-surface-variant">
+                  <input
+                    type="checkbox"
+                    checked={privacyAccepted}
+                    onChange={(e) => {
+                      setPrivacyAccepted(e.target.checked);
+                      setErrorMsg('');
+                    }}
+                    className="mt-0.5 h-3.5 w-3.5 accent-[var(--color-primary,#2A5C45)]"
+                  />
+                  <span>
+                    我已阅读并同意
+                    <a
+                      href="/privacy.html"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mx-1 font-semibold text-primary dark:text-dark-success underline-offset-2 hover:underline"
+                    >
+                      《隐私说明》
+                    </a>
+                    ：本产品由监护人注册，仅收集孩子昵称、年级与练习记录，用于家庭学习同步。
+                  </span>
+                </label>
               </>
             )}
 
