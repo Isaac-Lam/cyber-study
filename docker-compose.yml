@@ -3,9 +3,9 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: gz-study
+    container_name: cyber-study
     ports:
-      - "3001:3001"
+      - "${HOST_PORT:-3001}:3001"
     volumes:
       - ./data:/app/data
     environment:
@@ -15,4 +15,5 @@ services:
       DB_PATH: /app/data/gz-study.db
       ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:-GzStudy@2026}
+      SEED_DEMO_USERS: ${SEED_DEMO_USERS:-false}
     restart: unless-stopped

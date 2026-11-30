@@ -1,109 +1,169 @@
-# Cyber智学（GZ-STUDY）Docker 部署与运维指南
+# Cyber智学（GZ-STUDY）Docker 保姆级部署与运维指南（中文版）
 
-本项目采用 **Node 24 原生内置模块（`node:http` + `node:sqlite` + `node:crypto`）** 实现零外部依赖、零 C++ 原生编译的后端服务，并在同一容器中托管前端 Vite 构建产物（`dist/`）。
+本指南面向个人 Linux 云服务器（Ubuntu / Debian / CentOS / Rocky 等），带你从零开始用 **Docker Compose** 完成 **Cyber智学** 的拉取、配置、启动、HTTPS 绑定与日常维护。
 
----
-
-## 1. 环境准备
-
-- 服务器系统：Linux / macOS / Windows（推荐 Ubuntu / Debian）
-- 软件要求：已安装 **Docker Engine** 与 **Docker Compose v2**（`docker compose version` 可正常输出）
-- 开放端口：默认监听 **`3001`** 端口（若使用域名与 HTTPS，建议通过宿主机 Nginx / Caddy 反向代理至 `127.0.0.1:3001`）
+项目采用 **Node 24 原生内置模块（`node:http` + `node:sqlite` + `node:crypto`）**，**不需要额外安装 MySQL / PostgreSQL / Redis**，单容器即可同时提供前端页面、后端接口、SQLite 数据库与上传图片/音频存储。
 
 ---
 
-## 2. 一键构建并启动（推荐）
+## 一、部署前准备
 
-将仓库拉取到服务器并进入项目根目录 `gz-study`：
+### 1. 服务器最低配置建议
+- **CPU / 内存**：1 核 1 GB 及以上即可流畅运行（推荐 2 核 2 GB，构建镜像更快）
+- **硬盘空间**：至少预留 2 GB 空间（镜像 + SQLite 数据库 + 上传图片/音频）
+- **操作系统**：推荐 Ubuntu 22.04 / 24.04 或 Debian 12
+
+### 2. 安装 Docker 与 Docker Compose（如已安装可跳过）
+在服务器终端执行：
 
 ```bash
-# 1. 复制环境变量模板并修改默认管理员密码
-cp .env.example .env
-nano .env   # 强烈建议把 ADMIN_PASSWORD 改为高强度密码
+# 检查是否已安装
+docker --version
+docker compose version
+```
 
-# 2. 构建镜像并后台启动容器
+如果提示命令不存在，执行官方一键安装脚本（Ubuntu / Debian）：
+
+```bash
+curl -fsSL https://get.docker.com | sudo sh
+sudo systemctl enable --now docker
+```
+
+> 若国内服务器访问官方脚本较慢，可使用阿里云镜像源安装：
+> ```bash
+> curl -fsSL https://get.docker.com | sudo sh -s -- --mirror Aliyun
+> sudo systemctl enable --now docker
+> ```
+
+---
+
+## 二、拉取私有 GitHub 仓库代码
+
+由于本项目是 **GitHub 私有仓库**，在服务器上执行 `git clone` 需要身份认证，推荐以下两种方式之一：
+
+### 方式 A：使用 GitHub Personal Access Token（最简单）
+1. 在电脑浏览器打开 GitHub：`Settings → Developer settings → Personal access tokens → Fine-grained tokens`，新建一个对 `cyber-study` 有 `Contents: Read-only` 权限的 Token。
+2. 在服务器终端执行（将 `<你的Token>` 替换掉）：
+
+```bash
+git clone https://Isaac-Lam:<你的Token>@github.com/Isaac-Lam/cyber-study.git
+cd cyber-study
+```
+
+### 方式 B：使用服务器 SSH Key（适合长期自动更新）
+```bash
+# 1. 在服务器生成密钥（一路回车即可）
+ssh-keygen -t ed25519 -C "cyber-study-server"
+cat ~/.ssh/id_ed25519.pub
+```
+把输出的公钥内容复制到 GitHub 仓库：`Settings → Deploy keys → Add deploy key`，然后克隆：
+```bash
+git clone git@github.com:Isaac-Lam/cyber-study.git
+cd cyber-study
+```
+
+---
+
+## 三、配置环境变量（`.env`）
+
+在 `cyber-study` 目录下复制环境变量模板并编辑：
+
+```bash
+cp .env.example .env
+nano .env
+```
+
+关键配置项说明：
+
+| 变量名 | 默认值 | 必填/建议 | 说明 |
+| --- | --- | --- | --- |
+| `HOST_PORT` | `3001` | 可选 | 宿主机对外暴露端口，浏览器通过 `http://服务器IP:端口` 访问 |
+| `ADMIN_USERNAME` | `admin` | 建议保留或自定 | 首次建库时创建的超级管理员用户名 |
+| `ADMIN_PASSWORD` | `ChangeMeToStrongPassword@2026` | **强烈建议修改** | 首次建库时的管理员密码（至少 8 位含字母与数字） |
+| `SEED_DEMO_USERS` | `false` | 公网保持 `false` | 是否初始化演示账号 `xiaoman` / `parent_lin`（默认密码 `123456`）；公网暴露请保持 `false` |
+| `NODE_ENV` | `production` | 保持默认 | 生产环境标识 |
+| `PORT` | `3001` | 保持默认 | 容器内部监听端口 |
+| `DB_PATH` | `/app/data/gz-study.db` | 保持默认 | 容器内 SQLite 数据库文件路径 |
+
+> **注意**：`ADMIN_USERNAME` 与 `ADMIN_PASSWORD` 仅在 `./data/gz-study.db` **首次创建**时生效。若数据库已初始化完成，请登录网页 `/admin` 在用户管理中修改或重置密码。
+
+---
+
+## 四、创建数据目录并设置权限（重要！）
+
+为了容器安全，本镜像在运行阶段使用非 root 的 `node` 用户（`UID=1000, GID=1000`）。  
+在 Linux 服务器上首次启动前，**请务必先创建 `./data/uploads` 并把属主设为 `1000:1000`**，否则容器内可能因权限不足无法写入数据库或保存上传的图片/音频：
+
+```bash
+mkdir -p ./data/uploads
+sudo chown -R 1000:1000 ./data
+```
+
+---
+
+## 五、一键构建并启动服务
+
+```bash
 docker compose --env-file .env up -d --build
 ```
 
-查看运行状态与实时日志：
+等待构建完成后（首次构建会拉取 `node:24-alpine` 并编译前端，通常耗时 1–3 分钟），检查运行状态：
 
 ```bash
+# 查看容器状态（正常显示 Up ... (healthy)）
 docker compose ps
+
+# 查看运行日志
 docker compose logs -f gz-study
+
+# 本地测试健康检查接口
+curl http://127.0.0.1:3001/api/health
 ```
 
-验证服务是否就绪：
+如果返回如下 JSON，说明服务已完全就绪：
+```json
+{"ok":true,"db":"sqlite","version":"1.0.0"}
+```
 
-- 首页入口：`http://你的服务器IP:3001`
+### 放行防火墙与云服务器安全组
+如果你希望直接用 `http://服务器IP:3001` 访问，请确认：
+1. **云厂商控制台（阿里云 / 腾讯云 / 华为云等）**：在「安全组 / 防火墙」入方向放行 TCP `3001` 端口（如果配置了 Nginx/Caddy 反向代理，则只需放行 `80` 和 `443`，**无需对外开放 `3001`**）。
+2. **系统防火墙（如启用了 UFW）**：
+   ```bash
+   sudo ufw allow 3001/tcp
+   ```
+
+访问入口：
+- 同步出题首页：`http://你的服务器IP:3001`
 - 自定义刷题：`http://你的服务器IP:3001/custom`
 - 后端管理台：`http://你的服务器IP:3001/admin`
-- 健康检查：`curl http://127.0.0.1:3001/api/health`（正常返回 `{"ok":true,"db":"sqlite","version":"1.0.0"}`）
 
 ---
 
-## 3. 初始账号说明
+## 六、绑定域名与配置 HTTPS（英语跟读麦克风强烈推荐！）
 
-当 SQLite 数据库文件（`/app/data/gz-study.db`）首次创建时，系统会自动建表并初始化 6 道示范自定义题目与以下账号：
+> **为什么要配 HTTPS？**  
+> 现代浏览器（Chrome / Edge / Safari）出于隐私安全策略，仅在 `https://` 或 `http://localhost` 下允许网页调用麦克风。如果通过纯 `http://服务器IP:3001` 访问，英语「跟读题」无法启用麦克风语音识别，会自动降级为自评模式；**绑定域名并开启 HTTPS 后，电脑和手机即可正常使用麦克风跟读与录音回放！**
 
-| 身份 | 用户名 | 默认密码 | 说明 |
-| --- | --- | --- | --- |
-| 教研管理员 (`admin`) | `admin` | `GzStudy@2026`（或 `.env` 中的 `ADMIN_PASSWORD`） | 拥有全站题库管理、注册用户启停、角色调整与密码重置权限 |
-| 示范学生 (`student`) | `xiaoman` | `123456` | 三年级「林小满」，内置示例成绩记录与错题本数据 |
-| 示范家长 (`parent`) | `parent_lin` | `123456` | 可发布/管理自己录入的自定义题目，并云端同步家长设置 |
+### 方案 A：使用 Caddy（最省心，3 行自动申请并续期免费 HTTPS 证书）
+1. 将你的域名（如 `study.example.com`）A 记录解析到服务器公网 IP，并放行 `80`、`443` 端口。
+2. 安装 Caddy 后编辑 `/etc/caddy/Caddyfile`：
+   ```caddyfile
+   study.example.com {
+       reverse_proxy 127.0.0.1:3001
+   }
+   ```
+3. 重载生效：`sudo systemctl reload caddy`
 
-> **安全提醒**：
-> 1. `ADMIN_USERNAME` 与 `ADMIN_PASSWORD` 仅在数据库**首次初始化**时写入；若数据库已存在，请登录 `/admin` 后在后台修改或重置密码。
-> 2. 若服务器直接暴露公网，建议为 `xiaoman` / `parent_lin` 修改密码或在管理员后台停用演示账号。
-
----
-
-## 4. 环境变量说明
-
-| 变量名 | 默认值 | 说明 |
-| --- | --- | --- |
-| `NODE_ENV` | `production` | 运行环境标识 |
-| `PORT` | `3001` | 容器内 HTTP 服务监听端口 |
-| `HOST` | `0.0.0.0` | 监听网卡地址 |
-| `DB_PATH` | `/app/data/gz-study.db` | SQLite 数据库文件存储路径 |
-| `ADMIN_USERNAME` | `admin` | 首次初始化管理员用户名 |
-| `ADMIN_PASSWORD` | `GzStudy@2026` | 首次初始化管理员密码 |
-
----
-
-## 5. 数据持久化、备份与更新升级
-
-### 数据持久化
-`docker-compose.yml` 默认将宿主机 `./data` 挂载到容器内 `/app/data`：
-- 所有注册用户、密码哈希、学习记录、错题本、家长配置与自定义题库均保存在宿主机 `./data/gz-study.db`。
-- 容器重启、重建或拉取新代码重新构建镜像时，**数据不会丢失**。
-
-### 备份数据库
-```bash
-# 方式一：停止服务后完整打包 data 目录（最稳妥）
-docker compose stop
-tar -czvf gz-study-backup-$(date +%F).tar.gz ./data
-docker compose start
-
-# 方式二：在线热拷贝（需包含 -wal/-shm 或在容器内执行 SQLite 导出）
-cp -r ./data ./data-backup-$(date +%F)
-```
-
-### 更新代码后重新部署
-```bash
-git pull origin main
-docker compose --env-file .env up -d --build
-```
-
----
-
-## 6. Nginx 反向代理与 HTTPS 示例（可选）
-
-如果绑定了自己的域名（如 `study.example.com`），可在宿主机 Nginx 配置反向代理（并开启 Certbot SSL）：
+### 方案 B：使用 Nginx + Certbot
+在 `/etc/nginx/sites-available/cyber-study.conf` 写入（注意 `client_max_body_size 20m;` 以支持上传图片和 MP3 音频）：
 
 ```nginx
 server {
     listen 80;
     server_name study.example.com;
+
+    client_max_body_size 20m;
 
     location / {
         proxy_pass http://127.0.0.1:3001;
@@ -116,18 +176,66 @@ server {
 }
 ```
 
+启用配置并一键签发免费 SSL 证书：
+```bash
+sudo ln -s /etc/nginx/sites-available/cyber-study.conf /etc/nginx/sites-enabled/
+sudo nginx -t && sudo systemctl reload nginx
+sudo certbot --nginx -d study.example.com
+```
+
 ---
 
-## 7. 本地开发与纯静态托管对照
+## 七、日常运维、更新与数据备份
 
-- **本地前后端联调（Node.js 24+）**：
-  ```bash
-  npm install
-  npm run dev:full
-  ```
-- **仅前端静态构建预览**：
-  ```bash
-  npm run build
-  npm run server
-  ```
-  > 注：项目同时保留了 `vercel.json`、`public/_redirects` 与 `public/404.html`，若仅需纯静态浏览器 `localStorage` 版本也可直接将 `dist/` 部署到 Vercel / Cloudflare Pages / Netlify。
+### 1. 拉取新代码并重新部署（数据不丢失）
+因为 `./data` 挂载在宿主机，重建镜像不会清空数据库或上传的图片/音频：
+```bash
+cd cyber-study
+git pull origin main
+docker compose --env-file .env up -d --build
+```
+
+### 2. 停止 / 重启 / 查看实时日志
+```bash
+docker compose restart              # 重启服务
+docker compose stop                 # 暂停服务
+docker compose start                # 恢复服务
+docker compose logs --tail=100 -f   # 查看最近 100 行日志并持续追踪
+```
+
+### 3. 完整备份与恢复（包含数据库 + 上传的图片/音频）
+```bash
+# 备份（建议先短暂停止容器，确保 SQLite WAL 完全落盘）
+docker compose stop
+tar -czvf cyber-study-backup-$(date +%F).tar.gz ./data
+docker compose start
+
+# 恢复备份（在项目根目录执行）
+docker compose stop
+tar -xzvf cyber-study-backup-2026-11-30.tar.gz
+sudo chown -R 1000:1000 ./data
+docker compose start
+```
+
+---
+
+## 八、常见问题排查（FAQ）
+
+1. **启动报错 `EACCES: permission denied, open '/app/data/gz-study.db'` 或上传图片失败**
+   - 原因：宿主机 `./data` 目录属主是 `root`，容器内 `node`（UID 1000）无写权限。
+   - 解决：在宿主机执行 `sudo chown -R 1000:1000 ./data && docker compose restart`。
+
+2. **修改了 `.env` 里的 `ADMIN_PASSWORD`，但登录后台还是旧密码**
+   - 原因：环境变量仅在数据库首次建库时初始化管理员。
+   - 解决：用旧密码登录 `/admin` 后在后台修改；如确实忘记密码且尚未存重要数据，可停服删除 `./data/gz-study.db*` 后重启重新初始化。
+
+3. **英语跟读题提示“无法使用麦克风 / 已切换自评模式”**
+   - 原因：浏览器限制 `http://IP:端口` 访问麦克风，或未授予浏览器麦克风权限。
+   - 解决：按第六节配置域名 + HTTPS 访问，并在浏览器地址栏允许麦克风权限。
+
+4. **国内服务器执行 `docker compose up --build` 拉取 `node:24-alpine` 超时**
+   - 解决：在 `/etc/docker/daemon.json` 配置可用镜像加速地址后执行 `sudo systemctl daemon-reload && sudo systemctl restart docker`，再重新构建。
+
+5. **上传图片或 MP3 时提示 `413 Request Entity Too Large`**
+   - 原因：宿主机 Nginx 默认限制请求体为 `1MB`。
+   - 解决：在 Nginx `server {}` 块中添加 `client_max_body_size 20m;` 并执行 `sudo nginx -s reload`（应用层已允许图片 ≤5MB、音频 ≤10MB）。
