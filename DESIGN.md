@@ -1,4 +1,4 @@
-# Design System: Cyber智学 // GZ-STUDY（实体纸质练习册 · 日系文具美学）
+# Design System: Cyber智学（实体纸质练习册 · 日系文具美学）
 **Project ID:** `11685529435653948347`
 **Design System Asset:** `assets/9477450561255277697`
 **Reference Screens:**

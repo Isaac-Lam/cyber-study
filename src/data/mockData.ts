@@ -3,7 +3,6 @@ import type { UserAccount } from '../types/study';
 
 export const APP_BRAND = {
   cnName: 'Cyber智学',
-  enCode: 'GZ-STUDY',
   tagline: '小学 1–6 年级 · 初中 7–9 年级人教版全科同步刷题平台',
   eyeCareTip: '护眼建议：保持屏幕距离 50cm 以上，单次练习满 15 分钟记得远眺放松 20 秒哦',
 } as const;

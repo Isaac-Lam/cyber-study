@@ -64,9 +64,6 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ className = '' }) => {
               <span className="font-serif text-base sm:text-lg font-bold tracking-wide text-on-surface dark:text-dark-on-surface">
                 {APP_BRAND.cnName}
               </span>
-              <span className="hidden xl:inline font-mono text-[10px] font-medium tracking-widest text-on-surface-variant dark:text-dark-on-surface-variant">
-                {APP_BRAND.enCode}
-              </span>
             </div>
             <p className="hidden xl:block text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
               小学 · 初中人教版同步练习册

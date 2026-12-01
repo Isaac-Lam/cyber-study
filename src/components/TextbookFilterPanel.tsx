@@ -309,15 +309,6 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
                 人教社官方查阅
                 <ExternalLink className="h-3 w-3" strokeWidth={1.5} />
               </a>
-              <a
-                href={pepInfo.indexUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1 font-medium text-on-surface-variant dark:text-dark-on-surface-variant hover:text-primary hover:underline"
-              >
-                FreePEP 目录
-                <ExternalLink className="h-3 w-3" strokeWidth={1.5} />
-              </a>
             </div>
           </div>
         </div>

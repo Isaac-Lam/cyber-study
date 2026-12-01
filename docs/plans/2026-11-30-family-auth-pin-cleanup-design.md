@@ -1,4 +1,4 @@
-# Cyber智学 // GZ-STUDY 家庭单账号体系、可选 PIN 锁与强制登录重构方案
+# Cyber智学 家庭单账号体系、可选 PIN 锁与强制登录重构方案
 
 日期：2026-11-30  
 目录：`e:\KKKKCV\cyber-study`  
