@@ -198,6 +198,138 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "0.25×0.4的积是（  ）。",
+        "options": [
+          "A. 0.1",
+          "B. 0.01",
+          "C. 1",
+          "D. 10"
+        ],
+        "answer": "A. 0.1",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "0.25×0.4=0.100=0.1。两个因数共有三位小数，积也有三位小数（末尾的0可以去掉）。",
+          "dailyExample": "称水果时，把每千克的价钱乘实际质量，再估一估金额合不合理。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "2.5×4.8×0.4，下面简便算法正确的是（  ）。",
+        "options": [
+          "A. 2.5×0.4×4.8",
+          "B. 2.5×(4.8+0.4)",
+          "C. 2.5+0.4×4.8",
+          "D. 2.5×4×0.8×0.4"
+        ],
+        "answer": "A. 2.5×0.4×4.8",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "利用乘法交换律，将2.5与0.4凑成整数1，再乘以4.8，即2.5×0.4×4.8=1×4.8=4.8。",
+          "dailyExample": "称水果时，把每千克的价钱乘实际质量，再估一估金额合不合理。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-4",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "3.6×201的简便计算方法是（  ）。",
+        "options": [
+          "A. 3.6×200+1",
+          "B. 3.6×200+3.6",
+          "C. 3.6×200×1",
+          "D. 3.6×200+3.6×10"
+        ],
+        "answer": "B. 3.6×200+3.6",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "3.6×201=3.6×(200+1)=3.6×200+3.6×1=720+3.6=723.6，运用了乘法分配律。",
+          "dailyExample": "称水果时，把每千克的价钱乘实际质量，再估一估金额合不合理。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列各式的积是三位小数的是（  ）。",
+        "options": [
+          "A. 3.14×2.0",
+          "B. 0.08×0.5",
+          "C. 2.1×0.03",
+          "D. 0.25×0.4"
+        ],
+        "answer": "C. 2.1×0.03",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "2.1×0.03=0.063，是三位小数。A的积为6.280=6.28是两位小数；B的积为0.040=0.04是两位小数；D的积为0.100=0.1是一位小数。",
+          "dailyExample": "称水果时，把每千克的价钱乘实际质量，再估一估金额合不合理。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-29",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两个因数的积是0.45，如果一个因数扩大10倍，另一个因数缩小10倍，积是（  ）。",
+        "options": [
+          "A. 4.5",
+          "B. 0.045",
+          "C. 0.45",
+          "D. 45"
+        ],
+        "answer": "C. 0.45",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "一个因数扩大10倍，另一个缩小10倍，积不变，仍然是0.45。",
+          "dailyExample": "称水果时，把每千克的价钱乘实际质量，再估一估金额合不合理。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-33",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一本书每本4.5元，买3本需要（  ）元。",
+        "options": [
+          "A. 12.5",
+          "B. 13.5",
+          "C. 12",
+          "D. 15"
+        ],
+        "answer": "B. 13.5",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "4.5×3=13.5（元）。",
+          "dailyExample": "称水果时，把每千克的价钱乘实际质量，再估一估金额合不合理。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
       }
     ],
     "g5-upper-math-u2": [
@@ -503,6 +635,94 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "6.3÷0.7=（  ）。",
+        "options": [
+          "A. 0.9",
+          "B. 9",
+          "C. 90",
+          "D. 0.09"
+        ],
+        "answer": "B. 9",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "6.3÷0.7，将除数和被除数同时扩大10倍变为63÷7=9。",
+          "dailyExample": "三瓶果汁的总价除以三，可以和货架上的单价相互核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个数除以0.01，就是把这个数（  ）。",
+        "options": [
+          "A. 缩小100倍",
+          "B. 扩大100倍",
+          "C. 缩小10倍",
+          "D. 扩大10倍"
+        ],
+        "answer": "B. 扩大100倍",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "除以0.01就相当于乘以100，即把这个数扩大100倍。",
+          "dailyExample": "三瓶果汁的总价除以三，可以和货架上的单价相互核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-8",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "在3.8÷0.9中，如果被除数和除数同时扩大10倍，那么商（  ）。",
+        "options": [
+          "A. 扩大10倍",
+          "B. 缩小10倍",
+          "C. 不变",
+          "D. 扩大100倍"
+        ],
+        "answer": "C. 不变",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "根据商不变性质，被除数和除数同时扩大（或缩小）相同的倍数（0除外），商不变。",
+          "dailyExample": "三瓶果汁的总价除以三，可以和货架上的单价相互核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-10",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一条绳子长12.5米，剪成每段0.4米的短绳，最多能剪（  ）段，还剩（  ）米。",
+        "options": [
+          "A. 31段，剩0.1米",
+          "B. 31段，剩0.5米",
+          "C. 32段，剩0米",
+          "D. 30段，剩0.5米"
+        ],
+        "answer": "A. 31段，剩0.1米",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "12.5÷0.4=31...0.1，即最多剪31段，剩余0.1米。",
+          "dailyExample": "三瓶果汁的总价除以三，可以和货架上的单价相互核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
@@ -814,6 +1034,182 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-12",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列式子中，是方程的是（  ）。",
+        "options": [
+          "A. 3+x",
+          "B. 5x>10",
+          "C. 2x+3=11",
+          "D. 3+5=8"
+        ],
+        "answer": "C. 2x+3=11",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "方程是含有未知数的等式。A不是等式；B是不等式，不是方程；C含有未知数且是等式，是方程；D不含未知数。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-13",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "方程x+2.5=6的解是（  ）。",
+        "options": [
+          "A. x=3.5",
+          "B. x=8.5",
+          "C. x=4.5",
+          "D. x=2.5"
+        ],
+        "answer": "A. x=3.5",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "x+2.5=6，x=6-2.5=3.5。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-14",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "方程3x-7.5=13.5的解是（  ）。",
+        "options": [
+          "A. x=2",
+          "B. x=7",
+          "C. x=6",
+          "D. x=5"
+        ],
+        "answer": "B. x=7",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "3x-7.5=13.5，3x=13.5+7.5=21，x=21÷3=7。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-15",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "用字母表示a×a×a，正确的是（  ）。",
+        "options": [
+          "A. 3a",
+          "B. a³",
+          "C. a+3",
+          "D. a×3"
+        ],
+        "answer": "B. a³",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "a×a×a表示3个a相乘，记作a³（读作a的立方）。3a表示3个a相加，即a+a+a。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-16",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小明今年a岁，爸爸今年（3a+2）岁，如果a=10，爸爸今年（  ）岁。",
+        "options": [
+          "A. 32",
+          "B. 35",
+          "C. 30",
+          "D. 42"
+        ],
+        "answer": "A. 32",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "a=10代入3a+2=3×10+2=30+2=32（岁）。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-17",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "鸡兔同笼，共有头10个，腿26条。设鸡有x只，下面列方程正确的是（  ）。",
+        "options": [
+          "A. 2x+4×10=26",
+          "B. 2x+4(10-x)=26",
+          "C. 4x+2(10-x)=26",
+          "D. 2x+4x=26"
+        ],
+        "answer": "B. 2x+4(10-x)=26",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "设鸡有x只，则兔有(10-x)只。鸡有2条腿，兔有4条腿，所以2x+4(10-x)=26。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-30",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小明比小红大3岁，小明与小红的年龄之和是27岁。小红今年（  ）岁。",
+        "options": [
+          "A. 12",
+          "B. 15",
+          "C. 13",
+          "D. 14"
+        ],
+        "answer": "A. 12",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "设小红x岁，则小明(x+3)岁。x+x+3=27，2x=24，x=12。小红今年12岁。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-31",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个数的1.5倍是4.5，这个数是（  ）。",
+        "options": [
+          "A. 6.75",
+          "B. 3",
+          "C. 6",
+          "D. 0.3"
+        ],
+        "answer": "B. 3",
+        "explanation": {
+          "keyPointHint": "把结果代回原式，检查两边的数值是否相等。",
+          "stepByStep": "设这个数为x，1.5x=4.5，x=4.5÷1.5=3。",
+          "dailyExample": "把一个没写价钱的文具当作未知数，用小票总价列等式，再代回去核对。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
       }
     ],
     "g5-upper-math-u6": [
@@ -941,6 +1337,72 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-36",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "三角形的面积是24平方厘米，底是8厘米，高是（  ）厘米。",
+        "options": [
+          "A. 3",
+          "B. 6",
+          "C. 12",
+          "D. 4"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "三角形面积=底×高÷2，所以高=面积×2÷底=24×2÷8=6（厘米）。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-37",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个梯形的上底是3厘米，下底是7厘米，高是4厘米，它的面积是（  ）平方厘米。",
+        "options": [
+          "A. 20",
+          "B. 40",
+          "C. 14",
+          "D. 84"
+        ],
+        "answer": "A. 20",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "梯形面积=(上底+下底)×高÷2=(3+7)×4÷2=10×4÷2=20（平方厘米）。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "thl529-5mu-38",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个三角形和一个平行四边形等底等高，如果平行四边形的面积是30平方厘米，那么三角形的面积是（  ）平方厘米。",
+        "options": [
+          "A. 60",
+          "B. 30",
+          "C. 15",
+          "D. 10"
+        ],
+        "answer": "C. 15",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "等底等高的三角形面积是平行四边形面积的一半。30÷2=15（平方厘米）。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
@@ -1584,6 +2046,182 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-9",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个长方体有（  ）条棱。",
+        "options": [
+          "A. 6",
+          "B. 8",
+          "C. 12",
+          "D. 4"
+        ],
+        "answer": "C. 12",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "长方体有12条棱，分为3组，每组4条，同一组的棱长度相等。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-11",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个长方体的长是8cm，宽是6cm，高是4cm。它的体积是（  ）立方厘米。",
+        "options": [
+          "A. 48",
+          "B. 96",
+          "C. 192",
+          "D. 208"
+        ],
+        "answer": "C. 192",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "长方体的体积=长×宽×高=8×6×4=192（立方厘米）。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-12",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个长方体的底面积是25平方分米，高是0.8分米，它的体积是（  ）立方分米。",
+        "options": [
+          "A. 20",
+          "B. 200",
+          "C. 2",
+          "D. 25.8"
+        ],
+        "answer": "A. 20",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "长方体的体积=底面积×高=25×0.8=20（立方分米）。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-13",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1升=（  ）毫升。",
+        "options": [
+          "A. 10",
+          "B. 100",
+          "C. 1000",
+          "D. 10000"
+        ],
+        "answer": "C. 1000",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "1升=1000毫升，1升=1立方分米，1毫升=1立方厘米。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-15",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个正方体的棱长总和是48厘米，它的棱长是（  ）厘米。",
+        "options": [
+          "A. 8",
+          "B. 6",
+          "C. 4",
+          "D. 12"
+        ],
+        "answer": "C. 4",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "正方体有12条棱，且每条棱长度相等。棱长=48÷12=4（厘米）。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-16",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个长方体水箱，从里面量长5分米，宽4分米，高3分米，这个水箱的容积是（  ）升。",
+        "options": [
+          "A. 60升",
+          "B. 6升",
+          "C. 6000升",
+          "D. 0.6升"
+        ],
+        "answer": "A. 60升",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "容积=长×宽×高=5×4×3=60（立方分米）=60升。注意：1立方分米=1升。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-34",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个长方体的长、宽、高分别是5厘米、4厘米、3厘米，它的表面积是（  ）平方厘米。",
+        "options": [
+          "A. 94",
+          "B. 60",
+          "C. 120",
+          "D. 47"
+        ],
+        "answer": "A. 94",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "表面积=2×(长×宽+长×高+宽×高)=2×(5×4+5×3+4×3)=2×(20+15+12)=2×47=94（平方厘米）。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-37",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个正方体的体积是64立方厘米，它的棱长是（  ）厘米。",
+        "options": [
+          "A. 8",
+          "B. 4",
+          "C. 16",
+          "D. 32"
+        ],
+        "answer": "B. 4",
+        "explanation": {
+          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
+          "stepByStep": "正方体体积=棱长³，64=4×4×4，所以棱长=4厘米。",
+          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
       }
     ],
     "g5-lower-math-u4": [
@@ -1735,6 +2373,204 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-17",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把1米平均分成5份，每份是1米的（  ）。",
+        "options": [
+          "A. 1/5米",
+          "B. 1/5",
+          "C. 5份",
+          "D. 0.5"
+        ],
+        "answer": "B. 1/5",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "把1米平均分成5份，每份是总量的1/5。注意：分率不带单位名称。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-18",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列分数中，最简分数是（  ）。",
+        "options": [
+          "A. 4/8",
+          "B. 9/12",
+          "C. 7/15",
+          "D. 6/10"
+        ],
+        "answer": "C. 7/15",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "最简分数是分子和分母只有公因数1的分数。7和15的最大公因数是1，所以7/15是最简分数。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-19",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "分数的基本性质是：分数的分子和分母同时乘以或除以相同的数（0除外），分数的大小（  ）。",
+        "options": [
+          "A. 变大",
+          "B. 变小",
+          "C. 不变",
+          "D. 无法确定"
+        ],
+        "answer": "C. 不变",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "分数的基本性质：分子和分母同时乘以或除以同一个不为0的数，分数的大小不变。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-20",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把3/4和5/6通分后，正确的是（  ）。",
+        "options": [
+          "A. 6/8和5/6",
+          "B. 9/12和10/12",
+          "C. 15/20和20/24",
+          "D. 3/6和5/6"
+        ],
+        "answer": "B. 9/12和10/12",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "4和6的最小公倍数是12。3/4=9/12，5/6=10/12。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-21",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列分数中，能化成有限小数的是（  ）。",
+        "options": [
+          "A. 1/3",
+          "B. 5/6",
+          "C. 7/8",
+          "D. 2/9"
+        ],
+        "answer": "C. 7/8",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "一个最简分数，如果分母只含有质因数2和5，就能化成有限小数。8=2×2×2，只含质因数2，所以7/8能化成有限小数。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-22",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在2/3、3/4、5/6中，最大的分数是（  ）。",
+        "options": [
+          "A. 2/3",
+          "B. 3/4",
+          "C. 5/6",
+          "D. 一样大"
+        ],
+        "answer": "C. 5/6",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "通分后：2/3=8/12，3/4=9/12，5/6=10/12。因为10/12最大，所以5/6最大。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-24",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把5米长的绳子平均分成8段，每段长（  ）米。",
+        "options": [
+          "A. 1/8",
+          "B. 5/8",
+          "C. 8/5",
+          "D. 1/5"
+        ],
+        "answer": "B. 5/8",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "5米平均分成8段，每段长5÷8=5/8（米）。注意不是1/8米。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-32",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个分数的分子和分母之和是20，约分后是3/7，这个分数是（  ）。",
+        "options": [
+          "A. 3/7",
+          "B. 6/14",
+          "C. 9/21",
+          "D. 12/28"
+        ],
+        "answer": "B. 6/14",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "约分后是3/7，设分子为3k，分母为7k，则3k+7k=20，10k=20，k=2。所以分数为6/14。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-36",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把3/5、2/3、7/10从小到大排列，正确的是（  ）。",
+        "options": [
+          "A. 2/3<3/5<7/10",
+          "B. 3/5<2/3<7/10",
+          "C. 7/10<2/3<3/5",
+          "D. 3/5<7/10<2/3"
+        ],
+        "answer": "B. 3/5<2/3<7/10",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "通分，分母统一为30：3/5=18/30，2/3=20/30，7/10=21/30。18/30<20/30<21/30，即3/5<2/3<7/10。",
+          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
@@ -2043,6 +2879,138 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-26",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1/2+1/3=（  ）。",
+        "options": [
+          "A. 2/5",
+          "B. 1/5",
+          "C. 5/6",
+          "D. 3/6"
+        ],
+        "answer": "C. 5/6",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "异分母分数相加，先通分：1/2=3/6，1/3=2/6，3/6+2/6=5/6。",
+          "dailyExample": "把几张同样大的纸折成不同份数，拼一拼，验证分数相加或相减的结果。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-27",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1-3/8=（  ）。",
+        "options": [
+          "A. 5/8",
+          "B. 3/8",
+          "C. 6/8",
+          "D. 2/8"
+        ],
+        "answer": "A. 5/8",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "1=8/8，8/8-3/8=5/8。",
+          "dailyExample": "把几张同样大的纸折成不同份数，拼一拼，验证分数相加或相减的结果。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-28",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "3/4-1/6+5/12=（  ）。",
+        "options": [
+          "A. 1",
+          "B. 11/12",
+          "C. 7/12",
+          "D. 5/6"
+        ],
+        "answer": "A. 1",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "通分，分母统一为12：3/4=9/12，1/6=2/12，5/12不变。9/12-2/12+5/12=12/12=1。",
+          "dailyExample": "把几张同样大的纸折成不同份数，拼一拼，验证分数相加或相减的结果。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-29",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一根绳子，第一次用去全长的2/7，第二次用去全长的3/7，还剩全长的（  ）。",
+        "options": [
+          "A. 5/7",
+          "B. 2/7",
+          "C. 1/7",
+          "D. 3/7"
+        ],
+        "answer": "B. 2/7",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "用去的共2/7+3/7=5/7，剩下1-5/7=7/7-5/7=2/7。",
+          "dailyExample": "把几张同样大的纸折成不同份数，拼一拼，验证分数相加或相减的结果。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-30",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "5/6-1/2=（  ）。",
+        "options": [
+          "A. 4/4",
+          "B. 2/3",
+          "C. 1/3",
+          "D. 1/6"
+        ],
+        "answer": "C. 1/3",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "通分：1/2=3/6，5/6-3/6=2/6=1/3。",
+          "dailyExample": "把几张同样大的纸折成不同份数，拼一拼，验证分数相加或相减的结果。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "thl529-5ml-33",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "甲数是1/3，乙数是1/4，甲数比乙数多（  ）。",
+        "options": [
+          "A. 1/7",
+          "B. 1/12",
+          "C. 1/1",
+          "D. 7/12"
+        ],
+        "answer": "B. 1/12",
+        "explanation": {
+          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
+          "stepByStep": "甲数比乙数多1/3-1/4=4/12-3/12=1/12。",
+          "dailyExample": "把几张同样大的纸折成不同份数，拼一拼，验证分数相加或相减的结果。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"

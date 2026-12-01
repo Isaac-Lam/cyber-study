@@ -411,6 +411,48 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "thl529-4eu-29",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "My friend is tall ____ strong.",
+        "options": [
+          "A. or",
+          "B. and",
+          "C. but"
+        ],
+        "answer": "B. and",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "tall和strong是并列关系，用and连接。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "thl529-4eu-30",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What's his name? — ____ name is John.",
+        "options": [
+          "A. He",
+          "B. His",
+          "C. Her"
+        ],
+        "answer": "B. His",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "his name表示他的名字，用物主代词his。",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
       }
     ],
     "g4-upper-english-u3": [
@@ -1681,6 +1723,27 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "thl529-4el-1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "___ is it? It's 4 o'clock.",
+        "options": [
+          "A. Where",
+          "B. How many",
+          "C. What time"
+        ],
+        "answer": "C. What time",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "回答是时间\"4点钟\"，所以用What time提问时间。",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
       }
     ],
     "g4-lower-english-u4": [
@@ -1851,6 +1914,90 @@
           "dailyExample": "找书桌上的橡皮时，用英文自言自语一句“There is a desk... It is in the box.”，语法马上变顺口！"
         },
         "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "thl529-4el-7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Can I help you? Yes. I want a pair of ___.",
+        "options": [
+          "A. shoe",
+          "B. shoes",
+          "C. a shoe"
+        ],
+        "answer": "B. shoes",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "a pair of后接名词复数，shoes（鞋子）。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "thl529-4el-9",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "How much are the ___?",
+        "options": [
+          "A. glove",
+          "B. gloves",
+          "C. a glove"
+        ],
+        "answer": "B. gloves",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "are后面跟复数名词gloves（手套）。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "thl529-4el-10",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "The dress is very pretty, ___ it's too expensive.",
+        "options": [
+          "A. and",
+          "B. but",
+          "C. or"
+        ],
+        "answer": "B. but",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "漂亮但太贵了，前后语义转折，用but。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "thl529-4el-12",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "These shoes are too ___. I want a smaller pair.",
+        "options": [
+          "A. small",
+          "B. big",
+          "C. cheap"
+        ],
+        "answer": "B. big",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "想要更小的一双，说明现在的鞋太大了（big）。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"

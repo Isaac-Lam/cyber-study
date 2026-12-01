@@ -63,6 +63,48 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5eu-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "What does she look like? — She is tall and _______.",
+        "options": [
+          "A. thin",
+          "B. funny",
+          "C. kind"
+        ],
+        "answer": "A. thin",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "look like问外貌，tall和thin都是描述外貌的词；funny和kind描述性格。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "thl529-5eu-21",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "— What's he like? — He's ____.",
+        "options": [
+          "A. tall and kind",
+          "B. a teacher",
+          "C. from China"
+        ],
+        "answer": "A. tall and kind",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "What's he like问的是外貌或性格特征。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       }
     ],
     "g5-upper-english-u2": [
@@ -119,6 +161,48 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5eu-9",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "What do you have on Fridays? — _______",
+        "options": [
+          "A. I have PE and English class.",
+          "B. I have a hamburger and a carrot.",
+          "C. My favourite food is ice cream."
+        ],
+        "answer": "A. I have PE and English class.",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "问的是星期五有什么课，应该回答课程名称。",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "thl529-5eu-29",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— Do you often read books? — ____.",
+        "options": [
+          "A. Yes, I am.",
+          "B. Yes, I do.",
+          "C. No, I am not."
+        ],
+        "answer": "B. Yes, I do.",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "Do you提问用Yes, I do.回答。",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       }
     ],
     "g5-upper-english-u3": [
@@ -179,6 +263,69 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5eu-10",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "_______ — A hamburger, please.",
+        "options": [
+          "A. Do you have a sandwich?",
+          "B. What would you like to eat?",
+          "C. What would you like to drink?"
+        ],
+        "answer": "B. What would you like to eat?",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "回答是汉堡（食物），所以问句应该是\"你想吃什么？\"",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "thl529-5eu-12",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Why do you like ice cream? — _______",
+        "options": [
+          "A. It is sweet.",
+          "B. It is too hot.",
+          "C. They are sour."
+        ],
+        "answer": "A. It is sweet.",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "问为什么喜欢冰淇淋，因为它是甜的，这是合理的原因。",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "thl529-5eu-25",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— What's your favourite food? — I like ____ best.",
+        "options": [
+          "A. swim",
+          "B. noodles",
+          "C. read"
+        ],
+        "answer": "B. noodles",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "问最喜欢的食物，只有noodles是食物。",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       }
     ],
     "g5-upper-english-u4": [
@@ -240,6 +387,48 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5eu-11",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "What can he do? — _______",
+        "options": [
+          "A. She likes singing.",
+          "B. She can sing Chinese songs.",
+          "C. He can sing English songs."
+        ],
+        "answer": "C. He can sing English songs.",
+        "explanation": {
+          "keyPointHint": "找出表示能力的词，注意它后面动词的形式。",
+          "stepByStep": "问的是he能做什么，回答主语也应该是He，且用can。",
+          "dailyExample": "用 I can 和 I cannot 分别说一件会做和还不会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "thl529-5eu-27",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I can ____ the clothes.",
+        "options": [
+          "A. wash",
+          "B. washes",
+          "C. washing"
+        ],
+        "answer": "A. wash",
+        "explanation": {
+          "keyPointHint": "找出表示能力的词，注意它后面动词的形式。",
+          "stepByStep": "can后面跟动词原形。",
+          "dailyExample": "用 I can 和 I cannot 分别说一件会做和还不会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       }
     ],
     "g5-upper-english-u5": [
@@ -417,6 +606,69 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5el-3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "My mother _______ to work by bus every day.",
+        "options": [
+          "A. go",
+          "B. goes",
+          "C. going"
+        ],
+        "answer": "B. goes",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "My mother是第三人称单数，一般现在时动词加s/es。every day提示一般现在时。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "He often _______ his homework after dinner.",
+        "options": [
+          "A. do",
+          "B. does",
+          "C. doing"
+        ],
+        "answer": "B. does",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "He是第三人称单数，often提示一般现在时，do变为does。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-22",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My father _______ newspapers every evening.",
+        "options": [
+          "A. read",
+          "B. reads",
+          "C. is reading"
+        ],
+        "answer": "B. reads",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "every evening表示经常性动作，用一般现在时。My father是第三人称单数。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       }
     ],
     "g5-lower-english-u2": [
@@ -473,6 +725,48 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5el-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Now it is summer. The next season is _______.",
+        "options": [
+          "A. spring",
+          "B. autumn",
+          "C. winter"
+        ],
+        "answer": "B. autumn",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "四季顺序为spring→summer→autumn→winter，夏天之后是秋天。",
+          "dailyExample": "用英语说出你最喜欢的季节，再用一个活动解释原因。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-12",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I like _______ best. Because I can make a snowman.",
+        "options": [
+          "A. spring",
+          "B. summer",
+          "C. winter"
+        ],
+        "answer": "C. winter",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "堆雪人（make a snowman）是冬天的活动。",
+          "dailyExample": "用英语说出你最喜欢的季节，再用一个活动解释原因。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       }
     ],
     "g5-lower-english-u3": [
@@ -533,6 +827,69 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5el-8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "_______ is the first month of a year.",
+        "options": [
+          "A. February",
+          "B. January",
+          "C. December"
+        ],
+        "answer": "B. January",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "一年中的第一个月是January（一月）。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-9",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "There are _______ months in a year.",
+        "options": [
+          "A. seven",
+          "B. ten",
+          "C. twelve"
+        ],
+        "answer": "C. twelve",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "一年有twelve（十二）个月。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-27",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "_______ is Teachers' Day in China.",
+        "options": [
+          "A. September 1st",
+          "B. September 10th",
+          "C. October 1st"
+        ],
+        "answer": "B. September 10th",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "中国教师节是9月10日（September 10th）。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       }
     ],
     "g5-lower-english-u4": [
@@ -710,6 +1067,111 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-5el-5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Look! The boy _______ in the river.",
+        "options": [
+          "A. swims",
+          "B. is swimming",
+          "C. swim"
+        ],
+        "answer": "B. is swimming",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "Look!提示正在发生的动作，用现在进行时be+doing。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "What are you doing? — I _______ a book.",
+        "options": [
+          "A. read",
+          "B. am reading",
+          "C. reads"
+        ],
+        "answer": "B. am reading",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "问句用现在进行时，回答也用现在进行时I am reading。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-14",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "The children _______ games in the park now.",
+        "options": [
+          "A. play",
+          "B. are playing",
+          "C. plays"
+        ],
+        "answer": "B. are playing",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "now提示现在进行时，the children是复数，用are playing。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-15",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— Is he _______ TV? — Yes, he is.",
+        "options": [
+          "A. watch",
+          "B. watches",
+          "C. watching"
+        ],
+        "answer": "C. watching",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "Is he...?是现在进行时的疑问句，后面用动词ing形式。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "thl529-5el-25",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My mother is _______ dinner in the kitchen.",
+        "options": [
+          "A. cook",
+          "B. cooks",
+          "C. cooking"
+        ],
+        "answer": "C. cooking",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "is+doing构成现在进行时，cook的ing形式是cooking。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       }
     ]
   }

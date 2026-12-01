@@ -354,6 +354,90 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪个是韵母？",
+        "options": [
+          "A. a",
+          "B. b",
+          "C. f"
+        ],
+        "answer": "A. a",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "a 是单韵母，b 和 f 都是声母。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪个是声母？",
+        "options": [
+          "A. o",
+          "B. e",
+          "C. m"
+        ],
+        "answer": "C. m",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "m 是声母，o 和 e 都是单韵母。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "单韵母一共有几个？",
+        "options": [
+          "A. 5个",
+          "B. 6个",
+          "C. 7个"
+        ],
+        "answer": "B. 6个",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "单韵母有6个：a、o、e、i、u、ü。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列哪组都是声母？",
+        "options": [
+          "A. b p m",
+          "B. a o e",
+          "C. ai ei ui"
+        ],
+        "answer": "A. b p m",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "b、p、m 都是声母；a、o、e 是单韵母；ai、ei、ui 是复韵母。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
       }
     ],
     "g1-upper-chinese-u3": [
@@ -522,6 +606,27 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-7",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "声母一共有多少个？",
+        "options": [
+          "A. 21个",
+          "B. 23个",
+          "C. 24个"
+        ],
+        "answer": "B. 23个",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "汉语拼音中声母共有23个。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
       }
     ],
     "g1-upper-chinese-u4": [
@@ -681,6 +786,69 @@
           "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
         },
         "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪个是前鼻韵母？",
+        "options": [
+          "A. an",
+          "B. ing",
+          "C. ong"
+        ],
+        "answer": "A. an",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "an 是前鼻韵母（以 n 结尾），ing 和 ong 是后鼻韵母（以 ng 结尾）。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪个是后鼻韵母？",
+        "options": [
+          "A. en",
+          "B. in",
+          "C. eng"
+        ],
+        "answer": "C. eng",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "eng 是后鼻韵母（以 ng 结尾），en 和 in 是前鼻韵母。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "thl529-1cu-5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪个是复韵母？",
+        "options": [
+          "A. a",
+          "B. ai",
+          "C. m"
+        ],
+        "answer": "B. ai",
+        "explanation": {
+          "keyPointHint": "区分声母和韵母，试着把它们和另一个音节拼读。",
+          "stepByStep": "ai 是复韵母（由两个韵母组合而成），a 是单韵母，m 是声母。",
+          "dailyExample": "读自己的名字，把每个音节中的声母和韵母分开。"
+        },
+        "knowledgeTag": "CH-PINYIN-RULE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
@@ -2355,6 +2523,48 @@
           "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（《金木水火土》背诵）。先在脑海里画出诗句的画面，再记准关键字词不写错别字。",
           "stepByStep": "课本原文：“一二三四五，金木水火土。天地分上下，日月照今古。”",
           "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "thl529-1cl-25",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "\"小荷才露尖尖角\"的下一句是（  ）",
+        "options": [
+          "A. 映日荷花别样红",
+          "B. 早有蜻蜓立上头",
+          "C. 接天莲叶无穷碧"
+        ],
+        "answer": "B. 早有蜻蜓立上头",
+        "explanation": {
+          "keyPointHint": "先读全诗，再联系诗句中的词语理解作者的意思。",
+          "stepByStep": "出自杨万里《小池》。",
+          "dailyExample": "把诗句换成自己的话，再读一遍，检查意思是否改变。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "thl529-1cl-26",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "\"泉眼无声惜细流，树阴照水爱晴柔\"描写的是哪个季节？（  ）",
+        "options": [
+          "A. 春天",
+          "B. 夏天",
+          "C. 秋天"
+        ],
+        "answer": "B. 夏天",
+        "explanation": {
+          "keyPointHint": "先读全诗，再联系诗句中的词语理解作者的意思。",
+          "stepByStep": "《小池》描写的是初夏小池的美景。",
+          "dailyExample": "把诗句换成自己的话，再读一遍，检查意思是否改变。"
         },
         "knowledgeTag": "CH-POEM-RECITE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
