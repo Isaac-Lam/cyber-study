@@ -23,8 +23,12 @@ export interface ImportParseResult {
 
 function parseGrade(val: unknown, fallback: GradeNumber): GradeNumber {
   const str = String(val ?? '').trim();
-  const num = Number(str);
-  if (num >= 1 && num <= 6) return num as GradeNumber;
+  if (!str) return fallback;
+  if (str.includes('初一') || str.includes('七')) return 7;
+  if (str.includes('初二') || str.includes('八')) return 8;
+  if (str.includes('初三') || str.includes('九')) return 9;
+  const num = Number(str.replace(/[^\d]/g, ''));
+  if (num >= 1 && num <= 9) return num as GradeNumber;
   if (str.includes('一')) return 1;
   if (str.includes('二')) return 2;
   if (str.includes('三')) return 3;
@@ -43,9 +47,28 @@ function parseSemester(val: unknown, fallback: Semester): Semester {
 
 function parseSubject(val: unknown, fallback: SubjectId): SubjectId {
   const str = String(val ?? '').trim().toLowerCase();
+  if (!str) return fallback;
   if (str === 'chinese' || str.includes('语')) return 'chinese';
   if (str === 'math' || str.includes('数')) return 'math';
   if (str === 'english' || str.includes('英')) return 'english';
+  if (
+    str === 'morality' ||
+    str === 'ethics' ||
+    str === 'politics' ||
+    str.includes('道法') ||
+    str.includes('道德') ||
+    str.includes('法治') ||
+    str.includes('思政') ||
+    str.includes('政治')
+  ) {
+    return 'morality';
+  }
+  if (str === 'science' || str.includes('科学')) return 'science';
+  if (str === 'history' || str.includes('历史')) return 'history';
+  if (str === 'geography' || str === 'geo' || str.includes('地理')) return 'geography';
+  if (str === 'biology' || str === 'bio' || str.includes('生物')) return 'biology';
+  if (str === 'physics' || str === 'phy' || str.includes('物理')) return 'physics';
+  if (str === 'chemistry' || str === 'chem' || str.includes('化学')) return 'chemistry';
   return fallback;
 }
 
@@ -58,6 +81,8 @@ function parseDifficulty(val: unknown): DifficultyLevel {
 
 function parseQuestionType(val: unknown): QuestionType {
   const str = String(val ?? '').trim().toLowerCase();
+  if (str === 'listening' || str.includes('听力')) return 'listening';
+  if (str === 'speaking' || str.includes('跟读') || str.includes('口语')) return 'speaking';
   if (str === 'boolean' || str.includes('判断')) return 'boolean';
   if (str === 'fill' || str.includes('填空')) return 'fill';
   return 'single';
@@ -329,11 +354,11 @@ export const SAMPLE_JSON_TEMPLATE = JSON.stringify(
       options: ['A. 两条后腿', 'B. 两条前腿', 'C. 尾巴先变短', 'D. 四条腿同时长'],
       answer: 'A. 两条后腿',
       knowledgeTag: 'CH-READ-CENTRAL',
-      textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文二年级上册.pdf#page=1-14',
+      textbookPdfPath: '义务教育（六三学制）/语文/义务教育教科书·语文二年级上册.pdf',
       explanation: {
         keyPointHint: '考查课文《小蝌蚪找妈妈》中青蛙生长的变化顺序。',
         stepByStep: '小蝌蚪先长出两条后腿，再长出两条前腿，接着尾巴变短，最后尾巴不见了变成小青蛙！',
-        dailyExample: '春天在广州流花湖公园的小池塘里观察小蝌蚪时，仔细看看它们是不是先冒出两只小后脚呀！',
+        dailyExample: '春天去公园的小池塘里观察小蝌蚪时，仔细看看它们是不是先冒出两只小后脚呀！',
       },
     },
     {
@@ -347,7 +372,7 @@ export const SAMPLE_JSON_TEMPLATE = JSON.stringify(
       stem: '简便计算：398 + 205 = ____。',
       answer: '603',
       knowledgeTag: 'MA-CALC-SUB-BORROW',
-      textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=9-20',
+      textbookPdfPath: '义务教育（六三学制）/数学/义务教育教科书·数学三年级上册.pdf',
       explanation: {
         keyPointHint: '考查万以内加减法的“凑整巧算”技巧。',
         stepByStep: '把接近整百的 398 看成 400 - 2，先算 400 + 205 = 605，再减去多加的 2，得 603！',

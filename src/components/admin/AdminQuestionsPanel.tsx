@@ -19,6 +19,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import {
+  ALL_SUBJECT_IDS,
   DIFFICULTIES,
   GRADES,
   SUBJECT_EDITIONS,
@@ -317,8 +318,8 @@ export const AdminQuestionsPanel: React.FC<AdminQuestionsPanelProps> = ({
             onChange={(e) => setSubjectFilter(e.target.value as SubjectFilter)}
             className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2 text-xs font-semibold text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
           >
-            <option value="all">全部学科</option>
-            {(['chinese', 'math', 'english'] as const).map((sub) => (
+            <option value="all">全部学科 (10 科)</option>
+            {ALL_SUBJECT_IDS.map((sub) => (
               <option key={sub} value={sub}>
                 {SUBJECT_EDITIONS[sub].name}
               </option>
@@ -336,7 +337,7 @@ export const AdminQuestionsPanel: React.FC<AdminQuestionsPanelProps> = ({
             }}
             className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2 text-xs font-semibold text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
           >
-            <option value="all">全部年级 (1–6)</option>
+            <option value="all">全部年级 (1–9)</option>
             {GRADES.map((g) => (
               <option key={g.id} value={g.id}>
                 {g.label}

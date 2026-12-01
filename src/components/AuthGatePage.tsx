@@ -95,7 +95,7 @@ export const AuthGatePage: React.FC<AuthGatePageProps> = ({
         <div className="text-center space-y-1.5">
           <div className="mx-auto inline-flex items-center gap-2 rounded-sm border border-primary/40 bg-primary-container dark:bg-dark-primary-container px-3 py-1 text-xs font-semibold text-primary dark:text-dark-success">
             <BookOpen className="h-3.5 w-3.5" strokeWidth={1.5} />
-            <span>{APP_BRAND.enCode} · 广州小学同步教材练习册</span>
+            <span>{APP_BRAND.enCode} · 小学 · 初中人教版同步练习册</span>
           </div>
           <h1 className="font-serif text-2xl font-bold tracking-wide text-on-surface dark:text-dark-on-surface">
             {APP_BRAND.cnName} · 家庭学习账号

@@ -1,4 +1,4 @@
-import { buildChinaTextbookUrl, getUnitById } from '../data/curriculumData';
+import { ALL_SUBJECT_IDS, buildFreePepReaderUrl, getUnitById } from '../data/curriculumData';
 import { getTodayKey } from '../data/mockData';
 import { normalizeExplanation } from '../data/questionBank';
 import type {
@@ -96,7 +96,7 @@ const DEFAULT_WEEKLY_TREND: readonly DailyAccuracyPoint[] = [
 
 function clampGrade(val: unknown): GradeNumber {
   const num = Number(val);
-  if (num >= 1 && num <= 6) return num as GradeNumber;
+  if (num >= 1 && num <= 9) return num as GradeNumber;
   return 3;
 }
 
@@ -187,10 +187,9 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
   const rawSemester = String(r.semester ?? unit?.semester ?? 'upper');
   const semester: Semester = rawSemester === 'lower' ? 'lower' : 'upper';
   const rawSubject = String(r.subject ?? unit?.subject ?? 'math');
-  const subject: SubjectId =
-    rawSubject === 'chinese' || rawSubject === 'math' || rawSubject === 'english'
-      ? rawSubject
-      : 'math';
+  const subject: SubjectId = (ALL_SUBJECT_IDS as readonly string[]).includes(rawSubject)
+    ? (rawSubject as SubjectId)
+    : 'math';
   const rawDiff = String(r.difficulty ?? 'standard');
   const difficulty: DifficultyLevel =
     rawDiff === 'basic' || rawDiff === 'advanced' ? rawDiff : 'standard';
@@ -226,17 +225,24 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
     undefined
   );
 
+  const optStr = (camel: string, snake: string): string | undefined => {
+    const val = r[camel] ?? r[snake];
+    if (typeof val !== 'string') return undefined;
+    const trimmed = val.trim();
+    return trimmed.length > 0 ? trimmed : undefined;
+  };
+
   const textbookPdfPath = String(
     r.textbookPdfPath ?? r.textbook_pdf_path ?? unit?.textbookPdfPath ?? ''
   );
-  const chinaTextbookPath = String(
-    r.chinaTextbookPath ?? r.china_textbook_path ?? textbookPdfPath
-  );
-  const chinaTextbookUrl = String(
-    r.chinaTextbookUrl ??
-      r.china_textbook_url ??
-      (chinaTextbookPath ? buildChinaTextbookUrl(chinaTextbookPath) : unit?.chinaTextbookUrl ?? '')
-  );
+  const freePepBookId = optStr('freePepBookId', 'freepep_book_id') ?? unit?.freePepBookId;
+  const freePepBookTitle =
+    optStr('freePepBookTitle', 'freepep_book_title') ?? unit?.freePepBookTitle;
+  const freePepReaderUrl =
+    optStr('freePepReaderUrl', 'freepep_reader_url') ??
+    unit?.freePepReaderUrl ??
+    buildFreePepReaderUrl(freePepBookId);
+  const freePepPdfUrl = optStr('freePepPdfUrl', 'freepep_pdf_url') ?? unit?.freePepPdfUrl;
 
   const rawIsPublic = r.isPublic ?? r.is_public;
   const isPublic =
@@ -246,13 +252,6 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
         ? rawIsPublic !== 0
         : true;
 
-  const optStr = (camel: string, snake: string): string | undefined => {
-    const val = r[camel] ?? r[snake];
-    if (typeof val !== 'string') return undefined;
-    const trimmed = val.trim();
-    return trimmed.length > 0 ? trimmed : undefined;
-  };
-
   return {
     id,
     grade,
@@ -260,12 +259,14 @@ export function normalizeBackendQuestion(raw: unknown): QuestionItem | null {
     subject,
     unitId,
     unitTitle: String(r.unitTitle ?? r.unit_title ?? unit?.title ?? '自定义单元'),
-    editionName: String(r.editionName ?? r.edition_name ?? unit?.editionName ?? '广州同步'),
+    editionName: String(r.editionName ?? r.edition_name ?? unit?.editionName ?? '人教版'),
     volumeLabel: String(r.volumeLabel ?? r.volume_label ?? unit?.volumeLabel ?? `${grade}年级`),
     pageRange: String(r.pageRange ?? r.page_range ?? unit?.pageRange ?? '自定义'),
     textbookPdfPath,
-    chinaTextbookPath,
-    chinaTextbookUrl,
+    freePepBookId,
+    freePepBookTitle,
+    freePepReaderUrl,
+    freePepPdfUrl,
     difficulty,
     type,
     stem,

@@ -1,5 +1,5 @@
 import React from 'react';
-import { SUBJECT_EDITIONS } from '../data/curriculumData';
+import { ALL_SUBJECT_IDS, SUBJECT_EDITIONS } from '../data/curriculumData';
 import type { DailyAccuracyPoint, SubjectId } from '../types/study';
 
 export type TrendFilter = 'overall' | SubjectId;
@@ -13,9 +13,7 @@ export interface AccuracyTrendChartProps {
 
 const FILTER_TABS: readonly { readonly id: TrendFilter; readonly label: string }[] = [
   { id: 'overall', label: '全科' },
-  { id: 'chinese', label: SUBJECT_EDITIONS.chinese.name },
-  { id: 'math', label: SUBJECT_EDITIONS.math.name },
-  { id: 'english', label: SUBJECT_EDITIONS.english.name },
+  ...ALL_SUBJECT_IDS.map((id) => ({ id, label: SUBJECT_EDITIONS[id].name })),
 ];
 
 export const AccuracyTrendChart: React.FC<AccuracyTrendChartProps> = ({
@@ -36,7 +34,7 @@ export const AccuracyTrendChart: React.FC<AccuracyTrendChartProps> = ({
               / Accuracy Trend
             </span>
           </div>
-          <div className="inline-flex rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
+          <div className="inline-flex flex-wrap rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
             {FILTER_TABS.map((tab) => {
               const active = selectedFilter === tab.id;
               return (
@@ -65,7 +63,7 @@ export const AccuracyTrendChart: React.FC<AccuracyTrendChartProps> = ({
         }`}
       >
         {data.map((point, idx) => {
-          const val = point[selectedFilter];
+          const val = point[selectedFilter] ?? 0;
           const barHeight = val > 0 ? Math.max(12, val) : 6;
           const isLow = val > 0 && val < 85;
           const isLatest = idx === data.length - 1;

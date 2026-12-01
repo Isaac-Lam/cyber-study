@@ -1,0 +1,662 @@
+{
+  "packId": "g7-english",
+  "grade": 7,
+  "subject": "english",
+  "editionName": "人教版（PEP）",
+  "units": {
+    "g7-upper-english-u1": [
+      {
+        "id": "g7-upper-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（7年级·Unit 1 You and Me (Greetings & Introductions)），选出对话中提到的核心信息。",
+        "listeningText": "Hello, I am Tom. I am in Class Two, Grade Seven, and my favourite subject is English.",
+        "options": [
+          "A. Tom is in Grade Seven and likes English.",
+          "B. Tom is in Grade Nine.",
+          "C. Tom dislikes English.",
+          "D. Tom is a teacher."
+        ],
+        "answer": "A. Tom is in Grade Seven and likes English.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（一般现在时be）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
+          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-upper-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（7年级·Unit 1 You and Me (Greetings & Introductions)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在时be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 1 You and Me (Greetings & Introductions)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在时be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 1 You and Me (Greetings & Introductions)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在时be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-upper-english-u2": [
+      {
+        "id": "g7-upper-english-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（7年级·Unit 2 We Are Family (Family & Possessives)）：结合“名词所有格”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. There are two libraries in our school.",
+          "B. There is two libraries in our school.",
+          "C. There have two libraries.",
+          "D. Here are a library."
+        ],
+        "answer": "A. There are two libraries in our school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（名词所有格）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
+          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE"
+      },
+      {
+        "id": "g7-upper-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（7年级·Unit 2 We Are Family (Family & Possessives)）：大声朗读下面符合本单元主题的句子：",
+        "speakingTarget": "Nice to meet you. Welcome to our junior high school.",
+        "speakingPhonetic": "/naɪs tuː miːt juː. ˈwelkəm tuː ˈaʊə ˈdʒuːnjə haɪ skuːl/",
+        "answer": "Nice to meet you. Welcome to our junior high school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（名词所有格）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
+          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-upper-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 2 We Are Family (Family & Possessives)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（名词所有格）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 2 We Are Family (Family & Possessives)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（名词所有格）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-upper-english-u3": [
+      {
+        "id": "g7-upper-english-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（7年级·Unit 3 My School (There be & Prepositions)）：结合“There be句型”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. There are two libraries in our school.",
+          "B. There is two libraries in our school.",
+          "C. There have two libraries.",
+          "D. Here are a library."
+        ],
+        "answer": "A. There are two libraries in our school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（There be句型）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
+          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE"
+      },
+      {
+        "id": "g7-upper-english-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（7年级·Unit 3 My School (There be & Prepositions)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（There be句型）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 3 My School (There be & Prepositions)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（There be句型）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 3 My School (There be & Prepositions)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（There be句型）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-upper-english-u4": [
+      {
+        "id": "g7-upper-english-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（7年级·Unit 4 My Favourite Subject (Daily Routines)）：结合“学科与日常”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. There are two libraries in our school.",
+          "B. There is two libraries in our school.",
+          "C. There have two libraries.",
+          "D. Here are a library."
+        ],
+        "answer": "A. There are two libraries in our school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（学科与日常）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
+          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE"
+      },
+      {
+        "id": "g7-upper-english-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（7年级·Unit 4 My Favourite Subject (Daily Routines)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与日常）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 4 My Favourite Subject (Daily Routines)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与日常）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 4 My Favourite Subject (Daily Routines)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与日常）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-lower-english-u1": [
+      {
+        "id": "g7-lower-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（7年级·Unit 1 Animal Friends (Why & Description)），选出对话中提到的核心信息。",
+        "listeningText": "Hello, I am Tom. I am in Class Two, Grade Seven, and my favourite subject is English.",
+        "options": [
+          "A. Tom is in Grade Seven and likes English.",
+          "B. Tom is in Grade Nine.",
+          "C. Tom dislikes English.",
+          "D. Tom is a teacher."
+        ],
+        "answer": "A. Tom is in Grade Seven and likes English.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（动物与形容词）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
+          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-lower-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（7年级·Unit 1 Animal Friends (Why & Description)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与形容词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 1 Animal Friends (Why & Description)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与形容词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 1 Animal Friends (Why & Description)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与形容词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-lower-english-u2": [
+      {
+        "id": "g7-lower-english-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（7年级·Unit 2 No Rules, No Order (Imperatives & Can)）：结合“规则与祈使句”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. There are two libraries in our school.",
+          "B. There is two libraries in our school.",
+          "C. There have two libraries.",
+          "D. Here are a library."
+        ],
+        "answer": "A. There are two libraries in our school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（规则与祈使句）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
+          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE"
+      },
+      {
+        "id": "g7-lower-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（7年级·Unit 2 No Rules, No Order (Imperatives & Can)）：大声朗读下面符合本单元主题的句子：",
+        "speakingTarget": "Nice to meet you. Welcome to our junior high school.",
+        "speakingPhonetic": "/naɪs tuː miːt juː. ˈwelkəm tuː ˈaʊə ˈdʒuːnjə haɪ skuːl/",
+        "answer": "Nice to meet you. Welcome to our junior high school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（规则与祈使句）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
+          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-lower-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 2 No Rules, No Order (Imperatives & Can)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（规则与祈使句）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 2 No Rules, No Order (Imperatives & Can)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（规则与祈使句）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-lower-english-u3": [
+      {
+        "id": "g7-lower-english-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（7年级·Unit 3 Keep Fit (Frequency Adverbs)）：结合“运动频率”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. There are two libraries in our school.",
+          "B. There is two libraries in our school.",
+          "C. There have two libraries.",
+          "D. Here are a library."
+        ],
+        "answer": "A. There are two libraries in our school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（运动频率）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
+          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE"
+      },
+      {
+        "id": "g7-lower-english-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（7年级·Unit 3 Keep Fit (Frequency Adverbs)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 3 Keep Fit (Frequency Adverbs)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 3 Keep Fit (Frequency Adverbs)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g7-lower-english-u4": [
+      {
+        "id": "g7-lower-english-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（7年级·Unit 4 Eat Well & Here and Now (Present Continuous)）：结合“现在进行时”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. There are two libraries in our school.",
+          "B. There is two libraries in our school.",
+          "C. There have two libraries.",
+          "D. Here are a library."
+        ],
+        "answer": "A. There are two libraries in our school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（现在进行时）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
+          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE"
+      },
+      {
+        "id": "g7-lower-english-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（7年级·Unit 4 Eat Well & Here and Now (Present Continuous)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（7年级·Unit 4 Eat Well & Here and Now (Present Continuous)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 4 Eat Well & Here and Now (Present Continuous)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ]
+  }
+}

@@ -94,7 +94,7 @@ export const CustomFilterBar: React.FC<CustomFilterBarProps> = ({
           <div
             role="group"
             aria-label="按学科筛选"
-            className="grid grid-cols-4 gap-1 rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5 min-w-[240px]"
+            className="flex flex-wrap items-center gap-1 rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-1"
           >
             {SUBJECT_FILTER_TABS.map((tab) => {
               const active = filters.subject === tab.id;
@@ -104,7 +104,7 @@ export const CustomFilterBar: React.FC<CustomFilterBarProps> = ({
                   type="button"
                   onClick={() => handleSubjectChange(tab.id)}
                   aria-pressed={active}
-                  className={`rounded-sm px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                  className={`rounded-sm px-2.5 py-1 text-xs font-semibold transition-colors ${
                     active
                       ? 'bg-primary text-on-primary'
                       : 'text-on-surface-variant dark:text-dark-on-surface-variant hover:text-on-surface dark:hover:text-dark-on-surface'
@@ -146,7 +146,7 @@ export const CustomFilterBar: React.FC<CustomFilterBarProps> = ({
             }}
             className={SELECT_CLS}
           >
-            <option value="all">全部年级 (1-6 年级)</option>
+            <option value="all">全部年级 (1–9 年级)</option>
             {GRADES.map((g) => (
               <option key={g.id} value={g.id}>
                 {g.label}

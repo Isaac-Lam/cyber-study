@@ -1,6 +1,6 @@
 # Cyber智学（GZ-STUDY）Docker 保姆级部署与运维指南（中文版）
 
-本指南面向个人 Linux 云服务器（Ubuntu / Debian / CentOS / Rocky 等），带你从零开始用 **Docker Compose** 完成 **Cyber智学** 的拉取、配置、启动、HTTPS 绑定与日常维护。
+本指南面向个人 Linux 云服务器（Ubuntu / Debian / CentOS / Rocky 等），带你从零开始用 **Docker Compose** 完成 **Cyber智学**（支持小学 1–6 年级 + 初中 7–9 年级、10 大学科及 `siknet/FreePEP` 人教社电子教材目录对齐）的拉取、配置、启动、HTTPS 绑定与日常维护。
 
 项目采用 **Node 24 原生内置模块（`node:http` + `node:sqlite` + `node:crypto`）**，**不需要额外安装 MySQL / PostgreSQL / Redis**，单容器即可同时提供前端页面、后端接口、SQLite 数据库与上传图片/音频存储。
 

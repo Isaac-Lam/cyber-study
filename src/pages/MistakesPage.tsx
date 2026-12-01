@@ -10,7 +10,7 @@ import {
   RotateCcw,
   Tag,
 } from 'lucide-react';
-import { SUBJECT_EDITIONS } from '../data/curriculumData';
+import { ALL_SUBJECT_IDS, SUBJECT_EDITIONS } from '../data/curriculumData';
 import { getKnowledgeTagLabel } from '../data/taxonomy';
 import { useStudy } from '../context/StudyContext';
 import { TextbookMetaBadge } from '../components/TextbookMetaBadge';
@@ -262,13 +262,14 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
               <Filter className="h-3.5 w-3.5" strokeWidth={1.5} />
               按学科筛选
             </span>
-            <div className="grid grid-cols-4 gap-1 rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
+            <div className="flex flex-wrap gap-1 rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
               {(
                 [
-                  { id: 'all', label: '全部' },
-                  { id: 'chinese', label: '语文' },
-                  { id: 'math', label: '数学' },
-                  { id: 'english', label: '英语' },
+                  { id: 'all' as const, label: '全部' },
+                  ...ALL_SUBJECT_IDS.map((id) => ({
+                    id,
+                    label: SUBJECT_EDITIONS[id].name,
+                  })),
                 ] as const
               ).map((tab) => (
                 <button
@@ -279,7 +280,7 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
                     setUnitFilter('all');
                     handleSelectTag('all');
                   }}
-                  className={`rounded-sm py-1.5 text-xs font-semibold transition-colors ${
+                  className={`rounded-sm px-2 py-1 text-xs font-semibold transition-colors ${
                     subjectFilter === tab.id
                       ? 'bg-primary text-on-primary'
                       : 'text-on-surface-variant dark:text-dark-on-surface-variant'
@@ -427,8 +428,9 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
                   volumeLabel={q.volumeLabel}
                   unitTitle={q.unitTitle}
                   pageRange={q.pageRange}
-                  chinaTextbookPath={q.textbookPdfPath}
-                  chinaTextbookUrl={q.chinaTextbookUrl}
+                  textbookPdfPath={q.textbookPdfPath}
+                  freePepBookTitle={q.freePepBookTitle}
+                  freePepReaderUrl={q.freePepReaderUrl}
                 />
 
                 <p className="whitespace-pre-line font-body text-base md:text-lg font-semibold leading-relaxed text-on-surface dark:text-dark-on-surface">

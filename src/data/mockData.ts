@@ -4,7 +4,7 @@ import type { UserAccount } from '../types/study';
 export const APP_BRAND = {
   cnName: 'Cyber智学',
   enCode: 'GZ-STUDY',
-  tagline: '广州小学 1–6 年级同步教材智能刷题平台',
+  tagline: '小学 1–6 年级 · 初中 7–9 年级人教版全科同步刷题平台',
   eyeCareTip: '护眼建议：保持屏幕距离 50cm 以上，单次练习满 15 分钟记得远眺放松 20 秒哦',
 } as const;
 
@@ -141,7 +141,7 @@ export const INITIAL_DEMO_ACCOUNTS: readonly UserAccount[] = [
         grade: 3,
         semester: 'upper',
         subject: 'english',
-        editionName: '广州教科版',
+        editionName: '人教版（PEP）',
         volumeLabel: '三年级上册',
         unitTitles: ['Module 1 Greetings (Unit 1-2 Hello & Good morning)', 'Module 2 Introductions (Unit 3-4 This is my friend)'],
         difficulty: 'basic',

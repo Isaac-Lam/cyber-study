@@ -1,21 +1,30 @@
 import React from 'react';
 import {
+  Atom,
   BookOpen,
   Calculator,
   Check,
+  Compass,
+  Dna,
   ExternalLink,
   FileText,
+  FlaskConical,
   FolderUp,
   Globe,
+  Landmark,
   Lock,
   PenLine,
+  Scale,
+  Zap,
 } from 'lucide-react';
 import {
-  buildChinaTextbookPath,
-  buildChinaTextbookUrl,
+  getStageForGrade,
   getSubjectEditionForGrade,
+  getSubjectsForGrade,
+  getVolumeFreePepInfo,
   GRADES,
   SEMESTERS,
+  STAGES,
   SUBJECT_EDITIONS,
 } from '../data/curriculumData';
 import { getQuestionCountByUnit, getSubjectBankCount } from '../data/questionBank';
@@ -23,6 +32,7 @@ import type {
   GradeNumber,
   QuestionItem,
   Semester,
+  StageId,
   SubjectId,
   TextbookUnit,
 } from '../types/study';
@@ -50,12 +60,26 @@ const SUBJECT_ICONS: Readonly<
   chinese: PenLine,
   math: Calculator,
   english: Globe,
+  morality: Scale,
+  science: Atom,
+  history: Landmark,
+  geography: Compass,
+  biology: Dna,
+  physics: Zap,
+  chemistry: FlaskConical,
 };
 
 const SUBJECT_SHORT_STAMP: Readonly<Record<SubjectId, string>> = {
   chinese: '语 · 统编',
   math: '数 · 人教',
-  english: '英 · 穗教',
+  english: '英 · 人教',
+  morality: '道法 · 统编',
+  science: '科 · 人教',
+  history: '历 · 统编',
+  geography: '地 · 人教',
+  biology: '生 · 人教',
+  physics: '物 · 人教',
+  chemistry: '化 · 人教',
 };
 
 export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
@@ -74,42 +98,79 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
   onClearUnits,
   onOpenImportModal,
 }) => {
-  const currentPdfPath = buildChinaTextbookPath(grade, semester, subject);
-  const currentPdfUrl = buildChinaTextbookUrl(currentPdfPath);
+  const activeStage: StageId = getStageForGrade(grade);
+  const stageGrades = GRADES.filter((g) => g.stage === activeStage);
+  const availableSubjects = getSubjectsForGrade(grade);
+  const pepInfo = getVolumeFreePepInfo(grade, semester, subject);
+  const currentPdfPath = pepInfo.bookTitle || pepInfo.textbookPdfPath;
+  const currentPdfUrl = pepInfo.readerUrl;
 
   const selectedTotalQuestions = units
     .filter((u) => selectedUnitIds.includes(u.id))
     .reduce((sum, u) => sum + getQuestionCountByUnit(u.id, customQuestions).total, 0);
 
+  const handleStageSwitch = (stageId: StageId) => {
+    if (isGradeLocked || stageId === activeStage) return;
+    const firstGrade = GRADES.find((g) => g.stage === stageId);
+    if (firstGrade) onGradeChange(firstGrade.id);
+  };
+
   return (
     <div className="stationery-sheet overflow-hidden">
-      {/* Top Loose-Leaf Grade Index Strip */}
-      <div className="flex items-center justify-between border-b border-rule-divider dark:border-dark-rule-divider bg-surface-muted/45 dark:bg-dark-surface-muted/50 px-3 sm:px-5 pt-2.5">
-        <div className="flex items-end gap-1 overflow-x-auto no-scrollbar">
-          {GRADES.map((g) => {
-            const active = g.id === grade;
-            const disabled = isGradeLocked && !active;
-            return (
-              <button
-                key={g.id}
-                type="button"
-                disabled={disabled}
-                onClick={() => onGradeChange(g.id)}
-                className={`relative shrink-0 rounded-t-md px-3.5 py-2 text-xs sm:text-sm transition-colors ${
-                  active
-                    ? '-mb-px border-x border-t-[2px] border-x-surface-border dark:border-x-dark-surface-border border-t-primary bg-highlighter-soft dark:bg-dark-highlighter-soft font-bold text-primary dark:text-highlighter'
-                    : disabled
-                      ? 'text-on-surface-variant/40 dark:text-dark-on-surface-variant/35 cursor-not-allowed'
-                      : 'text-on-surface-variant dark:text-dark-on-surface-variant hover:text-on-surface dark:hover:text-dark-on-surface font-medium'
-                }`}
-              >
-                {active && (
-                  <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-sm bg-primary align-middle" />
-                )}
-                {g.label}
-              </button>
-            );
-          })}
+      {/* Top Stage + Loose-Leaf Grade Index Strip */}
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule-divider dark:border-dark-rule-divider bg-surface-muted/45 dark:bg-dark-surface-muted/50 px-3 sm:px-5 pt-2.5">
+        <div className="flex items-end gap-2 overflow-x-auto no-scrollbar">
+          {/* Primary / Junior Stage Switcher */}
+          <div className="mb-1.5 inline-flex shrink-0 rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface p-0.5">
+            {STAGES.map((st) => {
+              const active = st.id === activeStage;
+              const disabled = isGradeLocked && !active;
+              return (
+                <button
+                  key={st.id}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => handleStageSwitch(st.id)}
+                  className={`rounded-sm px-2.5 py-1 text-xs font-bold transition-colors ${
+                    active
+                      ? 'bg-primary text-on-primary'
+                      : disabled
+                        ? 'text-on-surface-variant/40 cursor-not-allowed'
+                        : 'text-on-surface-variant dark:text-dark-on-surface-variant hover:text-on-surface'
+                  }`}
+                >
+                  {st.label}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex items-end gap-1">
+            {stageGrades.map((g) => {
+              const active = g.id === grade;
+              const disabled = isGradeLocked && !active;
+              return (
+                <button
+                  key={g.id}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => onGradeChange(g.id)}
+                  className={`relative shrink-0 rounded-t-md px-3.5 py-2 text-xs sm:text-sm transition-colors ${
+                    active
+                      ? '-mb-px border-x border-t-[2px] border-x-surface-border dark:border-x-dark-surface-border border-t-primary bg-highlighter-soft dark:bg-dark-highlighter-soft font-bold text-primary dark:text-highlighter'
+                      : disabled
+                        ? 'text-on-surface-variant/40 dark:text-dark-on-surface-variant/35 cursor-not-allowed'
+                        : 'text-on-surface-variant dark:text-dark-on-surface-variant hover:text-on-surface dark:hover:text-dark-on-surface font-medium'
+                  }`}
+                >
+                  {active && (
+                    <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-sm bg-primary align-middle" />
+                  )}
+                  {g.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {isGradeLocked && (
@@ -130,7 +191,7 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
                 学期与科目选择
               </h2>
               <span className="hidden sm:inline font-mono text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
-                / Guangzhou Official Edition
+                / FreePEP · 人教社官方同步
               </span>
             </div>
 
@@ -171,9 +232,9 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
             </div>
           </div>
 
-          {/* 3 Book-Cover Subject Tiles */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {(['chinese', 'math', 'english'] as const).map((subId) => {
+          {/* Dynamic Book-Cover Subject Tiles */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+            {availableSubjects.map((subId) => {
               const meta = SUBJECT_EDITIONS[subId];
               const Icon = SUBJECT_ICONS[subId];
               const active = subject === subId;
@@ -354,7 +415,7 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
               <strong>{selectedTotalQuestions}</strong> 道精编同步题
             </span>
             <span className="font-mono text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
-              ChinaTextbook 同步对齐
+              FreePEP 人教社同步对齐
             </span>
           </div>
         </div>

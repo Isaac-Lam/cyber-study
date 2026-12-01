@@ -12,8 +12,21 @@ export function parseStrictInt(value) {
   return Number.isInteger(num) ? num : NaN;
 }
 
-const CHINA_TEXTBOOK_REPO_URL =
-  'https://github.com/TapXWorld/ChinaTextbook/tree/master';
+const FREEPEP_REPO_URL = 'https://github.com/siknet/FreePEP';
+const PEP_READER_BASE_URL = 'https://book.pep.com.cn';
+
+export const VALID_SUBJECTS = [
+  'chinese',
+  'math',
+  'english',
+  'morality',
+  'science',
+  'history',
+  'geography',
+  'biology',
+  'physics',
+  'chemistry',
+];
 
 const GRADE_LABELS = {
   1: '一年级',
@@ -22,26 +35,71 @@ const GRADE_LABELS = {
   4: '四年级',
   5: '五年级',
   6: '六年级',
+  7: '七年级',
+  8: '八年级',
+  9: '九年级',
 };
 
 const SUBJECT_DEFAULTS = {
   chinese: {
     name: '语文',
     editionName: '统编/人教版',
-    dir: '小学/语文/统编版',
+    dir: '语文/统编版',
     defaultTag: 'CH-READ-CENTRAL',
   },
   math: {
     name: '数学',
     editionName: '人教版',
-    dir: '小学/数学/人教版',
+    dir: '数学/人教版',
     defaultTag: 'MA-CALC-MULT-DIV',
   },
   english: {
     name: '英语',
-    editionName: '广州教科版',
-    dir: '小学/英语/教科版（广州）',
+    editionName: '人教版PEP（三年级起点）',
+    dir: '英语/人教版',
     defaultTag: 'EN-ORAL-GREETING',
+  },
+  morality: {
+    name: '道德与法治',
+    editionName: '统编/人教版',
+    dir: '道德与法治/统编版',
+    defaultTag: 'MO-CIVIC-RULE',
+  },
+  science: {
+    name: '科学',
+    editionName: '人教版',
+    dir: '科学/人教版',
+    defaultTag: 'SC-LIFE-OBSERVE',
+  },
+  history: {
+    name: '历史',
+    editionName: '统编/人教版',
+    dir: '历史/统编版',
+    defaultTag: 'HI-ANCIENT-DYNASTY',
+  },
+  geography: {
+    name: '地理',
+    editionName: '人教版',
+    dir: '地理/人教版',
+    defaultTag: 'GE-EARTH-MAP',
+  },
+  biology: {
+    name: '生物学',
+    editionName: '人教版',
+    dir: '生物学/人教版',
+    defaultTag: 'BI-CELL-STRUCTURE',
+  },
+  physics: {
+    name: '物理',
+    editionName: '人教版',
+    dir: '物理/人教版',
+    defaultTag: 'PH-CIRCUIT-OHM',
+  },
+  chemistry: {
+    name: '化学',
+    editionName: '人教版',
+    dir: '化学/人教版',
+    defaultTag: 'CM-REACTION-EQ',
   },
 };
 
@@ -53,26 +111,29 @@ export function getTodayKey() {
   return `${y}-${m}-${day}`;
 }
 
-function buildChinaTextbookUrl(pdfPath) {
-  const basePath = String(pdfPath || '').split('#')[0];
-  const encoded = basePath
-    .split('/')
-    .filter(Boolean)
-    .map((seg) => encodeURIComponent(seg))
-    .join('/');
-  return `${CHINA_TEXTBOOK_REPO_URL}/${encoded}`;
+function buildFreePepReaderUrl(bookId) {
+  const id = String(bookId || '').trim();
+  return id ? `${PEP_READER_BASE_URL}/${encodeURIComponent(id)}/` : FREEPEP_REPO_URL;
 }
 
 export function createEmptyWeeklyTrend() {
-  return [
-    { dateLabel: 'Day 1', dayLabel: '周一', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-    { dateLabel: 'Day 2', dayLabel: '周二', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-    { dateLabel: 'Day 3', dayLabel: '周三', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-    { dateLabel: 'Day 4', dayLabel: '周四', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-    { dateLabel: 'Day 5', dayLabel: '周五', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-    { dateLabel: 'Day 6', dayLabel: '周六', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-    { dateLabel: 'Day 7', dayLabel: '周日', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  ];
+  const weekdays = ['周一', '周二', '周三', '周四', '周五', '周六', '周日'];
+  return weekdays.map((dayLabel, idx) => ({
+    dateLabel: `Day ${idx + 1}`,
+    dayLabel,
+    chinese: 0,
+    math: 0,
+    english: 0,
+    morality: 0,
+    science: 0,
+    history: 0,
+    geography: 0,
+    biology: 0,
+    physics: 0,
+    chemistry: 0,
+    overall: 0,
+    count: 0,
+  }));
 }
 
 export function createDefaultParentSettings(grade = 3) {
@@ -119,7 +180,7 @@ export function normalizeParentSettings(raw, fallbackGrade = 3, existing = null)
     lockGrade:
       typeof obj.lockGrade === 'boolean' ? obj.lockGrade : base.lockGrade,
     defaultGrade:
-      Number.isInteger(nextDefaultGrade) && nextDefaultGrade >= 1 && nextDefaultGrade <= 6
+      Number.isInteger(nextDefaultGrade) && nextDefaultGrade >= 1 && nextDefaultGrade <= 9
         ? nextDefaultGrade
         : base.defaultGrade,
     lockDifficulty:
@@ -256,8 +317,8 @@ export function rowToCustomQuestion(row) {
     volumeLabel: row.volume_label,
     pageRange: row.page_range,
     textbookPdfPath: row.textbook_pdf_path,
-    chinaTextbookPath: row.china_textbook_path,
-    chinaTextbookUrl: row.china_textbook_url,
+    freePepBookId: row.freepep_book_id || '',
+    freePepReaderUrl: row.freepep_reader_url || FREEPEP_REPO_URL,
     difficulty: row.difficulty,
     type: row.type,
     stem: row.stem,
@@ -304,8 +365,8 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
 
   const gradeRaw =
     raw.grade !== undefined ? parseStrictInt(raw.grade) : existingRow?.grade ?? 3;
-  if (!Number.isInteger(gradeRaw) || gradeRaw < 1 || gradeRaw > 6) {
-    return { ok: false, error: '年级必须是 1 至 6 的整数' };
+  if (!Number.isInteger(gradeRaw) || gradeRaw < 1 || gradeRaw > 9) {
+    return { ok: false, error: '年级必须是 1 至 9 的整数' };
   }
 
   const semester =
@@ -316,8 +377,8 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
 
   const subject =
     raw.subject !== undefined ? String(raw.subject).trim() : existingRow?.subject ?? 'math';
-  if (!['chinese', 'math', 'english'].includes(subject)) {
-    return { ok: false, error: '学科必须为 chinese、math 或 english' };
+  if (!VALID_SUBJECTS.includes(subject)) {
+    return { ok: false, error: `学科必须为 ${VALID_SUBJECTS.join('、')} 之一` };
   }
 
   const difficulty =
@@ -477,7 +538,7 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
     raw.editionName !== undefined
       ? raw.editionName
       : existingRow?.edition_name ??
-        (subject === 'english' && gradeRaw <= 2 ? '广州教科版（口语启蒙）' : subjectMeta.editionName)
+        (subject === 'english' && gradeRaw >= 7 ? '人教版（Go for it!）' : subjectMeta.editionName)
   ).trim();
   const volumeLabel = String(
     raw.volumeLabel !== undefined
@@ -488,21 +549,30 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
     raw.pageRange !== undefined ? raw.pageRange : existingRow?.page_range ?? 'p.1-12'
   ).trim();
 
-  const defaultPdfPath = `${subjectMeta.dir}/义务教育教科书·${subjectMeta.name}${volumeLabel}.pdf`;
+  const stageLabel = gradeRaw <= 6 ? '小学' : '初中';
+  const defaultPdfPath = `${stageLabel}/${subjectMeta.dir}/义务教育教科书·${subjectMeta.name}${volumeLabel}.pdf`;
   const textbookPdfPath = String(
     raw.textbookPdfPath !== undefined
       ? raw.textbookPdfPath
       : existingRow?.textbook_pdf_path ?? defaultPdfPath
   ).trim();
-  const chinaTextbookPath = String(
-    raw.chinaTextbookPath !== undefined
-      ? raw.chinaTextbookPath
-      : existingRow?.china_textbook_path ?? textbookPdfPath.split('#')[0]
+  const freePepBookId = String(
+    raw.freePepBookId !== undefined
+      ? raw.freePepBookId
+      : raw.freepepBookId !== undefined
+        ? raw.freepepBookId
+        : raw.freepep_book_id !== undefined
+          ? raw.freepep_book_id
+          : existingRow?.freepep_book_id ?? ''
   ).trim();
-  const chinaTextbookUrl = String(
-    raw.chinaTextbookUrl !== undefined
-      ? raw.chinaTextbookUrl
-      : existingRow?.china_textbook_url ?? buildChinaTextbookUrl(textbookPdfPath)
+  const freePepReaderUrl = String(
+    raw.freePepReaderUrl !== undefined
+      ? raw.freePepReaderUrl
+      : raw.freepepReaderUrl !== undefined
+        ? raw.freepepReaderUrl
+        : raw.freepep_reader_url !== undefined
+          ? raw.freepep_reader_url
+          : existingRow?.freepep_reader_url ?? buildFreePepReaderUrl(freePepBookId)
   ).trim();
 
   const knowledgeTag = String(
@@ -542,7 +612,7 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
     explanation = existingExp;
   } else {
     explanation = {
-      keyPointHint: `本题重点考查【${knowledgeTag}】，紧扣广州同步教材知识点。`,
+      keyPointHint: `本题重点考查【${knowledgeTag}】，紧扣人教版同步教材知识点。`,
       stepByStep: '审清题意条件，逐步验证答案即可顺利做对。',
       dailyExample: '结合身边日常场景多练一两道同类题，印象更深刻！',
     };
@@ -570,8 +640,8 @@ export function normalizeCustomQuestionInput(raw, existingRow = null, opts = {})
       volume_label: volumeLabel,
       page_range: pageRange,
       textbook_pdf_path: textbookPdfPath,
-      china_textbook_path: chinaTextbookPath,
-      china_textbook_url: chinaTextbookUrl,
+      freepep_book_id: freePepBookId,
+      freepep_reader_url: freePepReaderUrl,
       difficulty,
       type,
       stem,
@@ -604,8 +674,8 @@ function buildXiaomanSampleState() {
     volumeLabel: '三年级上册',
     pageRange: 'p.2-8',
     textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8',
-    chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
-    chinaTextbookUrl: buildChinaTextbookUrl('小学/数学/人教版/义务教育教科书·数学三年级上册.pdf'),
+    freePepBookId: '1211001301146',
+    freePepReaderUrl: buildFreePepReaderUrl('1211001301146'),
     type: 'single',
     difficulty: 'basic',
     stem: '时间单位换算：2 分 15 秒 = ？ 秒。',
@@ -632,8 +702,8 @@ function buildXiaomanSampleState() {
     volumeLabel: '三年级上册',
     pageRange: 'p.9-20',
     textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=9-20',
-    chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
-    chinaTextbookUrl: buildChinaTextbookUrl('小学/数学/人教版/义务教育教科书·数学三年级上册.pdf'),
+    freePepBookId: '1211001301146',
+    freePepReaderUrl: buildFreePepReaderUrl('1211001301146'),
     type: 'single',
     difficulty: 'basic',
     stem: '连续退位减法专练：604 - 232 = ？',
@@ -659,8 +729,8 @@ function buildXiaomanSampleState() {
     volumeLabel: '三年级上册',
     pageRange: 'p.21-35',
     textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=21-35',
-    chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
-    chinaTextbookUrl: buildChinaTextbookUrl('小学/数学/人教版/义务教育教科书·数学三年级上册.pdf'),
+    freePepBookId: '1211001301146',
+    freePepReaderUrl: buildFreePepReaderUrl('1211001301146'),
     type: 'fill',
     difficulty: 'basic',
     stem: '质量单位换算：3 吨 50 千克 = ____ 千克。',
@@ -685,8 +755,8 @@ function buildXiaomanSampleState() {
     volumeLabel: '三年级上册',
     pageRange: 'p.14-26',
     textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26',
-    chinaTextbookPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf',
-    chinaTextbookUrl: buildChinaTextbookUrl('小学/语文/统编版/义务教育教科书·语文三年级上册.pdf'),
+    freePepBookId: '1211001301141',
+    freePepReaderUrl: buildFreePepReaderUrl('1211001301141'),
     type: 'single',
     difficulty: 'standard',
     stem: '苏轼《赠刘景文》“一年好景君须记，最是橙黄橘绿时”描写的是哪个季节？',
@@ -708,16 +778,13 @@ function buildXiaomanSampleState() {
     subject: 'english',
     unitId: 'g3-upper-english-u1',
     unitTitle: 'Module 1 Greetings (Unit 1-2 Hello & Good morning)',
-    editionName: '广州教科版',
+    editionName: '人教版PEP（三年级起点）',
     volumeLabel: '三年级上册',
     pageRange: 'p.2-13',
     textbookPdfPath:
-      '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=2-13',
-    chinaTextbookPath:
-      '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf',
-    chinaTextbookUrl: buildChinaTextbookUrl(
-      '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf'
-    ),
+      '小学/英语/人教版/义务教育教科书·英语（PEP）（三年级起点）三年级上册.pdf#page=2-13',
+    freePepBookId: '1211001301143',
+    freePepReaderUrl: buildFreePepReaderUrl('1211001301143'),
     type: 'single',
     difficulty: 'standard',
     stem: '把好朋友 Janet 介绍给妈妈时应说：Mum, ____ is my friend, Janet.',
@@ -823,7 +890,7 @@ function buildStarterCustomQuestions(adminId, adminName) {
       volumeLabel: '三年级上册',
       pageRange: 'p.2-8',
       textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf#page=2-8',
-      chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学三年级上册.pdf',
+      freePepBookId: '1211001301146',
       difficulty: 'standard',
       type: 'single',
       stem: '小满从家步行到广州图书馆需要 18 分钟，图书馆 9:00 开门，他最晚什么时候出发刚好不迟到？',
@@ -847,7 +914,7 @@ function buildStarterCustomQuestions(adminId, adminName) {
       volumeLabel: '三年级上册',
       pageRange: 'p.14-26',
       textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf#page=14-26',
-      chinaTextbookPath: '小学/语文/统编版/义务教育教科书·语文三年级上册.pdf',
+      freePepBookId: '1211001301141',
       difficulty: 'basic',
       type: 'fill',
       stem: '默写叶绍翁《夜书所见》后两句中的前一句：知有儿童挑促织，____。',
@@ -867,16 +934,15 @@ function buildStarterCustomQuestions(adminId, adminName) {
       subject: 'english',
       unitId: 'g3-upper-english-u2',
       unitTitle: 'Module 2 Introductions (Unit 3-4 This is my friend)',
-      editionName: '广州教科版',
+      editionName: '人教版PEP（三年级起点）',
       volumeLabel: '三年级上册',
       pageRange: 'p.14-25',
       textbookPdfPath:
-        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf#page=14-25',
-      chinaTextbookPath:
-        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）三年级上册.pdf',
+        '小学/英语/人教版/义务教育教科书·英语（PEP）（三年级起点）三年级上册.pdf#page=14-25',
+      freePepBookId: '1211001301143',
       difficulty: 'basic',
       type: 'single',
-      stem: '在广州小学英语课堂上，想问“她是谁？”应该这样用英语提问：',
+      stem: '在小学英语课堂上，想问“她是谁？”应该这样用英语提问：',
       options: [
         'A. Who is she?',
         'B. What is your name?',
@@ -902,7 +968,7 @@ function buildStarterCustomQuestions(adminId, adminName) {
       volumeLabel: '四年级上册',
       pageRange: 'p.38-46',
       textbookPdfPath: '小学/数学/人教版/义务教育教科书·数学四年级上册.pdf#page=38-46',
-      chinaTextbookPath: '小学/数学/人教版/义务教育教科书·数学四年级上册.pdf',
+      freePepBookId: '1211001401146',
       difficulty: 'standard',
       type: 'boolean',
       stem: '判断题：把一个 30° 的角放在 10 倍放大镜下观察，看到的角依然是 30°。',
@@ -926,7 +992,7 @@ function buildStarterCustomQuestions(adminId, adminName) {
       volumeLabel: '五年级上册',
       pageRange: 'p.2-15',
       textbookPdfPath: '小学/语文/统编版/义务教育教科书·语文五年级上册.pdf#page=2-15',
-      chinaTextbookPath: '小学/语文/统编版/义务教育教科书·语文五年级上册.pdf',
+      freePepBookId: '1211001501141',
       difficulty: 'standard',
       type: 'single',
       stem: '《落花生》一文中，父亲借花生的特点告诉孩子们要做怎样的人？',
@@ -951,21 +1017,20 @@ function buildStarterCustomQuestions(adminId, adminName) {
       subject: 'english',
       unitId: 'g6-upper-english-u2',
       unitTitle: 'Module 2 City Life (Unit 3-4 Where are you from? Guangzhou)',
-      editionName: '广州教科版',
+      editionName: '人教版PEP（三年级起点）',
       volumeLabel: '六年级上册',
       pageRange: 'p.14-25',
       textbookPdfPath:
-        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf#page=14-25',
-      chinaTextbookPath:
-        '小学/英语/教科版（广州）/义务教育教科书·英语（三年级起点）六年级上册.pdf',
+        '小学/英语/人教版/义务教育教科书·英语（PEP）（三年级起点）六年级上册.pdf#page=14-25',
+      freePepBookId: '1211001601143',
       difficulty: 'advanced',
       type: 'fill',
       stem: '用英语补全广州城市名片句：Guangzhou is also called the ____ City because there are flowers all year round.（填一个首字母大写的英文单词）',
       answer: 'Flower',
       acceptedAnswers: ['Flower', 'flower'],
       explanation: {
-        keyPointHint: '本题重点考查【广州特色文化与英语寓言】：广州又称“花城”（Flower City）。',
-        stepByStep: '“花城”在广州教科版六年级教材中对应固定表达 “Flower City”，注意首字母大写。',
+        keyPointHint: '本题重点考查【地域文化与英语表达】：广州又称“花城”（Flower City）。',
+        stepByStep: '“花城”在小学高年级英语文化拓展中对应固定表达 “Flower City”，注意首字母大写。',
         dailyExample: '逛花城广场或迎春花市时，可以自豪地向外国朋友介绍 “Welcome to Guangzhou, the Flower City!”',
       },
       knowledgeTag: 'EN-CULTURE-GZ',
@@ -986,8 +1051,8 @@ function buildStarterCustomQuestions(adminId, adminName) {
     volume_label: item.volumeLabel,
     page_range: item.pageRange,
     textbook_pdf_path: item.textbookPdfPath,
-    china_textbook_path: item.chinaTextbookPath,
-    china_textbook_url: buildChinaTextbookUrl(item.textbookPdfPath),
+    freepep_book_id: item.freePepBookId || '',
+    freepep_reader_url: buildFreePepReaderUrl(item.freePepBookId),
     difficulty: item.difficulty,
     type: item.type,
     stem: item.stem,
@@ -1023,7 +1088,7 @@ function seedInitialData(db) {
     `INSERT INTO custom_questions (
        id, created_by, created_by_name, is_public, grade, semester, subject,
        unit_id, unit_title, edition_name, volume_label, page_range,
-       textbook_pdf_path, china_textbook_path, china_textbook_url,
+       textbook_pdf_path, freepep_book_id, freepep_reader_url,
        difficulty, type, stem, options_json, answer, accepted_answers_json,
        explanation_json, knowledge_tag, created_at, updated_at
      ) VALUES (
@@ -1100,8 +1165,8 @@ function seedInitialData(db) {
         q.volume_label,
         q.page_range,
         q.textbook_pdf_path,
-        q.china_textbook_path,
-        q.china_textbook_url,
+        q.freepep_book_id,
+        q.freepep_reader_url,
         q.difficulty,
         q.type,
         q.stem,
@@ -1157,7 +1222,7 @@ export function initDatabase(customDbPath) {
       username TEXT UNIQUE NOT NULL,
       password_hash TEXT NOT NULL,
       name TEXT NOT NULL,
-      grade INTEGER NOT NULL DEFAULT 3 CHECK (grade BETWEEN 1 AND 6),
+      grade INTEGER NOT NULL DEFAULT 3 CHECK (grade BETWEEN 1 AND 9),
       role TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('student', 'parent', 'admin')),
       avatar_emoji TEXT NOT NULL DEFAULT '学',
       disabled INTEGER NOT NULL DEFAULT 0,
@@ -1184,17 +1249,17 @@ export function initDatabase(customDbPath) {
       created_by TEXT NOT NULL,
       created_by_name TEXT NOT NULL,
       is_public INTEGER NOT NULL DEFAULT 1,
-      grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 6),
+      grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 9),
       semester TEXT NOT NULL CHECK (semester IN ('upper', 'lower')),
-      subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english')),
+      subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english', 'morality', 'science', 'history', 'geography', 'biology', 'physics', 'chemistry')),
       unit_id TEXT NOT NULL,
       unit_title TEXT NOT NULL,
       edition_name TEXT NOT NULL,
       volume_label TEXT NOT NULL,
       page_range TEXT NOT NULL,
       textbook_pdf_path TEXT NOT NULL,
-      china_textbook_path TEXT NOT NULL,
-      china_textbook_url TEXT NOT NULL,
+      freepep_book_id TEXT NOT NULL DEFAULT '',
+      freepep_reader_url TEXT NOT NULL DEFAULT '',
       difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
       type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill', 'listening', 'speaking')),
       stem TEXT NOT NULL,
@@ -1220,109 +1285,173 @@ export function initDatabase(customDbPath) {
       ON custom_questions(grade, semester, subject);
   `);
 
+  migrateUsersSchema(db);
   migrateCustomQuestionsSchema(db);
   seedInitialData(db);
 
   return { db, dbPath };
 }
 
+function migrateUsersSchema(db) {
+  const tableDef = db
+    .prepare("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'users'")
+    .get();
+  if (!tableDef?.sql || tableDef.sql.includes('BETWEEN 1 AND 9')) {
+    return;
+  }
+
+  db.exec('PRAGMA foreign_keys = OFF;');
+  db.exec('BEGIN');
+  try {
+    db.exec(`
+      CREATE TABLE users_migrated (
+        id TEXT PRIMARY KEY,
+        username TEXT UNIQUE NOT NULL,
+        password_hash TEXT NOT NULL,
+        name TEXT NOT NULL,
+        grade INTEGER NOT NULL DEFAULT 3 CHECK (grade BETWEEN 1 AND 9),
+        role TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('student', 'parent', 'admin')),
+        avatar_emoji TEXT NOT NULL DEFAULT '学',
+        disabled INTEGER NOT NULL DEFAULT 0,
+        state_json TEXT NOT NULL,
+        created_at TEXT NOT NULL
+      );
+
+      INSERT INTO users_migrated (
+        id, username, password_hash, name, grade, role, avatar_emoji, disabled, state_json, created_at
+      )
+      SELECT
+        id, username, password_hash, name, grade, role, avatar_emoji, disabled, state_json, created_at
+      FROM users;
+
+      DROP TABLE users;
+      ALTER TABLE users_migrated RENAME TO users;
+
+      CREATE UNIQUE INDEX IF NOT EXISTS idx_users_username_nocase
+        ON users(LOWER(username));
+    `);
+    db.exec('COMMIT');
+  } catch (err) {
+    try {
+      db.exec('ROLLBACK');
+    } catch {
+      // Ignore rollback error
+    }
+    throw err;
+  } finally {
+    db.exec('PRAGMA foreign_keys = ON;');
+  }
+}
+
 function migrateCustomQuestionsSchema(db) {
   const cols = db.prepare('PRAGMA table_info(custom_questions)').all();
   const existingCols = new Set(cols.map((c) => c.name));
-  const newCols = [
-    'image_url',
-    'image_caption',
-    'svg_preset',
-    'audio_url',
-    'listening_text',
-    'speaking_target',
-    'speaking_phonetic',
-  ];
-
-  for (const col of newCols) {
-    if (!existingCols.has(col)) {
-      db.exec(`ALTER TABLE custom_questions ADD COLUMN ${col} TEXT;`);
-    }
-  }
 
   const tableDef = db
     .prepare("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'custom_questions'")
     .get();
-  if (tableDef?.sql && !tableDef.sql.includes("'listening'")) {
-    db.exec('BEGIN');
+  const sql = tableDef?.sql || '';
+
+  const needsRebuild =
+    !sql.includes('BETWEEN 1 AND 9') ||
+    !sql.includes("'chemistry'") ||
+    !sql.includes("'listening'") ||
+    !existingCols.has('freepep_book_id') ||
+    !existingCols.has('freepep_reader_url') ||
+    !existingCols.has('image_url') ||
+    !existingCols.has('speaking_phonetic');
+
+  if (!needsRebuild) {
+    return;
+  }
+
+  const selectCol = (colName, fallbackSql = 'NULL') =>
+    existingCols.has(colName) ? colName : `${fallbackSql} AS ${colName}`;
+
+  db.exec('PRAGMA foreign_keys = OFF;');
+  db.exec('BEGIN');
+  try {
+    db.exec(`
+      CREATE TABLE custom_questions_migrated (
+        id TEXT PRIMARY KEY,
+        created_by TEXT NOT NULL,
+        created_by_name TEXT NOT NULL,
+        is_public INTEGER NOT NULL DEFAULT 1,
+        grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 9),
+        semester TEXT NOT NULL CHECK (semester IN ('upper', 'lower')),
+        subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english', 'morality', 'science', 'history', 'geography', 'biology', 'physics', 'chemistry')),
+        unit_id TEXT NOT NULL,
+        unit_title TEXT NOT NULL,
+        edition_name TEXT NOT NULL,
+        volume_label TEXT NOT NULL,
+        page_range TEXT NOT NULL,
+        textbook_pdf_path TEXT NOT NULL,
+        freepep_book_id TEXT NOT NULL DEFAULT '',
+        freepep_reader_url TEXT NOT NULL DEFAULT '',
+        difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
+        type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill', 'listening', 'speaking')),
+        stem TEXT NOT NULL,
+        options_json TEXT,
+        answer TEXT NOT NULL,
+        accepted_answers_json TEXT,
+        explanation_json TEXT NOT NULL,
+        knowledge_tag TEXT NOT NULL,
+        image_url TEXT,
+        image_caption TEXT,
+        svg_preset TEXT,
+        audio_url TEXT,
+        listening_text TEXT,
+        speaking_target TEXT,
+        speaking_phonetic TEXT,
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+      );
+
+      INSERT INTO custom_questions_migrated (
+        id, created_by, created_by_name, is_public, grade, semester, subject,
+        unit_id, unit_title, edition_name, volume_label, page_range,
+        textbook_pdf_path, freepep_book_id, freepep_reader_url,
+        difficulty, type, stem, options_json, answer, accepted_answers_json,
+        explanation_json, knowledge_tag,
+        image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
+        created_at, updated_at
+      )
+      SELECT
+        id, created_by, created_by_name, is_public, grade, semester, subject,
+        unit_id, unit_title, edition_name, volume_label, page_range,
+        textbook_pdf_path,
+        ${selectCol('freepep_book_id', "''")},
+        ${selectCol('freepep_reader_url', `'${FREEPEP_REPO_URL}'`)},
+        difficulty, type, stem, options_json, answer, accepted_answers_json,
+        explanation_json, knowledge_tag,
+        ${selectCol('image_url')},
+        ${selectCol('image_caption')},
+        ${selectCol('svg_preset')},
+        ${selectCol('audio_url')},
+        ${selectCol('listening_text')},
+        ${selectCol('speaking_target')},
+        ${selectCol('speaking_phonetic')},
+        created_at, updated_at
+      FROM custom_questions;
+
+      DROP TABLE custom_questions;
+      ALTER TABLE custom_questions_migrated RENAME TO custom_questions;
+
+      CREATE INDEX IF NOT EXISTS idx_custom_questions_visibility
+        ON custom_questions(is_public, created_by);
+      CREATE INDEX IF NOT EXISTS idx_custom_questions_filter
+        ON custom_questions(grade, semester, subject);
+    `);
+    db.exec('COMMIT');
+  } catch (err) {
     try {
-      db.exec(`
-        CREATE TABLE custom_questions_migrated (
-          id TEXT PRIMARY KEY,
-          created_by TEXT NOT NULL,
-          created_by_name TEXT NOT NULL,
-          is_public INTEGER NOT NULL DEFAULT 1,
-          grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 6),
-          semester TEXT NOT NULL CHECK (semester IN ('upper', 'lower')),
-          subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english')),
-          unit_id TEXT NOT NULL,
-          unit_title TEXT NOT NULL,
-          edition_name TEXT NOT NULL,
-          volume_label TEXT NOT NULL,
-          page_range TEXT NOT NULL,
-          textbook_pdf_path TEXT NOT NULL,
-          china_textbook_path TEXT NOT NULL,
-          china_textbook_url TEXT NOT NULL,
-          difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
-          type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill', 'listening', 'speaking')),
-          stem TEXT NOT NULL,
-          options_json TEXT,
-          answer TEXT NOT NULL,
-          accepted_answers_json TEXT,
-          explanation_json TEXT NOT NULL,
-          knowledge_tag TEXT NOT NULL,
-          image_url TEXT,
-          image_caption TEXT,
-          svg_preset TEXT,
-          audio_url TEXT,
-          listening_text TEXT,
-          speaking_target TEXT,
-          speaking_phonetic TEXT,
-          created_at TEXT NOT NULL,
-          updated_at TEXT NOT NULL
-        );
-
-        INSERT INTO custom_questions_migrated (
-          id, created_by, created_by_name, is_public, grade, semester, subject,
-          unit_id, unit_title, edition_name, volume_label, page_range,
-          textbook_pdf_path, china_textbook_path, china_textbook_url,
-          difficulty, type, stem, options_json, answer, accepted_answers_json,
-          explanation_json, knowledge_tag,
-          image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
-          created_at, updated_at
-        )
-        SELECT
-          id, created_by, created_by_name, is_public, grade, semester, subject,
-          unit_id, unit_title, edition_name, volume_label, page_range,
-          textbook_pdf_path, china_textbook_path, china_textbook_url,
-          difficulty, type, stem, options_json, answer, accepted_answers_json,
-          explanation_json, knowledge_tag,
-          image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
-          created_at, updated_at
-        FROM custom_questions;
-
-        DROP TABLE custom_questions;
-        ALTER TABLE custom_questions_migrated RENAME TO custom_questions;
-
-        CREATE INDEX IF NOT EXISTS idx_custom_questions_visibility
-          ON custom_questions(is_public, created_by);
-        CREATE INDEX IF NOT EXISTS idx_custom_questions_filter
-          ON custom_questions(grade, semester, subject);
-      `);
-      db.exec('COMMIT');
-    } catch (err) {
-      try {
-        db.exec('ROLLBACK');
-      } catch {
-        // Ignore rollback error
-      }
-      throw err;
+      db.exec('ROLLBACK');
+    } catch {
+      // Ignore rollback error
     }
+    throw err;
+  } finally {
+    db.exec('PRAGMA foreign_keys = ON;');
   }
 }
 

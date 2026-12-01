@@ -15,11 +15,12 @@ import {
 import { getStoredAuthToken } from '../../api/client';
 import { SVG_PRESET_CATALOG } from '../../data/aiPromptTemplates';
 import {
-  buildChinaTextbookUrl,
+  buildFreePepReaderUrl,
   DIFFICULTIES,
   getGradeLabel,
   getSemesterLabel,
   getSubjectEditionForGrade,
+  getSubjectsForGrade,
   getUnitById,
   getUnitsForSelection,
   getVolumeLabel,
@@ -168,13 +169,18 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
     setSpeakingPhonetic('');
   }, [editingQuestion, defaultGrade]);
 
+  const subjectsForGrade = useMemo(() => getSubjectsForGrade(grade), [grade]);
+  const resolvedSubject: SubjectId = subjectsForGrade.includes(subject)
+    ? subject
+    : (subjectsForGrade[0] ?? 'chinese');
+
   const availableUnits = useMemo(
-    () => getUnitsForSelection(grade, semester, subject),
-    [grade, semester, subject]
+    () => getUnitsForSelection(grade, semester, resolvedSubject),
+    [grade, semester, resolvedSubject]
   );
   const subjectTags = useMemo(
-    () => getKnowledgeTagsBySubject(subject),
-    [subject]
+    () => getKnowledgeTagsBySubject(resolvedSubject),
+    [resolvedSubject]
   );
 
   const resolvedUnitId = availableUnits.some((u) => u.id === unitId)
@@ -187,7 +193,7 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
   const resolvedKnowledgeTag = hasMatchingSubjectTag
     ? knowledgeTag
     : editingQuestion &&
-        editingQuestion.subject === subject &&
+        editingQuestion.subject === resolvedSubject &&
         knowledgeTag.trim().length > 0
       ? knowledgeTag
       : (subjectTags[0]?.code ?? '');
@@ -340,11 +346,11 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
 
     const finalTag =
       resolvedKnowledgeTag ||
-      getDefaultKnowledgeTagForSubject(matchedUnit?.subject ?? subject);
+      getDefaultKnowledgeTagForSubject(matchedUnit?.subject ?? resolvedSubject);
     const fallbackPdfPath =
       matchedUnit?.textbookPdfPath ??
       editingQuestion?.textbookPdfPath ??
-      `${SUBJECT_EDITIONS[subject].chinaTextbookDir}/义务教育教科书·${SUBJECT_EDITIONS[subject].name}${getGradeLabel(grade)}${getSemesterLabel(semester)}.pdf`;
+      `${SUBJECT_EDITIONS[resolvedSubject].freePepDir}/义务教育教科书·${SUBJECT_EDITIONS[resolvedSubject].name}${getGradeLabel(grade)}${getSemesterLabel(semester)}.pdf`;
 
     const mediaPayload = {
       imageUrl: imageUrl.trim() || undefined,
@@ -365,17 +371,25 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
         `custom-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
       grade: matchedUnit?.grade ?? grade,
       semester: matchedUnit?.semester ?? semester,
-      subject: matchedUnit?.subject ?? subject,
+      subject: matchedUnit?.subject ?? resolvedSubject,
       unitId: matchedUnit?.id ?? resolvedUnitId,
       unitTitle: matchedUnit?.title ?? editingQuestion?.unitTitle ?? '自定义单元',
       editionName:
-        matchedUnit?.editionName ?? getSubjectEditionForGrade(subject, grade),
+        matchedUnit?.editionName ??
+        getSubjectEditionForGrade(resolvedSubject, grade),
       volumeLabel: matchedUnit?.volumeLabel ?? getVolumeLabel(grade, semester),
       pageRange: matchedUnit?.pageRange ?? editingQuestion?.pageRange ?? '自定义',
       textbookPdfPath: fallbackPdfPath,
-      chinaTextbookPath: matchedUnit?.chinaTextbookPath ?? fallbackPdfPath,
-      chinaTextbookUrl:
-        matchedUnit?.chinaTextbookUrl ?? buildChinaTextbookUrl(fallbackPdfPath),
+      freePepBookId: matchedUnit?.freePepBookId ?? editingQuestion?.freePepBookId,
+      freePepBookTitle:
+        matchedUnit?.freePepBookTitle ?? editingQuestion?.freePepBookTitle,
+      freePepReaderUrl:
+        matchedUnit?.freePepReaderUrl ??
+        editingQuestion?.freePepReaderUrl ??
+        buildFreePepReaderUrl(
+          matchedUnit?.freePepBookId ?? editingQuestion?.freePepBookId
+        ),
+      freePepPdfUrl: matchedUnit?.freePepPdfUrl ?? editingQuestion?.freePepPdfUrl,
       difficulty,
       type,
       stem: cleanedStem,
@@ -510,11 +524,11 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
             学科
           </span>
           <select
-            value={subject}
+            value={resolvedSubject}
             onChange={(e) => setSubject(e.target.value as SubjectId)}
             className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-3 py-2 font-semibold text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
           >
-            {(['chinese', 'math', 'english'] as const).map((sub) => (
+            {subjectsForGrade.map((sub) => (
               <option key={sub} value={sub}>
                 {SUBJECT_EDITIONS[sub].name}（{SUBJECT_EDITIONS[sub].editionBadge}）
               </option>
@@ -785,7 +799,7 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5">
           <label className="space-y-1">
             <span className="font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
-              内置 SVG 示意图 (16 款)
+              内置 SVG 示意图 (21 款)
             </span>
             <select
               value={svgPreset}
@@ -1026,7 +1040,7 @@ export const AdminQuestionForm: React.FC<AdminQuestionFormProps> = ({
             type="text"
             value={dailyExample}
             onChange={(e) => setDailyExample(e.target.value)}
-            placeholder="3. 生活小例子：结合广州日常生活举一个趣味小例子..."
+            placeholder="3. 生活小例子：结合日常生活场景举一个趣味小例子..."
             className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-3 py-2 text-xs text-on-surface dark:text-dark-on-surface focus:border-primary focus:outline-none"
           />
         </div>

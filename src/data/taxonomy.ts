@@ -30,7 +30,10 @@ export function getKnowledgeTagsBySubject(
 }
 
 export function getDefaultKnowledgeTagForSubject(subject: SubjectId): string {
+  const firstMatch = ALL_KNOWLEDGE_TAGS.find((t) => t.subject === subject);
+  if (firstMatch) return firstMatch.code;
   if (subject === 'chinese') return 'CH-READ-CENTRAL';
   if (subject === 'math') return 'MA-CALC-MULT-DIV';
-  return 'EN-ORAL-GREETING';
+  if (subject === 'english') return 'EN-ORAL-GREETING';
+  return `${subject.toUpperCase()}-CORE`;
 }

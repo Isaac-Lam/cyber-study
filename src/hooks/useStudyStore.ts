@@ -17,6 +17,7 @@ import {
   updateProfileApi,
 } from '../api/client';
 import {
+  ALL_SUBJECT_IDS,
   getSubjectEditionForGrade,
   getUnitById,
   getVolumeLabel,
@@ -1149,7 +1150,7 @@ export function useStudyStore() {
         const updatedTrend = rotatedTrend.map((point, idx) => {
           if (idx !== rotatedTrend.length - 1) return point;
           const subjectKey = quiz.config.subject;
-          const prevVal = point[subjectKey];
+          const prevVal = point[subjectKey] ?? 0;
           const nextSubjectVal =
             prevVal > 0 ? Math.round((prevVal + score) / 2) : score;
           const nextPoint = {
@@ -1157,8 +1158,8 @@ export function useStudyStore() {
             [subjectKey]: nextSubjectVal,
             count: point.count + totalCount,
           };
-          const activeVals = [nextPoint.chinese, nextPoint.math, nextPoint.english].filter(
-            (v) => v > 0
+          const activeVals = ALL_SUBJECT_IDS.map((id) => nextPoint[id]).filter(
+            (v): v is number => typeof v === 'number' && v > 0
           );
           const overall =
             activeVals.length > 0

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "sourceReference": "goralcao/china-skill-taxonomy",
+  "version": "2.0.0",
+  "sourceReference": "FreePEP 1-9 Core Taxonomy",
   "tags": {
     "CH-CHAR-BASIC": {
       "code": "CH-CHAR-BASIC",
@@ -31,8 +31,8 @@
       "label": "古诗词默写与意境赏析",
       "subject": "chinese",
       "domain": "古诗文积累",
-      "grades": [1, 2, 3, 4, 5, 6],
-      "tip": "先在脑海里画出诗句的画面，再记准关键字词不写错别字。"
+      "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "tip": "先在脑海里画出诗句的画面，再记准关键字词与炼字手法。"
     },
     "CH-WORD-USAGE": {
       "code": "CH-WORD-USAGE",
@@ -47,39 +47,39 @@
       "label": "课文中心句与主旨理解",
       "subject": "chinese",
       "domain": "阅读理解",
-      "grades": [1, 2, 3, 4, 5, 6],
-      "tip": "先找自然段的开头句、结尾句和过渡句，它们常常藏着中心意思。"
+      "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "tip": "先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。"
     },
     "CH-RHETORIC-SENTENCE": {
       "code": "CH-RHETORIC-SENTENCE",
       "label": "修辞手法、关联词与病句修改",
       "subject": "chinese",
       "domain": "句子与表达",
-      "grades": [2, 3, 4, 5, 6],
+      "grades": [2, 3, 4, 5, 6, 7, 8, 9],
       "tip": "比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。"
     },
     "CH-EXPLAIN-METHOD": {
       "code": "CH-EXPLAIN-METHOD",
-      "label": "说明方法与科普阅读",
+      "label": "说明方法与科普议论文阅读",
       "subject": "chinese",
       "domain": "阅读理解",
-      "grades": [1, 2, 4, 5, 6],
-      "tip": "看到数字是列数字，看到“比如”是举例子，看到“像”是打比方。"
+      "grades": [1, 2, 4, 5, 6, 7, 8, 9],
+      "tip": "看到数字是列数字，看到“比如”是举例子，议论文先找中心论点。"
     },
     "CH-CLASSICAL-TEXT": {
       "code": "CH-CLASSICAL-TEXT",
       "label": "文言文字义与名著常识",
       "subject": "chinese",
       "domain": "古诗文积累",
-      "grades": [3, 4, 5, 6],
-      "tip": "善用组词法理解单音节古字，特别留心古今异义词（如走=跑、去=距离）。"
+      "grades": [3, 4, 5, 6, 7, 8, 9],
+      "tip": "善用组词法理解单音节古字，特别留心古今异义词与一词多义。"
     },
     "CH-CULTURE-FABLE": {
       "code": "CH-CULTURE-FABLE",
       "label": "传统文化与寓言哲理",
       "subject": "chinese",
       "domain": "文化素养",
-      "grades": [1, 2, 3, 4, 5, 6],
+      "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
       "tip": "读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。"
     },
 
@@ -160,8 +160,8 @@
       "label": "圆的周长与面积计算",
       "subject": "math",
       "domain": "图形与几何",
-      "grades": [6],
-      "tip": "牢记 C = 2πr 与 S = πr²，先看题目给的是半径 r 还是直径 d！"
+      "grades": [6, 9],
+      "tip": "牢记 C = 2πr 与 S = πr²，初中注意垂径定理与圆周角定理。"
     },
     "MA-DECIMAL-EQUATION": {
       "code": "MA-DECIMAL-EQUATION",
@@ -179,62 +179,221 @@
       "grades": [5, 6],
       "tip": "先找准“单位 1”，打八折是按 80% 付款、便宜了 20%，看清题目问什么！"
     },
+    "MA-ALGEBRA-FUNC": {
+      "code": "MA-ALGEBRA-FUNC",
+      "label": "有理数、方程不等式与函数",
+      "subject": "math",
+      "domain": "数与代数",
+      "grades": [7, 8, 9],
+      "tip": "先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。"
+    },
+    "MA-GEO-PROOF": {
+      "code": "MA-GEO-PROOF",
+      "label": "全等相似、四边形与几何证明",
+      "subject": "math",
+      "domain": "图形与几何",
+      "grades": [7, 8, 9],
+      "tip": "证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。"
+    },
+    "MA-PROB-STAT": {
+      "code": "MA-PROB-STAT",
+      "label": "数据分析与概率统计",
+      "subject": "math",
+      "domain": "统计与概率",
+      "grades": [7, 8, 9],
+      "tip": "方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。"
+    },
 
     "EN-ORAL-GREETING": {
       "code": "EN-ORAL-GREETING",
       "label": "日常问候与情景交际",
       "subject": "english",
       "domain": "情景交际",
-      "grades": [1, 2, 3, 4, 5, 6],
-      "tip": "根据早中晚时间与问答对象选择最礼貌地道的英文回应。"
+      "grades": [3, 4, 5, 6, 7, 8, 9],
+      "tip": "根据语境与问答对象选择礼貌地道的英文回应。"
     },
     "EN-VOCAB-DAILY": {
       "code": "EN-VOCAB-DAILY",
-      "label": "数字、颜色、文具与家庭词汇",
+      "label": "核心词汇与词义辨析",
       "subject": "english",
       "domain": "基础词汇",
-      "grades": [1, 2, 3, 4, 5, 6],
-      "tip": "结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。"
+      "grades": [3, 4, 5, 6, 7, 8, 9],
+      "tip": "结合上下文与词根词缀记忆拼写与固定搭配。"
     },
     "EN-GRAMMAR-BE-PREP": {
       "code": "EN-GRAMMAR-BE-PREP",
       "label": "be动词、There be 与方位介词",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [2, 3, 4, 6],
-      "tip": "There be 遵循“就近原则”，方位介词记住 in 里面、on 上面、under 下面。"
+      "grades": [3, 4, 6, 7],
+      "tip": "There be 遵循“就近原则”，方位介词记住 in/on/under/next to。"
     },
     "EN-GRAMMAR-QUESTION": {
       "code": "EN-GRAMMAR-QUESTION",
       "label": "疑问词与一般疑问句答语",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [1, 2, 3, 4, 5],
-      "tip": "Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。"
+      "grades": [3, 4, 5, 7],
+      "tip": "Who 问人、Where 问地点、How often 问频率；用什么助动词问就用什么答。"
     },
     "EN-GRAMMAR-TENSE": {
       "code": "EN-GRAMMAR-TENSE",
-      "label": "动词时态（进行/将来/过去/三单）",
+      "label": "动词时态（进行/将来/过去/完成）",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [4, 5, 6],
-      "tip": "先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！"
+      "grades": [4, 5, 6, 7, 8, 9],
+      "tip": "先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。"
     },
     "EN-GRAMMAR-MODAL-GERUND": {
       "code": "EN-GRAMMAR-MODAL-GERUND",
-      "label": "情态动词、动名词与固定搭配",
+      "label": "情态动词、非谓语与固定搭配",
       "subject": "english",
       "domain": "核心语法",
-      "grades": [1, 4, 5, 6],
-      "tip": "can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。"
+      "grades": [4, 5, 6, 7, 8, 9],
+      "tip": "can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。"
+    },
+    "EN-GRAMMAR-CLAUSE": {
+      "code": "EN-GRAMMAR-CLAUSE",
+      "label": "宾语/状语/定语从句与被动语态",
+      "subject": "english",
+      "domain": "核心语法",
+      "grades": [8, 9],
+      "tip": "宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。"
     },
     "EN-CULTURE-GZ": {
       "code": "EN-CULTURE-GZ",
-      "label": "广州特色文化与英语寓言",
+      "label": "跨文化交际与话题阅读",
       "subject": "english",
       "domain": "文化阅读",
-      "grades": [1, 2, 5, 6],
-      "tip": "结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。"
+      "grades": [5, 6, 7, 8, 9],
+      "tip": "先抓段落主题句，再结合文化背景与细节词定位答案。"
+    },
+
+    "MO-RULE-LAW": {
+      "code": "MO-RULE-LAW",
+      "label": "规则意识、宪法与法治观念",
+      "subject": "morality",
+      "domain": "法治教育",
+      "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "tip": "宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。"
+    },
+    "MO-CIVIC-ETHICS": {
+      "code": "MO-CIVIC-ETHICS",
+      "label": "道德修养、集体生活与国情担当",
+      "subject": "morality",
+      "domain": "道德与国情",
+      "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "tip": "结合日常生活案例理解诚信、友善、责任与中国式现代化发展。"
+    },
+
+    "SC-LIFE-NATURE": {
+      "code": "SC-LIFE-NATURE",
+      "label": "植物动物、生命特征与生态观察",
+      "subject": "science",
+      "domain": "生命科学",
+      "grades": [1, 2, 3, 4, 5, 6],
+      "tip": "观察动植物的结构特征，理解生物与环境的相互依存关系。"
+    },
+    "SC-MATTER-EARTH": {
+      "code": "SC-MATTER-EARTH",
+      "label": "物质变化、力学现象与地球宇宙",
+      "subject": "science",
+      "domain": "物质与地球",
+      "grades": [1, 2, 3, 4, 5, 6],
+      "tip": "对比物理变化与化学变化的本质区别：是否产生新物质。"
+    },
+
+    "HI-ANCIENT-CHINA": {
+      "code": "HI-ANCIENT-CHINA",
+      "label": "中国古代史与制度文明演进",
+      "subject": "history",
+      "domain": "中国古代史",
+      "grades": [7],
+      "tip": "按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。"
+    },
+    "HI-MODERN-CHINA": {
+      "code": "HI-MODERN-CHINA",
+      "label": "中国近现代史与民族复兴",
+      "subject": "history",
+      "domain": "中国近现代史",
+      "grades": [8],
+      "tip": "抓准重大转折事件的时间、地点、人物与历史意义。"
+    },
+    "HI-WORLD-CIV": {
+      "code": "HI-WORLD-CIV",
+      "label": "世界历史、工业革命与国际格局",
+      "subject": "history",
+      "domain": "世界历史",
+      "grades": [9],
+      "tip": "对比文艺复兴、资产阶级革命与两次工业革命对世界格局的影响。"
+    },
+
+    "GE-EARTH-MAP": {
+      "code": "GE-EARTH-MAP",
+      "label": "地球仪、经纬网与世界气候",
+      "subject": "geography",
+      "domain": "地球与世界地理",
+      "grades": [7],
+      "tip": "牢记“横纬竖经”、五带划分与等高线疏密判读坡度。"
+    },
+    "GE-CHINA-REGION": {
+      "code": "GE-CHINA-REGION",
+      "label": "中国疆域、地形气候与四大地理区域",
+      "subject": "geography",
+      "domain": "中国地理",
+      "grades": [8],
+      "tip": "秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。"
+    },
+
+    "BI-CELL-PLANT": {
+      "code": "BI-CELL-PLANT",
+      "label": "细胞结构、显微镜与植物生理",
+      "subject": "biology",
+      "domain": "生物与细胞",
+      "grades": [7],
+      "tip": "植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。"
+    },
+    "BI-HUMAN-HEREDITY": {
+      "code": "BI-HUMAN-HEREDITY",
+      "label": "人体系统、遗传变异与传染病预防",
+      "subject": "biology",
+      "domain": "人体与遗传",
+      "grades": [8],
+      "tip": "区分反射弧五部分，体细胞染色体成对、生殖细胞成单。"
+    },
+
+    "PH-MECH-OPTICS": {
+      "code": "PH-MECH-OPTICS",
+      "label": "声光热现象、力学与压强浮力",
+      "subject": "physics",
+      "domain": "声光热力",
+      "grades": [8],
+      "tip": "先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。"
+    },
+    "PH-ELEC-ENERGY": {
+      "code": "PH-ELEC-ENERGY",
+      "label": "内能、电路欧姆定律与电功率",
+      "subject": "physics",
+      "domain": "电学与能量",
+      "grades": [9],
+      "tip": "串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。"
+    },
+
+    "CHM-MATTER-REACT": {
+      "code": "CHM-MATTER-REACT",
+      "label": "物质构成、化学方程式与基本实验",
+      "subject": "chemistry",
+      "domain": "物质与实验",
+      "grades": [9],
+      "tip": "配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。"
+    },
+    "CHM-ACID-SALT": {
+      "code": "CHM-ACID-SALT",
+      "label": "溶液、金属活动性与酸碱盐反应",
+      "subject": "chemistry",
+      "domain": "溶液与酸碱盐",
+      "grades": [9],
+      "tip": "熟记金属活动性顺序表，复分解反应必须有沉淀、气体或水生成。"
     }
   }
 }

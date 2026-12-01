@@ -33,7 +33,7 @@ export default defineConfig({
           if (normalized.endsWith('/src/data/textbookTree.json')) {
             return 'curriculum-tree';
           }
-          const packMatch = normalized.match(/\/src\/data\/packs\/g([1-6])-[^/]+\.json$/);
+          const packMatch = normalized.match(/\/src\/data\/packs\/g([1-9])-[^/]+\.json$/);
           if (packMatch) {
             return `packs-g${packMatch[1]}`;
           }

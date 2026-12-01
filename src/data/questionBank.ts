@@ -1,4 +1,4 @@
-import { ALL_TEXTBOOK_UNITS, buildChinaTextbookUrl, getUnitById } from './curriculumData';
+import { ALL_TEXTBOOK_UNITS, buildFreePepReaderUrl, getUnitById } from './curriculumData';
 import { hydrateQuestionPack, loadGradePacks } from './packs';
 import {
   getDefaultKnowledgeTagForSubject,
@@ -190,7 +190,7 @@ const DEMO_SEED_PACK: ModularQuestionPack = {
         answer: 'A. Fine, thank you.',
         explanation: {
           keyPointHint: '本题重点考查【日常问候与情景交际】（问候与应答）。根据早中晚时间与问答对象选择最礼貌地道的英文回应。',
-          stepByStep: '广州教科版三上 Module 1 标准对话：“How are you?”回答“Fine, thank you.”。',
+          stepByStep: '人教版（PEP）三上 Unit 1 标准对话：“How are you?”回答“Fine, thank you.”。',
           dailyExample: '在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！',
         },
         knowledgeTag: 'EN-ORAL-GREETING',
@@ -535,8 +535,10 @@ export function createCustomQuestionItem(input: {
     volumeLabel: unit.volumeLabel,
     pageRange: unit.pageRange,
     textbookPdfPath: pdfPath,
-    chinaTextbookPath: pdfPath,
-    chinaTextbookUrl: buildChinaTextbookUrl(pdfPath),
+    freePepBookId: unit.freePepBookId,
+    freePepBookTitle: unit.freePepBookTitle,
+    freePepReaderUrl: unit.freePepReaderUrl ?? buildFreePepReaderUrl(unit.freePepBookId),
+    freePepPdfUrl: unit.freePepPdfUrl,
     difficulty: input.difficulty,
     type: input.type,
     stem: cleanedStem,

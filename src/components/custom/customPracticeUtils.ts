@@ -1,4 +1,9 @@
-import { DIFFICULTIES, GRADES, SUBJECT_EDITIONS } from '../../data/curriculumData';
+import {
+  ALL_SUBJECT_IDS,
+  DIFFICULTIES,
+  GRADES,
+  SUBJECT_EDITIONS,
+} from '../../data/curriculumData';
 import { getKnowledgeTagLabel } from '../../data/taxonomy';
 import type {
   DifficultyLevel,
@@ -57,9 +62,10 @@ export const SUBJECT_FILTER_TABS: readonly {
   readonly label: string;
 }[] = [
   { id: 'all', label: '全部' },
-  { id: 'chinese', label: SUBJECT_EDITIONS.chinese.name },
-  { id: 'math', label: SUBJECT_EDITIONS.math.name },
-  { id: 'english', label: SUBJECT_EDITIONS.english.name },
+  ...ALL_SUBJECT_IDS.map((id) => ({
+    id,
+    label: SUBJECT_EDITIONS[id].name,
+  })),
 ];
 
 export const PRACTICE_MODE_OPTIONS: readonly {

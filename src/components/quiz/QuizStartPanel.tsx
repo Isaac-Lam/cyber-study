@@ -1,12 +1,17 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { PenTool } from 'lucide-react';
-import { QUESTION_COUNTS, SUBJECT_EDITIONS } from '../../data/curriculumData';
-import type { PracticeMode, SubjectId } from '../../types/study';
+import {
+  getSubjectsForGrade,
+  QUESTION_COUNTS,
+  SUBJECT_EDITIONS,
+} from '../../data/curriculumData';
+import type { GradeNumber, PracticeMode, SubjectId } from '../../types/study';
 import { QuizSegmented } from './QuizSegmented';
 import { PRACTICE_MODE_OPTIONS } from './quizStudioConfig';
 
 export interface QuizStartPanelProps {
+  readonly grade?: GradeNumber;
   readonly onStart: (
     subject: SubjectId,
     practiceMode: PracticeMode,
@@ -15,15 +20,21 @@ export interface QuizStartPanelProps {
   readonly className?: string;
 }
 
-const SUBJECT_ORDER: readonly SubjectId[] = ['chinese', 'math', 'english'];
-
 export const QuizStartPanel: React.FC<QuizStartPanelProps> = ({
+  grade = 3,
   onStart,
   className = '',
 }) => {
+  const subjectOrder = getSubjectsForGrade(grade);
   const [subject, setSubject] = useState<SubjectId>('math');
   const [practiceMode, setPracticeMode] = useState<PracticeMode>('instant');
   const [count, setCount] = useState<'5' | '10' | '20'>('5');
+
+  useEffect(() => {
+    if (!subjectOrder.includes(subject)) {
+      setSubject(subjectOrder[0] ?? 'math');
+    }
+  }, [subjectOrder, subject]);
 
   const modeHint = PRACTICE_MODE_OPTIONS.find((m) => m.id === practiceMode)?.hint;
 
@@ -51,7 +62,7 @@ export const QuizStartPanel: React.FC<QuizStartPanelProps> = ({
           <QuizSegmented
             ariaLabel="选择科目"
             size="md"
-            options={SUBJECT_ORDER.map((id) => ({
+            options={subjectOrder.map((id) => ({
               id,
               label: SUBJECT_EDITIONS[id].name,
             }))}

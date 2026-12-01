@@ -4,6 +4,7 @@ import { ArrowRight, Bookmark, Clock, FileText, Trash2 } from 'lucide-react';
 import {
   getGradeLabel,
   getSemesterLabel,
+  getSubjectsForGrade,
   getUnitsForSelection,
   SUBJECT_EDITIONS,
 } from '../data/curriculumData';
@@ -99,7 +100,11 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
 
   useEffect(() => {
     void ensureGradePacksLoaded(grade);
-  }, [grade]);
+    const validSubjects = getSubjectsForGrade(grade);
+    if (!validSubjects.includes(subject)) {
+      setSubject(validSubjects[0] ?? 'math');
+    }
+  }, [grade, subject]);
 
   const handleStartQuiz = async () => {
     if (selectedUnitIds.length === 0) return;

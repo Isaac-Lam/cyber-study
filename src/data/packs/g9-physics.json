@@ -1,0 +1,664 @@
+{
+  "packId": "g9-physics",
+  "grade": 9,
+  "subject": "physics",
+  "editionName": "人教版",
+  "units": {
+    "g9-upper-physics-u1": [
+      {
+        "id": "g9-upper-physics-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-35",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第13章 内能与第14章 内能的利用）：关于“热学与内能”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（热学与内能）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-35",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第13章 内能与第14章 内能的利用）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（热学与内能）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-35",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第13章 内能与第14章 内能的利用）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（热学与内能）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-35",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第13章 内能与第14章 内能的利用）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（热学与内能）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-upper-physics-u2": [
+      {
+        "id": "g9-upper-physics-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=36-59",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第15章 电流和电路）：关于“电路基础”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电路基础）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=36-59",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第15章 电流和电路）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电路基础）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=36-59",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第15章 电流和电路）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电路基础）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=36-59",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第15章 电流和电路）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电路基础）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-upper-physics-u3": [
+      {
+        "id": "g9-upper-physics-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=60-83",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第16章 电压 电阻）：关于“电压电阻”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电压电阻）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=60-83",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第16章 电压 电阻）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电压电阻）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=60-83",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第16章 电压 电阻）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电压电阻）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=60-83",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第16章 电压 电阻）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电压电阻）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-upper-physics-u4": [
+      {
+        "id": "g9-upper-physics-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=84-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第17章 欧姆定律）：关于“欧姆定律”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（欧姆定律）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=84-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第17章 欧姆定律）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（欧姆定律）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=84-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第17章 欧姆定律）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（欧姆定律）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-upper-physics-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=84-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第17章 欧姆定律）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（欧姆定律）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-lower-physics-u1": [
+      {
+        "id": "g9-lower-physics-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第18章 电功率）：关于“电功率计算”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电功率计算）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第18章 电功率）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电功率计算）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第18章 电功率）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电功率计算）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第18章 电功率）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电功率计算）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-lower-physics-u2": [
+      {
+        "id": "g9-lower-physics-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第19章 生活用电）：关于“安全用电”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（安全用电）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第19章 生活用电）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（安全用电）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第19章 生活用电）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（安全用电）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第19章 生活用电）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（安全用电）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-lower-physics-u3": [
+      {
+        "id": "g9-lower-physics-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第20章 电与磁）：关于“电磁现象”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电磁现象）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第20章 电与磁）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电磁现象）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第20章 电与磁）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电磁现象）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第20章 电与磁）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（电磁现象）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ],
+    "g9-lower-physics-u4": [
+      {
+        "id": "g9-lower-physics-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-205",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（9年级·第21章 信息的传递与第22章 能源与可持续发展）：关于“信息与能源”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+          "B. 电阻大小会随电压增大而自动变成零",
+          "C. 家庭电路中所有用电器都是串联在一起的",
+          "D. 电压表可以直接串联在电路中测总电流"
+        ],
+        "answer": "A. 导体中的电流与导体两端电压成正比，与导体电阻成反比",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（信息与能源）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "欧姆定律 I = U / R：电阻一定时电流与电压成正比，电压一定时电流与电阻成反比。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-205",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第21章 信息的传递与第22章 能源与可持续发展）：安全用电原则是“不接触低压带电体，不靠近高压带电体”。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（信息与能源）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "低压不接触、高压不靠近是安全用电的基本准则，表述正确。",
+          "dailyExample": "发现有人触电应先切断电源，千万不能直接用手去拉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-205",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第21章 信息的传递与第22章 能源与可持续发展）：某定值电阻阻值为 10 Ω，两端电压为 5 V 时，通过它的电流 I 为？",
+        "options": [
+          "A. 0.5 A",
+          "B. 2 A",
+          "C. 50 A",
+          "D. 15 A"
+        ],
+        "answer": "A. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（信息与能源）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "由欧姆定律 I = U / R = 5 V / 10 Ω = 0.5 A。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "g9-lower-physics-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-205",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第21章 信息的传递与第22章 能源与可持续发展）：我国家庭电路的标准电压是____ V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题重点考查【内能、电路欧姆定律与电功率】（信息与能源）。串联分压、并联分流；牢记 I=U/R 与 P=UI=I²R=U²/R。",
+          "stepByStep": "我国家庭照明电路的电压为 220 V，一节干电池电压为 1.5 V。",
+          "dailyExample": "家电铭牌上常见的“220V 1000W”指的就是额定电压 220 伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY"
+      }
+    ]
+  }
+}

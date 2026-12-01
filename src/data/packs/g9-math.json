@@ -1,0 +1,664 @@
+{
+  "packId": "g9-math",
+  "grade": 9,
+  "subject": "math",
+  "editionName": "人教版",
+  "units": {
+    "g9-upper-math-u1": [
+      {
+        "id": "g9-upper-math-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-29",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第21章 一元二次方程）：围绕“一元二次方程”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元二次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“一元二次方程”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g9-upper-math-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-29",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（第21章 一元二次方程）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元二次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g9-upper-math-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-29",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学运算（9年级·第21章 一元二次方程）：方程 2x - 6 = 8 的解是？",
+        "options": [
+          "A. x = 1",
+          "B. x = 7",
+          "C. x = 4",
+          "D. x = 14"
+        ],
+        "answer": "B. x = 7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元二次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
+          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g9-upper-math-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-29",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第21章 一元二次方程）：计算 (-3) + 7 = ____。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元二次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
+          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g9-upper-math-u2": [
+      {
+        "id": "g9-upper-math-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=30-61",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第22章 二次函数）：围绕“二次函数”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“二次函数”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g9-upper-math-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=30-61",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（第22章 二次函数）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g9-upper-math-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=30-61",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学运算（9年级·第22章 二次函数）：方程 2x - 6 = 8 的解是？",
+        "options": [
+          "A. x = 1",
+          "B. x = 7",
+          "C. x = 4",
+          "D. x = 14"
+        ],
+        "answer": "B. x = 7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
+          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g9-upper-math-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=30-61",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第22章 二次函数）：计算 (-3) + 7 = ____。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
+          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g9-upper-math-u3": [
+      {
+        "id": "g9-upper-math-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=62-109",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第23章 旋转与第24章 圆）：围绕“旋转与圆”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（旋转与圆）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“旋转与圆”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-upper-math-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=62-109",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "几何判断（第23章 旋转与第24章 圆）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（旋转与圆）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-upper-math-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=62-109",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学应用（9年级·第23章 旋转与第24章 圆）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7",
+          "D. 12"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（旋转与圆）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
+          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-upper-math-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=62-109",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "几何填空（第23章 旋转与第24章 圆）：任意三角形的内角和等于____度。",
+        "answer": "180",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（旋转与圆）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "三角形内角和恒等于 180°。",
+          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      }
+    ],
+    "g9-upper-math-u4": [
+      {
+        "id": "g9-upper-math-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=110-135",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第25章 概率初步）：围绕“概率计算”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（概率计算）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“概率计算”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g9-upper-math-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=110-135",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（第25章 概率初步）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（概率计算）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g9-upper-math-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=110-135",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学运算（9年级·第25章 概率初步）：方程 2x - 6 = 8 的解是？",
+        "options": [
+          "A. x = 1",
+          "B. x = 7",
+          "C. x = 4",
+          "D. x = 14"
+        ],
+        "answer": "B. x = 7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（概率计算）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
+          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g9-upper-math-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=110-135",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第25章 概率初步）：计算 (-3) + 7 = ____。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（概率计算）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
+          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      }
+    ],
+    "g9-lower-math-u1": [
+      {
+        "id": "g9-lower-math-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-25",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第26章 反比例函数）：围绕“反比例函数”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（反比例函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“反比例函数”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-25",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "几何判断（第26章 反比例函数）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（反比例函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-25",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学应用（9年级·第26章 反比例函数）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7",
+          "D. 12"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（反比例函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
+          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-25",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "几何填空（第26章 反比例函数）：任意三角形的内角和等于____度。",
+        "answer": "180",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（反比例函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "三角形内角和恒等于 180°。",
+          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      }
+    ],
+    "g9-lower-math-u2": [
+      {
+        "id": "g9-lower-math-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=26-57",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第27章 相似）：围绕“相似证明”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（相似证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“相似证明”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=26-57",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "几何判断（第27章 相似）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（相似证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=26-57",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学应用（9年级·第27章 相似）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7",
+          "D. 12"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（相似证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
+          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=26-57",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "几何填空（第27章 相似）：任意三角形的内角和等于____度。",
+        "answer": "180",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（相似证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "三角形内角和恒等于 180°。",
+          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      }
+    ],
+    "g9-lower-math-u3": [
+      {
+        "id": "g9-lower-math-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=58-85",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第28章 锐角三角函数）：围绕“三角函数”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“三角函数”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=58-85",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "几何判断（第28章 锐角三角函数）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=58-85",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学应用（9年级·第28章 锐角三角函数）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7",
+          "D. 12"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
+          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=58-85",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "几何填空（第28章 锐角三角函数）：任意三角形的内角和等于____度。",
+        "answer": "180",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角函数）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "三角形内角和恒等于 180°。",
+          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      }
+    ],
+    "g9-lower-math-u4": [
+      {
+        "id": "g9-lower-math-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=86-113",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（9年级·第29章 投影与视图）：围绕“视图与综合”，下列解题思路最规范的是？",
+        "options": [
+          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+          "B. 几何题直接用直尺量出近似值当作证明过程",
+          "C. 解方程移项时只移动项，不改变正负号",
+          "D. 忽略取值范围和分类讨论直接写唯一答案"
+        ],
+        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（视图与综合）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学重视严谨推理与规范演算，在“视图与综合”中需严格依据公式与定理步骤推导。",
+          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=86-113",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "几何判断（第29章 投影与视图）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（视图与综合）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
+          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=86-113",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数学应用（9年级·第29章 投影与视图）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7",
+          "D. 12"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（视图与综合）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
+          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g9-lower-math-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=86-113",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "几何填空（第29章 投影与视图）：任意三角形的内角和等于____度。",
+        "answer": "180",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（视图与综合）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "三角形内角和恒等于 180°。",
+          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      }
+    ]
+  }
+}

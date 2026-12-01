@@ -1,6 +1,6 @@
 import { uploadMediaApi } from '../api/client';
 import {
-  buildChinaTextbookUrl,
+  buildFreePepReaderUrl,
   getUnitById,
   getUnitsForSelection,
 } from '../data/curriculumData';
@@ -48,8 +48,12 @@ const VALID_SVG_PRESET_IDS = new Set<string>(
 
 function parseGrade(val: unknown, fallback: GradeNumber): GradeNumber {
   const str = String(val ?? '').trim();
+  if (!str) return fallback;
+  if (str.includes('初一') || str.includes('七')) return 7;
+  if (str.includes('初二') || str.includes('八')) return 8;
+  if (str.includes('初三') || str.includes('九')) return 9;
   const num = Number(str.replace(/[^\d]/g, ''));
-  if (num >= 1 && num <= 6) return num as GradeNumber;
+  if (num >= 1 && num <= 9) return num as GradeNumber;
   if (str.includes('一')) return 1;
   if (str.includes('二')) return 2;
   if (str.includes('三')) return 3;
@@ -68,9 +72,28 @@ function parseSemester(val: unknown, fallback: Semester): Semester {
 
 function parseSubject(val: unknown, fallback: SubjectId): SubjectId {
   const str = String(val ?? '').trim().toLowerCase();
+  if (!str) return fallback;
   if (str === 'chinese' || str.includes('语')) return 'chinese';
   if (str === 'math' || str.includes('数')) return 'math';
   if (str === 'english' || str.includes('英')) return 'english';
+  if (
+    str === 'morality' ||
+    str === 'ethics' ||
+    str === 'politics' ||
+    str.includes('道法') ||
+    str.includes('道德') ||
+    str.includes('法治') ||
+    str.includes('思政') ||
+    str.includes('政治')
+  ) {
+    return 'morality';
+  }
+  if (str === 'science' || str.includes('科学')) return 'science';
+  if (str === 'history' || str.includes('历史')) return 'history';
+  if (str === 'geography' || str === 'geo' || str.includes('地理')) return 'geography';
+  if (str === 'biology' || str === 'bio' || str.includes('生物')) return 'biology';
+  if (str === 'physics' || str === 'phy' || str.includes('物理')) return 'physics';
+  if (str === 'chemistry' || str === 'chem' || str.includes('化学')) return 'chemistry';
   return fallback;
 }
 
@@ -513,6 +536,13 @@ function normalizeRawRecord(
   const textbookPdfPath =
     String(raw.textbookPdfPath ?? raw['课本路径'] ?? '').trim() ||
     unit.textbookPdfPath;
+  const freePepBookId =
+    String(raw.freePepBookId ?? raw.free_pep_book_id ?? '').trim() ||
+    unit.freePepBookId;
+  const freePepReaderUrl =
+    String(raw.freePepReaderUrl ?? raw.free_pep_reader_url ?? '').trim() ||
+    unit.freePepReaderUrl ||
+    buildFreePepReaderUrl(freePepBookId);
 
   const item: QuestionItem = {
     id: `custom-${Date.now()}-${seqIndex}-${Math.random().toString(36).slice(2, 6)}`,
@@ -525,8 +555,10 @@ function normalizeRawRecord(
     volumeLabel: unit.volumeLabel,
     pageRange: unit.pageRange,
     textbookPdfPath,
-    chinaTextbookPath: textbookPdfPath,
-    chinaTextbookUrl: buildChinaTextbookUrl(textbookPdfPath),
+    freePepBookId,
+    freePepBookTitle: unit.freePepBookTitle,
+    freePepReaderUrl,
+    freePepPdfUrl: unit.freePepPdfUrl,
     difficulty,
     type,
     stem,

@@ -1,0 +1,664 @@
+{
+  "packId": "g6-science",
+  "grade": 6,
+  "subject": "science",
+  "editionName": "人教版",
+  "units": {
+    "g6-upper-science-u1": [
+      {
+        "id": "g6-upper-science-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-23",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·微小世界）：在“显微镜细胞”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（显微镜细胞）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-23",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（微小世界）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（显微镜细胞）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-23",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《微小世界》（显微镜细胞），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（显微镜细胞）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-23",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（微小世界）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（显微镜细胞）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g6-upper-science-u2": [
+      {
+        "id": "g6-upper-science-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=24-45",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·地球的运动）：在“自转与公转”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（自转与公转）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=24-45",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（地球的运动）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（自转与公转）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=24-45",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《地球的运动》（自转与公转），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（自转与公转）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=24-45",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（地球的运动）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（自转与公转）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g6-upper-science-u3": [
+      {
+        "id": "g6-upper-science-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=46-67",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·工具与技术）：在“杠杆斜面轮轴”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（杠杆斜面轮轴）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=46-67",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（工具与技术）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（杠杆斜面轮轴）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=46-67",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《工具与技术》（杠杆斜面轮轴），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（杠杆斜面轮轴）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=46-67",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（工具与技术）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（杠杆斜面轮轴）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g6-upper-science-u4": [
+      {
+        "id": "g6-upper-science-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=68-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·能量）：在“电磁能量转换”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（电磁能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=68-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（能量）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（电磁能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=68-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《能量》（电磁能量转换），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（电磁能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-upper-science-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=68-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（能量）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（电磁能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g6-lower-science-u1": [
+      {
+        "id": "g6-lower-science-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·小小工程师）：在“工程结构”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（工程结构）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（小小工程师）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（工程结构）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《小小工程师》（工程结构），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（工程结构）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（小小工程师）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（工程结构）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g6-lower-science-u2": [
+      {
+        "id": "g6-lower-science-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·生物的多样性）：在“分类与遗传”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（分类与遗传）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "g6-lower-science-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（生物的多样性）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（分类与遗传）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "g6-lower-science-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《生物的多样性》（分类与遗传），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 生物的生长和繁殖通常需要适宜的水分、空气与营养",
+          "B. 所有植物都不需要阳光就能长期茂盛生长",
+          "C. 生态系统中各种生物之间没有任何联系",
+          "D. 显微镜下看到的物体体积会比实际更小"
+        ],
+        "answer": "A. 生物的生长和繁殖通常需要适宜的水分、空气与营养",
+        "explanation": {
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（分类与遗传）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "生命活动依赖适宜的环境条件（水、空气、温度和养分），故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "g6-lower-science-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（生物的多样性）：绿色植物叶片进行光合作用释放出的气体主要是____。",
+        "answer": "氧气",
+        "explanation": {
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（分类与遗传）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "绿色植物吸收二氧化碳和水，利用光能合成有机物并释放氧气。",
+          "dailyExample": "公园里绿树成荫让人觉得空气清新，正是植物释放氧气的功劳。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE"
+      }
+    ],
+    "g6-lower-science-u3": [
+      {
+        "id": "g6-lower-science-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=46-67",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·宇宙）：在“太阳系星座”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳系星座）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=46-67",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（宇宙）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳系星座）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=46-67",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《宇宙》（太阳系星座），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳系星座）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=46-67",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（宇宙）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳系星座）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g6-lower-science-u4": [
+      {
+        "id": "g6-lower-science-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=68-89",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（6年级·物质的变化）：在“物理化学变化”观察实验中，最科学的记录方式是？",
+        "options": [
+          "A. 如实记录观察到的现象与测量数据，不随意修改",
+          "B. 为了结果好看，自己编造实验数据",
+          "C. 只凭猜测下结论，不做对比实验",
+          "D. 忽略实验安全提示，直接用手触摸未知物品"
+        ],
+        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（物理化学变化）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
+          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=68-89",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（物质的变化）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（物理化学变化）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
+          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=68-89",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "围绕《物质的变化》（物理化学变化），以下现象或原理描述正确的是？",
+        "options": [
+          "A. 物理变化只改变物质形状或状态，不产生新物质",
+          "B. 水结冰后变成了另一种全新的化学物质",
+          "C. 声音可以在完全真空的宇宙空间中直接传播",
+          "D. 磁铁的同极靠近时会相互吸引"
+        ],
+        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（物理化学变化）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
+          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g6-lower-science-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=68-89",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（物质的变化）：在标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（物理化学变化）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
+          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ]
+  }
+}

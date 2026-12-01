@@ -1,0 +1,664 @@
+{
+  "packId": "g7-history",
+  "grade": 7,
+  "subject": "history",
+  "editionName": "统编/人教版",
+  "units": {
+    "g7-upper-history-u1": [
+      {
+        "id": "g7-upper-history-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=2-21",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第一单元 史前时期：原始社会与中华文明起源）：本单元聚焦“早期人类”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（早期人类）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第一单元 史前时期：原始社会与中华文明起源》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=2-21",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第一单元 史前时期：原始社会与中华文明起源）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（早期人类）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=2-21",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第一单元 史前时期：原始社会与中华文明起源）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（早期人类）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=2-21",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第一单元 史前时期：原始社会与中华文明起源）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（早期人类）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-upper-history-u2": [
+      {
+        "id": "g7-upper-history-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=22-49",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第二单元 夏商周时期：奴隶制王朝更替与社会变革）：本单元聚焦“分封制与百家争鸣”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（分封制与百家争鸣）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第二单元 夏商周时期：奴隶制王朝更替与社会变革》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=22-49",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第二单元 夏商周时期：奴隶制王朝更替与社会变革）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（分封制与百家争鸣）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=22-49",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第二单元 夏商周时期：奴隶制王朝更替与社会变革）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（分封制与百家争鸣）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=22-49",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第二单元 夏商周时期：奴隶制王朝更替与社会变革）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（分封制与百家争鸣）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-upper-history-u3": [
+      {
+        "id": "g7-upper-history-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=50-83",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第三单元 秦汉时期：统一多民族封建国家的建立与巩固）：本单元聚焦“大一统制度”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（大一统制度）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第三单元 秦汉时期：统一多民族封建国家的建立与巩固》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=50-83",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第三单元 秦汉时期：统一多民族封建国家的建立与巩固）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（大一统制度）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=50-83",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第三单元 秦汉时期：统一多民族封建国家的建立与巩固）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（大一统制度）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=50-83",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第三单元 秦汉时期：统一多民族封建国家的建立与巩固）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（大一统制度）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-upper-history-u4": [
+      {
+        "id": "g7-upper-history-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=84-111",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第四单元 三国两晋南北朝时期：政权分立与民族交融）：本单元聚焦“孝文帝改革”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（孝文帝改革）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第四单元 三国两晋南北朝时期：政权分立与民族交融》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=84-111",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第四单元 三国两晋南北朝时期：政权分立与民族交融）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（孝文帝改革）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=84-111",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第四单元 三国两晋南北朝时期：政权分立与民族交融）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（孝文帝改革）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-upper-history-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级 上册.pdf#page=84-111",
+        "freePepBookId": "1337001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第四单元 三国两晋南北朝时期：政权分立与民族交融）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（孝文帝改革）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-lower-history-u1": [
+      {
+        "id": "g7-lower-history-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=2-31",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第一单元 隋唐时期：繁荣与开放的时代）：本单元聚焦“贞观开元科举”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（贞观开元科举）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第一单元 隋唐时期：繁荣与开放的时代》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=2-31",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第一单元 隋唐时期：繁荣与开放的时代）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（贞观开元科举）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=2-31",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第一单元 隋唐时期：繁荣与开放的时代）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（贞观开元科举）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=2-31",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第一单元 隋唐时期：繁荣与开放的时代）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（贞观开元科举）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-lower-history-u2": [
+      {
+        "id": "g7-lower-history-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=32-67",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第二单元 辽宋夏金元时期：民族关系发展与社会变化）：本单元聚焦“经济重心南移”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（经济重心南移）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第二单元 辽宋夏金元时期：民族关系发展与社会变化》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=32-67",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第二单元 辽宋夏金元时期：民族关系发展与社会变化）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（经济重心南移）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=32-67",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第二单元 辽宋夏金元时期：民族关系发展与社会变化）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（经济重心南移）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=32-67",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第二单元 辽宋夏金元时期：民族关系发展与社会变化）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（经济重心南移）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-lower-history-u3": [
+      {
+        "id": "g7-lower-history-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=68-105",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第三单元 明清时期：统一多民族国家的巩固与发展）：本单元聚焦“明清君主专制”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（明清君主专制）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第三单元 明清时期：统一多民族国家的巩固与发展》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=68-105",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第三单元 明清时期：统一多民族国家的巩固与发展）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（明清君主专制）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=68-105",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第三单元 明清时期：统一多民族国家的巩固与发展）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（明清君主专制）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=68-105",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第三单元 明清时期：统一多民族国家的巩固与发展）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（明清君主专制）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ],
+    "g7-lower-history-u4": [
+      {
+        "id": "g7-lower-history-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=106-125",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "历史学习（7年级·第四单元 中国古代科技文化与中外交流）：本单元聚焦“四大发明与丝路”，研究历史事件最核心的方法是？",
+        "options": [
+          "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+          "B. 用现代人的主观臆想替代历史文献与考古证据",
+          "C. 只背年份不看事件背景与历史影响",
+          "D. 混淆不同朝代或国家的制度概念"
+        ],
+        "answer": "A. 史论结合，把历史事件放到当时具体的时代背景中分析因果",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（四大发明与丝路）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "学习《第四单元 中国古代科技文化与中外交流》需把握时间轴、核心人物、关键措施与深远历史影响。",
+          "dailyExample": "画一条朝代或重大事件时间轴贴在书桌前，历史脉络一目了然！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=106-125",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "历史判断（7年级·第四单元 中国古代科技文化与中外交流）：考古出土的实物史料（如青铜器、甲骨文、碑刻）是研究历史的第一手重要依据。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（四大发明与丝路）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "实物史料直接反映当时社会风貌，可信度高，常与文献史料互相印证。",
+          "dailyExample": "参观博物馆看到文物铭文时，就是在直接阅读第一手历史资料。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=106-125",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "七年级历史（第四单元 中国古代科技文化与中外交流）：我国历史上第一个统一的多民族的封建国家是？",
+        "options": [
+          "A. 秦朝",
+          "B. 夏朝",
+          "C. 周朝",
+          "D. 唐朝"
+        ],
+        "answer": "A. 秦朝",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（四大发明与丝路）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "公元前 221 年秦始皇统一六国，建立起中国历史上第一个统一的多民族封建国家。",
+          "dailyExample": "把重大转折点事件（前221年、1919年、14世纪）记牢，做材料题就不会迷路。"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      },
+      {
+        "id": "g7-lower-history-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 中国历史 七年级下册.pdf#page=106-125",
+        "freePepBookId": "1337001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1337001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "历史填空（第四单元 中国古代科技文化与中外交流）：汉武帝派____两次出使西域，为丝绸之路的开通奠定了基础。",
+        "answer": "张骞",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国古代史与制度文明演进】（四大发明与丝路）。按朝代时间轴梳理中央集权、经济重心南移与科技文化成就。",
+          "stepByStep": "张骞通西域促进了汉朝与西域各国的经济文化交流，开辟了丝绸之路。",
+          "dailyExample": "联系现代生活（如“一带一路”、改革开放成就、高铁与电力发展），历史知识点记得更牢！"
+        },
+        "knowledgeTag": "HI-ANCIENT-CHINA"
+      }
+    ]
+  }
+}

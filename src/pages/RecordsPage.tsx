@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, Clock, Eye } from 'lucide-react';
 import {
+  ALL_SUBJECT_IDS,
   DIFFICULTIES,
   getGradeLabel,
   SUBJECT_EDITIONS,
@@ -27,9 +28,7 @@ const RECORD_SUBJECT_TABS: readonly {
   readonly label: string;
 }[] = [
   { id: 'all', label: '全部学科' },
-  { id: 'chinese', label: '语文' },
-  { id: 'math', label: '数学' },
-  { id: 'english', label: '英语' },
+  ...ALL_SUBJECT_IDS.map((id) => ({ id, label: SUBJECT_EDITIONS[id].name })),
 ];
 
 function formatDateTime(iso: string): string {
@@ -71,14 +70,15 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
   }, [currentAccount]);
 
   const subjectCounts = useMemo(() => {
-    const counts: Record<RecordSubjectFilter, number> = {
-      all: currentAccount.records.length,
-      chinese: 0,
-      math: 0,
-      english: 0,
-    };
+    const counts = { all: currentAccount.records.length } as Record<
+      RecordSubjectFilter,
+      number
+    >;
+    for (const id of ALL_SUBJECT_IDS) {
+      counts[id] = 0;
+    }
     for (const r of currentAccount.records) {
-      counts[r.subject] += 1;
+      counts[r.subject] = (counts[r.subject] ?? 0) + 1;
     }
     return counts;
   }, [currentAccount.records]);

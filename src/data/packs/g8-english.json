@@ -1,0 +1,662 @@
+{
+  "packId": "g8-english",
+  "grade": 8,
+  "subject": "english",
+  "editionName": "人教版（PEP）",
+  "units": {
+    "g8-upper-english-u1": [
+      {
+        "id": "g8-upper-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（8年级·Unit 1 Where did you go on vacation? (Past Tense)），选出对话中提到的核心信息。",
+        "listeningText": "Last weekend, I went to the science museum with my classmates and saw many interesting robots.",
+        "options": [
+          "A. Visited the science museum",
+          "B. Stayed at home all day",
+          "C. Went swimming",
+          "D. Played computer games"
+        ],
+        "answer": "A. Visited the science museum",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（一般过去时）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
+          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g8-upper-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（8年级·Unit 1 Where did you go on vacation? (Past Tense)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般过去时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 1 Where did you go on vacation? (Past Tense)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般过去时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=2-15",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 1 Where did you go on vacation? (Past Tense)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般过去时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-upper-english-u2": [
+      {
+        "id": "g8-upper-english-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（8年级·Unit 2 How often do you exercise? (Adverbs of Frequency)）：结合“频率表达”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. He is more hard-working than before.",
+          "B. He is more hard-workinger than before.",
+          "C. He is hard-workingest.",
+          "D. He more hard-working."
+        ],
+        "answer": "A. He is more hard-working than before.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（频率表达）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "多音节形容词 hard-working 的比较级前加 more。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g8-upper-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（8年级·Unit 2 How often do you exercise? (Adverbs of Frequency)）：大声朗读下面符合本单元主题的句子：",
+        "speakingTarget": "We should exercise three times a week to keep healthy.",
+        "speakingPhonetic": "/wiː ʃʊd ˈeksəsaɪz θriː taɪmz ə wiːk tuː kiːp ˈhelθi/",
+        "answer": "We should exercise three times a week to keep healthy.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（频率表达）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
+          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g8-upper-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 2 How often do you exercise? (Adverbs of Frequency)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（频率表达）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=16-29",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 2 How often do you exercise? (Adverbs of Frequency)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（频率表达）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-upper-english-u3": [
+      {
+        "id": "g8-upper-english-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=30-45",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（8年级·Unit 3 I am more outgoing than my sister (Comparatives)）：结合“形容词比较级”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. He is more hard-working than before.",
+          "B. He is more hard-workinger than before.",
+          "C. He is hard-workingest.",
+          "D. He more hard-working."
+        ],
+        "answer": "A. He is more hard-working than before.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（形容词比较级）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "多音节形容词 hard-working 的比较级前加 more。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g8-upper-english-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=30-45",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（8年级·Unit 3 I am more outgoing than my sister (Comparatives)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（形容词比较级）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=30-45",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 3 I am more outgoing than my sister (Comparatives)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（形容词比较级）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=30-45",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 3 I am more outgoing than my sister (Comparatives)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（形容词比较级）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-upper-english-u4": [
+      {
+        "id": "g8-upper-english-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=46-65",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（8年级·Unit 4 What is the best movie theater? (Superlatives)）：结合“最高级与将来时”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. He is more hard-working than before.",
+          "B. He is more hard-workinger than before.",
+          "C. He is hard-workingest.",
+          "D. He more hard-working."
+        ],
+        "answer": "A. He is more hard-working than before.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（最高级与将来时）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "多音节形容词 hard-working 的比较级前加 more。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g8-upper-english-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=46-65",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（8年级·Unit 4 What is the best movie theater? (Superlatives)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（最高级与将来时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=46-65",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 4 What is the best movie theater? (Superlatives)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（最高级与将来时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-upper-english-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=46-65",
+        "freePepBookId": "1312001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 4 What is the best movie theater? (Superlatives)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（最高级与将来时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-lower-english-u1": [
+      {
+        "id": "g8-lower-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（8年级·Unit 1 What is the matter? (Health & Advice)），选出对话中提到的核心信息。",
+        "listeningText": "Last weekend, I went to the science museum with my classmates and saw many interesting robots.",
+        "options": [
+          "A. Visited the science museum",
+          "B. Stayed at home all day",
+          "C. Went swimming",
+          "D. Played computer games"
+        ],
+        "answer": "A. Visited the science museum",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（情态动词should）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
+          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g8-lower-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（8年级·Unit 1 What is the matter? (Health & Advice)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（情态动词should）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 1 What is the matter? (Health & Advice)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（情态动词should）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=2-15",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 1 What is the matter? (Health & Advice)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（情态动词should）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-lower-english-u2": [
+      {
+        "id": "g8-lower-english-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（8年级·Unit 2 I will help to clean up the city parks (Infinitives)）：结合“动词不定式”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. He is more hard-working than before.",
+          "B. He is more hard-workinger than before.",
+          "C. He is hard-workingest.",
+          "D. He more hard-working."
+        ],
+        "answer": "A. He is more hard-working than before.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（动词不定式）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "多音节形容词 hard-working 的比较级前加 more。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g8-lower-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（8年级·Unit 2 I will help to clean up the city parks (Infinitives)）：大声朗读下面符合本单元主题的句子：",
+        "speakingTarget": "We should exercise three times a week to keep healthy.",
+        "speakingPhonetic": "/wiː ʃʊd ˈeksəsaɪz θriː taɪmz ə wiːk tuː kiːp ˈhelθi/",
+        "answer": "We should exercise three times a week to keep healthy.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（动词不定式）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
+          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g8-lower-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 2 I will help to clean up the city parks (Infinitives)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动词不定式）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=16-29",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 2 I will help to clean up the city parks (Infinitives)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动词不定式）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-lower-english-u3": [
+      {
+        "id": "g8-lower-english-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=30-45",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（8年级·Unit 3 Could you please clean your room? (Polite Requests)）：结合“委婉请求”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. He is more hard-working than before.",
+          "B. He is more hard-workinger than before.",
+          "C. He is hard-workingest.",
+          "D. He more hard-working."
+        ],
+        "answer": "A. He is more hard-working than before.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（委婉请求）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "多音节形容词 hard-working 的比较级前加 more。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g8-lower-english-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=30-45",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（8年级·Unit 3 Could you please clean your room? (Polite Requests)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（委婉请求）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=30-45",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 3 Could you please clean your room? (Polite Requests)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（委婉请求）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=30-45",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 3 Could you please clean your room? (Polite Requests)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（委婉请求）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g8-lower-english-u4": [
+      {
+        "id": "g8-lower-english-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=46-65",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（8年级·Unit 4 Have you read Treasure Island yet? (Present Perfect)）：结合“现在完成时”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. He is more hard-working than before.",
+          "B. He is more hard-workinger than before.",
+          "C. He is hard-workingest.",
+          "D. He more hard-working."
+        ],
+        "answer": "A. He is more hard-working than before.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（现在完成时）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "多音节形容词 hard-working 的比较级前加 more。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g8-lower-english-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=46-65",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（8年级·Unit 4 Have you read Treasure Island yet? (Present Perfect)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在完成时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=46-65",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（8年级·Unit 4 Have you read Treasure Island yet? (Present Perfect)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在完成时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g8-lower-english-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=46-65",
+        "freePepBookId": "1312001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 4 Have you read Treasure Island yet? (Present Perfect)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在完成时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ]
+  }
+}

@@ -29,8 +29,9 @@ import {
   type PromptQuestionKind,
 } from '../data/aiPromptTemplates';
 import {
-  buildChinaTextbookUrl,
+  buildFreePepReaderUrl,
   DIFFICULTIES,
+  getSubjectsForGrade,
   getUnitById,
   getUnitsForSelection,
   GRADES,
@@ -112,8 +113,19 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   // --- AI Prompt Template State ---
-  const [promptSubject, setPromptSubject] = useState<SubjectId>('english');
   const [promptGrade, setPromptGrade] = useState<GradeNumber>(defaultGrade);
+  const promptSubjectsForGrade = useMemo(
+    () => getSubjectsForGrade(promptGrade),
+    [promptGrade]
+  );
+  const [promptSubject, setPromptSubject] = useState<SubjectId>(
+    getSubjectsForGrade(defaultGrade).includes('english') ? 'english' : 'math'
+  );
+  const resolvedPromptSubject: SubjectId = promptSubjectsForGrade.includes(
+    promptSubject
+  )
+    ? promptSubject
+    : (promptSubjectsForGrade[0] ?? 'chinese');
   const [promptCount, setPromptCount] = useState<number>(5);
   const [promptFormat, setPromptFormat] = useState<PromptOutputFormat>('markdown');
   const [promptTypes, setPromptTypes] = useState<readonly PromptQuestionKind[]>([
@@ -129,23 +141,39 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
   // --- Smart Paste & Preview State ---
   const [rawText, setRawText] = useState('');
   const [batchGrade, setBatchGrade] = useState<GradeNumber>(defaultGrade);
+  const batchSubjectsForGrade = useMemo(
+    () => getSubjectsForGrade(batchGrade),
+    [batchGrade]
+  );
   const [batchSemester, setBatchSemester] = useState<Semester>('upper');
   const [batchSubject, setBatchSubject] = useState<SubjectId>('math');
+  const resolvedBatchSubject: SubjectId = batchSubjectsForGrade.includes(
+    batchSubject
+  )
+    ? batchSubject
+    : (batchSubjectsForGrade[0] ?? 'chinese');
   const [draftItems, setDraftItems] = useState<QuestionItem[]>([]);
   const [uploadingItemId, setUploadingItemId] = useState<string | null>(null);
   const [mediaNotice, setMediaNotice] = useState<string>('');
 
   // --- Manual Entry State ---
   const [mGrade, setMGrade] = useState<GradeNumber>(defaultGrade);
+  const manualSubjectsForGrade = useMemo(
+    () => getSubjectsForGrade(mGrade),
+    [mGrade]
+  );
   const [mSemester, setMSemester] = useState<Semester>('upper');
   const [mSubject, setMSubject] = useState<SubjectId>('math');
+  const resolvedMSubject: SubjectId = manualSubjectsForGrade.includes(mSubject)
+    ? mSubject
+    : (manualSubjectsForGrade[0] ?? 'chinese');
   const manualUnits = useMemo(
-    () => getUnitsForSelection(mGrade, mSemester, mSubject),
-    [mGrade, mSemester, mSubject]
+    () => getUnitsForSelection(mGrade, mSemester, resolvedMSubject),
+    [mGrade, mSemester, resolvedMSubject]
   );
   const subjectTags = useMemo(
-    () => getKnowledgeTagsBySubject(mSubject),
-    [mSubject]
+    () => getKnowledgeTagsBySubject(resolvedMSubject),
+    [resolvedMSubject]
   );
 
   const [mUnitId, setMUnitId] = useState<string>(manualUnits[0]?.id ?? '');
@@ -176,7 +204,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
   const generatedPrompt = useMemo(
     () =>
       buildAiPromptTemplate({
-        subject: promptSubject,
+        subject: resolvedPromptSubject,
         grade: promptGrade,
         semester: batchSemester,
         types: promptTypes,
@@ -185,7 +213,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
         topicHint: promptTopicHint,
       }),
     [
-      promptSubject,
+      resolvedPromptSubject,
       promptGrade,
       batchSemester,
       promptTypes,
@@ -200,9 +228,9 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
     return parseSmartQuestions(rawText, {
       grade: batchGrade,
       semester: batchSemester,
-      subject: batchSubject,
+      subject: resolvedBatchSubject,
     });
-  }, [rawText, batchGrade, batchSemester, batchSubject]);
+  }, [rawText, batchGrade, batchSemester, resolvedBatchSubject]);
 
   useEffect(() => {
     if (!parsedResult) {
@@ -432,8 +460,11 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
       volumeLabel: unit.volumeLabel,
       pageRange: unit.pageRange,
       textbookPdfPath: pdfPath,
-      chinaTextbookPath: pdfPath,
-      chinaTextbookUrl: buildChinaTextbookUrl(pdfPath),
+      freePepBookId: unit.freePepBookId,
+      freePepBookTitle: unit.freePepBookTitle,
+      freePepReaderUrl:
+        unit.freePepReaderUrl ?? buildFreePepReaderUrl(unit.freePepBookId),
+      freePepPdfUrl: unit.freePepPdfUrl,
       difficulty: mDifficulty,
       type: mType,
       stem: cleanedStem,
@@ -617,7 +648,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                       出题学科
                     </span>
                     <select
-                      value={promptSubject}
+                      value={resolvedPromptSubject}
                       onChange={(e) => {
                         const sub = e.target.value as SubjectId;
                         setPromptSubject(sub);
@@ -625,7 +656,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                       }}
                       className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
                     >
-                      {(['chinese', 'math', 'english'] as const).map((sub) => (
+                      {promptSubjectsForGrade.map((sub) => (
                         <option key={sub} value={sub}>
                           {SUBJECT_EDITIONS[sub].name}
                         </option>
@@ -692,7 +723,7 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                 <div className="flex flex-col sm:flex-row sm:items-center gap-2 justify-between">
                   <div className="flex flex-wrap items-center gap-1.5">
                     {PROMPT_KIND_META.filter(
-                      (k) => !k.englishOnly || promptSubject === 'english'
+                      (k) => !k.englishOnly || resolvedPromptSubject === 'english'
                     ).map((kind) => {
                       const active = promptTypes.includes(kind.id);
                       return (
@@ -827,11 +858,11 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                       默认归属学科
                     </span>
                     <select
-                      value={batchSubject}
+                      value={resolvedBatchSubject}
                       onChange={(e) => setBatchSubject(e.target.value as SubjectId)}
                       className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
                     >
-                      {(['chinese', 'math', 'english'] as const).map((sub) => (
+                      {batchSubjectsForGrade.map((sub) => (
                         <option key={sub} value={sub}>
                           {SUBJECT_EDITIONS[sub].name}
                         </option>
@@ -1113,11 +1144,11 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                     学科
                   </span>
                   <select
-                    value={mSubject}
+                    value={resolvedMSubject}
                     onChange={(e) => setMSubject(e.target.value as SubjectId)}
                     className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-2 font-semibold text-on-surface dark:text-dark-on-surface"
                   >
-                    {(['chinese', 'math', 'english'] as const).map((sub) => (
+                    {manualSubjectsForGrade.map((sub) => (
                       <option key={sub} value={sub}>
                         {SUBJECT_EDITIONS[sub].name}
                       </option>

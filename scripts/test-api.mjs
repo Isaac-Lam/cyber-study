@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import net from 'node:net';
 import os from 'node:os';
 import path from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -223,10 +224,20 @@ async function main() {
         baseUrl,
         'PATCH',
         '/api/auth/profile',
-        { childName: '   ', grade: 7 },
+        { childName: '   ', grade: 10 },
         user2Token
       );
       assert.equal(rBadProf.status, 400);
+
+      const rG9Prof = await requestJson(
+        baseUrl,
+        'PATCH',
+        '/api/auth/profile',
+        { childName: '初三同学', grade: 9 },
+        user2Token
+      );
+      assert.equal(rG9Prof.status, 200);
+      assert.equal(rG9Prof.json.user.grade, 9);
     });
 
     await test('POST /api/auth/login supports case-insensitive username, /me, and /logout', async () => {
@@ -577,6 +588,43 @@ async function main() {
       assert.equal(rSpeakPut.json.item.answer, 'Good afternoon, Miss White!');
     });
 
+    await test('G7-G9 grades, junior-high subjects, and FreePEP fields work cleanly', async () => {
+      const rBadG10 = await requestJson(
+        baseUrl,
+        'POST',
+        '/api/auth/register',
+        { username: 'g10_user', password: 'password123', grade: 10 }
+      );
+      assert.equal(rBadG10.status, 400);
+
+      const juniorSubjects = ['morality', 'science', 'history', 'geography', 'biology', 'physics', 'chemistry'];
+      for (const subj of juniorSubjects) {
+        const grade = subj === 'chemistry' ? 9 : subj === 'physics' ? 8 : subj === 'science' ? 5 : 7;
+        const rSub = await requestJson(
+          baseUrl,
+          'POST',
+          '/api/questions/custom',
+          {
+            grade,
+            semester: 'upper',
+            subject: subj,
+            type: 'fill',
+            stem: `${subj} 测试题`,
+            answer: '答案',
+            freePepBookId: '1212001901148',
+          },
+          parentToken
+        );
+        assert.equal(rSub.status, 201, `Failed creating ${subj} question: ${rSub.text}`);
+        const created = rSub.json.items[0];
+        assert.equal(created.grade, grade);
+        assert.equal(created.subject, subj);
+        assert.equal(created.freePepBookId, '1212001901148');
+        assert.equal(created.freePepReaderUrl, 'https://book.pep.com.cn/1212001901148/');
+        assert.equal(created.chinaTextbookPath, undefined);
+      }
+    });
+
     await test('Admin endpoints, last-admin protection, and session revocation on disable/password/role change', async () => {
       const rAdm = await requestJson(baseUrl, 'POST', '/api/auth/login', {
         username: process.env.ADMIN_USERNAME || 'admin',
@@ -729,6 +777,123 @@ async function main() {
     await stopServer(prodSrv.proc);
     cleanupDbFiles(prodDb);
     fs.rmSync(prodDir, { recursive: true, force: true });
+  }
+
+  // Verify legacy 1..6 / 3-subject DB migrates cleanly to 1..9 / 10-subject / FreePEP schema
+  const legacyDir = fs.mkdtempSync(path.join(os.tmpdir(), 'gz-study-api-legacy-'));
+  const legacyDb = path.join(legacyDir, 'legacy.db');
+  const legacyPort = await getFreePort();
+  const legacyBaseUrl = `http://127.0.0.1:${legacyPort}`;
+
+  {
+    const rawDb = new DatabaseSync(legacyDb);
+    rawDb.exec(`
+      CREATE TABLE users (
+        id TEXT PRIMARY KEY,
+        username TEXT UNIQUE NOT NULL,
+        password_hash TEXT NOT NULL,
+        name TEXT NOT NULL,
+        grade INTEGER NOT NULL DEFAULT 3 CHECK (grade BETWEEN 1 AND 6),
+        role TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('student', 'parent', 'admin')),
+        avatar_emoji TEXT NOT NULL DEFAULT '学',
+        disabled INTEGER NOT NULL DEFAULT 0,
+        state_json TEXT NOT NULL,
+        created_at TEXT NOT NULL
+      );
+      CREATE TABLE sessions (
+        token TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        expires_at TEXT NOT NULL,
+        FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+      );
+      CREATE TABLE custom_questions (
+        id TEXT PRIMARY KEY,
+        created_by TEXT NOT NULL,
+        created_by_name TEXT NOT NULL,
+        is_public INTEGER NOT NULL DEFAULT 1,
+        grade INTEGER NOT NULL CHECK (grade BETWEEN 1 AND 6),
+        semester TEXT NOT NULL CHECK (semester IN ('upper', 'lower')),
+        subject TEXT NOT NULL CHECK (subject IN ('chinese', 'math', 'english')),
+        unit_id TEXT NOT NULL,
+        unit_title TEXT NOT NULL,
+        edition_name TEXT NOT NULL,
+        volume_label TEXT NOT NULL,
+        page_range TEXT NOT NULL,
+        textbook_pdf_path TEXT NOT NULL,
+        china_textbook_path TEXT NOT NULL,
+        china_textbook_url TEXT NOT NULL,
+        difficulty TEXT NOT NULL CHECK (difficulty IN ('basic', 'standard', 'advanced')),
+        type TEXT NOT NULL CHECK (type IN ('single', 'boolean', 'fill')),
+        stem TEXT NOT NULL,
+        options_json TEXT,
+        answer TEXT NOT NULL,
+        accepted_answers_json TEXT,
+        explanation_json TEXT NOT NULL,
+        knowledge_tag TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+      );
+      INSERT INTO users (id, username, password_hash, name, grade, role, avatar_emoji, disabled, state_json, created_at)
+      VALUES ('legacy-u1', 'legacy_parent', 'salt:00', '老用户', 3, 'parent', '老', 0, '{}', '2026-01-01T00:00:00.000Z');
+      INSERT INTO custom_questions (
+        id, created_by, created_by_name, is_public, grade, semester, subject,
+        unit_id, unit_title, edition_name, volume_label, page_range,
+        textbook_pdf_path, china_textbook_path, china_textbook_url,
+        difficulty, type, stem, options_json, answer, accepted_answers_json,
+        explanation_json, knowledge_tag, created_at, updated_at
+      ) VALUES (
+        'legacy-q1', 'legacy-u1', '老用户', 1, 3, 'upper', 'math',
+        'g3-upper-math-u1', '第1单元', '人教版', '三年级上册', 'p.1-5',
+        '小学/数学/人教版/三年级上册.pdf', 'old/path.pdf', 'https://example.com/old',
+        'basic', 'fill', '1+2=?', NULL, '3', NULL,
+        '{"keyPointHint":"h","stepByStep":"s","dailyExample":"d"}', 'MA-UNIT-TIME',
+        '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'
+      );
+    `);
+    rawDb.close();
+  }
+
+  const legacySrv = startServer(legacyPort, legacyDb);
+  try {
+    await waitForHealth(legacyBaseUrl, legacySrv.getLogs);
+    await test('Legacy 1..6 / 3-subject DB migrates cleanly preserving rows and supporting G9 chemistry + FreePEP', async () => {
+      const rGet = await requestJson(legacyBaseUrl, 'GET', '/api/questions/custom');
+      assert.equal(rGet.status, 200);
+      assert.ok(rGet.json.questions.some((q) => q.id === 'legacy-q1'));
+
+      const rReg = await requestJson(legacyBaseUrl, 'POST', '/api/auth/register', {
+        username: 'g9_migrated_parent',
+        password: 'password123',
+        childName: '九年级小李',
+        grade: 9,
+      });
+      assert.equal(rReg.status, 201);
+      assert.equal(rReg.json.user.grade, 9);
+
+      const rChem = await requestJson(
+        legacyBaseUrl,
+        'POST',
+        '/api/questions/custom',
+        {
+          grade: 9,
+          semester: 'upper',
+          subject: 'chemistry',
+          type: 'fill',
+          stem: '水的化学式是 ____。',
+          answer: 'H2O',
+          freePepBookId: '1212001901148',
+        },
+        rReg.json.token
+      );
+      assert.equal(rChem.status, 201);
+      assert.equal(rChem.json.items[0].subject, 'chemistry');
+      assert.equal(rChem.json.items[0].freePepBookId, '1212001901148');
+    });
+  } finally {
+    await stopServer(legacySrv.proc);
+    cleanupDbFiles(legacyDb);
+    fs.rmSync(legacyDir, { recursive: true, force: true });
   }
 
   console.log(`\nAPI TEST SUMMARY: passed=${passed}, failed=${failed}`);

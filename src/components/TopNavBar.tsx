@@ -69,7 +69,7 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({ className = '' }) => {
               </span>
             </div>
             <p className="hidden xl:block text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
-              广州小学教研同步练习册
+              小学 · 初中人教版同步练习册
             </p>
           </div>
         </Link>

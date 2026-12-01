@@ -1,0 +1,662 @@
+{
+  "packId": "g9-english",
+  "grade": 9,
+  "subject": "english",
+  "editionName": "人教版（PEP）",
+  "units": {
+    "g9-upper-english-u1": [
+      {
+        "id": "g9-upper-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-15",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（9年级·Unit 1 How can we become good learners? (by doing)），选出对话中提到的核心信息。",
+        "listeningText": "I improve my English by reading aloud every morning and taking notes in class.",
+        "options": [
+          "A. By reading aloud and taking notes",
+          "B. By sleeping in class",
+          "C. By never speaking English",
+          "D. By skipping homework"
+        ],
+        "answer": "A. By reading aloud and taking notes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（学习策略与by）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
+          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g9-upper-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-15",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（9年级·Unit 1 How can we become good learners? (by doing)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学习策略与by）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-15",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 1 How can we become good learners? (by doing)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学习策略与by）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-15",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 1 How can we become good learners? (by doing)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学习策略与by）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-upper-english-u2": [
+      {
+        "id": "g9-upper-english-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=16-29",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（9年级·Unit 2 I think that mooncakes are delicious! (Object Clauses)）：结合“宾语从句”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. Could you tell me where the library is?",
+          "B. Could you tell me where is the library?",
+          "C. Could you tell me where the library was?",
+          "D. Could you tell me the library where is?"
+        ],
+        "answer": "A. Could you tell me where the library is?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（宾语从句）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "宾语从句必须使用陈述语序（连接词 + 主语 + 谓语）。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g9-upper-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=16-29",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（9年级·Unit 2 I think that mooncakes are delicious! (Object Clauses)）：大声朗读下面符合本单元主题的句子：",
+        "speakingTarget": "Practice makes perfect when you learn a new language.",
+        "speakingPhonetic": "/ˈpræktɪs meɪks ˈpɜːfɪkt wen juː lɜːn ə njuː ˈlæŋɡwɪdʒ/",
+        "answer": "Practice makes perfect when you learn a new language.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（宾语从句）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
+          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g9-upper-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=16-29",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 2 I think that mooncakes are delicious! (Object Clauses)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（宾语从句）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=16-29",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 2 I think that mooncakes are delicious! (Object Clauses)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（宾语从句）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-upper-english-u3": [
+      {
+        "id": "g9-upper-english-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=30-45",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（9年级·Unit 3 Could you please tell me where the restrooms are?）：结合“礼貌问路”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. Could you tell me where the library is?",
+          "B. Could you tell me where is the library?",
+          "C. Could you tell me where the library was?",
+          "D. Could you tell me the library where is?"
+        ],
+        "answer": "A. Could you tell me where the library is?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（礼貌问路）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "宾语从句必须使用陈述语序（连接词 + 主语 + 谓语）。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g9-upper-english-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=30-45",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（9年级·Unit 3 Could you please tell me where the restrooms are?）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（礼貌问路）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=30-45",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 3 Could you please tell me where the restrooms are?）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（礼貌问路）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=30-45",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 3 Could you please tell me where the restrooms are?）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（礼貌问路）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-upper-english-u4": [
+      {
+        "id": "g9-upper-english-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=46-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（9年级·Unit 4 What are the shirts made of? (Passive Voice)）：结合“一般现在/过去被动语态”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. Could you tell me where the library is?",
+          "B. Could you tell me where is the library?",
+          "C. Could you tell me where the library was?",
+          "D. Could you tell me the library where is?"
+        ],
+        "answer": "A. Could you tell me where the library is?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（一般现在/过去被动语态）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "宾语从句必须使用陈述语序（连接词 + 主语 + 谓语）。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g9-upper-english-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=46-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（9年级·Unit 4 What are the shirts made of? (Passive Voice)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在/过去被动语态）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=46-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 4 What are the shirts made of? (Passive Voice)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在/过去被动语态）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-upper-english-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=46-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 4 What are the shirts made of? (Passive Voice)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在/过去被动语态）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-lower-english-u1": [
+      {
+        "id": "g9-lower-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-15",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（9年级·Unit 11 Sad movies make me cry (make sb do/adj)），选出对话中提到的核心信息。",
+        "listeningText": "I improve my English by reading aloud every morning and taking notes in class.",
+        "options": [
+          "A. By reading aloud and taking notes",
+          "B. By sleeping in class",
+          "C. By never speaking English",
+          "D. By skipping homework"
+        ],
+        "answer": "A. By reading aloud and taking notes",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（使役动词make）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
+          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g9-lower-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-15",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（9年级·Unit 11 Sad movies make me cry (make sb do/adj)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（使役动词make）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-15",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 11 Sad movies make me cry (make sb do/adj)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（使役动词make）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-15",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 11 Sad movies make me cry (make sb do/adj)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（使役动词make）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-lower-english-u2": [
+      {
+        "id": "g9-lower-english-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=16-29",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（9年级·Unit 12 Life is full of the unexpected (Past Perfect)）：结合“过去完成时”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. Could you tell me where the library is?",
+          "B. Could you tell me where is the library?",
+          "C. Could you tell me where the library was?",
+          "D. Could you tell me the library where is?"
+        ],
+        "answer": "A. Could you tell me where the library is?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（过去完成时）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "宾语从句必须使用陈述语序（连接词 + 主语 + 谓语）。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g9-lower-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=16-29",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（9年级·Unit 12 Life is full of the unexpected (Past Perfect)）：大声朗读下面符合本单元主题的句子：",
+        "speakingTarget": "Practice makes perfect when you learn a new language.",
+        "speakingPhonetic": "/ˈpræktɪs meɪks ˈpɜːfɪkt wen juː lɜːn ə njuː ˈlæŋɡwɪdʒ/",
+        "answer": "Practice makes perfect when you learn a new language.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（过去完成时）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
+          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g9-lower-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=16-29",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 12 Life is full of the unexpected (Past Perfect)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（过去完成时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=16-29",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 12 Life is full of the unexpected (Past Perfect)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（过去完成时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-lower-english-u3": [
+      {
+        "id": "g9-lower-english-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=30-45",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（9年级·Unit 13 We are trying to save the earth! (Environmental Protection)）：结合“环境保护与时态综合”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. Could you tell me where the library is?",
+          "B. Could you tell me where is the library?",
+          "C. Could you tell me where the library was?",
+          "D. Could you tell me the library where is?"
+        ],
+        "answer": "A. Could you tell me where the library is?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（环境保护与时态综合）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "宾语从句必须使用陈述语序（连接词 + 主语 + 谓语）。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g9-lower-english-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=30-45",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（9年级·Unit 13 We are trying to save the earth! (Environmental Protection)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（环境保护与时态综合）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=30-45",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 13 We are trying to save the earth! (Environmental Protection)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（环境保护与时态综合）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=30-45",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 13 We are trying to save the earth! (Environmental Protection)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（环境保护与时态综合）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ],
+    "g9-lower-english-u4": [
+      {
+        "id": "g9-lower-english-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=46-65",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中英语（9年级·Unit 14 I remember meeting all of you in Grade 7 (Review)）：结合“初中语法综合”语法点，选出正确的一项补全句子。",
+        "options": [
+          "A. Could you tell me where the library is?",
+          "B. Could you tell me where is the library?",
+          "C. Could you tell me where the library was?",
+          "D. Could you tell me the library where is?"
+        ],
+        "answer": "A. Could you tell me where the library is?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】（初中语法综合）。宾语从句记准陈述语序，被动语态牢记 be + 过去分词（done）。",
+          "stepByStep": "宾语从句必须使用陈述语序（连接词 + 主语 + 谓语）。",
+          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE"
+      },
+      {
+        "id": "g9-lower-english-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=46-65",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语法判断（9年级·Unit 14 I remember meeting all of you in Grade 7 (Review)）：情态动词 should / must / can 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（初中语法综合）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
+          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=46-65",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "词汇与语法辨析（9年级·Unit 14 I remember meeting all of you in Grade 7 (Review)）：— ____ do you visit the library? — Twice a month.",
+        "options": [
+          "A. How often",
+          "B. How long",
+          "C. How far",
+          "D. How many"
+        ],
+        "answer": "A. How often",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（初中语法综合）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
+          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g9-lower-english-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=46-65",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用所给词的适当形式填空（Unit 14 I remember meeting all of you in Grade 7 (Review)）：She enjoys ____ (read) English stories before going to bed.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（初中语法综合）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
+          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      }
+    ]
+  }
+}

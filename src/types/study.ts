@@ -1,6 +1,17 @@
-export type GradeNumber = 1 | 2 | 3 | 4 | 5 | 6;
+export type GradeNumber = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9;
+export type StageId = 'primary' | 'junior';
 export type Semester = 'upper' | 'lower';
-export type SubjectId = 'chinese' | 'math' | 'english';
+export type SubjectId =
+  | 'chinese'
+  | 'math'
+  | 'english'
+  | 'morality'
+  | 'science'
+  | 'history'
+  | 'geography'
+  | 'biology'
+  | 'physics'
+  | 'chemistry';
 export type DifficultyLevel = 'basic' | 'standard' | 'advanced';
 export type QuestionType = 'single' | 'boolean' | 'fill' | 'listening' | 'speaking';
 export type UserRole = 'student' | 'parent' | 'admin';
@@ -11,6 +22,7 @@ export interface GradeMeta {
   readonly id: GradeNumber;
   readonly label: string;
   readonly shortLabel: string;
+  readonly stage: StageId;
 }
 
 export interface SemesterMeta {
@@ -26,11 +38,10 @@ export interface SubjectEditionMeta {
   readonly editionBadge: string;
   readonly publisher: string;
   readonly description: string;
-  readonly grade12Note?: string;
-  readonly chinaTextbookDir: string;
+  readonly freePepDir: string;
 }
 
-// 1. ChinaTextbook 树形目录节点：小学/ -> 年级 -> 学科 -> 教材版本 -> 上/下册 -> 单元章节
+// 1. FreePEP 树形目录节点：学段/ -> 年级 -> 学科 -> 教材版本 -> 上/下册 -> 单元章节
 export interface TextbookTreeUnitNode {
   readonly id: string;
   readonly unitNumber: number;
@@ -45,14 +56,19 @@ export interface TextbookTreeSemesterNode {
   readonly label: string;
   readonly volumeLabel: string;
   readonly textbookPdfPath: string;
+  readonly freePepBookId?: string;
+  readonly freePepBookTitle?: string;
+  readonly freePepReaderUrl?: string;
+  readonly freePepPdfUrl?: string;
   readonly units: readonly TextbookTreeUnitNode[];
 }
 
 export interface TextbookTreeEditionNode {
   readonly editionName: string;
   readonly publisher: string;
-  readonly isGuangzhouDefault: boolean;
-  readonly semesters: Readonly<Record<Semester, TextbookTreeSemesterNode>>;
+  readonly isGuangzhouDefault?: boolean;
+  readonly isDefault?: boolean;
+  readonly semesters: Partial<Readonly<Record<Semester, TextbookTreeSemesterNode>>>;
 }
 
 export interface TextbookTreeSubjectNode {
@@ -64,13 +80,15 @@ export interface TextbookTreeSubjectNode {
 export interface TextbookTreeGradeNode {
   readonly grade: GradeNumber;
   readonly label: string;
-  readonly subjects: Readonly<Record<SubjectId, TextbookTreeSubjectNode>>;
+  readonly stage?: StageId;
+  readonly subjects: Partial<Readonly<Record<SubjectId, TextbookTreeSubjectNode>>>;
 }
 
-export interface ChinaTextbookTree {
-  readonly stage: '小学';
-  readonly sourceRepo: string;
-  readonly defaultRegion: string;
+export interface FreePepTextbookTree {
+  readonly stage?: string;
+  readonly sourceRepo?: string;
+  readonly repoUrl?: string;
+  readonly readerBaseUrl?: string;
   readonly grades: readonly TextbookTreeGradeNode[];
 }
 
@@ -86,8 +104,10 @@ export interface TextbookUnit {
   readonly volumeLabel: string;
   readonly pageRange: string;
   readonly textbookPdfPath: string;
-  readonly chinaTextbookPath: string;
-  readonly chinaTextbookUrl: string;
+  readonly freePepBookId?: string;
+  readonly freePepBookTitle?: string;
+  readonly freePepReaderUrl?: string;
+  readonly freePepPdfUrl?: string;
 }
 
 // 3. K12 知识点标签（goralcao/china-skill-taxonomy）
@@ -146,8 +166,10 @@ export interface QuestionItem extends ModularQuestionRecord {
   readonly editionName: string;
   readonly volumeLabel: string;
   readonly pageRange: string;
-  readonly chinaTextbookPath: string;
-  readonly chinaTextbookUrl: string;
+  readonly freePepBookId?: string;
+  readonly freePepBookTitle?: string;
+  readonly freePepReaderUrl?: string;
+  readonly freePepPdfUrl?: string;
   readonly isCustom?: boolean;
   readonly createdBy?: string;
   readonly createdByName?: string;
@@ -225,12 +247,10 @@ export interface ParentSettings {
   readonly dailyGoalCount: 10 | 15 | 20 | 30;
 }
 
-export interface DailyAccuracyPoint {
+export interface DailyAccuracyPoint
+  extends Partial<Readonly<Record<SubjectId, number>>> {
   readonly dateLabel: string;
   readonly dayLabel: string;
-  readonly chinese: number;
-  readonly math: number;
-  readonly english: number;
   readonly overall: number;
   readonly count: number;
 }

@@ -1,0 +1,664 @@
+{
+  "packId": "g5-morality",
+  "grade": 5,
+  "subject": "morality",
+  "editionName": "统编/人教版",
+  "units": {
+    "g5-upper-morality-u1": [
+      {
+        "id": "g5-upper-morality-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《面对成长中的新问题》学习中，围绕“自主选择”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守自主选择要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守自主选择要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（自主选择）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“自主选择”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·自主选择）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（自主选择）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-upper-morality-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《面对成长中的新问题》中的“自主选择”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（自主选择）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（面对成长中的新问题）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（自主选择）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-upper-morality-u2": [
+      {
+        "id": "g5-upper-morality-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《我们是班级的主人》学习中，围绕“民主协商”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守民主协商要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守民主协商要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（民主协商）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“民主协商”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·民主协商）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（民主协商）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-upper-morality-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《我们是班级的主人》中的“民主协商”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（民主协商）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（我们是班级的主人）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（民主协商）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-upper-morality-u3": [
+      {
+        "id": "g5-upper-morality-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《我们的国土 我们的家园》学习中，围绕“版图民族”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守版图民族要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守版图民族要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（版图民族）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“版图民族”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·版图民族）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（版图民族）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-upper-morality-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《我们的国土 我们的家园》中的“版图民族”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（版图民族）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（我们的国土 我们的家园）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（版图民族）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-upper-morality-u4": [
+      {
+        "id": "g5-upper-morality-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《骄人祖先 灿烂文化》学习中，围绕“中华瑰宝”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守中华瑰宝要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守中华瑰宝要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（中华瑰宝）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“中华瑰宝”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·中华瑰宝）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（中华瑰宝）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-upper-morality-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《骄人祖先 灿烂文化》中的“中华瑰宝”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（中华瑰宝）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-upper-morality-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（骄人祖先 灿烂文化）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（中华瑰宝）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-lower-morality-u1": [
+      {
+        "id": "g5-lower-morality-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《我们一家人》学习中，围绕“家风传承”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守家风传承要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守家风传承要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（家风传承）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“家风传承”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·家风传承）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（家风传承）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-lower-morality-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《我们一家人》中的“家风传承”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（家风传承）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（我们一家人）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（家风传承）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-lower-morality-u2": [
+      {
+        "id": "g5-lower-morality-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《公共生活靠大家》学习中，围绕“公益奉献”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守公益奉献要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守公益奉献要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（公益奉献）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“公益奉献”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·公益奉献）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（公益奉献）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-lower-morality-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《公共生活靠大家》中的“公益奉献”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（公益奉献）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（公共生活靠大家）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（公益奉献）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-lower-morality-u3": [
+      {
+        "id": "g5-lower-morality-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《百年追梦 复兴中华》学习中，围绕“近代历史”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守近代历史要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守近代历史要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（近代历史）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“近代历史”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·近代历史）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（近代历史）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-lower-morality-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《百年追梦 复兴中华》中的“近代历史”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（近代历史）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（百年追梦 复兴中华）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（近代历史）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ],
+    "g5-lower-morality-u4": [
+      {
+        "id": "g5-lower-morality-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在《新时代 新征程》学习中，围绕“中国梦”，下列哪种做法最值得提倡？",
+        "options": [
+          "A. 遵守中国梦要求，主动承担力所能及的责任",
+          "B. 只顾自己方便，无视他人和集体感受",
+          "C. 遇到困难就退缩，把责任推给同伴",
+          "D. 表面答应规则，无人监督时随意违反"
+        ],
+        "answer": "A. 遵守中国梦要求，主动承担力所能及的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（中国梦）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "道德与法治强调知行合一，在“中国梦”情境中应自觉守规矩、有担当，故选 A。",
+          "dailyExample": "在学校和家庭生活中把学到的规则落实到日常小事上，就是最好的实践。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断题（5年级·中国梦）：规则和法律不仅约束我们的行为，更是保障每个人合法权益的重要力量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（中国梦）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "规则与法律划定了自由的边界，既规范行为又保护公民正当权益，因此表述正确。",
+          "dailyExample": "就像过马路走斑马线看红绿灯，大家遵守规则才能保证每个人安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "g5-lower-morality-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于5年级《新时代 新征程》中的“中国梦”，下列说法不正确的是？",
+        "options": [
+          "A. 尊重他人与遵守规则有助于建立和谐集体",
+          "B. 法律面前人人平等，未成年人也受法律保护",
+          "C. 只要没有老师或家长看见，就可以不讲诚信",
+          "D. 遇到不法侵害时应学会向家长、老师或公安机关求助"
+        ],
+        "answer": "C. 只要没有老师或家长看见，就可以不讲诚信",
+        "explanation": {
+          "keyPointHint": "本题重点考查【道德修养、集体生活与国情担当】（中国梦）。结合日常生活案例理解诚信、友善、责任与中国式现代化发展。",
+          "stepByStep": "诚信和自律无论是否有人监督都应坚持，选项 C 违背基本道德规范，故选 C。",
+          "dailyExample": "“慎独”是中华传统美德，无人监督时也能守住底线才叫真正成熟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS"
+      },
+      {
+        "id": "g5-lower-morality-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "法治知识填空（新时代 新征程）：我国的根本法是____，它具有最高的法律效力。",
+        "answer": "宪法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【规则意识、宪法与法治观念】（中国梦）。宪法是国家的根本法，权利与义务相统一，遇事学会依法维权。",
+          "stepByStep": "《中华人民共和国宪法》是国家的根本法，是治国安邦的总章程，具有最高法律效力。",
+          "dailyExample": "每年 12 月 4 日是国家宪法日，学校都会开展宪法晨读活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW"
+      }
+    ]
+  }
+}

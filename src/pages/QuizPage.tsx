@@ -33,8 +33,12 @@ export const QuizPage: React.FC<QuizPageProps> = ({ className = '' }) => {
     });
   };
 
+  const activeGrade = currentAccount.parentSettings.lockGrade
+    ? currentAccount.parentSettings.defaultGrade
+    : currentAccount.grade;
+
   if (!activeQuiz) {
-    return <QuizStartPanel className={className} onStart={handleStart} />;
+    return <QuizStartPanel grade={activeGrade} className={className} onStart={handleStart} />;
   }
 
   return <QuizStudio key={activeQuiz.id} quiz={activeQuiz} className={className} />;

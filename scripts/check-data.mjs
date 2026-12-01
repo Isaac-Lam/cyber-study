@@ -6,9 +6,18 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(__dirname, '../src/data');
 const packsDir = path.join(dataDir, 'packs');
 
-const textbookTree = JSON.parse(fs.readFileSync(path.join(dataDir, 'textbookTree.json'), 'utf8'));
-const taxonomy = JSON.parse(fs.readFileSync(path.join(dataDir, 'taxonomy.json'), 'utf8'));
-const packFiles = fs.readdirSync(packsDir).filter((f) => f.endsWith('.json')).sort();
+const VALID_SUBJECTS = new Set([
+  'chinese',
+  'math',
+  'english',
+  'morality',
+  'science',
+  'history',
+  'geography',
+  'biology',
+  'physics',
+  'chemistry',
+]);
 
 const VALID_SVG_PRESETS = new Set([
   'math-clock-3-15',
@@ -27,20 +36,63 @@ const VALID_SVG_PRESETS = new Set([
   'en-fruit-basket',
   'en-zoo-animals',
   'en-classroom-desk',
+  'phy-circuit-series',
+  'bio-plant-cell',
+  'chem-lab-flask',
+  'geo-latitude-zones',
+  'his-dynasty-timeline',
 ]);
+
+const FORBIDDEN_LEGACY_RE = /ChinaTextbook|TapXWorld|广州教科版/;
+
+const textbookTree = JSON.parse(fs.readFileSync(path.join(dataDir, 'textbookTree.json'), 'utf8'));
+const taxonomy = JSON.parse(fs.readFileSync(path.join(dataDir, 'taxonomy.json'), 'utf8'));
+const freepepCatalog = JSON.parse(fs.readFileSync(path.join(dataDir, 'freepepCatalog.json'), 'utf8'));
+const packFiles = fs.readdirSync(packsDir).filter((f) => f.endsWith('.json')).sort();
 
 const errors = [];
 const pushError = (msg) => errors.push(msg);
 
+// Legacy string guard across data files
+for (const file of ['textbookTree.json', 'taxonomy.json', 'freepepCatalog.json']) {
+  const raw = fs.readFileSync(path.join(dataDir, file), 'utf8');
+  if (FORBIDDEN_LEGACY_RE.test(raw)) {
+    pushError(`${file} still contains forbidden legacy reference (ChinaTextbook/TapXWorld/广州教科版)`);
+  }
+}
+
+if (!Array.isArray(freepepCatalog.books) || freepepCatalog.books.length === 0) {
+  pushError('freepepCatalog.json has no books');
+}
+
 // Index all units from textbookTree.json
 const treeUnits = new Map();
+const coveredGrades = new Set();
+const coveredSubjects = new Set();
+
 for (const gradeObj of textbookTree.grades || []) {
+  if (!Number.isInteger(gradeObj.grade) || gradeObj.grade < 1 || gradeObj.grade > 9) {
+    pushError(`Invalid grade in textbookTree.json: ${gradeObj.grade}`);
+  }
+  coveredGrades.add(gradeObj.grade);
+
   for (const [subjKey, subjObj] of Object.entries(gradeObj.subjects || {})) {
+    if (!VALID_SUBJECTS.has(subjKey)) {
+      pushError(`Invalid subject "${subjKey}" in textbookTree.json grade ${gradeObj.grade}`);
+    }
+    coveredSubjects.add(subjKey);
+
     for (const edition of subjObj.editions || []) {
       for (const [semKey, semObj] of Object.entries(edition.semesters || {})) {
+        if (!semObj.freePepBookId || !semObj.freePepReaderUrl?.startsWith('https://book.pep.com.cn/')) {
+          pushError(`g${gradeObj.grade} ${subjKey} ${semKey}: missing valid FreePEP bookId/readerUrl`);
+        }
         for (const unit of semObj.units || []) {
           if (treeUnits.has(unit.id)) {
             pushError(`Duplicate unit ID in textbookTree.json: ${unit.id}`);
+          }
+          if (!unit.freePepBookId || !unit.freePepReaderUrl?.startsWith('https://book.pep.com.cn/')) {
+            pushError(`Unit "${unit.id}" missing valid FreePEP bookId/readerUrl`);
           }
           treeUnits.set(unit.id, {
             ...unit,
@@ -55,6 +107,13 @@ for (const gradeObj of textbookTree.grades || []) {
   }
 }
 
+for (let g = 1; g <= 9; g++) {
+  if (!coveredGrades.has(g)) pushError(`Missing grade ${g} in textbookTree.json`);
+}
+for (const s of VALID_SUBJECTS) {
+  if (!coveredSubjects.has(s)) pushError(`Missing subject "${s}" in textbookTree.json`);
+}
+
 const taxonomyTags = taxonomy.tags || {};
 const seenQuestionIds = new Map();
 let totalQuestions = 0;
@@ -64,7 +123,19 @@ if (packFiles.length === 0) {
 }
 
 for (const file of packFiles) {
-  const pack = JSON.parse(fs.readFileSync(path.join(packsDir, file), 'utf8'));
+  const raw = fs.readFileSync(path.join(packsDir, file), 'utf8');
+  if (FORBIDDEN_LEGACY_RE.test(raw)) {
+    pushError(`${file} still contains forbidden legacy reference (ChinaTextbook/TapXWorld/广州教科版)`);
+  }
+  const pack = JSON.parse(raw);
+
+  if (!VALID_SUBJECTS.has(pack.subject)) {
+    pushError(`${file}: invalid subject "${pack.subject}"`);
+  }
+  if (!Number.isInteger(pack.grade) || pack.grade < 1 || pack.grade > 9) {
+    pushError(`${file}: invalid grade "${pack.grade}"`);
+  }
+
   for (const [unitId, questions] of Object.entries(pack.units || {})) {
     const treeUnit = treeUnits.get(unitId);
     if (!treeUnit) {
@@ -99,6 +170,9 @@ for (const file of packFiles) {
 
       if (q.textbookPdfPath && q.textbookPdfPath !== treeUnit.textbookPdfPath) {
         pushError(`${loc}: textbookPdfPath "${q.textbookPdfPath}" != unit "${treeUnit.textbookPdfPath}"`);
+      }
+      if (!q.freePepBookId || !q.freePepReaderUrl?.startsWith('https://book.pep.com.cn/')) {
+        pushError(`${loc}: missing/invalid freePepBookId or freePepReaderUrl`);
       }
 
       if (q.svgPreset !== undefined && q.svgPreset !== null && q.svgPreset !== '') {
@@ -192,7 +266,7 @@ for (const [unitId, unit] of treeUnits.entries()) {
 }
 
 console.log(
-  `Data check: ${packFiles.length} packs, ${totalQuestions} questions, ${treeUnits.size} units, ${Object.keys(taxonomyTags).length} tags, ${zeroQuestionUnits} zero-question units, ${errors.length} errors.`
+  `Data check: ${packFiles.length} packs, ${totalQuestions} questions, ${treeUnits.size} units, ${Object.keys(taxonomyTags).length} tags, ${freepepCatalog.books.length} FreePEP books, ${zeroQuestionUnits} zero-question units, ${errors.length} errors.`
 );
 
 if (errors.length > 0) {

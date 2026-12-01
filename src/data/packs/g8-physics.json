@@ -1,0 +1,664 @@
+{
+  "packId": "g8-physics",
+  "grade": 8,
+  "subject": "physics",
+  "editionName": "人教版",
+  "units": {
+    "g8-upper-physics-u1": [
+      {
+        "id": "g8-upper-physics-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=2-45",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第1章 机械运动与第2章 声现象）：关于“运动与声现象”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（运动与声现象）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=2-45",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第1章 机械运动与第2章 声现象）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（运动与声现象）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=2-45",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第1章 机械运动与第2章 声现象）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（运动与声现象）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=2-45",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第1章 机械运动与第2章 声现象）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（运动与声现象）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-upper-physics-u2": [
+      {
+        "id": "g8-upper-physics-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=46-71",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第3章 物态变化）：关于“物态变化”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（物态变化）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=46-71",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第3章 物态变化）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（物态变化）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=46-71",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第3章 物态变化）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（物态变化）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=46-71",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第3章 物态变化）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（物态变化）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-upper-physics-u3": [
+      {
+        "id": "g8-upper-physics-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第4章 光现象）：关于“几何光学”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（几何光学）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第4章 光现象）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（几何光学）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第4章 光现象）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（几何光学）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第4章 光现象）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（几何光学）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-upper-physics-u4": [
+      {
+        "id": "g8-upper-physics-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=96-129",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第5章 透镜及其应用与第6章 质量与密度）：关于“凸透镜与密度”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（凸透镜与密度）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=96-129",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第5章 透镜及其应用与第6章 质量与密度）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（凸透镜与密度）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=96-129",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第5章 透镜及其应用与第6章 质量与密度）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（凸透镜与密度）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-upper-physics-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书物理八年级上册.pdf#page=96-129",
+        "freePepBookId": "1341001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001201241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第5章 透镜及其应用与第6章 质量与密度）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（凸透镜与密度）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-lower-physics-u1": [
+      {
+        "id": "g8-lower-physics-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=2-35",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第7章 力与第8章 运动和力）：关于“力与平衡”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（力与平衡）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=2-35",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第7章 力与第8章 运动和力）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（力与平衡）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=2-35",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第7章 力与第8章 运动和力）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（力与平衡）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u1-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=2-35",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第7章 力与第8章 运动和力）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（力与平衡）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-lower-physics-u2": [
+      {
+        "id": "g8-lower-physics-u2-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=36-59",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第9章 压强）：关于“压强计算”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（压强计算）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=36-59",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第9章 压强）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（压强计算）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=36-59",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第9章 压强）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（压强计算）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u2-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=36-59",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第9章 压强）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（压强计算）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-lower-physics-u3": [
+      {
+        "id": "g8-lower-physics-u3-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=60-79",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第10章 浮力）：关于“浮力综合”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（浮力综合）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u3-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=60-79",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第10章 浮力）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（浮力综合）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=60-79",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第10章 浮力）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（浮力综合）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u3-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=60-79",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第10章 浮力）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（浮力综合）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ],
+    "g8-lower-physics-u4": [
+      {
+        "id": "g8-lower-physics-u4-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=80-115",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中物理（8年级·第11章 功和机械能与第12章 简单机械）：关于“功与机械效率”，下列物理规律描述正确的是？",
+        "options": [
+          "A. 声音是由物体振动产生的，真空不能传声",
+          "B. 质量会随着物体位置或形状的改变而改变",
+          "C. 物体不受力时一定会立刻静止下来",
+          "D. 液体的压强只与液体体积有关，与深度无关"
+        ],
+        "answer": "A. 声音是由物体振动产生的，真空不能传声",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（功与机械效率）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "发声体一定在振动，声音传播需要介质；质量是物体固有属性不随位置形状改变。",
+          "dailyExample": "多结合生活电器和实验现象理解公式，物理公式就不再死板！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u4-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=80-115",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "物理判断（第11章 功和机械能与第12章 简单机械）：力的作用是相互的，甲物体对乙物体施力时，乙物体同时对甲物体也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（功与机械效率）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "作用力与反作用力大小相等、方向相反、作用在两个不同物体上，表述正确。",
+          "dailyExample": "滑旱冰时推一下墙壁自己会往后滑，就是力的作用相互性！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=80-115",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "物理计算（第11章 功和机械能与第12章 简单机械）：一个质量为 2 千克的物体，当 g = 10 N/kg 时，它受到的重力 G 是？",
+        "options": [
+          "A. 20 N",
+          "B. 2 N",
+          "C. 5 N",
+          "D. 200 N"
+        ],
+        "answer": "A. 20 N",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（功与机械效率）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "由 G = mg = 2 kg × 10 N/kg = 20 N。",
+          "dailyExample": "物理计算题记得带入国际单位（kg、N、V、Ω、A），结果别漏单位！"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      },
+      {
+        "id": "g8-lower-physics-u4-q4",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=80-115",
+        "freePepBookId": "1341001202241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物理填空（第11章 功和机械能与第12章 简单机械）：光在真空中的传播速度约为 3×10^8 ____（填单位符号 m/s 或 km/h）。",
+        "answer": "m/s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【声光热现象、力学与压强浮力】（功与机械效率）。先画受力分析图，记住 p=F/S、p=ρgh 与阿基米德原理 F浮=G排。",
+          "stepByStep": "光在真空中的速度 c ≈ 3×10^8 m/s，即每秒约 30 万千米。",
+          "dailyExample": "雷雨天先看到闪电后听到雷声，就是因为光速远大于声速。"
+        },
+        "knowledgeTag": "PH-MECH-OPTICS"
+      }
+    ]
+  }
+}

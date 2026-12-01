@@ -358,8 +358,8 @@ export function createAppServer(options = {}) {
 
         const grade =
           body.grade === undefined || body.grade === null ? 3 : parseStrictInt(body.grade);
-        if (!Number.isInteger(grade) || grade < 1 || grade > 6) {
-          sendError(res, 400, '年级必须为 1 至 6 的整数');
+        if (!Number.isInteger(grade) || grade < 1 || grade > 9) {
+          sendError(res, 400, '年级必须为 1 至 9 的整数');
           return;
         }
 
@@ -496,8 +496,8 @@ export function createAppServer(options = {}) {
         let nextGrade = currentGrade;
         if (body.grade !== undefined) {
           const parsedGrade = parseStrictInt(body.grade);
-          if (!Number.isInteger(parsedGrade) || parsedGrade < 1 || parsedGrade > 6) {
-            sendError(res, 400, '年级必须为 1 至 6 的整数');
+          if (!Number.isInteger(parsedGrade) || parsedGrade < 1 || parsedGrade > 9) {
+            sendError(res, 400, '年级必须为 1 至 9 的整数');
             return;
           }
           nextGrade = parsedGrade;
@@ -540,8 +540,8 @@ export function createAppServer(options = {}) {
         let nextGrade = currentGrade;
         if (body.grade !== undefined) {
           const parsedGrade = parseStrictInt(body.grade);
-          if (!Number.isInteger(parsedGrade) || parsedGrade < 1 || parsedGrade > 6) {
-            sendError(res, 400, '年级必须为 1 至 6 的整数');
+          if (!Number.isInteger(parsedGrade) || parsedGrade < 1 || parsedGrade > 9) {
+            sendError(res, 400, '年级必须为 1 至 9 的整数');
             return;
           }
           nextGrade = parsedGrade;
@@ -824,7 +824,7 @@ export function createAppServer(options = {}) {
           `INSERT INTO custom_questions (
              id, created_by, created_by_name, is_public, grade, semester, subject,
              unit_id, unit_title, edition_name, volume_label, page_range,
-             textbook_pdf_path, china_textbook_path, china_textbook_url,
+             textbook_pdf_path, freepep_book_id, freepep_reader_url,
              difficulty, type, stem, options_json, answer, accepted_answers_json,
              explanation_json, knowledge_tag,
              image_url, image_caption, svg_preset, audio_url, listening_text, speaking_target, speaking_phonetic,
@@ -859,8 +859,8 @@ export function createAppServer(options = {}) {
               item.volume_label,
               item.page_range,
               item.textbook_pdf_path,
-              item.china_textbook_path,
-              item.china_textbook_url,
+              item.freepep_book_id,
+              item.freepep_reader_url,
               item.difficulty,
               item.type,
               item.stem,
@@ -941,7 +941,7 @@ export function createAppServer(options = {}) {
             `UPDATE custom_questions
              SET is_public = ?, grade = ?, semester = ?, subject = ?,
                  unit_id = ?, unit_title = ?, edition_name = ?, volume_label = ?, page_range = ?,
-                 textbook_pdf_path = ?, china_textbook_path = ?, china_textbook_url = ?,
+                 textbook_pdf_path = ?, freepep_book_id = ?, freepep_reader_url = ?,
                  difficulty = ?, type = ?, stem = ?, options_json = ?, answer = ?,
                  accepted_answers_json = ?, explanation_json = ?, knowledge_tag = ?,
                  image_url = ?, image_caption = ?, svg_preset = ?, audio_url = ?,
@@ -959,8 +959,8 @@ export function createAppServer(options = {}) {
             d.volume_label,
             d.page_range,
             d.textbook_pdf_path,
-            d.china_textbook_path,
-            d.china_textbook_url,
+            d.freepep_book_id,
+            d.freepep_reader_url,
             d.difficulty,
             d.type,
             d.stem,
@@ -1152,8 +1152,8 @@ export function createAppServer(options = {}) {
         let nextGrade = Number(target.grade);
         if (body.grade !== undefined) {
           const g = parseStrictInt(body.grade);
-          if (!Number.isInteger(g) || g < 1 || g > 6) {
-            sendError(res, 400, '年级必须为 1 至 6 的整数');
+          if (!Number.isInteger(g) || g < 1 || g > 9) {
+            sendError(res, 400, '年级必须为 1 至 9 的整数');
             return;
           }
           nextGrade = g;

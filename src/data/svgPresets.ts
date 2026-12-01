@@ -1,6 +1,8 @@
+import type { SubjectId } from '../types/study';
+
 export interface SvgPresetMeta {
   readonly id: string;
-  readonly subject: 'math' | 'chinese' | 'english';
+  readonly subject: SubjectId;
   readonly label: string;
   readonly description: string;
   readonly svg: string;
@@ -198,6 +200,76 @@ const EN_CLASSROOM_DESK = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 
   <text x="130" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#1E2220">Book &amp; Pencil on the Desk</text>
 </svg>`;
 
+const PHY_CIRCUIT_SERIES = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" fill="none">
+  <rect x="8" y="8" width="264" height="164" rx="8" fill="#FAF7F0" stroke="#DFD9CE" stroke-width="1.5"/>
+  <rect x="52" y="42" width="176" height="92" rx="4" stroke="#1E2220" stroke-width="2" fill="none"/>
+  <rect x="44" y="76" width="16" height="24" fill="#FAF7F0"/>
+  <line x1="42" y1="82" x2="62" y2="82" stroke="#C84B31" stroke-width="3"/>
+  <line x1="47" y1="92" x2="57" y2="92" stroke="#1E2220" stroke-width="2.5"/>
+  <rect x="116" y="32" width="48" height="20" fill="#FAF7F0"/>
+  <line x1="120" y1="42" x2="132" y2="42" stroke="#1E2220" stroke-width="2"/>
+  <line x1="132" y1="42" x2="150" y2="32" stroke="#C84B31" stroke-width="2.5"/>
+  <circle cx="152" cy="42" r="2.5" fill="#1E2220"/>
+  <circle cx="110" cy="134" r="14" fill="#FBF3CE" stroke="#2A5C45" stroke-width="2"/>
+  <line x1="101" y1="125" x2="119" y2="143" stroke="#2A5C45" stroke-width="1.8"/>
+  <line x1="119" y1="125" x2="101" y2="143" stroke="#2A5C45" stroke-width="1.8"/>
+  <circle cx="176" cy="134" r="14" fill="#FBF3CE" stroke="#2A5C45" stroke-width="2"/>
+  <line x1="167" y1="125" x2="185" y2="143" stroke="#2A5C45" stroke-width="1.8"/>
+  <line x1="185" y1="125" x2="167" y2="143" stroke="#2A5C45" stroke-width="1.8"/>
+  <text x="140" y="25" text-anchor="middle" font-size="11" font-weight="700" fill="#C84B31">开关 S</text>
+  <text x="110" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#2A5C45">L1</text>
+  <text x="176" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#2A5C45">L2</text>
+  <text x="32" y="92" text-anchor="end" font-size="11" font-weight="700" fill="#1E2220">电源</text>
+</svg>`;
+
+const BIO_PLANT_CELL = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" fill="none">
+  <rect x="8" y="8" width="264" height="164" rx="8" fill="#FAF7F0" stroke="#DFD9CE" stroke-width="1.5"/>
+  <polygon points="64,40 216,40 236,90 216,140 64,140 44,90" fill="#EAF2ED" stroke="#2A5C45" stroke-width="3"/>
+  <polygon points="70,47 210,47 228,90 210,133 70,133 52,90" fill="#FFFFFF" stroke="#2A5C45" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <ellipse cx="122" cy="90" rx="44" ry="26" fill="#E6F2EC" stroke="#2A5C45" stroke-width="1.5"/>
+  <circle cx="182" cy="84" r="18" fill="#FCECE8" stroke="#C84B31" stroke-width="2"/>
+  <ellipse cx="96" cy="64" rx="10" ry="5" fill="#2E7D5B"/>
+  <ellipse cx="164" cy="116" rx="10" ry="5" fill="#2E7D5B"/>
+  <text x="122" y="94" text-anchor="middle" font-size="11" font-weight="700" fill="#2A5C45">液泡</text>
+  <text x="182" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#C84B31">细胞核</text>
+  <text x="140" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#1E2220">植物细胞结构：细胞壁 · 液泡 · 细胞核 · 叶绿体</text>
+</svg>`;
+
+const CHEM_LAB_FLASK = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" fill="none">
+  <rect x="8" y="8" width="244" height="164" rx="8" fill="#FAF7F0" stroke="#DFD9CE" stroke-width="1.5"/>
+  <path d="M114 34 H146 V64 L182 132 A8 8 0 0 1 175 144 H85 A8 8 0 0 1 78 132 L114 64 Z" fill="#FFFFFF" stroke="#1E2220" stroke-width="2.2"/>
+  <path d="M90 112 H170 L180 132 A6 6 0 0 1 174 141 H86 A6 6 0 0 1 80 132 Z" fill="#EAF2ED" stroke="#2A5C45" stroke-width="1.5"/>
+  <circle cx="116" cy="126" r="3" fill="#2A5C45"/><circle cx="136" cy="118" r="2.5" fill="#2A5C45"/><circle cx="148" cy="129" r="3.5" fill="#C84B31"/>
+  <path d="M124 34 V24 H194 V76" stroke="#C84B31" stroke-width="2" fill="none"/>
+  <text x="130" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#2A5C45">锥形瓶气体发生装置示意图</text>
+</svg>`;
+
+const GEO_LATITUDE_ZONES = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" fill="none">
+  <rect x="8" y="8" width="244" height="164" rx="8" fill="#FAF7F0" stroke="#DFD9CE" stroke-width="1.5"/>
+  <circle cx="116" cy="88" r="58" fill="#EAF2ED" stroke="#1E2220" stroke-width="2"/>
+  <line x1="58" y1="88" x2="174" y2="88" stroke="#C84B31" stroke-width="2"/>
+  <line x1="64" y1="64" x2="168" y2="64" stroke="#2A5C45" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <line x1="64" y1="112" x2="168" y2="112" stroke="#2A5C45" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <line x1="88" y1="38" x2="144" y2="38" stroke="#6B6A65" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="88" y1="138" x2="144" y2="138" stroke="#6B6A65" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="184" y="92" font-size="11" font-weight="700" fill="#C84B31">0° 赤道</text>
+  <text x="184" y="68" font-size="10" font-weight="600" fill="#2A5C45">23.5°N</text>
+  <text x="184" y="116" font-size="10" font-weight="600" fill="#2A5C45">23.5°S</text>
+  <text x="130" y="164" text-anchor="middle" font-size="11" font-weight="600" fill="#1E2220">地球五带与重要纬线分布</text>
+</svg>`;
+
+const HIS_DYNASTY_TIMELINE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" fill="none">
+  <rect x="8" y="8" width="304" height="134" rx="8" fill="#FAF7F0" stroke="#DFD9CE" stroke-width="1.5"/>
+  <line x1="28" y1="78" x2="290" y2="78" stroke="#1E2220" stroke-width="2.5"/>
+  <polygon points="290,73 300,78 290,83" fill="#1E2220"/>
+  <circle cx="52" cy="78" r="5" fill="#C84B31"/><text x="52" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1E2220">秦</text><text x="52" y="100" text-anchor="middle" font-size="9" fill="#6B6A65">前221</text>
+  <circle cx="106" cy="78" r="5" fill="#2A5C45"/><text x="106" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1E2220">汉</text><text x="106" y="100" text-anchor="middle" font-size="9" fill="#6B6A65">前202</text>
+  <circle cx="160" cy="78" r="5" fill="#2A5C45"/><text x="160" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1E2220">唐</text><text x="160" y="100" text-anchor="middle" font-size="9" fill="#6B6A65">618</text>
+  <circle cx="214" cy="78" r="5" fill="#2A5C45"/><text x="214" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1E2220">宋</text><text x="214" y="100" text-anchor="middle" font-size="9" fill="#6B6A65">960</text>
+  <circle cx="268" cy="78" r="5" fill="#C84B31"/><text x="268" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1E2220">明清</text><text x="268" y="100" text-anchor="middle" font-size="9" fill="#6B6A65">1368</text>
+  <text x="160" y="126" text-anchor="middle" font-size="11" font-weight="600" fill="#2A5C45">中国古代主要朝代更替时间轴</text>
+</svg>`;
+
 export const ALL_SVG_PRESETS: readonly SvgPresetMeta[] = [
   { id: 'math-clock-3-15', subject: 'math', label: '钟面 3:15', description: '时针过3、分针指3的钟面示意图', svg: MATH_CLOCK_3_15 },
   { id: 'math-clock-8-30', subject: 'math', label: '钟面 8:30', description: '时针在8和9之间、分针指6的钟面', svg: MATH_CLOCK_8_30 },
@@ -215,6 +287,11 @@ export const ALL_SVG_PRESETS: readonly SvgPresetMeta[] = [
   { id: 'en-fruit-basket', subject: 'english', label: '水果篮', description: '苹果、橙子与梨的水果篮插画', svg: EN_FRUIT_BASKET },
   { id: 'en-zoo-animals', subject: 'english', label: '动物园', description: '大熊猫 Panda 与长颈鹿 Giraffe', svg: EN_ZOO_ANIMALS },
   { id: 'en-classroom-desk', subject: 'english', label: '课桌文具', description: '课桌上的书本 Book 与铅笔 Pencil', svg: EN_CLASSROOM_DESK },
+  { id: 'phy-circuit-series', subject: 'physics', label: '串联电路图', description: '电源、开关 S 与灯泡 L1、L2 串联电路', svg: PHY_CIRCUIT_SERIES },
+  { id: 'bio-plant-cell', subject: 'biology', label: '植物细胞', description: '细胞壁、液泡、细胞核与叶绿体结构图', svg: BIO_PLANT_CELL },
+  { id: 'chem-lab-flask', subject: 'chemistry', label: '锥形瓶装置', description: '实验室气体发生锥形瓶与导管示意图', svg: CHEM_LAB_FLASK },
+  { id: 'geo-latitude-zones', subject: 'geography', label: '地球五带纬线', description: '赤道与南北回归线、五带分布示意图', svg: GEO_LATITUDE_ZONES },
+  { id: 'his-dynasty-timeline', subject: 'history', label: '朝代时间轴', description: '秦汉唐宋明清朝代更替时间轴', svg: HIS_DYNASTY_TIMELINE },
 ];
 
 const SVG_PRESET_MAP = new Map<string, SvgPresetMeta>(
