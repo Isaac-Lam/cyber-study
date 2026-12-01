@@ -8,14 +8,17 @@ import {
   Filter,
   Printer,
   RotateCcw,
+  Shuffle,
   Tag,
 } from 'lucide-react';
 import { ALL_SUBJECT_IDS, SUBJECT_EDITIONS } from '../data/curriculumData';
 import { getKnowledgeTagLabel } from '../data/taxonomy';
+import { ensureGradePacksLoaded } from '../data/questionBank';
+import { createSimilarQuestionLookup } from '../utils/similarQuestions';
 import { useStudy } from '../context/StudyContext';
 import { TextbookMetaBadge } from '../components/TextbookMetaBadge';
 import { ThreeStepExplanation } from '../components/ThreeStepExplanation';
-import type { SubjectId } from '../types/study';
+import type { QuestionItem, SubjectId } from '../types/study';
 
 export interface MistakesPageProps {
   readonly className?: string;
@@ -29,7 +32,7 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
 }) => {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const { currentAccount, startMistakeRetryQuiz, markMistakeMastered } =
+  const { currentAccount, customQuestions, startCustomQuiz, startMistakeRetryQuiz, markMistakeMastered } =
     useStudy();
 
   const [subjectFilter, setSubjectFilter] = useState<SubjectFilter>('all');
@@ -40,6 +43,7 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
   const [countFilter, setCountFilter] = useState<ErrorCountFilter>('all');
   const [hideAnswers, setHideAnswers] = useState<boolean>(false);
   const [revealedIds, setRevealedIds] = useState<readonly string[]>([]);
+  const [builtinQuestions, setBuiltinQuestions] = useState<readonly QuestionItem[]>([]);
 
   const handleToggleSelfTestMode = () => {
     setHideAnswers((prev) => {
@@ -121,6 +125,34 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
     tagFilter,
     countFilter,
   ]);
+
+  const mistakeGrades = useMemo(
+    () => [...new Set(currentAccount.mistakes.map((entry) => entry.question.grade))],
+    [currentAccount.mistakes]
+  );
+
+  useEffect(() => {
+    let cancelled = false;
+    void Promise.all(mistakeGrades.map((grade) =>
+      ensureGradePacksLoaded(grade).catch(() => [])
+    )).then((packs) => {
+      if (!cancelled) setBuiltinQuestions(packs.flat());
+    });
+    return () => { cancelled = true; };
+  }, [mistakeGrades]);
+
+  const attemptedIds = useMemo(() => {
+    const ids = new Set(currentAccount.mistakes.map((entry) => entry.questionId));
+    for (const record of currentAccount.records) {
+      for (const item of record.items) ids.add(item.question.id);
+    }
+    return ids;
+  }, [currentAccount.records, currentAccount.mistakes]);
+
+  const getSimilarQuestions = useMemo(
+    () => createSimilarQuestionLookup([...builtinQuestions, ...customQuestions], attemptedIds),
+    [builtinQuestions, customQuestions, attemptedIds]
+  );
 
   const handleSelectTag = (code: string) => {
     setTagFilter(code);
@@ -383,6 +415,7 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
         <div className="space-y-4">
           {filteredMistakes.map((entry) => {
             const q = entry.question;
+            const alternatives = getSimilarQuestions(q);
             return (
               <article
                 key={entry.questionId}
@@ -400,7 +433,7 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
                     </span>
                   </div>
 
-                  <div className="flex items-center gap-2 no-print">
+                  <div className="flex flex-wrap items-center gap-2 no-print">
                     <button
                       type="button"
                       onClick={() => {
@@ -412,6 +445,19 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
                       <RotateCcw className="h-3.5 w-3.5" strokeWidth={1.5} />
                       重练本题
                     </button>
+                    {alternatives.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const alternative = alternatives[Math.floor(Math.random() * alternatives.length)];
+                          if (startCustomQuiz([alternative])) navigate('/quiz');
+                        }}
+                        className="stationery-btn-outline inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold"
+                      >
+                        <Shuffle className="h-3.5 w-3.5" strokeWidth={1.5} />
+                        换一道同类题
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={() => markMistakeMastered(entry.questionId)}
