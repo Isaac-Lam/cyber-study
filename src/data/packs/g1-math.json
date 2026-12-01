@@ -316,20 +316,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
       },
       {
-        "id": "thl529-1mu-5",
+        "id": "original-g1-upper-math-u2-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "5 + 0 =（  ）",
+        "stem": "印章盒里有4颗小星章，分给同桌1颗。盒里还有几颗？",
         "options": [
-          "A. 0",
-          "B. 5",
-          "C. 50"
+          "A. 2",
+          "B. 3",
+          "C. 5"
         ],
-        "answer": "B. 5",
+        "answer": "B. 3",
         "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "任何数加0还等于它本身，所以5+0=5。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+          "keyPointHint": "画一个点代表一件东西，添上或划去后再点数。",
+          "stepByStep": "从四颗里拿走一颗，数余下的三颗。",
+          "dailyExample": "把五个小盒子摆成一排，盖住其中几个，看看还能看见几个。"
         },
         "knowledgeTag": "MA-NUM-CALC20",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
@@ -517,104 +517,104 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
       },
       {
-        "id": "thl529-1mu-2",
+        "id": "original-g1-upper-math-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "9 - 5 =（  ）",
+        "stem": "纸树有6片绿叶，再贴2片黄叶。现在共有几片叶子？",
         "options": [
-          "A. 3",
+          "A. 8",
           "B. 4",
-          "C. 5"
-        ],
-        "answer": "B. 4",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "9减5等于4。可以从9开始往前数5个数：8、7、6、5、4。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
-        "freePepBookId": "1221001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
-      },
-      {
-        "id": "thl529-1mu-4",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "10 - 3 =（  ）",
-        "options": [
-          "A. 6",
-          "B. 7",
-          "C. 8"
-        ],
-        "answer": "B. 7",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "10减3等于7。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
-        "freePepBookId": "1221001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
-      },
-      {
-        "id": "thl529-1mu-6",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "8 - 8 =（  ）",
-        "options": [
-          "A. 0",
-          "B. 1",
-          "C. 8"
-        ],
-        "answer": "A. 0",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "相同的两个数相减等于0，所以8-8=0。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
-        "freePepBookId": "1221001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
-      },
-      {
-        "id": "thl529-1mu-8",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "7 -（  ）= 2",
-        "options": [
-          "A. 4",
-          "B. 5",
-          "C. 6"
-        ],
-        "answer": "B. 5",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "7 - 2 = 5，所以括号里应填5。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
-        "freePepBookId": "1221001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
-      },
-      {
-        "id": "thl529-1mu-28",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "树上有8只小鸟，飞走了3只，又飞来了2只，现在有（  ）只。",
-        "options": [
-          "A. 5",
-          "B. 7",
           "C. 9"
         ],
-        "answer": "B. 7",
+        "answer": "A. 8",
         "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "8 - 3 + 2 = 7，现在树上有7只小鸟。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+          "keyPointHint": "先找出发生了哪几次数量变化，再按先后顺序算。",
+          "stepByStep": "从6接着数两下，得到8。",
+          "dailyExample": "用两种颜色的瓶盖表示先来和后来的人，数完再写算式。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-g1-upper-math-u3-02",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "九面小旗中有四面是红色，其余都是蓝色。蓝旗有几面？",
+        "options": [
+          "A. 4",
+          "B. 6",
+          "C. 5"
+        ],
+        "answer": "C. 5",
+        "explanation": {
+          "keyPointHint": "先找出发生了哪几次数量变化，再按先后顺序算。",
+          "stepByStep": "九面里去掉四面红旗，还剩五面。",
+          "dailyExample": "用两种颜色的瓶盖表示先来和后来的人，数完再写算式。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-g1-upper-math-u3-03",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一辆玩具火车有3节绿车厢、2节白车厢、4节黄车厢。共有几节？",
+        "options": [
+          "A. 7",
+          "B. 8",
+          "C. 9"
+        ],
+        "answer": "C. 9",
+        "explanation": {
+          "keyPointHint": "先找出发生了哪几次数量变化，再按先后顺序算。",
+          "stepByStep": "先把绿、白车厢合成5节，加4节是9节。",
+          "dailyExample": "用两种颜色的瓶盖表示先来和后来的人，数完再写算式。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-g1-upper-math-u3-04",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "拼图袋里原有8块，拿出3块试拼，又放回1块。袋里现在有几块？",
+        "options": [
+          "A. 4",
+          "B. 6",
+          "C. 5"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "先找出发生了哪几次数量变化，再按先后顺序算。",
+          "stepByStep": "拿出后还剩5块，放回一块变为6块。",
+          "dailyExample": "用两种颜色的瓶盖表示先来和后来的人，数完再写算式。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-g1-upper-math-u3-05",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小鱼缸里原有几条鱼？添了2条、又送走1条后，正好有7条。",
+        "options": [
+          "A. 7",
+          "B. 6",
+          "C. 8"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "先找出发生了哪几次数量变化，再按先后顺序算。",
+          "stepByStep": "倒着想，送走前有8条，添鱼前有6条。",
+          "dailyExample": "用两种颜色的瓶盖表示先来和后来的人，数完再写算式。"
         },
         "knowledgeTag": "MA-NUM-CALC20",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
@@ -1736,83 +1736,83 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-1",
+        "id": "original-g1-lower-math-u2-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "15 - 8 =（  ）",
-        "options": [
-          "A. 6",
-          "B. 7",
-          "C. 8"
-        ],
-        "answer": "B. 7",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "15-8，用破十法：15分成10和5，10-8=2，2+5=7。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
-        "freePepBookId": "1221001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
-      },
-      {
-        "id": "thl529-1ml-2",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "13 - 6 =（  ）",
-        "options": [
-          "A. 7",
-          "B. 8",
-          "C. 9"
-        ],
-        "answer": "A. 7",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "13-6，用破十法：13分成10和3，10-6=4，4+3=7。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
-        "freePepBookId": "1221001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
-      },
-      {
-        "id": "thl529-1ml-3",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "16 - 9 =（  ）",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7"
-        ],
-        "answer": "C. 7",
-        "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "16-9，用破十法：16分成10和6，10-9=1，1+6=7。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
-        },
-        "knowledgeTag": "MA-NUM-CALC20",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
-        "freePepBookId": "1221001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
-      },
-      {
-        "id": "thl529-1ml-5",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "停车场原来有15辆车，开走了6辆，还剩（  ）辆。",
+        "stem": "纸盘上有14个草莓图案，贴纸盖住其中5个。还露出几个？",
         "options": [
           "A. 9",
-          "B. 10",
-          "C. 11"
+          "B. 8",
+          "C. 10"
         ],
         "answer": "A. 9",
         "explanation": {
-          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
-          "stepByStep": "15 - 6 = 9，还剩9辆车。",
-          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+          "keyPointHint": "个位不够减时，可以先拆开一个十再减。",
+          "stepByStep": "先盖住4个剩10个，再盖1个剩9个。",
+          "dailyExample": "把十根小棒捆成一束，零散的小棒不够拿时就拆开一束。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-g1-lower-math-u2-02",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "17位小演员中已有9位登台，还有几位在等候？",
+        "options": [
+          "A. 8",
+          "B. 7",
+          "C. 9"
+        ],
+        "answer": "A. 8",
+        "explanation": {
+          "keyPointHint": "个位不够减时，可以先拆开一个十再减。",
+          "stepByStep": "从9数到17还要8步，所以还有8人。",
+          "dailyExample": "把十根小棒捆成一束，零散的小棒不够拿时就拆开一束。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-g1-lower-math-u2-03",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "两排一共有12个花盆，后排有7个，前排有几个？",
+        "options": [
+          "A. 5",
+          "B. 4",
+          "C. 6"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "个位不够减时，可以先拆开一个十再减。",
+          "stepByStep": "想7加几等于12，7加5等于12。",
+          "dailyExample": "把十根小棒捆成一束，零散的小棒不够拿时就拆开一束。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-g1-lower-math-u2-04",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "原有16张空白明信片，写完一批后还剩7张。这一批写了几张？",
+        "options": [
+          "A. 8",
+          "B. 7",
+          "C. 9"
+        ],
+        "answer": "C. 9",
+        "explanation": {
+          "keyPointHint": "个位不够减时，可以先拆开一个十再减。",
+          "stepByStep": "从总数16里减去还没写的7张，得到9张。",
+          "dailyExample": "把十根小棒捆成一束，零散的小棒不够拿时就拆开一束。"
         },
         "knowledgeTag": "MA-NUM-CALC20",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
@@ -2600,20 +2600,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-15",
+        "id": "original-g1-lower-math-u7-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "1元 =（  ）角。",
+        "stem": "一个纸风车标价1元6角，标价一共是多少角？",
         "options": [
-          "A. 1",
-          "B. 10",
-          "C. 100"
+          "A. 7",
+          "B. 16",
+          "C. 61"
         ],
-        "answer": "B. 10",
+        "answer": "B. 16",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "1元等于10角。",
-          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+          "keyPointHint": "先把价钱换成同一种单位，再决定加还是减。",
+          "stepByStep": "一元换成10角，加上6角是16角。",
+          "dailyExample": "收银时可以用不同硬币凑同一个价钱，再检查总角数。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
@@ -2621,20 +2621,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-16",
+        "id": "original-g1-lower-math-u7-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "1角 =（  ）分。",
+        "stem": "买书签要9角，已经掏出一枚5角硬币，还差几角？",
         "options": [
-          "A. 1",
-          "B. 10",
-          "C. 100"
+          "A. 5",
+          "B. 4",
+          "C. 14"
         ],
-        "answer": "B. 10",
+        "answer": "B. 4",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "1角等于10分。",
-          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+          "keyPointHint": "先把价钱换成同一种单位，再决定加还是减。",
+          "stepByStep": "从5角添到9角，还需要4角。",
+          "dailyExample": "收银时可以用不同硬币凑同一个价钱，再检查总角数。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
@@ -2642,20 +2642,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-18",
+        "id": "original-g1-lower-math-u7-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "小明有1元钱，买一块橡皮用了3角，还剩（  ）。",
+        "stem": "一张贴画8角，一张彩纸7角，一共要付多少角？",
         "options": [
-          "A. 5角",
-          "B. 7角",
-          "C. 3角"
+          "A. 15",
+          "B. 16",
+          "C. 1"
         ],
-        "answer": "B. 7角",
+        "answer": "A. 15",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "1元=10角，10角-3角=7角。",
-          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+          "keyPointHint": "先把价钱换成同一种单位，再决定加还是减。",
+          "stepByStep": "两样东西都按角标价，直接把8和7相加。",
+          "dailyExample": "收银时可以用不同硬币凑同一个价钱，再检查总角数。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
@@ -2663,20 +2663,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-19",
+        "id": "original-g1-lower-math-u7-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一支铅笔5角，买2支铅笔需要（  ）。",
+        "stem": "拿3元买2元4角的彩带，应找回几角？",
         "options": [
-          "A. 5角",
-          "B. 1元",
-          "C. 2元"
+          "A. 4",
+          "B. 16",
+          "C. 6"
         ],
-        "answer": "B. 1元",
+        "answer": "C. 6",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "5角+5角=10角=1元。",
-          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+          "keyPointHint": "先把价钱换成同一种单位，再决定加还是减。",
+          "stepByStep": "把3元换成30角，30减24等于6。",
+          "dailyExample": "收银时可以用不同硬币凑同一个价钱，再检查总角数。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
@@ -2684,20 +2684,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-20",
+        "id": "original-g1-lower-math-u7-05",
         "type": "single",
         "difficulty": "standard",
-        "stem": "下面哪种付钱方法正好是8角？（  ）",
+        "stem": "小南有两枚1元和三枚2角的硬币，共有几角？",
         "options": [
-          "A. 1个5角和2个1角",
-          "B. 1个5角和3个1角",
-          "C. 2个5角"
+          "A. 26",
+          "B. 23",
+          "C. 8"
         ],
-        "answer": "B. 1个5角和3个1角",
+        "answer": "A. 26",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "A是5+2=7角，B是5+3=8角，C是5+5=10角。所以B正好是8角。",
-          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+          "keyPointHint": "先把价钱换成同一种单位，再决定加还是减。",
+          "stepByStep": "两枚1元合20角，三枚2角合6角。",
+          "dailyExample": "收银时可以用不同硬币凑同一个价钱，再检查总角数。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
@@ -2705,20 +2705,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       },
       {
-        "id": "thl529-1ml-26",
+        "id": "original-g1-lower-math-u7-06",
         "type": "single",
         "difficulty": "standard",
-        "stem": "小华有2元钱，买了一个练习本花了1元2角，还剩（  ）。",
+        "stem": "文具摊上两支相同的粉笔共8角。买一支并付1元，应找回几角？",
         "options": [
-          "A. 6角",
-          "B. 8角",
-          "C. 1元8角"
+          "A. 4",
+          "B. 2",
+          "C. 6"
         ],
-        "answer": "B. 8角",
+        "answer": "C. 6",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "2元=20角，1元2角=12角，20角-12角=8角。",
-          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+          "keyPointHint": "先把价钱换成同一种单位，再决定加还是减。",
+          "stepByStep": "一支是4角，付10角找6角。",
+          "dailyExample": "收银时可以用不同硬币凑同一个价钱，再检查总角数。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",

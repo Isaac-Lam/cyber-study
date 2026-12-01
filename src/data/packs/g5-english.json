@@ -65,20 +65,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5eu-2",
+        "id": "original-g5-upper-english-u1-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "What does she look like? — She is tall and _______.",
+        "stem": "Our new monitor always puts each book back in its place. Which word best describes our monitor?",
         "options": [
-          "A. thin",
-          "B. funny",
-          "C. kind"
+          "A. tidy",
+          "B. thirsty",
+          "C. sleepy"
         ],
-        "answer": "A. thin",
+        "answer": "A. tidy",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "look like问外貌，tall和thin都是描述外貌的词；funny和kind描述性格。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "从人物做的事找线索，选能准确描述这种表现的形容词。",
+          "stepByStep": "班长总把每本书放回原位，可以用 tidy（爱整洁的）来形容。题中没有说班长口渴或犯困。",
+          "dailyExample": "介绍同学时，给出一个行动作为形容词的依据。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
@@ -86,20 +86,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       },
       {
-        "id": "thl529-5eu-21",
+        "id": "original-g5-upper-english-u1-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "— What's he like? — He's ____.",
+        "stem": "Kai helps the new pupil carry her books. Which word fits Kai here?",
         "options": [
-          "A. tall and kind",
-          "B. a teacher",
-          "C. from China"
+          "A. cloudy",
+          "B. helpful",
+          "C. salty"
         ],
-        "answer": "A. tall and kind",
+        "answer": "B. helpful",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "What's he like问的是外貌或性格特征。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "从人物做的事找线索，选能准确描述这种表现的形容词。",
+          "stepByStep": "主动帮助别人体现 helpful，不是天气或味道。",
+          "dailyExample": "介绍同学时，给出一个行动作为形容词的依据。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
@@ -163,20 +163,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5eu-9",
+        "id": "original-g5-upper-english-u2-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "What do you have on Fridays? — _______",
+        "stem": "The answer is “On Wednesday.” Which question fits?",
         "options": [
-          "A. I have PE and English class.",
-          "B. I have a hamburger and a carrot.",
-          "C. My favourite food is ice cream."
+          "A. Who runs art club?",
+          "B. When do you have art club?",
+          "C. Where is the art room?"
         ],
-        "answer": "A. I have PE and English class.",
+        "answer": "B. When do you have art club?",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "问的是星期五有什么课，应该回答课程名称。",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "先看是在问哪一天、哪一节课，还是在问某件事是否发生。",
+          "stepByStep": "回答给出星期几，须用问时间的问题。",
+          "dailyExample": "借助一周的课程表，一人提问，另一人只回答被问到的信息。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
@@ -184,20 +184,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       },
       {
-        "id": "thl529-5eu-29",
+        "id": "original-g5-upper-english-u2-02",
         "type": "single",
         "difficulty": "standard",
-        "stem": "— Do you often read books? — ____.",
+        "stem": "Tim asks, “Do we have science on Friday?” 课程表显示周五有科学。怎样回答？",
         "options": [
-          "A. Yes, I am.",
-          "B. Yes, I do.",
-          "C. No, I am not."
+          "A. Yes, we are.",
+          "B. On the desk.",
+          "C. Yes, we do."
         ],
-        "answer": "B. Yes, I do.",
+        "answer": "C. Yes, we do.",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "Do you提问用Yes, I do.回答。",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "先看是在问哪一天、哪一节课，还是在问某件事是否发生。",
+          "stepByStep": "以 Do we 开头的一般疑问句肯定简答为 Yes, we do。",
+          "dailyExample": "借助一周的课程表，一人提问，另一人只回答被问到的信息。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
@@ -265,20 +265,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5eu-10",
+        "id": "original-g5-upper-english-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "_______ — A hamburger, please.",
+        "stem": "The waiter asks, “What would you like to drink?” Which reply names a drink?",
         "options": [
-          "A. Do you have a sandwich?",
-          "B. What would you like to eat?",
-          "C. What would you like to drink?"
+          "A. Two carrots, please.",
+          "B. A rice cake, please.",
+          "C. Warm milk, please."
         ],
-        "answer": "B. What would you like to eat?",
+        "answer": "C. Warm milk, please.",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "回答是汉堡（食物），所以问句应该是\"你想吃什么？\"",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "读菜单对话时先辨别对方问的是喜好、数量还是食物种类。",
+          "stepByStep": "milk 是饮品，carrots 和 rice cake 是食物。",
+          "dailyExample": "给同桌一张菜单，只通过提问确定他的点餐内容。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
@@ -286,20 +286,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       },
       {
-        "id": "thl529-5eu-12",
+        "id": "original-g5-upper-english-u3-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "Why do you like ice cream? — _______",
+        "stem": "答句是“Two bowls, please.” 服务员刚才最可能问了什么？",
         "options": [
-          "A. It is sweet.",
-          "B. It is too hot.",
-          "C. They are sour."
+          "A. How hot are the noodles?",
+          "B. How many bowls of noodles would you like?",
+          "C. Which table is yours?"
         ],
-        "answer": "A. It is sweet.",
+        "answer": "B. How many bowls of noodles would you like?",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "问为什么喜欢冰淇淋，因为它是甜的，这是合理的原因。",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "读菜单对话时先辨别对方问的是喜好、数量还是食物种类。",
+          "stepByStep": "Two bowls 说明数量和计量单位，应用 How many bowls 提问。",
+          "dailyExample": "给同桌一张菜单，只通过提问确定他的点餐内容。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
@@ -307,20 +307,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       },
       {
-        "id": "thl529-5eu-25",
+        "id": "original-g5-upper-english-u3-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "— What's your favourite food? — I like ____ best.",
+        "stem": "A cook asks, “Would you like some onions in your soup?” 如果不想加，哪句礼貌又切题？",
         "options": [
-          "A. swim",
-          "B. noodles",
-          "C. read"
+          "A. It costs ten yuan.",
+          "B. There are three cooks.",
+          "C. No, thank you."
         ],
-        "answer": "B. noodles",
+        "answer": "C. No, thank you.",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "问最喜欢的食物，只有noodles是食物。",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "读菜单对话时先辨别对方问的是喜好、数量还是食物种类。",
+          "stepByStep": "征询是否想要某物，可以用 No, thank you 礼貌拒绝。",
+          "dailyExample": "给同桌一张菜单，只通过提问确定他的点餐内容。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
@@ -389,20 +389,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5eu-11",
+        "id": "original-g5-upper-english-u4-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "What can he do? — _______",
+        "stem": "海报要写“Jun 会吹长笛”。Jun can ___ the flute. 空格填什么？",
         "options": [
-          "A. She likes singing.",
-          "B. She can sing Chinese songs.",
-          "C. He can sing English songs."
+          "A. plays",
+          "B. playing",
+          "C. play"
         ],
-        "answer": "C. He can sing English songs.",
+        "answer": "C. play",
         "explanation": {
-          "keyPointHint": "找出表示能力的词，注意它后面动词的形式。",
-          "stepByStep": "问的是he能做什么，回答主语也应该是He，且用can。",
-          "dailyExample": "用 I can 和 I cannot 分别说一件会做和还不会做的事。"
+          "keyPointHint": "表示能力时，can 后面用动词原形，否定形式用 cannot 或 can't。",
+          "stepByStep": "句中有 can，后面直接接原形 play。",
+          "dailyExample": "看才艺表演名单，用 can 介绍每个人能完成的节目。"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
@@ -410,20 +410,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
       },
       {
-        "id": "thl529-5eu-27",
+        "id": "original-g5-upper-english-u4-02",
         "type": "single",
         "difficulty": "standard",
-        "stem": "I can ____ the clothes.",
+        "stem": "Nora can draw, but she cannot skate. Which activity can she do?",
         "options": [
-          "A. wash",
-          "B. washes",
-          "C. washing"
+          "A. skating on ice",
+          "B. drawing pictures",
+          "C. neither activity"
         ],
-        "answer": "A. wash",
+        "answer": "B. drawing pictures",
         "explanation": {
-          "keyPointHint": "找出表示能力的词，注意它后面动词的形式。",
-          "stepByStep": "can后面跟动词原形。",
-          "dailyExample": "用 I can 和 I cannot 分别说一件会做和还不会做的事。"
+          "keyPointHint": "表示能力时，can 后面用动词原形，否定形式用 cannot 或 can't。",
+          "stepByStep": "can draw 说明她有画画的能力；cannot skate 排除了滑冰。",
+          "dailyExample": "看才艺表演名单，用 can 介绍每个人能完成的节目。"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
@@ -608,20 +608,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5el-3",
+        "id": "original-g5-lower-english-u1-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "My mother _______ to work by bus every day.",
+        "stem": "Every school day, Bo ___ his lunch box before leaving home. 选出正确形式。",
         "options": [
-          "A. go",
-          "B. goes",
-          "C. going"
+          "A. packs",
+          "B. pack",
+          "C. packing"
         ],
-        "answer": "B. goes",
+        "answer": "A. packs",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "My mother是第三人称单数，一般现在时动词加s/es。every day提示一般现在时。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "经常做的事用一般现在时，注意第三人称单数动词的变化。",
+          "stepByStep": "Every school day 表示常规，主语 Bo 是第三人称单数。",
+          "dailyExample": "把自己的日常安排改写成朋友的安排，看哪些动词要变化。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
@@ -629,20 +629,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-4",
+        "id": "original-g5-lower-english-u1-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "He often _______ his homework after dinner.",
+        "stem": "My cousins ___ the plants after breakfast every day. 哪个动词形式适合？",
         "options": [
-          "A. do",
-          "B. does",
-          "C. doing"
+          "A. waters",
+          "B. watering",
+          "C. water"
         ],
-        "answer": "B. does",
+        "answer": "C. water",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "He是第三人称单数，often提示一般现在时，do变为does。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "经常做的事用一般现在时，注意第三人称单数动词的变化。",
+          "stepByStep": "主语 cousins 为复数，一般现在时用 water。",
+          "dailyExample": "把自己的日常安排改写成朋友的安排，看哪些动词要变化。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
@@ -650,20 +650,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-22",
+        "id": "original-g5-lower-english-u1-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "My father _______ newspapers every evening.",
+        "stem": "把“I brush my teeth at seven.” 改成以“She”开头、含义相应的句子，应选哪句？",
         "options": [
-          "A. read",
-          "B. reads",
-          "C. is reading"
+          "A. She brush her teeth at seven.",
+          "B. She brushes her teeth at seven.",
+          "C. She brushing her teeth at seven."
         ],
-        "answer": "B. reads",
+        "answer": "B. She brushes her teeth at seven.",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "every evening表示经常性动作，用一般现在时。My father是第三人称单数。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "经常做的事用一般现在时，注意第三人称单数动词的变化。",
+          "stepByStep": "brush 的三单形式是 brushes，物主代词也要改为 her。",
+          "dailyExample": "把自己的日常安排改写成朋友的安排，看哪些动词要变化。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
@@ -727,20 +727,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5el-2",
+        "id": "original-g5-lower-english-u2-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "Now it is summer. The next season is _______.",
+        "stem": "Which word names a season, rather than a month?",
         "options": [
-          "A. spring",
-          "B. autumn",
-          "C. winter"
+          "A. March",
+          "B. spring",
+          "C. May"
         ],
-        "answer": "B. autumn",
+        "answer": "B. spring",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "四季顺序为spring→summer→autumn→winter，夏天之后是秋天。",
-          "dailyExample": "用英语说出你最喜欢的季节，再用一个活动解释原因。"
+          "keyPointHint": "用季节名说明时间，用自然现象或活动解释偏好。",
+          "stepByStep": "spring 是季节，March 和 May 是月份。",
+          "dailyExample": "写一张季节卡，正面写季节名，反面画一个相关活动。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
@@ -748,20 +748,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-12",
+        "id": "original-g5-lower-english-u2-02",
         "type": "single",
         "difficulty": "standard",
-        "stem": "I like _______ best. Because I can make a snowman.",
+        "stem": "I like autumn because I can collect colourful fallen leaves. Which activity is mentioned?",
         "options": [
-          "A. spring",
-          "B. summer",
-          "C. winter"
+          "A. building a snow house",
+          "B. swimming in the sea",
+          "C. collecting leaves"
         ],
-        "answer": "C. winter",
+        "answer": "C. collecting leaves",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "堆雪人（make a snowman）是冬天的活动。",
-          "dailyExample": "用英语说出你最喜欢的季节，再用一个活动解释原因。"
+          "keyPointHint": "用季节名说明时间，用自然现象或活动解释偏好。",
+          "stepByStep": "原因部分明确说到 collect colourful fallen leaves。",
+          "dailyExample": "写一张季节卡，正面写季节名，反面画一个相关活动。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
@@ -829,20 +829,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5el-8",
+        "id": "original-g5-lower-english-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "_______ is the first month of a year.",
+        "stem": "School calendar: “May — art fair”. 美术集市在哪个月？",
         "options": [
-          "A. February",
-          "B. January",
-          "C. December"
+          "A. 五月",
+          "B. 三月",
+          "C. 六月"
         ],
-        "answer": "B. January",
+        "answer": "A. 五月",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "一年中的第一个月是January（一月）。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "读活动日历时，把月份名称和活动放在同一行对应起来。",
+          "stepByStep": "May 是五月。",
+          "dailyExample": "给班级墙历加上两项活动，用英文写出所在月份。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
@@ -850,20 +850,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-9",
+        "id": "original-g5-lower-english-u3-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "There are _______ months in a year.",
+        "stem": "The calendar shows “April, ___, June”. 哪个英文月份应填在中间？",
         "options": [
-          "A. seven",
-          "B. ten",
-          "C. twelve"
+          "A. May",
+          "B. March",
+          "C. July"
         ],
-        "answer": "C. twelve",
+        "answer": "A. May",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "一年有twelve（十二）个月。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "读活动日历时，把月份名称和活动放在同一行对应起来。",
+          "stepByStep": "四月和六月之间是五月，英语为 May。",
+          "dailyExample": "给班级墙历加上两项活动，用英文写出所在月份。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
@@ -871,20 +871,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-27",
+        "id": "original-g5-lower-english-u3-03",
         "type": "single",
         "difficulty": "basic",
-        "stem": "_______ is Teachers' Day in China.",
+        "stem": "班级日历写着“October: reading week; November: sports day”。Which event is in November?",
         "options": [
-          "A. September 1st",
-          "B. September 10th",
-          "C. October 1st"
+          "A. reading week",
+          "B. both events",
+          "C. sports day"
         ],
-        "answer": "B. September 10th",
+        "answer": "C. sports day",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "中国教师节是9月10日（September 10th）。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "读活动日历时，把月份名称和活动放在同一行对应起来。",
+          "stepByStep": "分号隔开两条安排，November 对应 sports day。",
+          "dailyExample": "给班级墙历加上两项活动，用英文写出所在月份。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
@@ -1069,20 +1069,20 @@
         "knowledgeTag": "EN-VOCAB-DAILY"
       },
       {
-        "id": "thl529-5el-5",
+        "id": "original-g5-lower-english-u6-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "Look! The boy _______ in the river.",
+        "stem": "Look! A pupil ___ the classroom door quietly. 选择表示正在进行的形式。",
         "options": [
-          "A. swims",
-          "B. is swimming",
-          "C. swim"
+          "A. closes every day",
+          "B. close",
+          "C. is closing"
         ],
-        "answer": "B. is swimming",
+        "answer": "C. is closing",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "Look!提示正在发生的动作，用现在进行时be+doing。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "现场正在发生的动作用 am、is 或 are 加动词的 -ing 形式。",
+          "stepByStep": "Look 提示眼前动作，单数主语搭配 is closing。",
+          "dailyExample": "轻声描述阅览室里此刻正在发生的两件事。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
@@ -1090,20 +1090,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-6",
+        "id": "original-g5-lower-english-u6-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "What are you doing? — I _______ a book.",
+        "stem": "Listen! The twins ___ softly in the reading corner. 现在正在发生什么？",
         "options": [
-          "A. read",
-          "B. am reading",
-          "C. reads"
+          "A. are talking",
+          "B. is talking",
+          "C. talks"
         ],
-        "answer": "B. am reading",
+        "answer": "A. are talking",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "问句用现在进行时，回答也用现在进行时I am reading。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "现场正在发生的动作用 am、is 或 are 加动词的 -ing 形式。",
+          "stepByStep": "twins 是复数，正在交谈用 are talking。",
+          "dailyExample": "轻声描述阅览室里此刻正在发生的两件事。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
@@ -1111,20 +1111,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-14",
+        "id": "original-g5-lower-english-u6-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "The children _______ games in the park now.",
+        "stem": "The sign says “Be quiet”. A baby ___ right now. 选出正确形式。",
         "options": [
-          "A. play",
-          "B. are playing",
-          "C. plays"
+          "A. sleep",
+          "B. is sleeping",
+          "C. are sleeping"
         ],
-        "answer": "B. are playing",
+        "answer": "B. is sleeping",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "now提示现在进行时，the children是复数，用are playing。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "现场正在发生的动作用 am、is 或 are 加动词的 -ing 形式。",
+          "stepByStep": "right now 指现在，一个婴儿搭配 is sleeping。",
+          "dailyExample": "轻声描述阅览室里此刻正在发生的两件事。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
@@ -1132,20 +1132,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-15",
+        "id": "original-g5-lower-english-u6-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "— Is he _______ TV? — Yes, he is.",
+        "stem": "老师想问“你们现在正在收拾桌子吗？”哪个句子正确？",
         "options": [
-          "A. watch",
-          "B. watches",
-          "C. watching"
+          "A. Are you clearing the desks now?",
+          "B. Do you cleared the desks now?",
+          "C. Is you clearing the desks now?"
         ],
-        "answer": "C. watching",
+        "answer": "A. Are you clearing the desks now?",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "Is he...?是现在进行时的疑问句，后面用动词ing形式。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "现场正在发生的动作用 am、is 或 are 加动词的 -ing 形式。",
+          "stepByStep": "现在进行时的一般疑问句把 are 放在 you 前面。",
+          "dailyExample": "轻声描述阅览室里此刻正在发生的两件事。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
@@ -1153,20 +1153,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
       },
       {
-        "id": "thl529-5el-25",
+        "id": "original-g5-lower-english-u6-05",
         "type": "single",
         "difficulty": "standard",
-        "stem": "My mother is _______ dinner in the kitchen.",
+        "stem": "两只小猫此刻并没有吃东西。Which sentence says this?",
         "options": [
-          "A. cook",
-          "B. cooks",
-          "C. cooking"
+          "A. The kittens did not eat yesterday.",
+          "B. The kittens are not eating now.",
+          "C. The kittens never eat."
         ],
-        "answer": "C. cooking",
+        "answer": "B. The kittens are not eating now.",
         "explanation": {
-          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
-          "stepByStep": "is+doing构成现在进行时，cook的ing形式是cooking。",
-          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+          "keyPointHint": "现场正在发生的动作用 am、is 或 are 加动词的 -ing 形式。",
+          "stepByStep": "第一句否定现在正在发生的动作，另两句指昨天或一般习惯。",
+          "dailyExample": "轻声描述阅览室里此刻正在发生的两件事。"
         },
         "knowledgeTag": "EN-GRAMMAR-TENSE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",

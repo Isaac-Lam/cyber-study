@@ -508,21 +508,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       },
       {
-        "id": "thl529-4mu-8",
+        "id": "original-g4-upper-math-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "125×80的积的末尾有（  ）个0。",
+        "stem": "每个书柜可放114本书，23个同样的书柜共能放几本？",
         "options": [
-          "A. 2",
-          "B. 3",
-          "C. 4",
-          "D. 1"
+          "A. 2622",
+          "B. 2522",
+          "C. 2394"
         ],
-        "answer": "C. 4",
+        "answer": "A. 2622",
         "explanation": {
-          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
-          "stepByStep": "125×80=125×8×10=1000×10=10000，末尾有4个0。",
-          "dailyExample": "把十二盒彩笔每盒的支数相加，也可以用一道乘法算出总支数。"
+          "keyPointHint": "先估算积的位数，再把十位上的部分积与个位上的部分积对齐。",
+          "stepByStep": "二十柜是2280本，三柜是342本，相加得2622本。",
+          "dailyExample": "整箱买材料时，可先按十箱计算，再补上零头箱数。"
         },
         "knowledgeTag": "MA-CALC-MULT-DIV",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
@@ -530,21 +529,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       },
       {
-        "id": "thl529-4mu-9",
+        "id": "original-g4-upper-math-u3-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一辆汽车每小时行驶115千米，12小时行驶（  ）千米。",
+        "stem": "一台封装机每分钟封136袋，连续15分钟封多少袋？",
         "options": [
-          "A. 1150",
-          "B. 1380",
-          "C. 1280",
-          "D. 1350"
+          "A. 2040",
+          "B. 1940",
+          "C. 2140"
         ],
-        "answer": "B. 1380",
+        "answer": "A. 2040",
         "explanation": {
-          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
-          "stepByStep": "115×12=115×10+115×2=1150+230=1380千米。",
-          "dailyExample": "把十二盒彩笔每盒的支数相加，也可以用一道乘法算出总支数。"
+          "keyPointHint": "先估算积的位数，再把十位上的部分积与个位上的部分积对齐。",
+          "stepByStep": "十分钟封1360袋，五分钟封680袋。",
+          "dailyExample": "整箱买材料时，可先按十箱计算，再补上零头箱数。"
         },
         "knowledgeTag": "MA-CALC-MULT-DIV",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
@@ -552,21 +550,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       },
       {
-        "id": "thl529-4mu-10",
+        "id": "original-g4-upper-math-u3-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "两个因数分别是208和35，积是（  ）。",
+        "stem": "剧场有24排，每排108个座位。留出80个座位后，其余可售多少张票？",
         "options": [
-          "A. 7280",
-          "B. 7380",
-          "C. 7180",
-          "D. 6280"
+          "A. 2512",
+          "B. 2592",
+          "C. 2672"
         ],
-        "answer": "A. 7280",
+        "answer": "A. 2512",
         "explanation": {
-          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
-          "stepByStep": "208×35=208×30+208×5=6240+1040=7280。",
-          "dailyExample": "把十二盒彩笔每盒的支数相加，也可以用一道乘法算出总支数。"
+          "keyPointHint": "先估算积的位数，再把十位上的部分积与个位上的部分积对齐。",
+          "stepByStep": "总座位2592个，扣去预留的80个。",
+          "dailyExample": "整箱买材料时，可先按十箱计算，再补上零头箱数。"
         },
         "knowledgeTag": "MA-CALC-MULT-DIV",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
@@ -882,21 +879,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       },
       {
-        "id": "thl529-4mu-19",
+        "id": "original-g4-upper-math-u5-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "只有一组对边平行的四边形是（  ）。",
+        "stem": "一个平行四边形的短边是5厘米，长边是8厘米。四边总长多少厘米？",
         "options": [
-          "A. 平行四边形",
-          "B. 梯形",
-          "C. 长方形",
-          "D. 正方形"
+          "A. 26",
+          "B. 13",
+          "C. 40"
         ],
-        "answer": "B. 梯形",
+        "answer": "A. 26",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "只有一组对边平行的四边形是梯形。平行四边形有两组对边平行。",
-          "dailyExample": "沿着方格纸画两组平行线，看看围起来的四边形有什么特点。"
+          "keyPointHint": "思考一组对边是否平行，注意同一图形可能同时属于更大的图形类别。",
+          "stepByStep": "两组对边分别相等，各有两条。",
+          "dailyExample": "把四根纸条用活动扣连成平行四边形，轻推后观察对边。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
@@ -904,21 +900,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       },
       {
-        "id": "thl529-4mu-21",
+        "id": "original-g4-upper-math-u5-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "两组对边分别平行的四边形叫做（  ）。",
+        "stem": "在一个梯形中，按教材定义，有几组对边平行？",
         "options": [
-          "A. 梯形",
-          "B. 平行四边形",
-          "C. 三角形",
-          "D. 五边形"
+          "A. 0",
+          "B. 2",
+          "C. 1"
         ],
-        "answer": "B. 平行四边形",
+        "answer": "C. 1",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "两组对边分别平行的四边形是平行四边形的定义。",
-          "dailyExample": "沿着方格纸画两组平行线，看看围起来的四边形有什么特点。"
+          "keyPointHint": "思考一组对边是否平行，注意同一图形可能同时属于更大的图形类别。",
+          "stepByStep": "梯形只有一组对边平行，平行的这组是两底。",
+          "dailyExample": "把四根纸条用活动扣连成平行四边形，轻推后观察对边。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
@@ -926,21 +921,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       },
       {
-        "id": "thl529-4mu-32",
+        "id": "original-g4-upper-math-u5-03",
         "type": "single",
         "difficulty": "advanced",
-        "stem": "下面哪个说法正确？（  ）",
+        "stem": "平行四边形相邻两边相差4厘米，周长36厘米。较短的一边长多少厘米？",
         "options": [
-          "A. 长方形是特殊的平行四边形",
-          "B. 梯形是特殊的平行四边形",
-          "C. 平行四边形是特殊的梯形",
-          "D. 正方形不是平行四边形"
+          "A. 9",
+          "B. 11",
+          "C. 7"
         ],
-        "answer": "A. 长方形是特殊的平行四边形",
+        "answer": "C. 7",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "长方形的两组对边分别平行且相等，且四个角都是直角，是特殊的平行四边形。梯形只有一组对边平行，不是平行四边形。正方形也是平行四边形。",
-          "dailyExample": "沿着方格纸画两组平行线，看看围起来的四边形有什么特点。"
+          "keyPointHint": "思考一组对边是否平行，注意同一图形可能同时属于更大的图形类别。",
+          "stepByStep": "两邻边和为18，去掉长边多出的4后，余下14是两个短边。",
+          "dailyExample": "把四根纸条用活动扣连成平行四边形，轻推后观察对边。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
@@ -1564,21 +1558,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-1",
+        "id": "original-g4-lower-math-u1-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "在没有括号的算式中，如果既有乘、除法又有加、减法，要先算（  ）。",
+        "stem": "计算 72－24÷4，结果是多少？",
         "options": [
-          "A. 加、减法",
-          "B. 乘、除法",
-          "C. 从左到右依次计算",
-          "D. 从右到左依次计算"
+          "A. 12",
+          "B. 60",
+          "C. 66"
         ],
-        "answer": "B. 乘、除法",
+        "answer": "C. 66",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "四则运算的顺序：在没有括号的算式中，有乘、除法和加、减法，要先算乘、除法，再算加、减法。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "有括号先算括号内；同一级运算通常从左往右。",
+          "stepByStep": "先除得6，再从72减6。",
+          "dailyExample": "算购物清单时，先合计每份的钱数，再乘份数。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
@@ -1586,21 +1579,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-2",
+        "id": "original-g4-lower-math-u1-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "100-36+64的结果是（  ）。",
+        "stem": "计算（45＋27）÷9，结果是多少？",
         "options": [
-          "A. 0",
-          "B. 128",
-          "C. 200",
-          "D. 28"
+          "A. 8",
+          "B. 48",
+          "C. 9"
         ],
-        "answer": "B. 128",
+        "answer": "A. 8",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "从左到右依次计算：100-36=64，64+64=128。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "有括号先算括号内；同一级运算通常从左往右。",
+          "stepByStep": "括号内先加得72，再除以9。",
+          "dailyExample": "算购物清单时，先合计每份的钱数，再乘份数。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
@@ -1608,21 +1600,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-3",
+        "id": "original-g4-lower-math-u1-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "56×（200-196）÷8=（  ）。",
+        "stem": "商店要把96个夹子分给两班，每班4组，平均每组几个？",
         "options": [
           "A. 24",
-          "B. 28",
-          "C. 32",
-          "D. 36"
+          "B. 12",
+          "C. 48"
         ],
-        "answer": "B. 28",
+        "answer": "B. 12",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "先算括号内：200-196=4，再从左到右：56×4=224，224÷8=28。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "有括号先算括号内；同一级运算通常从左往右。",
+          "stepByStep": "先算两个班共有8组，再平均分。",
+          "dailyExample": "算购物清单时，先合计每份的钱数，再乘份数。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
@@ -1630,21 +1621,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-4",
+        "id": "original-g4-lower-math-u1-04",
         "type": "single",
         "difficulty": "basic",
-        "stem": "600÷（12+13）的结果是（  ）。",
+        "stem": "算式 54÷3×2 的得数是多少？",
         "options": [
-          "A. 24",
-          "B. 25",
-          "C. 30",
-          "D. 20"
+          "A. 9",
+          "B. 36",
+          "C. 18"
         ],
-        "answer": "A. 24",
+        "answer": "B. 36",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "先算括号内：12+13=25，再算除法：600÷25=24。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "有括号先算括号内；同一级运算通常从左往右。",
+          "stepByStep": "乘除同级，先得18，再乘2。",
+          "dailyExample": "算购物清单时，先合计每份的钱数，再乘份数。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
@@ -1652,21 +1642,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-28",
+        "id": "original-g4-lower-math-u1-05",
         "type": "single",
         "difficulty": "standard",
-        "stem": "350÷（14×5）=（  ）。",
+        "stem": "计算 240÷［2×（9＋6）］，得数是多少？",
         "options": [
-          "A. 5",
-          "B. 25",
-          "C. 125",
-          "D. 50"
+          "A. 32",
+          "B. 18",
+          "C. 8"
         ],
-        "answer": "A. 5",
+        "answer": "C. 8",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "先算括号内：14×5=70，再算除法：350÷70=5。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "有括号先算括号内；同一级运算通常从左往右。",
+          "stepByStep": "小括号得15，中括号得30，最后相除。",
+          "dailyExample": "算购物清单时，先合计每份的钱数，再乘份数。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
@@ -1982,21 +1971,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-5",
+        "id": "original-g4-lower-math-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "25×（4×9）=（25×4）×9，这运用了（  ）。",
+        "stem": "把37＋86＋63中能凑百的两项先加，再算全式，得数是多少？",
         "options": [
-          "A. 乘法交换律",
-          "B. 乘法结合律",
-          "C. 乘法分配律",
-          "D. 加法结合律"
+          "A. 176",
+          "B. 196",
+          "C. 186"
         ],
-        "answer": "B. 乘法结合律",
+        "answer": "C. 186",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "三个数相乘，先乘前两个数或先乘后两个数，积不变，这是乘法结合律。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "观察哪两个数可以凑整，再决定使用交换、结合还是分配律。",
+          "stepByStep": "37和63合成100，再加86。",
+          "dailyExample": "买一整打同价物品时，可以把十二个拆成十个和两个来算。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
@@ -2004,21 +1992,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-6",
+        "id": "original-g4-lower-math-u3-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "78×101=78×100+78×1，这运用了（  ）。",
+        "stem": "一箱有4袋，每袋25支，9箱共有多少支笔？",
         "options": [
-          "A. 乘法交换律",
-          "B. 乘法结合律",
-          "C. 乘法分配律",
-          "D. 加法交换律"
+          "A. 225",
+          "B. 900",
+          "C. 100"
         ],
-        "answer": "C. 乘法分配律",
+        "answer": "B. 900",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "78×101=78×(100+1)=78×100+78×1，这是乘法分配律：a×(b+c)=a×b+a×c。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "观察哪两个数可以凑整，再决定使用交换、结合还是分配律。",
+          "stepByStep": "先算每箱4乘25得到100支。",
+          "dailyExample": "买一整打同价物品时，可以把十二个拆成十个和两个来算。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
@@ -2026,21 +2013,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-7",
+        "id": "original-g4-lower-math-u3-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "用简便方法计算25×32的结果是（  ）。",
+        "stem": "用分配律算 17×98，相当于1700减去多少？",
         "options": [
-          "A. 700",
-          "B. 750",
-          "C. 800",
-          "D. 850"
+          "A. 17",
+          "B. 2",
+          "C. 34"
         ],
-        "answer": "C. 800",
+        "answer": "C. 34",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "25×32=25×4×8=100×8=800。利用乘法结合律简便计算。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "观察哪两个数可以凑整，再决定使用交换、结合还是分配律。",
+          "stepByStep": "98比100少2，少算的部分是17乘2。",
+          "dailyExample": "买一整打同价物品时，可以把十二个拆成十个和两个来算。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
@@ -2048,21 +2034,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-9",
+        "id": "original-g4-lower-math-u3-04",
         "type": "single",
         "difficulty": "basic",
-        "stem": "a+b=b+a，这是（  ）。",
+        "stem": "计算 125×7×8，先凑整后得数是多少？",
         "options": [
-          "A. 加法交换律",
-          "B. 加法结合律",
-          "C. 乘法交换律",
-          "D. 乘法结合律"
+          "A. 1000",
+          "B. 5600",
+          "C. 7000"
         ],
-        "answer": "A. 加法交换律",
+        "answer": "C. 7000",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "两个加数交换位置，和不变，这是加法交换律。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "观察哪两个数可以凑整，再决定使用交换、结合还是分配律。",
+          "stepByStep": "125乘8是1000，再乘7。",
+          "dailyExample": "买一整打同价物品时，可以把十二个拆成十个和两个来算。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
@@ -2070,21 +2055,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-10",
+        "id": "original-g4-lower-math-u3-05",
         "type": "single",
         "difficulty": "standard",
-        "stem": "简便计算 376+589+224=（  ）。",
+        "stem": "礼堂两区分别有36排和14排，每排都放18把椅子。两区共几把？",
         "options": [
-          "A. 1189",
-          "B. 1179",
-          "C. 1199",
-          "D. 1169"
+          "A. 900",
+          "B. 648",
+          "C. 252"
         ],
-        "answer": "A. 1189",
+        "answer": "A. 900",
         "explanation": {
-          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
-          "stepByStep": "利用加法交换律和结合律：376+224+589=600+589=1189。",
-          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+          "keyPointHint": "观察哪两个数可以凑整，再决定使用交换、结合还是分配律。",
+          "stepByStep": "每排相同，合起来50排，一共900把。",
+          "dailyExample": "买一整打同价物品时，可以把十二个拆成十个和两个来算。"
         },
         "knowledgeTag": "MA-CALC-LAW",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
@@ -2384,21 +2368,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-20",
+        "id": "original-g4-lower-math-u5-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "三角形的内角和是（  ）度。",
+        "stem": "一块直角三角形纸板有一个锐角是32°。第三个角是多少度？",
         "options": [
-          "A. 90",
-          "B. 180",
-          "C. 270",
-          "D. 360"
+          "A. 68",
+          "B. 148",
+          "C. 58"
         ],
-        "answer": "B. 180",
+        "answer": "C. 58",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "三角形的内角和等于180度，这是三角形的一个基本性质。",
-          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+          "keyPointHint": "判断三边能否成三角形时比较两短边之和与长边；求角时用内角和。",
+          "stepByStep": "三角形内角共180度，去掉90度和32度。",
+          "dailyExample": "试着用三根不同长的吸管围三角形，观察何时能闭合。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
@@ -2406,21 +2389,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-21",
+        "id": "original-g4-lower-math-u5-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一个三角形有一个角是90°，这个三角形是（  ）三角形。",
+        "stem": "等边三角形的周长为33厘米，一条边长几厘米？",
         "options": [
-          "A. 锐角",
-          "B. 直角",
-          "C. 钝角",
-          "D. 等腰"
+          "A. 9",
+          "B. 11",
+          "C. 22"
         ],
-        "answer": "B. 直角",
+        "answer": "B. 11",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "有一个角是90°的三角形是直角三角形。",
-          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+          "keyPointHint": "判断三边能否成三角形时比较两短边之和与长边；求角时用内角和。",
+          "stepByStep": "三条边相等，周长平均分成三份。",
+          "dailyExample": "试着用三根不同长的吸管围三角形，观察何时能闭合。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
@@ -2428,21 +2410,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-22",
+        "id": "original-g4-lower-math-u5-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一个三角形的两个角分别是35°和55°，这个三角形是（  ）三角形。",
+        "stem": "一个三角形的两个角是42°和63°，最大角是多少度？",
         "options": [
-          "A. 锐角",
-          "B. 直角",
-          "C. 钝角",
-          "D. 等边"
+          "A. 105",
+          "B. 75",
+          "C. 63"
         ],
-        "answer": "B. 直角",
+        "answer": "B. 75",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "第三个角=180°-35°-55°=90°，有一个角是90°，所以是直角三角形。",
-          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+          "keyPointHint": "判断三边能否成三角形时比较两短边之和与长边；求角时用内角和。",
+          "stepByStep": "第三角为75度，比42度和63度都大。",
+          "dailyExample": "试着用三根不同长的吸管围三角形，观察何时能闭合。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
@@ -2450,21 +2431,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-23",
+        "id": "original-g4-lower-math-u5-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "下面哪组线段不能围成三角形？（  ）",
+        "stem": "等腰三角形两条腰各8厘米，周长是27厘米。底长几厘米？",
         "options": [
-          "A. 3cm、4cm、5cm",
-          "B. 5cm、5cm、5cm",
-          "C. 2cm、3cm、6cm",
-          "D. 4cm、5cm、6cm"
+          "A. 19",
+          "B. 8",
+          "C. 11"
         ],
-        "answer": "C. 2cm、3cm、6cm",
+        "answer": "C. 11",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "三角形任意两边之和大于第三边。C选项：2+3=5<6，不满足条件，不能围成三角形。",
-          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+          "keyPointHint": "判断三边能否成三角形时比较两短边之和与长边；求角时用内角和。",
+          "stepByStep": "减去两条腰的16厘米，剩下底长11厘米。",
+          "dailyExample": "试着用三根不同长的吸管围三角形，观察何时能闭合。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
@@ -2472,21 +2452,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-24",
+        "id": "original-g4-lower-math-u5-05",
         "type": "single",
         "difficulty": "basic",
-        "stem": "等边三角形每个角都是（  ）度。",
+        "stem": "用三根小棒围成三角形，已知两根是4厘米、7厘米，第三根最短能取几整厘米？",
         "options": [
-          "A. 45",
-          "B. 60",
-          "C. 90",
-          "D. 120"
+          "A. 3",
+          "B. 4",
+          "C. 2"
         ],
-        "answer": "B. 60",
+        "answer": "B. 4",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "等边三角形三个角相等，内角和180°÷3=60°，所以每个角都是60°。",
-          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+          "keyPointHint": "判断三边能否成三角形时比较两短边之和与长边；求角时用内角和。",
+          "stepByStep": "第三边要大于7减4，即大于3厘米，最短整数是4。",
+          "dailyExample": "试着用三根不同长的吸管围三角形，观察何时能闭合。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
@@ -2494,21 +2473,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "thl529-4ml-31",
+        "id": "original-g4-lower-math-u5-06",
         "type": "single",
         "difficulty": "advanced",
-        "stem": "一个等腰三角形的一个底角是70°，它的顶角是（  ）度。",
+        "stem": "一个等腰三角形的顶角是一个底角的4倍。顶角是多少度？",
         "options": [
-          "A. 40",
-          "B. 50",
-          "C. 55",
-          "D. 70"
+          "A. 120",
+          "B. 90",
+          "C. 144"
         ],
-        "answer": "A. 40",
+        "answer": "A. 120",
         "explanation": {
-          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
-          "stepByStep": "等腰三角形两个底角相等，都是70°。顶角=180°-70°-70°=40°。",
-          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+          "keyPointHint": "判断三边能否成三角形时比较两短边之和与长边；求角时用内角和。",
+          "stepByStep": "两底角各占1份，顶角占4份，6份共180度。",
+          "dailyExample": "试着用三根不同长的吸管围三角形，观察何时能闭合。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",

@@ -155,16 +155,19 @@ for (const file of packFiles) {
       const q = questions[i];
       totalQuestions++;
       const loc = `${file}:${unitId}[${i}] (${q.id || 'no-id'})`;
+      if (typeof q.id === 'string' && q.id.startsWith('thl529-')) {
+        pushError(`${loc}: retired external question must not be included in public packs`);
+      }
       if (typeof q.stem === 'string') {
         const key = q.stem.normalize('NFKC').toLowerCase()
           .replace(/【[^】]{1,30}】/gu, '')
           .replace(/[\s，。！？、；：“”‘’（）()_\[\]"'?!]/gu, '');
         const previous = seenStems.get(key);
-        const imported = typeof q.id === 'string' && q.id.startsWith('thl529-');
-        if (previous && (previous.imported || imported)) {
-          pushError(`${loc}: imported question repeats stem of ${previous.loc}`);
+        const original = typeof q.id === 'string' && q.id.startsWith('original-');
+        if (previous && (previous.original || original)) {
+          pushError(`${loc}: original question repeats stem of ${previous.loc}`);
         }
-        if (!previous || imported) seenStems.set(key, { imported, loc });
+        if (!previous || original) seenStems.set(key, { original, loc });
       }
 
       if (typeof q.id !== 'string' || !q.id.trim()) {

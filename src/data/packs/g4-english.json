@@ -413,20 +413,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
       },
       {
-        "id": "thl529-4eu-29",
+        "id": "original-g4-upper-english-u2-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "My friend is tall ____ strong.",
+        "stem": "Lily always shares her crayons with others. 哪个词最适合描述这种表现？",
         "options": [
-          "A. or",
-          "B. and",
-          "C. but"
+          "A. empty",
+          "B. friendly",
+          "C. round"
         ],
-        "answer": "B. and",
+        "answer": "B. friendly",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "tall和strong是并列关系，用and连接。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "介绍朋友时，把描述外形、个性和姓名的表达分开。",
+          "stepByStep": "愿意与人分享体现友好，friendly 可以形容人。",
+          "dailyExample": "为一个朋友写两条英文线索，让同学猜是谁。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
@@ -434,20 +434,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
       },
       {
-        "id": "thl529-4eu-30",
+        "id": "original-g4-upper-english-u2-02",
         "type": "single",
         "difficulty": "standard",
-        "stem": "— What's his name? — ____ name is John.",
+        "stem": "新朋友问“Who is the boy in the red cap?” 哪句回答了他要了解的信息？",
         "options": [
-          "A. He",
-          "B. His",
-          "C. Her"
+          "A. The cap is red.",
+          "B. There are two caps.",
+          "C. He is my classmate Ben."
         ],
-        "answer": "B. His",
+        "answer": "C. He is my classmate Ben.",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "his name表示他的名字，用物主代词his。",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "介绍朋友时，把描述外形、个性和姓名的表达分开。",
+          "stepByStep": "Who 要问身份，回答同学 Ben 才对题。",
+          "dailyExample": "为一个朋友写两条英文线索，让同学猜是谁。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
@@ -1725,20 +1725,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
       },
       {
-        "id": "thl529-4el-1",
+        "id": "original-g4-lower-english-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "___ is it? It's 4 o'clock.",
+        "stem": "答句是“Our first lesson starts at eight.” 哪句最适合作为问题？",
         "options": [
-          "A. Where",
-          "B. How many",
-          "C. What time"
+          "A. Where is your first lesson?",
+          "B. What time does your first lesson start?",
+          "C. Who is your English teacher?"
         ],
-        "answer": "C. What time",
+        "answer": "B. What time does your first lesson start?",
         "explanation": {
-          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
-          "stepByStep": "回答是时间\"4点钟\"，所以用What time提问时间。",
-          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+          "keyPointHint": "看到具体钟点时，区分问时间、地点和数量的问句。",
+          "stepByStep": "at eight 是钟点信息，对应 What time。",
+          "dailyExample": "指着课程表问同桌第一节课几点开始。"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
@@ -1919,20 +1919,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
       },
       {
-        "id": "thl529-4el-7",
+        "id": "original-g4-lower-english-u4-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "Can I help you? Yes. I want a pair of ___.",
+        "stem": "A tag says “a scarf”。它应该挂在哪件商品上？",
         "options": [
-          "A. shoe",
-          "B. shoes",
-          "C. a shoe"
+          "A. 短裤",
+          "B. 围巾",
+          "C. 袜子"
         ],
-        "answer": "B. shoes",
+        "answer": "B. 围巾",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "a pair of后接名词复数，shoes（鞋子）。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "购物时分别找出商品、数量、尺码和价钱的信息。",
+          "stepByStep": "scarf 指围巾。",
+          "dailyExample": "把商品标签翻面，用英语描述价格，请同桌找出对应标签。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
@@ -1940,20 +1940,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
       },
       {
-        "id": "thl529-4el-9",
+        "id": "original-g4-lower-english-u4-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "How much are the ___?",
+        "stem": "店员指着帽子的标签说“ten yuan”。他正在告诉你什么？",
         "options": [
-          "A. glove",
-          "B. gloves",
-          "C. a glove"
+          "A. 颜色",
+          "B. 尺码",
+          "C. 价格"
         ],
-        "answer": "B. gloves",
+        "answer": "C. 价格",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "are后面跟复数名词gloves（手套）。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "购物时分别找出商品、数量、尺码和价钱的信息。",
+          "stepByStep": "yuan 是货币单位，ten yuan 是价格。",
+          "dailyExample": "把商品标签翻面，用英语描述价格，请同桌找出对应标签。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
@@ -1961,20 +1961,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
       },
       {
-        "id": "thl529-4el-10",
+        "id": "original-g4-lower-english-u4-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "The dress is very pretty, ___ it's too expensive.",
+        "stem": "标牌写着“small bags: 12 yuan; big bags: 18 yuan”。Which bag costs twelve yuan?",
         "options": [
-          "A. and",
-          "B. but",
-          "C. or"
+          "A. a small bag",
+          "B. a big bag",
+          "C. both kinds"
         ],
-        "answer": "B. but",
+        "answer": "A. a small bag",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "漂亮但太贵了，前后语义转折，用but。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "购物时分别找出商品、数量、尺码和价钱的信息。",
+          "stepByStep": "冒号后给出对应价格，小包标价十二元。",
+          "dailyExample": "把商品标签翻面，用英语描述价格，请同桌找出对应标签。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
@@ -1982,20 +1982,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
       },
       {
-        "id": "thl529-4el-12",
+        "id": "original-g4-lower-english-u4-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "These shoes are too ___. I want a smaller pair.",
+        "stem": "试鞋时你说“These are too tight.” 店员最应该拿哪一种让你再试？",
         "options": [
-          "A. small",
-          "B. big",
-          "C. cheap"
+          "A. a smaller size",
+          "B. a larger size",
+          "C. the same size again"
         ],
-        "answer": "B. big",
+        "answer": "B. a larger size",
         "explanation": {
-          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
-          "stepByStep": "想要更小的一双，说明现在的鞋太大了（big）。",
-          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+          "keyPointHint": "购物时分别找出商品、数量、尺码和价钱的信息。",
+          "stepByStep": "too tight 表示太紧，通常需要较大的尺码。",
+          "dailyExample": "把商品标签翻面，用英语描述价格，请同桌找出对应标签。"
         },
         "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",

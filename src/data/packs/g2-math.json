@@ -360,20 +360,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-10",
+        "id": "original-g2-upper-math-u2-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "3 × 4 =（  ）",
+        "stem": "每张姓名卡贴4个角贴，做5张卡需要多少个角贴？",
         "options": [
-          "A. 7",
-          "B. 12",
-          "C. 10"
+          "A. 20",
+          "B. 9",
+          "C. 16"
         ],
-        "answer": "B. 12",
+        "answer": "A. 20",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "三四十二，3 × 4 = 12。",
-          "dailyExample": "用瓶盖摆成三行四列，把数瓶盖的过程说成一句乘法口诀。"
+          "keyPointHint": "每组一样多时，可以把相同的加数写成乘法。",
+          "stepByStep": "有5个4，四五二十。",
+          "dailyExample": "把餐巾纸每三张叠一小摞，比一比逐张数和按摞数的速度。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=12-31",
@@ -689,20 +689,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-18",
+        "id": "original-g2-upper-math-u4-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "1米 =（  ）厘米。",
+        "stem": "粉笔一端对准尺上2厘米，另一端对准9厘米。粉笔长几厘米？",
         "options": [
-          "A. 10",
-          "B. 100",
-          "C. 1000"
+          "A. 9",
+          "B. 11",
+          "C. 7"
         ],
-        "answer": "B. 100",
+        "answer": "C. 7",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "1米 = 100厘米。",
-          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+          "keyPointHint": "长度单位要一致；尺上两端的刻度之差才是物体长度。",
+          "stepByStep": "占了从2到9的7个一厘米间隔。",
+          "dailyExample": "把橡皮放在尺子的非零刻度处，试试还能不能量准。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
@@ -710,20 +710,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-19",
+        "id": "original-g2-upper-math-u4-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "量一支铅笔的长度应该用（  ）作单位。",
+        "stem": "绳长1米，还差15厘米才能绕完纸箱一圈。纸箱一圈长多少厘米？",
         "options": [
-          "A. 米",
-          "B. 厘米",
-          "C. 千米"
+          "A. 115",
+          "B. 85",
+          "C. 16"
         ],
-        "answer": "B. 厘米",
+        "answer": "A. 115",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "铅笔比较短，用厘米作单位合适。",
-          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+          "keyPointHint": "长度单位要一致；尺上两端的刻度之差才是物体长度。",
+          "stepByStep": "1米是100厘米，再添15厘米就是115厘米。",
+          "dailyExample": "把橡皮放在尺子的非零刻度处，试试还能不能量准。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
@@ -731,20 +731,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-20",
+        "id": "original-g2-upper-math-u4-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "课桌大约高70（  ）。",
+        "stem": "小木条长38厘米，接上一段后合起来长半米，两段不重叠。接上的木条长几厘米？",
         "options": [
-          "A. 米",
-          "B. 分米",
-          "C. 厘米"
+          "A. 22",
+          "B. 12",
+          "C. 88"
         ],
-        "answer": "C. 厘米",
+        "answer": "B. 12",
         "explanation": {
-          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
-          "stepByStep": "课桌高度大约70厘米。70米太长，70分米=7米也太长。",
-          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+          "keyPointHint": "长度单位要一致；尺上两端的刻度之差才是物体长度。",
+          "stepByStep": "半米是50厘米，减去38厘米剩12厘米。",
+          "dailyExample": "把橡皮放在尺子的非零刻度处，试试还能不能量准。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
@@ -906,20 +906,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-1",
+        "id": "original-g2-upper-math-u5-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "□ × 7 = 28，□里应填（  ）。",
+        "stem": "每页可插7张照片，6页全部插满是多少张？",
         "options": [
-          "A. 21",
-          "B. 4",
-          "C. 11"
+          "A. 36",
+          "B. 42",
+          "C. 49"
         ],
-        "answer": "B. 4",
+        "answer": "B. 42",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "28 ÷ 7 = 4，所以□ = 4。利用乘法口诀\"四七二十八\"。",
-          "dailyExample": "把一周七天作为一组，用乘法算三周的天数，再用除法验算。"
+          "keyPointHint": "看清每组的个数、组数和总数分别是什么。",
+          "stepByStep": "六个七是四十二。",
+          "dailyExample": "一周按七天来数，四个星期就可以直接查七的乘法口诀。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
@@ -927,20 +927,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-2",
+        "id": "original-g2-upper-math-u5-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "36 ÷ 9 =（  ）",
+        "stem": "排练队分8组，每组4人，一共多少人？",
         "options": [
-          "A. 3",
-          "B. 4",
-          "C. 5"
+          "A. 28",
+          "B. 32",
+          "C. 12"
         ],
-        "answer": "B. 4",
+        "answer": "B. 32",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "利用乘法口诀\"四九三十六\"，36 ÷ 9 = 4。",
-          "dailyExample": "把一周七天作为一组，用乘法算三周的天数，再用除法验算。"
+          "keyPointHint": "看清每组的个数、组数和总数分别是什么。",
+          "stepByStep": "用组数乘每组人数，四八三十二。",
+          "dailyExample": "一周按七天来数，四个星期就可以直接查七的乘法口诀。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
@@ -948,20 +948,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-9",
+        "id": "original-g2-upper-math-u5-03",
         "type": "single",
         "difficulty": "basic",
-        "stem": "72 ÷ 8 =（  ）",
+        "stem": "每盒9颗棋子，45颗正好装满几盒？",
         "options": [
-          "A. 8",
-          "B. 9",
-          "C. 7"
+          "A. 5",
+          "B. 6",
+          "C. 4"
         ],
-        "answer": "B. 9",
+        "answer": "A. 5",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "利用乘法口诀\"八九七十二\"，72 ÷ 8 = 9。",
-          "dailyExample": "把一周七天作为一组，用乘法算三周的天数，再用除法验算。"
+          "keyPointHint": "看清每组的个数、组数和总数分别是什么。",
+          "stepByStep": "找九的口诀，五九四十五。",
+          "dailyExample": "一周按七天来数，四个星期就可以直接查七的乘法口诀。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
@@ -969,41 +969,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-13",
+        "id": "original-g2-upper-math-u5-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "□ × 6 = 42，□里应填（  ）",
+        "stem": "每张桌坐7人，摆了3张桌。后来又加一张坐满的桌，现在共坐几人？",
         "options": [
-          "A. 6",
-          "B. 7",
-          "C. 8"
-        ],
-        "answer": "B. 7",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "六七四十二，42 ÷ 6 = 7。",
-          "dailyExample": "把一周七天作为一组，用乘法算三周的天数，再用除法验算。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
-        "freePepBookId": "1221001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
-      },
-      {
-        "id": "thl529-2mu-14",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "一个星期有7天，3个星期有（  ）天。",
-        "options": [
-          "A. 10",
-          "B. 14",
+          "A. 24",
+          "B. 28",
           "C. 21"
         ],
-        "answer": "C. 21",
+        "answer": "B. 28",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "3 × 7 = 21天。",
-          "dailyExample": "把一周七天作为一组，用乘法算三周的天数，再用除法验算。"
+          "keyPointHint": "看清每组的个数、组数和总数分别是什么。",
+          "stepByStep": "现在是4个7，不是3个7。",
+          "dailyExample": "一周按七天来数，四个星期就可以直接查七的乘法口诀。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
@@ -1011,20 +990,41 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
       },
       {
-        "id": "thl529-2mu-30",
+        "id": "original-g2-upper-math-u5-05",
         "type": "single",
         "difficulty": "standard",
-        "stem": "8个5相加的和是（  ）。",
+        "stem": "56片瓦平均放进7箱，再从每箱拿走1片。每箱现在有几片？",
         "options": [
-          "A. 13",
-          "B. 35",
-          "C. 40"
+          "A. 7",
+          "B. 8",
+          "C. 6"
         ],
-        "answer": "C. 40",
+        "answer": "A. 7",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "8个5相加就是 8 × 5 = 40。",
-          "dailyExample": "把一周七天作为一组，用乘法算三周的天数，再用除法验算。"
+          "keyPointHint": "看清每组的个数、组数和总数分别是什么。",
+          "stepByStep": "每箱原来8片，拿走一片后还剩7片。",
+          "dailyExample": "一周按七天来数，四个星期就可以直接查七的乘法口诀。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-g2-upper-math-u5-06",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两个架子各有4层，每层放9本画册，一共有多少本？",
+        "options": [
+          "A. 72",
+          "B. 36",
+          "C. 64"
+        ],
+        "answer": "A. 72",
+        "explanation": {
+          "keyPointHint": "看清每组的个数、组数和总数分别是什么。",
+          "stepByStep": "两个架子共有8层，八九七十二。",
+          "dailyExample": "一周按七天来数，四个星期就可以直接查七的乘法口诀。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
@@ -1644,20 +1644,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
       },
       {
-        "id": "thl529-2ml-76",
+        "id": "original-g2-lower-math-u1-01",
         "type": "single",
         "difficulty": "standard",
-        "stem": "小明早上7:40到校，11:40放学，他上午在学校待了（  ）。",
+        "stem": "手工课从9时45分开始，10时10分结束，一共上了多少分钟？",
         "options": [
-          "A. 3小时",
-          "B. 4小时",
-          "C. 5小时"
+          "A. 35",
+          "B. 65",
+          "C. 25"
         ],
-        "answer": "B. 4小时",
+        "answer": "C. 25",
         "explanation": {
-          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
-          "stepByStep": "从7:40到11:40，经过了 11 - 7 = 4 个小时。",
-          "dailyExample": "在钟面上拨出到校和放学时刻，看看时针一共走了几格。"
+          "keyPointHint": "把起点和终点都标在钟面上，逐段数经过的时间。",
+          "stepByStep": "先到10时整经过15分钟，再到10时10分又过10分钟。",
+          "dailyExample": "用手指沿钟面从出门时刻走到到校时刻，一大格是五分钟。"
         },
         "knowledgeTag": "MA-UNIT-TIME",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=2-11",
@@ -1839,125 +1839,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
       },
       {
-        "id": "thl529-2ml-14",
+        "id": "original-g2-lower-math-u2-01",
         "type": "single",
         "difficulty": "standard",
-        "stem": "下面的算式中，有余数的有（  ）个。\n27÷4、19÷3、17÷9、48÷5、39÷6、56÷8",
-        "options": [
-          "A. 3个",
-          "B. 5个",
-          "C. 6个"
-        ],
-        "answer": "B. 5个",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "27÷4=6…3（有余数）；19÷3=6…1（有余数）；17÷9=1…8（有余数）；48÷5=9…3（有余数）；39÷6=6…3（有余数）；56÷8=7（整除）。有余数的共5个。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-15",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "在有余数的除法中，余数一定比除数（  ）。",
-        "options": [
-          "A. 大",
-          "B. 小",
-          "C. 相等"
-        ],
-        "answer": "B. 小",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "在有余数的除法中，余数一定比除数小，这是有余数除法的基本规则。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-16",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "一根绳子长23米，每5米剪一段，最多能剪（  ）段，还剩（  ）米。",
-        "options": [
-          "A. 4段，剩3米",
-          "B. 5段，剩0米",
-          "C. 3段，剩8米"
-        ],
-        "answer": "A. 4段，剩3米",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "23 ÷ 5 = 4…3，所以最多剪4段，还剩3米。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-17",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "□÷6 = 7…△，△最大是（  ）。",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "余数一定比除数小，除数是6，所以余数最大是5。此时被除数 = 6 × 7 + 5 = 47。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-38",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "29 ÷ 6 =（  ）…（  ）",
-        "options": [
-          "A. 4…5",
-          "B. 5…1",
-          "C. 3…5"
-        ],
-        "answer": "A. 4…5",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "6 × 4 = 24，29 - 24 = 5，所以 29 ÷ 6 = 4…5。余数5小于除数6，计算正确。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-40",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "50个鸡蛋，每8个装一盒，至少需要（  ）个盒子才能装完。",
+        "stem": "31顶小帽每6顶装一箱，能装满几箱？",
         "options": [
           "A. 6",
-          "B. 7",
-          "C. 8"
+          "B. 4",
+          "C. 5"
         ],
-        "answer": "B. 7",
+        "answer": "C. 5",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "50 ÷ 8 = 6…2，装满6盒后还剩2个，还需要1个盒子，所以至少需要 6 + 1 = 7 个盒子。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "五箱用掉30顶，最后一顶不足一箱。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
@@ -1965,20 +1860,125 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
       },
       {
-        "id": "thl529-2ml-75",
+        "id": "original-g2-lower-math-u2-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "34 ÷ 5 =（  ）…（  ）",
+        "stem": "26个卡扣每4个一包，装好整包后还剩几个？",
         "options": [
-          "A. 6…4",
-          "B. 7…1",
-          "C. 5…4"
+          "A. 6",
+          "B. 2",
+          "C. 4"
         ],
-        "answer": "A. 6…4",
+        "answer": "B. 2",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "5 × 6 = 30，34 - 30 = 4，所以 34 ÷ 5 = 6…4。余数4小于除数5，计算正确。",
-          "dailyExample": "把十七颗珠子每五颗穿一串，数一数完整的串和剩下的珠子。"
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "六包用24个，剩2个。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u2-03",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "43位观众每排最多坐8人，至少要留几排？",
+        "options": [
+          "A. 5",
+          "B. 7",
+          "C. 6"
+        ],
+        "answer": "C. 6",
+        "explanation": {
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "五排只有40个座位，还要一排容纳余下3人。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u2-04",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "19枚棋子每人领3枚，尽量发完后，没发出的有几枚？",
+        "options": [
+          "A. 6",
+          "B. 1",
+          "C. 2"
+        ],
+        "answer": "B. 1",
+        "explanation": {
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "六人领18枚，剩下一枚。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u2-05",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "做一个玩偶用5颗纽扣，34颗纽扣最多做几个完整玩偶？",
+        "options": [
+          "A. 7",
+          "B. 4",
+          "C. 6"
+        ],
+        "answer": "C. 6",
+        "explanation": {
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "6个用30颗，剩4颗不够再做一个。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u2-06",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "方格里填一个数，它除以8，商是4，余数是3。该填几？",
+        "options": [
+          "A. 32",
+          "B. 35",
+          "C. 29"
+        ],
+        "answer": "B. 35",
+        "explanation": {
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "四组8个再添3个，总数35。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u2-07",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "每盒装6块肥皂，最后余4块；又送来5块。重新装整盒后还余几块？",
+        "options": [
+          "A. 9",
+          "B. 1",
+          "C. 3"
+        ],
+        "answer": "C. 3",
+        "explanation": {
+          "keyPointHint": "先找能装满的整组数。余下的数量一定比每组数量少。",
+          "stepByStep": "把新增5块和余下4块合成9块，装6块后剩3块。",
+          "dailyExample": "分发彩珠时先装满整袋，再把不足一袋的单独放着。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
@@ -2140,104 +2140,104 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
       },
       {
-        "id": "thl529-2ml-12",
+        "id": "original-g2-lower-math-u3-01",
         "type": "single",
         "difficulty": "standard",
-        "stem": "24 ÷ 3 = 8，下面哪个算式与它是同一组乘除法关系？（  ）",
-        "options": [
-          "A. 6 × 4 = 24",
-          "B. 8 × 3 = 24",
-          "C. 24 ÷ 6 = 4"
-        ],
-        "answer": "B. 8 × 3 = 24",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "24 ÷ 3 = 8 对应的乘法算式是 8 × 3 = 24 或 3 × 8 = 24。",
-          "dailyExample": "画小圈表示等量的几组，再决定用乘法求总数还是用除法求每组。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-13",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "45个奖品平均分给9个同学，每个同学最多可得到（  ）个。",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "45 ÷ 9 = 5，每个同学得到5个奖品。",
-          "dailyExample": "画小圈表示等量的几组，再决定用乘法求总数还是用除法求每组。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-35",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "把18个苹果平均放在3个盘子里，每盘放（  ）个。",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 9"
-        ],
-        "answer": "B. 6",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "18 ÷ 3 = 6，每盘放6个苹果。",
-          "dailyExample": "画小圈表示等量的几组，再决定用乘法求总数还是用除法求每组。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-37",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "有32个同学做游戏，每8人一组，可以分成（  ）组。",
-        "options": [
-          "A. 3",
-          "B. 4",
-          "C. 5"
-        ],
-        "answer": "B. 4",
-        "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "32 ÷ 8 = 4，可以分成4组。这是包含除法（求几个8是32）的应用。",
-          "dailyExample": "画小圈表示等量的几组，再决定用乘法求总数还是用除法求每组。"
-        },
-        "knowledgeTag": "MA-NUM-CALC100",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
-        "freePepBookId": "1221001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
-      },
-      {
-        "id": "thl529-2ml-61",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "一根绳子对折再对折后长5米，这根绳子原来长（  ）米。",
+        "stem": "木工组每人领3片木板，7人共领木板几片？",
         "options": [
           "A. 10",
-          "B. 15",
-          "C. 20"
+          "B. 24",
+          "C. 21"
         ],
-        "answer": "C. 20",
+        "answer": "C. 21",
         "explanation": {
-          "keyPointHint": "用乘法口诀核对每组的数量；有余数时，余数必须比每组数量小。",
-          "stepByStep": "对折一次变成原来的一半，对折两次变成原来的四分之一。所以原长 = 5 × 2 × 2 = 20米。",
-          "dailyExample": "画小圈表示等量的几组，再决定用乘法求总数还是用除法求每组。"
+          "keyPointHint": "确定题中哪两项相乘得到总量，反过来就能求每份或份数。",
+          "stepByStep": "每人一份，共7份，三七二十一。",
+          "dailyExample": "给三张桌子平均摆同样多的杯子，可用每桌杯数核对总杯数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u3-02",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "24支蜡笔平均分给6张桌，每桌有几支？",
+        "options": [
+          "A. 6",
+          "B. 18",
+          "C. 4"
+        ],
+        "answer": "C. 4",
+        "explanation": {
+          "keyPointHint": "确定题中哪两项相乘得到总量，反过来就能求每份或份数。",
+          "stepByStep": "四个六是二十四，所以每桌四支。",
+          "dailyExample": "给三张桌子平均摆同样多的杯子，可用每桌杯数核对总杯数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u3-03",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "有27枚校徽，每排摆9枚，能摆满几排？",
+        "options": [
+          "A. 9",
+          "B. 3",
+          "C. 18"
+        ],
+        "answer": "B. 3",
+        "explanation": {
+          "keyPointHint": "确定题中哪两项相乘得到总量，反过来就能求每份或份数。",
+          "stepByStep": "九的三倍是二十七，故可摆三排。",
+          "dailyExample": "给三张桌子平均摆同样多的杯子，可用每桌杯数核对总杯数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u3-04",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "园艺角有5盆红花，黄花是红花的4倍。黄花比红花多几盆？",
+        "options": [
+          "A. 20",
+          "B. 9",
+          "C. 15"
+        ],
+        "answer": "C. 15",
+        "explanation": {
+          "keyPointHint": "确定题中哪两项相乘得到总量，反过来就能求每份或份数。",
+          "stepByStep": "黄花有20盆，再减红花的5盆。",
+          "dailyExample": "给三张桌子平均摆同样多的杯子，可用每桌杯数核对总杯数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-g2-lower-math-u3-05",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "买4本同价练习本花了24元。买7本同样的练习本要多少元？",
+        "options": [
+          "A. 42",
+          "B. 28",
+          "C. 36"
+        ],
+        "answer": "A. 42",
+        "explanation": {
+          "keyPointHint": "确定题中哪两项相乘得到总量，反过来就能求每份或份数。",
+          "stepByStep": "先求出每本6元，再乘7本。",
+          "dailyExample": "给三张桌子平均摆同样多的杯子，可用每桌杯数核对总杯数。"
         },
         "knowledgeTag": "MA-NUM-CALC100",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",

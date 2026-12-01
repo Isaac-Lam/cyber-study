@@ -182,21 +182,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-1",
+        "id": "original-g6-upper-math-u1-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一根绳子长12米，用去它的3/4，用去了多少米？",
+        "stem": "40块方砖中有3/8是黄色，黄色方砖有多少块？",
         "options": [
-          "A. 3米",
-          "B. 9米",
-          "C. 4米",
-          "D. 16米"
+          "A. 5",
+          "B. 25",
+          "C. 15"
         ],
-        "answer": "B. 9米",
+        "answer": "C. 15",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "12×3/4=9米，求一个数的几分之几是多少，用乘法。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "先确定哪个数量是整体；求它的一部分时，用整体乘相应分数。",
+          "stepByStep": "40块的八分之一是5块，三份是15块。",
+          "dailyExample": "把一段彩带的长度当整体，先标出一份，再标出几份。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
@@ -204,21 +203,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-4",
+        "id": "original-g6-upper-math-u1-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一批货物有120吨，运走了2/5，还剩多少吨？",
+        "stem": "一堆报纸重36千克，拿出其中5/6去回收。拿走几千克？",
         "options": [
-          "A. 48吨",
-          "B. 72吨",
-          "C. 80吨",
-          "D. 60吨"
+          "A. 6",
+          "B. 24",
+          "C. 30"
         ],
-        "answer": "B. 72吨",
+        "answer": "C. 30",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "运走了120×2/5=48吨，还剩120-48=72吨。也可以用120×（1-2/5）=120×3/5=72吨。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "先确定哪个数量是整体；求它的一部分时，用整体乘相应分数。",
+          "stepByStep": "把36平均分成6份，5份共30。",
+          "dailyExample": "把一段彩带的长度当整体，先标出一份，再标出几份。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
@@ -226,21 +224,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-5",
+        "id": "original-g6-upper-math-u1-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "甲数是20，乙数是甲数的3/5，乙数是（　）。",
+        "stem": "果园有48棵树，1/4是桃树，其余的1/3是梨树。梨树有几棵？",
         "options": [
-          "A. 8",
-          "B. 12",
-          "C. 15",
-          "D. 33又1/3"
+          "A. 16",
+          "B. 36",
+          "C. 12"
         ],
-        "answer": "B. 12",
+        "answer": "C. 12",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "乙数=20×3/5=12。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "先确定哪个数量是整体；求它的一部分时，用整体乘相应分数。",
+          "stepByStep": "先扣除12棵桃树，再取余下36棵的三分之一。",
+          "dailyExample": "把一段彩带的长度当整体，先标出一份，再标出几份。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
@@ -248,21 +245,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-21",
+        "id": "original-g6-upper-math-u1-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一本书共150页，小明第一天看了全书的1/5，第二天看了全书的2/5，两天共看了（　）页。",
+        "stem": "一罐米有60勺，先取出总量的2/5，再把取出的米平分到3个碗里。每碗几勺？",
         "options": [
-          "A. 30",
-          "B. 60",
-          "C. 90",
-          "D. 120"
+          "A. 12",
+          "B. 8",
+          "C. 24"
         ],
-        "answer": "C. 90",
+        "answer": "B. 8",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "两天共看了全书的1/5+2/5=3/5，150×3/5=90页。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "先确定哪个数量是整体；求它的一部分时，用整体乘相应分数。",
+          "stepByStep": "取出的24勺平均分三碗，每碗8勺。",
+          "dailyExample": "把一段彩带的长度当整体，先标出一份，再标出几份。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
@@ -596,21 +592,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-8",
+        "id": "original-g6-upper-math-u3-01",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一个数的3/5是24，这个数是（　）。",
+        "stem": "合唱队的女生有28人，占全队4/7。全队有几人？",
         "options": [
-          "A. 40",
-          "B. 14.4",
-          "C. 72",
-          "D. 30"
+          "A. 49",
+          "B. 16",
+          "C. 36"
         ],
-        "answer": "A. 40",
+        "answer": "A. 49",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "设这个数为x，则x×3/5=24，x=24÷3/5=24×5/3=40。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "已知一个量的一部分求整体，用这部分除以对应的分率。",
+          "stepByStep": "四份是28人，一份是7人，七份是49人。",
+          "dailyExample": "装了半盒的积木可以倒推满盒数量，再用乘法验算。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
@@ -618,21 +613,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-10",
+        "id": "original-g6-upper-math-u3-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "7÷1/7的结果是（　）。",
+        "stem": "每个香囊要用3/4米绳，9米绳可做多少个？",
         "options": [
-          "A. 1",
-          "B. 1/49",
-          "C. 49",
-          "D. 7/7"
+          "A. 12",
+          "B. 6",
+          "C. 9"
         ],
-        "answer": "C. 49",
+        "answer": "A. 12",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "7÷1/7=7×7=49。整数除以分数，等于乘分数的倒数。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "已知一个量的一部分求整体，用这部分除以对应的分率。",
+          "stepByStep": "9米有36个四分之一米，每3个为一份，共12份。",
+          "dailyExample": "装了半盒的积木可以倒推满盒数量，再用乘法验算。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
@@ -640,21 +634,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-22",
+        "id": "original-g6-upper-math-u3-03",
         "type": "single",
         "difficulty": "advanced",
-        "stem": "一条路，已修的是未修的2/3，已修了全长的几分之几？",
+        "stem": "师徒合作一天完成工程的1/3，师傅单独一天做1/5。徒弟单独完成整项工程需要多少天？",
         "options": [
-          "A. 2/3",
-          "B. 2/5",
-          "C. 3/5",
-          "D. 1/3"
+          "A. 7.5",
+          "B. 8",
+          "C. 15"
         ],
-        "answer": "B. 2/5",
+        "answer": "A. 7.5",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "已修:未修=2:3，已修占全长的2/(2+3)=2/5。",
-          "dailyExample": "把一盘水果平均分成四份，拿走其中一份，就拿走了总量的四分之一。"
+          "keyPointHint": "已知一个量的一部分求整体，用这部分除以对应的分率。",
+          "stepByStep": "徒弟一天做2/15，整项除以2/15需7.5天。",
+          "dailyExample": "装了半盒的积木可以倒推满盒数量，再用乘法验算。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
@@ -816,21 +809,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-24",
+        "id": "original-g6-upper-math-u4-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "男生有30人，女生有20人，男生与女生人数的比是（　）。",
+        "stem": "红纸与白纸按2比5分装，共63张，白纸有几张？",
         "options": [
-          "A. 3:2",
-          "B. 2:3",
-          "C. 30:50",
-          "D. 20:30"
+          "A. 18",
+          "B. 35",
+          "C. 45"
         ],
-        "answer": "A. 3:2",
+        "answer": "C. 45",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "男生与女生人数的比=30:20=3:2。",
-          "dailyExample": "用两种颜色的积木按三比二摆一排，分别说出比和每种颜色占总数的几分之几。"
+          "keyPointHint": "按比分配时先求总份数，再确定一份和所问部分。",
+          "stepByStep": "7份共63张，白纸占5份。",
+          "dailyExample": "调饮料时先量出一份的体积，再按份数倒入两种原料。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
@@ -838,65 +830,62 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-25",
+        "id": "original-g6-upper-math-u4-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "把6:10化成最简整数比是（　）。",
+        "stem": "甲组与乙组的人数比为4比3，乙组有18人。甲组有多少人？",
         "options": [
-          "A. 6:10",
-          "B. 3:5",
-          "C. 1:2",
-          "D. 60:100"
-        ],
-        "answer": "B. 3:5",
-        "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "6:10的前项和后项同时除以它们的最大公因数2，得3:5。",
-          "dailyExample": "用两种颜色的积木按三比二摆一排，分别说出比和每种颜色占总数的几分之几。"
-        },
-        "knowledgeTag": "MA-FRACTION-PERCENT",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
-        "freePepBookId": "1221001601261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
-      },
-      {
-        "id": "thl529-6mu-26",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "如果a:b=3:4，那么a占a与b总和的（　）。",
-        "options": [
-          "A. 3/4",
-          "B. 3/7",
-          "C. 4/7",
-          "D. 4/3"
-        ],
-        "answer": "B. 3/7",
-        "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "a:b=3:4，a占总和的3/(3+4)=3/7。",
-          "dailyExample": "用两种颜色的积木按三比二摆一排，分别说出比和每种颜色占总数的几分之几。"
-        },
-        "knowledgeTag": "MA-FRACTION-PERCENT",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
-        "freePepBookId": "1221001601261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
-      },
-      {
-        "id": "thl529-6mu-27",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "甲乙两数的比是5:3，甲数是40，乙数是（　）。",
-        "options": [
-          "A. 20",
+          "A. 21",
           "B. 24",
-          "C. 30",
-          "D. 15"
+          "C. 12"
         ],
         "answer": "B. 24",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "甲:乙=5:3，甲=40，则40/乙=5/3，乙=40×3/5=24。",
-          "dailyExample": "用两种颜色的积木按三比二摆一排，分别说出比和每种颜色占总数的几分之几。"
+          "keyPointHint": "按比分配时先求总份数，再确定一份和所问部分。",
+          "stepByStep": "3份对应18人，每份6人，4份24人。",
+          "dailyExample": "调饮料时先量出一份的体积，再按份数倒入两种原料。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-g6-upper-math-u4-03",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "颜料中蓝色和黄色按3比2混合，蓝色比黄色多12毫升。混合颜料一共多少毫升？",
+        "options": [
+          "A. 36",
+          "B. 24",
+          "C. 60"
+        ],
+        "answer": "C. 60",
+        "explanation": {
+          "keyPointHint": "按比分配时先求总份数，再确定一份和所问部分。",
+          "stepByStep": "相差1份就是12毫升，总共5份。",
+          "dailyExample": "调饮料时先量出一份的体积，再按份数倒入两种原料。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-g6-upper-math-u4-04",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一箱零件按5比3分给两组，领得较多的一组又交回4个，剩下31个。这箱原有多少个？",
+        "options": [
+          "A. 48",
+          "B. 64",
+          "C. 56"
+        ],
+        "answer": "C. 56",
+        "explanation": {
+          "keyPointHint": "按比分配时先求总份数，再确定一份和所问部分。",
+          "stepByStep": "5份原为35个，每份7个，8份有56个。",
+          "dailyExample": "调饮料时先量出一份的体积，再按份数倒入两种原料。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
@@ -1034,21 +1023,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-13",
+        "id": "original-g6-upper-math-u5-01",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一个圆的半径扩大为原来的2倍，面积扩大为原来的（　）倍。",
+        "stem": "圆形跑道直径为14米，沿边走半圈约走多少米？取π为3.14。",
         "options": [
-          "A. 2",
-          "B. 4",
-          "C. 6",
-          "D. 8"
+          "A. 43.96",
+          "B. 10.99",
+          "C. 21.98"
         ],
-        "answer": "B. 4",
+        "answer": "C. 21.98",
         "explanation": {
-          "keyPointHint": "在草图中分别标出半径和直径，区分边线长度和内部面积。",
-          "stepByStep": "圆面积=πr²，半径扩大2倍，面积=π(2r)²=4πr²，扩大为原来的4倍。",
-          "dailyExample": "给圆桌镶边用周长，给桌面裁一块桌布用面积。"
+          "keyPointHint": "区分半径、直径和弧线长度；看清题目要求采用的圆周率。",
+          "stepByStep": "整圈约43.96米，半圈取一半；不加直径。",
+          "dailyExample": "自行车轮胎滚一整圈，地上经过的长度等于轮子的周长。"
         },
         "knowledgeTag": "MA-GEO-CIRCLE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
@@ -1056,21 +1044,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-15",
+        "id": "original-g6-upper-math-u5-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "在同一个圆中，直径是半径的（　）倍。",
+        "stem": "圆形徽章半径5厘米，正面面积约多少平方厘米？取π为3.14。",
         "options": [
-          "A. 1",
-          "B. 2",
-          "C. 3",
-          "D. π"
+          "A. 31.4",
+          "B. 78.5",
+          "C. 15.7"
         ],
-        "answer": "B. 2",
+        "answer": "B. 78.5",
         "explanation": {
-          "keyPointHint": "在草图中分别标出半径和直径，区分边线长度和内部面积。",
-          "stepByStep": "在同一个圆中，直径=2×半径，即直径是半径的2倍。",
-          "dailyExample": "给圆桌镶边用周长，给桌面裁一块桌布用面积。"
+          "keyPointHint": "区分半径、直径和弧线长度；看清题目要求采用的圆周率。",
+          "stepByStep": "面积等于圆周率乘半径的平方，25乘3.14得78.5。",
+          "dailyExample": "自行车轮胎滚一整圈，地上经过的长度等于轮子的周长。"
         },
         "knowledgeTag": "MA-GEO-CIRCLE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
@@ -1256,21 +1243,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-29",
+        "id": "original-g6-upper-math-u6-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "把3/4化成百分数是（　）。",
+        "stem": "发出80张问卷，收回68张。回收率是百分之几？",
         "options": [
-          "A. 34%",
-          "B. 75%",
-          "C. 0.75%",
-          "D. 43%"
+          "A. 85",
+          "B. 80",
+          "C. 12"
         ],
-        "answer": "B. 75%",
+        "answer": "A. 85",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "3/4=3÷4=0.75=75%。",
-          "dailyExample": "记录一次投篮的命中数和总次数，把命中率写成百分数。"
+          "keyPointHint": "明确比较的基数，再把比值化成百分数。",
+          "stepByStep": "用收回数除以发出数，68除以80是0.85。",
+          "dailyExample": "比较两场投篮命中率时，先分别数各自的出手次数。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
@@ -1278,21 +1264,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-31",
+        "id": "original-g6-upper-math-u6-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "六（1）班有50人，今天有2人请假，今天的出勤率是（　）。",
+        "stem": "一批50件作品中有7件是剪纸，剪纸占百分之几？",
         "options": [
-          "A. 96%",
-          "B. 98%",
-          "C. 4%",
-          "D. 48%"
+          "A. 7",
+          "B. 14",
+          "C. 35"
         ],
-        "answer": "A. 96%",
+        "answer": "B. 14",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "出勤人数为50-2=48人，出勤率=48÷50×100%=96%。",
-          "dailyExample": "记录一次投篮的命中数和总次数，把命中率写成百分数。"
+          "keyPointHint": "明确比较的基数，再把比值化成百分数。",
+          "stepByStep": "分子分母都乘2，变成百分之十四。",
+          "dailyExample": "比较两场投篮命中率时，先分别数各自的出手次数。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
@@ -1300,21 +1285,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
       },
       {
-        "id": "thl529-6mu-33",
+        "id": "original-g6-upper-math-u6-03",
         "type": "single",
         "difficulty": "advanced",
-        "stem": "甲数比乙数多25%，乙数比甲数少百分之几？",
+        "stem": "上月读书12小时，本月读书15小时。本月比上月增加百分之几？",
         "options": [
-          "A. 25%",
-          "B. 20%",
-          "C. 75%",
-          "D. 80%"
+          "A. 25",
+          "B. 20",
+          "C. 125"
         ],
-        "answer": "B. 20%",
+        "answer": "A. 25",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "设乙数为100，甲数为125，乙数比甲数少(125-100)÷125=25÷125=20%。",
-          "dailyExample": "记录一次投篮的命中数和总次数，把命中率写成百分数。"
+          "keyPointHint": "明确比较的基数，再把比值化成百分数。",
+          "stepByStep": "增加3小时，以原来的12小时作分母。",
+          "dailyExample": "比较两场投篮命中率时，先分别数各自的出手次数。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
@@ -1962,21 +1946,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-1",
+        "id": "original-g6-lower-math-u2-01",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一种商品涨价10%后又降价10%，现价与原价相比（　）。",
+        "stem": "帆布包标价72元，打七五折后再用4元券，最后付多少元？",
         "options": [
-          "A. 现价等于原价",
-          "B. 现价大于原价",
-          "C. 现价小于原价",
-          "D. 无法比较"
+          "A. 50",
+          "B. 54",
+          "C. 51"
         ],
-        "answer": "C. 现价小于原价",
+        "answer": "A. 50",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "设原价为100元，涨价10%后为110元，再降价10%为110×(1-10%)=110×0.9=99元，现价小于原价。",
-          "dailyExample": "把一件商品原价看成一百份，分别算涨价前后每次变化的基数。"
+          "keyPointHint": "先分清原价、现价和优惠额，折扣应乘在约定的价格上。",
+          "stepByStep": "七五折后是54元，再减4元。",
+          "dailyExample": "拿优惠券结账前看清是打折后再减，还是先减再打折。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
@@ -1984,21 +1967,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-2",
+        "id": "original-g6-lower-math-u2-02",
         "type": "single",
         "difficulty": "standard",
-        "stem": "某工厂去年产量为500件，今年产量为600件，今年比去年增产了百分之几？",
+        "stem": "借阅室原订120本月刊，今年增加一成五。新增几本？",
         "options": [
-          "A. 20%",
-          "B. 16.7%",
-          "C. 83.3%",
-          "D. 120%"
+          "A. 138",
+          "B. 15",
+          "C. 18"
         ],
-        "answer": "A. 20%",
+        "answer": "C. 18",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "增产量=600-500=100件，增产百分比=100÷500×100%=20%。",
-          "dailyExample": "把一件商品原价看成一百份，分别算涨价前后每次变化的基数。"
+          "keyPointHint": "先分清原价、现价和优惠额，折扣应乘在约定的价格上。",
+          "stepByStep": "一成五是15%，120乘15%得18本。",
+          "dailyExample": "拿优惠券结账前看清是打折后再减，还是先减再打折。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
@@ -2184,21 +2166,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-4",
+        "id": "original-g6-lower-math-u3-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一个圆柱的底面积是20平方厘米，高是5厘米，它的体积是（　）立方厘米。",
+        "stem": "小敏把直筒圆柱形量杯放平，往里面倒入60毫升水，水深从3厘米变为8厘米。量杯的内底面积是多少平方厘米？",
         "options": [
-          "A. 100",
-          "B. 200",
-          "C. 50",
-          "D. 25"
+          "A. 12",
+          "B. 7.5",
+          "C. 20"
         ],
-        "answer": "A. 100",
+        "answer": "A. 12",
         "explanation": {
-          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
-          "stepByStep": "圆柱体积=底面积×高=20×5=100立方厘米。",
-          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+          "keyPointHint": "新倒入的水占据的是两条水位线之间的空间。",
+          "stepByStep": "水面升高了8－3＝5厘米。60毫升等于60立方厘米，用体积除以升高的高度，得60÷5＝12平方厘米。",
+          "dailyExample": "用直筒量杯量水，每次倒入同样多的水，水面升高的距离也相同。"
         },
         "knowledgeTag": "MA-GEO-SOLID",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
@@ -2206,21 +2187,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-5",
+        "id": "original-g6-lower-math-u3-02",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一个圆锥的底面积是30平方厘米，高是6厘米，它的体积是（　）立方厘米。",
+        "stem": "一个圆锥底面积24平方分米，高3分米，体积是多少立方分米？",
         "options": [
-          "A. 180",
-          "B. 90",
-          "C. 60",
-          "D. 45"
+          "A. 72",
+          "B. 8",
+          "C. 24"
         ],
-        "answer": "C. 60",
+        "answer": "C. 24",
         "explanation": {
-          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
-          "stepByStep": "圆锥体积=1/3×底面积×高=1/3×30×6=60立方厘米。",
-          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+          "keyPointHint": "圆柱体积等于底面积乘高，同底同高的圆锥体积是它的三分之一。",
+          "stepByStep": "先乘底面积和高，再除以3。",
+          "dailyExample": "把相同底面和高度的圆锥容器装满水，试试几次能装满圆柱。"
         },
         "knowledgeTag": "MA-GEO-SOLID",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
@@ -2228,21 +2208,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-6",
+        "id": "original-g6-lower-math-u3-03",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一个圆柱和一个圆锥等底等高，圆柱的体积是圆锥体积的（　）倍。",
+        "stem": "圆柱形茶罐的底面周长是28厘米，沿侧面贴一圈高9厘米的标签，接缝不重叠。标签面积多少平方厘米？",
         "options": [
-          "A. 1/3",
-          "B. 2",
-          "C. 3",
-          "D. 6"
+          "A. 252",
+          "B. 126",
+          "C. 504"
         ],
-        "answer": "C. 3",
+        "answer": "A. 252",
         "explanation": {
-          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
-          "stepByStep": "等底等高的圆柱体积是圆锥体积的3倍，因为V圆锥=1/3×V圆柱。",
-          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+          "keyPointHint": "圆柱体积等于底面积乘高，同底同高的圆锥体积是它的三分之一。",
+          "stepByStep": "侧面展开是长28厘米、宽9厘米的长方形。",
+          "dailyExample": "把相同底面和高度的圆锥容器装满水，试试几次能装满圆柱。"
         },
         "knowledgeTag": "MA-GEO-SOLID",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
@@ -2250,21 +2229,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-7",
+        "id": "original-g6-lower-math-u3-04",
         "type": "single",
         "difficulty": "advanced",
-        "stem": "一个圆柱侧面展开后是一个正方形，已知底面周长是12.56厘米，这个圆柱的高是（　）厘米。",
+        "stem": "底面积30平方厘米的圆柱杯里水深4厘米。浸没一块体积45立方厘米的石头且水未溢出，水深变为几厘米？",
         "options": [
-          "A. 6.28",
-          "B. 12.56",
-          "C. 3.14",
-          "D. 4"
+          "A. 1.5",
+          "B. 4.5",
+          "C. 5.5"
         ],
-        "answer": "B. 12.56",
+        "answer": "C. 5.5",
         "explanation": {
-          "keyPointHint": "分清题目问的是棱长、表面积还是体积，再选相应的单位。",
-          "stepByStep": "圆柱侧面展开为正方形，说明底面周长=高，所以高=12.56厘米。",
-          "dailyExample": "同一个纸盒，包礼品纸需要算外表面积，估计能装多少东西则要看内部容积。"
+          "keyPointHint": "圆柱体积等于底面积乘高，同底同高的圆锥体积是它的三分之一。",
+          "stepByStep": "水面升高45除以30，即1.5厘米，加原水深4厘米。",
+          "dailyExample": "把相同底面和高度的圆锥容器装满水，试试几次能装满圆柱。"
         },
         "knowledgeTag": "MA-GEO-SOLID",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
@@ -2426,21 +2404,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-8",
+        "id": "original-g6-lower-math-u4-01",
         "type": "single",
         "difficulty": "basic",
-        "stem": "y=5x（x≠0），x和y成（　）比例。",
+        "stem": "同种布料3米卖54元，按同一单价买5米要多少元？",
         "options": [
-          "A. 正比例",
-          "B. 反比例",
-          "C. 不成比例",
-          "D. 无法判断"
+          "A. 72",
+          "B. 90",
+          "C. 81"
         ],
-        "answer": "A. 正比例",
+        "answer": "B. 90",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "y/x=5（定值），两个量的比值一定，所以x和y成正比例关系。",
-          "dailyExample": "记录几次购买相同单价文具的数量和总价，观察它们的比值是否固定。"
+          "keyPointHint": "判断两种量的比值或乘积是否保持不变，再列比例关系。",
+          "stepByStep": "每米18元，5米90元。",
+          "dailyExample": "相同路程上比较骑车和步行的时间，速度越大，所需时间越短。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
@@ -2448,21 +2425,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-11",
+        "id": "original-g6-lower-math-u4-02",
         "type": "single",
         "difficulty": "standard",
-        "stem": "正方形的面积和边长（　）。",
+        "stem": "一段固定路程以每小时12千米骑了3小时，若改为每小时9千米，需要几小时？",
         "options": [
-          "A. 成正比例",
-          "B. 成反比例",
-          "C. 不成比例",
-          "D. 成正比例也成反比例"
+          "A. 4",
+          "B. 3",
+          "C. 2.25"
         ],
-        "answer": "C. 不成比例",
+        "answer": "A. 4",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "正方形面积=边长×边长，面积/边长=边长（不是定值），面积与边长不成比例。",
-          "dailyExample": "记录几次购买相同单价文具的数量和总价，观察它们的比值是否固定。"
+          "keyPointHint": "判断两种量的比值或乘积是否保持不变，再列比例关系。",
+          "stepByStep": "速度与时间的乘积保持36千米，再除以新速度。",
+          "dailyExample": "相同路程上比较骑车和步行的时间，速度越大，所需时间越短。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
@@ -2470,21 +2446,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-13",
+        "id": "original-g6-lower-math-u4-03",
         "type": "single",
         "difficulty": "advanced",
-        "stem": "在比例尺1:500000的地图上，量得两地间的距离是8厘米，实际距离是（　）千米。",
+        "stem": "地图比例尺为1比25000，图上两点相距6.4厘米。实际直线距离是多少千米？",
         "options": [
-          "A. 40",
-          "B. 4",
-          "C. 400",
-          "D. 4000"
+          "A. 1.6",
+          "B. 16",
+          "C. 0.16"
         ],
-        "answer": "A. 40",
+        "answer": "A. 1.6",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "实际距离=图上距离÷比例尺=8÷(1/500000)=8×500000=4000000厘米=40千米。",
-          "dailyExample": "记录几次购买相同单价文具的数量和总价，观察它们的比值是否固定。"
+          "keyPointHint": "判断两种量的比值或乘积是否保持不变，再列比例关系。",
+          "stepByStep": "实际160000厘米，换算为1.6千米。",
+          "dailyExample": "相同路程上比较骑车和步行的时间，速度越大，所需时间越短。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
@@ -2492,21 +2467,20 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
       },
       {
-        "id": "thl529-6ml-25",
+        "id": "original-g6-lower-math-u4-04",
         "type": "single",
         "difficulty": "standard",
-        "stem": "下面哪组比可以组成比例？",
+        "stem": "配方不变，4杯原料恰做10份点心。要做35份点心需要几杯同种原料？",
         "options": [
-          "A. 2:3和4:5",
-          "B. 1:2和3:6",
-          "C. 5:6和6:5",
-          "D. 3:4和5:6"
+          "A. 14",
+          "B. 12",
+          "C. 16"
         ],
-        "answer": "B. 1:2和3:6",
+        "answer": "A. 14",
         "explanation": {
-          "keyPointHint": "先确定作为整体的量，再把份数和实际数量一一对应。",
-          "stepByStep": "组成比例要求两个比的比值相等。1:2=0.5，3:6=0.5，比值相等可以组成比例。",
-          "dailyExample": "记录几次购买相同单价文具的数量和总价，观察它们的比值是否固定。"
+          "keyPointHint": "判断两种量的比值或乘积是否保持不变，再列比例关系。",
+          "stepByStep": "原料与份数成正比例，每份要0.4杯。",
+          "dailyExample": "相同路程上比较骑车和步行的时间，速度越大，所需时间越短。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
