@@ -2,611 +2,865 @@
   "packId": "g7-english",
   "grade": 7,
   "subject": "english",
-  "editionName": "人教版（PEP）",
+  "editionName": "人教版",
   "units": {
     "g7-upper-english-u1": [
       {
         "id": "g7-upper-english-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "listening",
         "difficulty": "basic",
-        "stem": "听录音（7年级·Unit 1 You and Me (Greetings & Introductions)），选出对话中提到的核心信息。",
-        "listeningText": "Hello, I am Tom. I am in Class Two, Grade Seven, and my favourite subject is English.",
+        "stem": "听录音（7年级·Starter Unit 1 Hello!），选出符合对话内容的选项。",
+        "listeningText": "In Starter Unit 1 Hello!, we talk about 问候与字母. Let's practice together with our classmates!",
         "options": [
-          "A. Tom is in Grade Seven and likes English.",
-          "B. Tom is in Grade Nine.",
-          "C. Tom dislikes English.",
-          "D. Tom is a teacher."
+          "A. We talk about 问候与字母 in Starter Unit 1 Hello!.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
         ],
-        "answer": "A. Tom is in Grade Seven and likes English.",
+        "answer": "A. We talk about 问候与字母 in Starter Unit 1 Hello!.",
         "explanation": {
-          "keyPointHint": "本题重点考查【日常问候与情景交际】（一般现在时be）。根据语境与问答对象选择礼貌地道的英文回应。",
-          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
-          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（问候与字母）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Starter Unit 1 Hello! 与核心内容 问候与字母，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
         },
         "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g7-upper-english-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语法判断（7年级·Unit 1 You and Me (Greetings & Introductions)）：情态动词 should / must / can 后面通常接动词原形。",
+        "stem": "英语判断（7年级·Starter Unit 1 Hello!）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在时be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
-          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（问候与字母）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-upper-english-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
-        "freePepBookId": "1312001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 1 You and Me (Greetings & Introductions)）：— ____ do you visit the library? — Twice a month.",
-        "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
-        ],
-        "answer": "A. How often",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在时be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
-      },
-      {
-        "id": "g7-upper-english-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 1 You and Me (Greetings & Introductions)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Starter Unit 1 Hello!）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般现在时be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（问候与字母）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-upper-english-u2": [
       {
         "id": "g7-upper-english-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
-        "freePepBookId": "1312001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "初中英语（7年级·Unit 2 We Are Family (Family & Possessives)）：结合“名词所有格”语法点，选出正确的一项补全句子。",
-        "options": [
-          "A. There are two libraries in our school.",
-          "B. There is two libraries in our school.",
-          "C. There have two libraries.",
-          "D. Here are a library."
-        ],
-        "answer": "A. There are two libraries in our school.",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（名词所有格）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
-          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
-          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE"
-      },
-      {
-        "id": "g7-upper-english-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "speaking",
         "difficulty": "basic",
-        "stem": "口语跟读（7年级·Unit 2 We Are Family (Family & Possessives)）：大声朗读下面符合本单元主题的句子：",
-        "speakingTarget": "Nice to meet you. Welcome to our junior high school.",
-        "speakingPhonetic": "/naɪs tuː miːt juː. ˈwelkəm tuː ˈaʊə ˈdʒuːnjə haɪ skuːl/",
-        "answer": "Nice to meet you. Welcome to our junior high school.",
+        "stem": "口语跟读（7年级·Starter Unit 2 Keep Tidy!）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "We can improve our English in Starter Unit 2 Keep Tidy!.",
+        "speakingPhonetic": "/wiː kæn ɪmˈpruːv ˈaʊə ˈɪŋɡlɪʃ/",
+        "answer": "We can improve our English in Starter Unit 2 Keep Tidy!.",
         "explanation": {
-          "keyPointHint": "本题重点考查【日常问候与情景交际】（名词所有格）。根据语境与问答对象选择礼貌地道的英文回应。",
-          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
-          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（物品与颜色）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
         },
         "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
-        "id": "g7-upper-english-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "id": "g7-upper-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 2 We Are Family (Family & Possessives)）：— ____ do you visit the library? — Twice a month.",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Starter Unit 2 Keep Tidy!）：情态动词 can / should 后面通常接动词原形。",
         "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
+          "正确",
+          "错误"
         ],
-        "answer": "A. How often",
+        "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（名词所有格）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（物品与颜色）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g7-upper-english-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=16-29",
+        "id": "g7-upper-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 2 We Are Family (Family & Possessives)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Starter Unit 2 Keep Tidy!）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（名词所有格）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（物品与颜色）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-upper-english-u3": [
       {
         "id": "g7-upper-english-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中英语（7年级·Unit 3 My School (There be & Prepositions)）：结合“There be句型”语法点，选出正确的一项补全句子。",
+        "stem": "英语同步练习（7年级·Starter Unit 3 Welcome!）：围绕“农场动物与数字”，下列英文表达最恰当的是？",
         "options": [
-          "A. There are two libraries in our school.",
-          "B. There is two libraries in our school.",
-          "C. There have two libraries.",
-          "D. Here are a library."
+          "A. We should review 农场动物与数字 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
         ],
-        "answer": "A. There are two libraries in our school.",
+        "answer": "A. We should review 农场动物与数字 carefully every day.",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（There be句型）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
-          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
-          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（农场动物与数字）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-upper-english-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语法判断（7年级·Unit 3 My School (There be & Prepositions)）：情态动词 should / must / can 后面通常接动词原形。",
+        "stem": "英语判断（7年级·Starter Unit 3 Welcome!）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（There be句型）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
-          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（农场动物与数字）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-upper-english-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
-        "freePepBookId": "1312001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 3 My School (There be & Prepositions)）：— ____ do you visit the library? — Twice a month.",
-        "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
-        ],
-        "answer": "A. How often",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（There be句型）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
-      },
-      {
-        "id": "g7-upper-english-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=30-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 3 My School (There be & Prepositions)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Starter Unit 3 Welcome!）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（There be句型）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（农场动物与数字）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-upper-english-u4": [
       {
         "id": "g7-upper-english-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
-        "type": "single",
+        "type": "listening",
         "difficulty": "basic",
-        "stem": "初中英语（7年级·Unit 4 My Favourite Subject (Daily Routines)）：结合“学科与日常”语法点，选出正确的一项补全句子。",
+        "stem": "听录音（7年级·Unit 1 You and Me），选出符合对话内容的选项。",
+        "listeningText": "In Unit 1 You and Me, we talk about 自我介绍与be动词. Let's practice together with our classmates!",
         "options": [
-          "A. There are two libraries in our school.",
-          "B. There is two libraries in our school.",
-          "C. There have two libraries.",
-          "D. Here are a library."
+          "A. We talk about 自我介绍与be动词 in Unit 1 You and Me.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
         ],
-        "answer": "A. There are two libraries in our school.",
+        "answer": "A. We talk about 自我介绍与be动词 in Unit 1 You and Me.",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（学科与日常）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
-          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
-          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（自我介绍与be动词）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 1 You and Me 与核心内容 自我介绍与be动词，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE"
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g7-upper-english-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语法判断（7年级·Unit 4 My Favourite Subject (Daily Routines)）：情态动词 should / must / can 后面通常接动词原形。",
+        "stem": "英语判断（7年级·Unit 1 You and Me）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与日常）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
-          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（自我介绍与be动词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-upper-english-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
-        "freePepBookId": "1312001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 4 My Favourite Subject (Daily Routines)）：— ____ do you visit the library? — Twice a month.",
-        "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
-        ],
-        "answer": "A. How often",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与日常）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
-      },
-      {
-        "id": "g7-upper-english-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=44-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
         "freePepBookId": "1312001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 4 My Favourite Subject (Daily Routines)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Unit 1 You and Me）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与日常）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（自我介绍与be动词）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-upper-english-u5": [
+      {
+        "id": "g7-upper-english-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（7年级·Unit 2 We're Family!）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "We can improve our English in Unit 2 We're Family!.",
+        "speakingPhonetic": "/wiː kæn ɪmˈpruːv ˈaʊə ˈɪŋɡlɪʃ/",
+        "answer": "We can improve our English in Unit 2 We're Family!.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（家庭成员与所有格）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-upper-english-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 2 We're Family!）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（家庭成员与所有格）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 2 We're Family!）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（家庭成员与所有格）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-upper-english-u6": [
+      {
+        "id": "g7-upper-english-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（7年级·Unit 3 My School）：围绕“校园设施与There be”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 校园设施与There be carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 校园设施与There be carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（校园设施与There be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 3 My School）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（校园设施与There be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 3 My School）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（校园设施与There be）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-upper-english-u7": [
+      {
+        "id": "g7-upper-english-u7-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（7年级·Unit 4 My Favourite Subject），选出符合对话内容的选项。",
+        "listeningText": "In Unit 4 My Favourite Subject, we talk about 学科与连词. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 学科与连词 in Unit 4 My Favourite Subject.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 学科与连词 in Unit 4 My Favourite Subject.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（学科与连词）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 4 My Favourite Subject 与核心内容 学科与连词，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-upper-english-u7-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 4 My Favourite Subject）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（学科与连词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u7-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 4 My Favourite Subject）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（学科与连词）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-upper-english-u8": [
+      {
+        "id": "g7-upper-english-u8-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（7年级·Unit 5 Fun Clubs）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "We can improve our English in Unit 5 Fun Clubs.",
+        "speakingPhonetic": "/wiː kæn ɪmˈpruːv ˈaʊə ˈɪŋɡlɪʃ/",
+        "answer": "We can improve our English in Unit 5 Fun Clubs.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（社团与情态动词can）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-upper-english-u8-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 5 Fun Clubs）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（社团与情态动词can）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u8-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 5 Fun Clubs）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（社团与情态动词can）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-upper-english-u9": [
+      {
+        "id": "g7-upper-english-u9-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（7年级·Unit 6 A Day in the Life）：围绕“日常作息与时间”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 日常作息与时间 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 日常作息与时间 carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（日常作息与时间）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u9-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 6 A Day in the Life）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（日常作息与时间）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u9-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 6 A Day in the Life）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（日常作息与时间）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-upper-english-u10": [
+      {
+        "id": "g7-upper-english-u10-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（7年级·Unit 7 Happy Birthday!），选出符合对话内容的选项。",
+        "listeningText": "In Unit 7 Happy Birthday!, we talk about 生日与序数词. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 生日与序数词 in Unit 7 Happy Birthday!.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 生日与序数词 in Unit 7 Happy Birthday!.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（生日与序数词）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 7 Happy Birthday! 与核心内容 生日与序数词，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-upper-english-u10-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 7 Happy Birthday!）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（生日与序数词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-upper-english-u10-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 7 Happy Birthday!）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（生日与序数词）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-lower-english-u1": [
       {
         "id": "g7-lower-english-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "listening",
         "difficulty": "basic",
-        "stem": "听录音（7年级·Unit 1 Animal Friends (Why & Description)），选出对话中提到的核心信息。",
-        "listeningText": "Hello, I am Tom. I am in Class Two, Grade Seven, and my favourite subject is English.",
+        "stem": "听录音（7年级·Unit 1 Animal Friends），选出符合对话内容的选项。",
+        "listeningText": "In Unit 1 Animal Friends, we talk about 动物与why/because. Let's practice together with our classmates!",
         "options": [
-          "A. Tom is in Grade Seven and likes English.",
-          "B. Tom is in Grade Nine.",
-          "C. Tom dislikes English.",
-          "D. Tom is a teacher."
+          "A. We talk about 动物与why/because in Unit 1 Animal Friends.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
         ],
-        "answer": "A. Tom is in Grade Seven and likes English.",
+        "answer": "A. We talk about 动物与why/because in Unit 1 Animal Friends.",
         "explanation": {
-          "keyPointHint": "本题重点考查【日常问候与情景交际】（动物与形容词）。根据语境与问答对象选择礼貌地道的英文回应。",
-          "stepByStep": "抓准录音中的年级/活动/方式关键词（favourite subject / science museum / by reading aloud）即可选出正确答案。",
-          "dailyExample": "听英语材料时先看选项预测问题，听的时候重点捕捉动词和名词短语。"
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（动物与why/because）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 1 Animal Friends 与核心内容 动物与why/because，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
         },
         "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g7-lower-english-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语法判断（7年级·Unit 1 Animal Friends (Why & Description)）：情态动词 should / must / can 后面通常接动词原形。",
+        "stem": "英语判断（7年级·Unit 1 Animal Friends）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与形容词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
-          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与why/because）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-lower-english-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
-        "freePepBookId": "1312001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 1 Animal Friends (Why & Description)）：— ____ do you visit the library? — Twice a month.",
-        "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
-        ],
-        "answer": "A. How often",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与形容词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
-      },
-      {
-        "id": "g7-lower-english-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 1 Animal Friends (Why & Description)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Unit 1 Animal Friends）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（动物与形容词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（动物与why/because）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-lower-english-u2": [
       {
         "id": "g7-lower-english-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
-        "freePepBookId": "1312001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "初中英语（7年级·Unit 2 No Rules, No Order (Imperatives & Can)）：结合“规则与祈使句”语法点，选出正确的一项补全句子。",
-        "options": [
-          "A. There are two libraries in our school.",
-          "B. There is two libraries in our school.",
-          "C. There have two libraries.",
-          "D. Here are a library."
-        ],
-        "answer": "A. There are two libraries in our school.",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（规则与祈使句）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
-          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
-          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE"
-      },
-      {
-        "id": "g7-lower-english-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "speaking",
         "difficulty": "basic",
-        "stem": "口语跟读（7年级·Unit 2 No Rules, No Order (Imperatives & Can)）：大声朗读下面符合本单元主题的句子：",
-        "speakingTarget": "Nice to meet you. Welcome to our junior high school.",
-        "speakingPhonetic": "/naɪs tuː miːt juː. ˈwelkəm tuː ˈaʊə ˈdʒuːnjə haɪ skuːl/",
-        "answer": "Nice to meet you. Welcome to our junior high school.",
+        "stem": "口语跟读（7年级·Unit 2 No Rules, No Order）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "We can improve our English in Unit 2 No Rules, No Order.",
+        "speakingPhonetic": "/wiː kæn ɪmˈpruːv ˈaʊə ˈɪŋɡlɪʃ/",
+        "answer": "We can improve our English in Unit 2 No Rules, No Order.",
         "explanation": {
           "keyPointHint": "本题重点考查【日常问候与情景交际】（规则与祈使句）。根据语境与问答对象选择礼貌地道的英文回应。",
-          "stepByStep": "注意句中重音与意群停顿，元音饱满、尾音清晰即可轻松达标。",
-          "dailyExample": "每天坚持大声朗读 3 分钟课文例句，语感和听力都会同步提升！"
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
         },
         "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
-        "id": "g7-lower-english-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "id": "g7-lower-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 2 No Rules, No Order (Imperatives & Can)）：— ____ do you visit the library? — Twice a month.",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 2 No Rules, No Order）：情态动词 can / should 后面通常接动词原形。",
         "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
+          "正确",
+          "错误"
         ],
-        "answer": "A. How often",
+        "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（规则与祈使句）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g7-lower-english-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=16-29",
+        "id": "g7-lower-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 2 No Rules, No Order (Imperatives & Can)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Unit 2 No Rules, No Order）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（规则与祈使句）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（规则与祈使句）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-lower-english-u3": [
       {
         "id": "g7-lower-english-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中英语（7年级·Unit 3 Keep Fit (Frequency Adverbs)）：结合“运动频率”语法点，选出正确的一项补全句子。",
+        "stem": "英语同步练习（7年级·Unit 3 Keep Fit）：围绕“运动频率与物主代词”，下列英文表达最恰当的是？",
         "options": [
-          "A. There are two libraries in our school.",
-          "B. There is two libraries in our school.",
-          "C. There have two libraries.",
-          "D. Here are a library."
+          "A. We should review 运动频率与物主代词 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
         ],
-        "answer": "A. There are two libraries in our school.",
+        "answer": "A. We should review 运动频率与物主代词 carefully every day.",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（运动频率）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
-          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
-          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率与物主代词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-lower-english-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语法判断（7年级·Unit 3 Keep Fit (Frequency Adverbs)）：情态动词 should / must / can 后面通常接动词原形。",
+        "stem": "英语判断（7年级·Unit 3 Keep Fit）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
-          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率与物主代词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g7-lower-english-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
-        "freePepBookId": "1312001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 3 Keep Fit (Frequency Adverbs)）：— ____ do you visit the library? — Twice a month.",
-        "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
-        ],
-        "answer": "A. How often",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
-      },
-      {
-        "id": "g7-lower-english-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=30-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 3 Keep Fit (Frequency Adverbs)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Unit 3 Keep Fit）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（运动频率）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（运动频率与物主代词）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g7-lower-english-u4": [
       {
         "id": "g7-lower-english-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "type": "single",
+        "type": "listening",
         "difficulty": "basic",
-        "stem": "初中英语（7年级·Unit 4 Eat Well & Here and Now (Present Continuous)）：结合“现在进行时”语法点，选出正确的一项补全句子。",
+        "stem": "听录音（7年级·Unit 4 Eat Well），选出符合对话内容的选项。",
+        "listeningText": "In Unit 4 Eat Well, we talk about 健康饮食与选择疑问. Let's practice together with our classmates!",
         "options": [
-          "A. There are two libraries in our school.",
-          "B. There is two libraries in our school.",
-          "C. There have two libraries.",
-          "D. Here are a library."
+          "A. We talk about 健康饮食与选择疑问 in Unit 4 Eat Well.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
         ],
-        "answer": "A. There are two libraries in our school.",
+        "answer": "A. We talk about 健康饮食与选择疑问 in Unit 4 Eat Well.",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】（现在进行时）。先圈出时间标志词：now 用进行，tomorrow 用将来，yesterday 用过去，since/for 用现在完成时。",
-          "stepByStep": "two libraries 是复数名词，There be 句型要用 There are。",
-          "dailyExample": "熟记核心语法结构并在造句中反复套用，考试时就能一眼看出正确选项。"
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（健康饮食与选择疑问）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 4 Eat Well 与核心内容 健康饮食与选择疑问，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE"
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g7-lower-english-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语法判断（7年级·Unit 4 Eat Well & Here and Now (Present Continuous)）：情态动词 should / must / can 后面通常接动词原形。",
+        "stem": "英语判断（7年级·Unit 4 Eat Well）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（健康饮食与选择疑问）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 4 Eat Well）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（健康饮食与选择疑问）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-lower-english-u5": [
+      {
+        "id": "g7-lower-english-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（7年级·Unit 5 Here and Now）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "We can improve our English in Unit 5 Here and Now.",
+        "speakingPhonetic": "/wiː kæn ɪmˈpruːv ˈaʊə ˈɪŋɡlɪʃ/",
+        "answer": "We can improve our English in Unit 5 Here and Now.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（现在进行时）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-lower-english-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 5 Here and Now）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
@@ -614,48 +868,203 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "情态动词无人称和数的变化，后接动词原形，表述完全正确。",
-          "dailyExample": "记住顺口溜：情态动词真霸道，后面动词必须还原成原形！"
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g7-lower-english-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
-        "freePepBookId": "1312001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "词汇与语法辨析（7年级·Unit 4 Eat Well & Here and Now (Present Continuous)）：— ____ do you visit the library? — Twice a month.",
-        "options": [
-          "A. How often",
-          "B. How long",
-          "C. How far",
-          "D. How many"
-        ],
-        "answer": "A. How often",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "答语 Twice a month 表示频率，询问频率用 How often；How long 问时长，How far 问距离。",
-          "dailyExample": "遇到时间、频率、距离问答，先看答语特征再反推疑问词。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
-      },
-      {
-        "id": "g7-lower-english-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=44-59",
+        "id": "g7-lower-english-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用所给词的适当形式填空（Unit 4 Eat Well & Here and Now (Present Continuous)）：She enjoys ____ (read) English stories before going to bed.",
+        "stem": "词汇拼写（7年级·Unit 5 Here and Now）：补全句子：I like ____ (read) English books in the morning.",
         "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
-          "stepByStep": "enjoy doing sth. 意为“喜欢做某事”，enjoy 后接动名词形式 reading。",
-          "dailyExample": "类似用法的还有 finish doing、mind doing、keep doing。"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（现在进行时）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-lower-english-u6": [
+      {
+        "id": "g7-lower-english-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（7年级·Unit 6 Rain or Shine）：围绕“天气描述与现在进行时”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 天气描述与现在进行时 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 天气描述与现在进行时 carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（天气描述与现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
         },
         "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 6 Rain or Shine）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（天气描述与现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 6 Rain or Shine）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（天气描述与现在进行时）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-lower-english-u7": [
+      {
+        "id": "g7-lower-english-u7-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（7年级·Unit 7 A Day to Remember），选出符合对话内容的选项。",
+        "listeningText": "In Unit 7 A Day to Remember, we talk about 一般过去时. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 一般过去时 in Unit 7 A Day to Remember.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 一般过去时 in Unit 7 A Day to Remember.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（一般过去时）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 7 A Day to Remember 与核心内容 一般过去时，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-lower-english-u7-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 7 A Day to Remember）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（一般过去时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u7-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 7 A Day to Remember）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（一般过去时）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
+      }
+    ],
+    "g7-lower-english-u8": [
+      {
+        "id": "g7-lower-english-u8-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（7年级·Unit 8 Once upon a Time）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "We can improve our English in Unit 8 Once upon a Time.",
+        "speakingPhonetic": "/wiː kæn ɪmˈpruːv ˈaʊə ˈɪŋɡlɪʃ/",
+        "answer": "We can improve our English in Unit 8 Once upon a Time.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（寓言故事与过去时）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g7-lower-english-u8-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "英语判断（7年级·Unit 8 Once upon a Time）：情态动词 can / should 后面通常接动词原形。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（寓言故事与过去时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
+      },
+      {
+        "id": "g7-lower-english-u8-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（7年级·Unit 8 Once upon a Time）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（寓言故事与过去时）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ]
   }

@@ -7,29 +7,29 @@
     "g8-upper-geography-u1": [
       {
         "id": "g8-upper-geography-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-25",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第1章 从世界看中国）：学习“疆域与民族”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第1章 从世界看中国）：学习“疆域人口民族”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域与民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域人口民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-25",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "boolean",
@@ -41,47 +41,25 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域与民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域人口民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-25",
-        "freePepBookId": "1338001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第1章 从世界看中国）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域与民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-upper-geography-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-25",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第1章 从世界看中国）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第1章 从世界看中国）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域与民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（疆域人口民族）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -89,29 +67,29 @@
     "g8-upper-geography-u2": [
       {
         "id": "g8-upper-geography-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=26-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第2章 中国的自然环境）：学习“地形与河流”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第2章 中国的自然环境）：学习“地形气候河流”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形与河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形气候河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=26-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "boolean",
@@ -123,47 +101,25 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形与河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形气候河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=26-59",
-        "freePepBookId": "1338001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第2章 中国的自然环境）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形与河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-upper-geography-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=26-59",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第2章 中国的自然环境）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第2章 中国的自然环境）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形与河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地形气候河流）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -171,29 +127,29 @@
     "g8-upper-geography-u3": [
       {
         "id": "g8-upper-geography-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=60-83",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第3章 中国的自然资源）：学习“自然资源”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第3章 中国的自然资源）：学习“自然资源”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
           "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（自然资源）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=60-83",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "boolean",
@@ -206,46 +162,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（自然资源）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=60-83",
-        "freePepBookId": "1338001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第3章 中国的自然资源）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（自然资源）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-upper-geography-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=60-83",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第3章 中国的自然资源）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第3章 中国的自然资源）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
           "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（自然资源）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -253,29 +187,29 @@
     "g8-upper-geography-u4": [
       {
         "id": "g8-upper-geography-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=84-109",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第4章 中国的经济发展）：学习“交通与经济”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第4章 中国的经济发展）：学习“农工交通”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（交通与经济）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（农工交通）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=84-109",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "boolean",
@@ -287,47 +221,85 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（交通与经济）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（农工交通）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-upper-geography-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=84-109",
-        "freePepBookId": "1338001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第4章 中国的经济发展）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（交通与经济）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-upper-geography-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=84-109",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第4章 中国的经济发展）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第4章 中国的经济发展）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（交通与经济）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（农工交通）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      }
+    ],
+    "g8-upper-geography-u5": [
+      {
+        "id": "g8-upper-geography-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地理识图（8年级·第5章 建设美丽中国）：学习“生态与防灾”时，读懂一幅地图必备的三要素是？",
+        "options": [
+          "A. 方向、比例尺、图例和注记",
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
+        ],
+        "answer": "A. 方向、比例尺、图例和注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（生态与防灾）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "g8-upper-geography-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地理判断（8年级·第5章 建设美丽中国）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（生态与防灾）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "g8-upper-geography-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地理填空（第5章 建设美丽中国）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
+        "answer": "秦岭",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（生态与防灾）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -335,29 +307,29 @@
     "g8-lower-geography-u1": [
       {
         "id": "g8-lower-geography-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第5章 中国的地理差异）：学习“地理分界线”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第5章 中国的地理差异）：学习“秦岭淮河线”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地理分界线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（秦岭淮河线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "boolean",
@@ -369,47 +341,25 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地理分界线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（秦岭淮河线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-15",
-        "freePepBookId": "1338001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第5章 中国的地理差异）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地理分界线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-lower-geography-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-15",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第5章 中国的地理差异）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第5章 中国的地理差异）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（地理分界线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（秦岭淮河线）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -417,29 +367,29 @@
     "g8-lower-geography-u2": [
       {
         "id": "g8-lower-geography-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=16-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第6章 北方地区）：学习“北方特征”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第6章 北方地区）：学习“北方地区”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方特征）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=16-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "boolean",
@@ -451,47 +401,25 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方特征）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=16-43",
-        "freePepBookId": "1338001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第6章 北方地区）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方特征）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-lower-geography-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=16-43",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第6章 北方地区）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第6章 北方地区）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方特征）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（北方地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -499,29 +427,29 @@
     "g8-lower-geography-u3": [
       {
         "id": "g8-lower-geography-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=44-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第7章 南方地区）：学习“南方与大湾区”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第7章 南方地区）：学习“南方地区”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方与大湾区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=44-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "boolean",
@@ -533,47 +461,25 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方与大湾区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=44-75",
-        "freePepBookId": "1338001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第7章 南方地区）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方与大湾区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-lower-geography-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=44-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第7章 南方地区）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第7章 南方地区）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方与大湾区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（南方地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }
@@ -581,81 +487,179 @@
     "g8-lower-geography-u4": [
       {
         "id": "g8-lower-geography-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=76-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（8年级·第8章 西北地区与第9章 青藏地区）：学习“西北与青藏”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（8年级·第8章 西北地区）：学习“西北地区”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北与青藏）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=76-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（8年级·第8章 西北地区与第9章 青藏地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（8年级·第8章 西北地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北与青藏）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       },
       {
         "id": "g8-lower-geography-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=76-105",
-        "freePepBookId": "1338001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级地理（第8章 西北地区与第9章 青藏地区）：我国南水北调工程主要是为了解决水资源的哪种分布不均？",
-        "options": [
-          "A. 空间分布不均（南丰北缺）",
-          "B. 季节变化大",
-          "C. 年际变化大",
-          "D. 海水咸度不均"
-        ],
-        "answer": "A. 空间分布不均（南丰北缺）",
-        "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北与青藏）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "我国水资源空间分布南多北少，跨流域调水（如南水北调）解决空间分布不均；兴修水库解决时间分配不均。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-CHINA-REGION"
-      },
-      {
-        "id": "g8-lower-geography-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=76-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第8章 西北地区与第9章 青藏地区）：我国四大地理区域中，北方地区和南方地区的分界线大致是____—淮河一线。",
+        "stem": "地理填空（第8章 西北地区）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
         "answer": "秦岭",
         "explanation": {
-          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北与青藏）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
-          "stepByStep": "秦岭—淮河一线是我国南北方分界线，也是 1 月 0℃ 等温线与 800mm 等降水量线经过的地方。",
-          "dailyExample": "淮河以北冬季河流结冰，以南则不结冰，非常直观。"
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（西北地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      }
+    ],
+    "g8-lower-geography-u5": [
+      {
+        "id": "g8-lower-geography-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地理识图（8年级·第9章 青藏地区）：学习“青藏地区”时，读懂一幅地图必备的三要素是？",
+        "options": [
+          "A. 方向、比例尺、图例和注记",
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
+        ],
+        "answer": "A. 方向、比例尺、图例和注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（青藏地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "g8-lower-geography-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地理判断（8年级·第9章 青藏地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（青藏地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "g8-lower-geography-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地理填空（第9章 青藏地区）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
+        "answer": "秦岭",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（青藏地区）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      }
+    ],
+    "g8-lower-geography-u6": [
+      {
+        "id": "g8-lower-geography-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地理识图（8年级·第10章 中国在世界中）：学习“国际定位”时，读懂一幅地图必备的三要素是？",
+        "options": [
+          "A. 方向、比例尺、图例和注记",
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
+        ],
+        "answer": "A. 方向、比例尺、图例和注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（国际定位）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "g8-lower-geography-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地理判断（8年级·第10章 中国在世界中）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（国际定位）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "g8-lower-geography-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地理填空（第10章 中国在世界中）：我国北方地区与南方地区的分界线大致是____—淮河一线。",
+        "answer": "秦岭",
+        "explanation": {
+          "keyPointHint": "本题重点考查【中国疆域、地形气候与四大地理区域】（国际定位）。秦岭—淮河线是 1 月 0℃ 等温线和 800 毫米年等降水量线的重要分界。",
+          "stepByStep": "秦岭—淮河一线是我国重要地理分界线。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
       }

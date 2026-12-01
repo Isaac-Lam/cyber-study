@@ -12,18 +12,18 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第一单元 新闻阅读）：阅读本单元课文时，把握“新闻要素”最有效的方法是？",
+        "stem": "初中语文（8年级·第一单元 活动·探究 新闻）：研读本单元“新闻阅读写作”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（新闻要素）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“新闻要素”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（新闻阅读写作）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“新闻阅读写作”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
@@ -34,54 +34,32 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第一单元 新闻阅读）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第一单元 活动·探究 新闻）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（新闻要素）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（新闻阅读写作）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
-        "knowledgeTag": "CH-POEM-RECITE"
+        "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
         "id": "g8-upper-chinese-u1-q3",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=2-23",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第一单元 新闻阅读》（新闻要素），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（新闻要素）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
-        },
-        "knowledgeTag": "CH-READ-CENTRAL"
-      },
-      {
-        "id": "g8-upper-chinese-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=2-23",
-        "freePepBookId": "1311001201241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第一单元 新闻阅读）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第一单元 活动·探究 新闻）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（新闻要素）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（新闻阅读写作）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -89,81 +67,59 @@
     "g8-upper-chinese-u2": [
       {
         "id": "g8-upper-chinese-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第二单元 记忆与品格）：阅读本单元课文时，把握“人物传记”最有效的方法是？",
+        "stem": "初中语文（8年级·第二单元 人物传记）：研读本单元“人物精神”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（人物传记）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“人物传记”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（人物精神）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“人物精神”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
         "id": "g8-upper-chinese-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第二单元 记忆与品格）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第二单元 人物传记）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（人物传记）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
-        },
-        "knowledgeTag": "CH-POEM-RECITE"
-      },
-      {
-        "id": "g8-upper-chinese-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-51",
-        "freePepBookId": "1311001201241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第二单元 记忆与品格》（人物传记），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（人物传记）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（人物精神）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
-        "id": "g8-upper-chinese-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-51",
+        "id": "g8-upper-chinese-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第二单元 记忆与品格）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第二单元 人物传记）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（人物传记）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（人物精神）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -171,81 +127,59 @@
     "g8-upper-chinese-u3": [
       {
         "id": "g8-upper-chinese-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=52-77",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第三单元 山川之美）：阅读本单元课文时，把握“写景文言”最有效的方法是？",
+        "stem": "初中语文（8年级·第三单元 山水诗文）：研读本单元“写景文言”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
           "keyPointHint": "本题重点考查【文言文字义与名著常识】（写景文言）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“写景文言”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“写景文言”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       },
       {
         "id": "g8-upper-chinese-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=52-77",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第三单元 山川之美）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第三单元 山水诗文）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（写景文言）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
-        },
-        "knowledgeTag": "CH-POEM-RECITE"
-      },
-      {
-        "id": "g8-upper-chinese-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=52-77",
-        "freePepBookId": "1311001201241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第三单元 山川之美》（写景文言），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
           "keyPointHint": "本题重点考查【文言文字义与名著常识】（写景文言）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       },
       {
-        "id": "g8-upper-chinese-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=52-77",
+        "id": "g8-upper-chinese-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第三单元 山川之美）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第三单元 山水诗文）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
           "keyPointHint": "本题重点考查【文言文字义与名著常识】（写景文言）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -253,81 +187,179 @@
     "g8-upper-chinese-u4": [
       {
         "id": "g8-upper-chinese-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=78-115",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第四单元 散文与说明文）：阅读本单元课文时，把握“说明方法”最有效的方法是？",
+        "stem": "初中语文（8年级·第四单元 散文鉴赏）：研读本单元“散文笔法”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（说明方法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“说明方法”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（散文笔法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“散文笔法”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
         "id": "g8-upper-chinese-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=78-115",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第四单元 散文与说明文）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第四单元 散文鉴赏）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（说明方法）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
-        },
-        "knowledgeTag": "CH-POEM-RECITE"
-      },
-      {
-        "id": "g8-upper-chinese-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=78-115",
-        "freePepBookId": "1311001201241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第四单元 散文与说明文》（说明方法），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（说明方法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（散文笔法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
-        "id": "g8-upper-chinese-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=78-115",
+        "id": "g8-upper-chinese-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
         "freePepBookId": "1311001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第四单元 散文与说明文）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第四单元 散文鉴赏）：补全《论语》名句：“学而不思则罔，____。”",
+        "answer": "思而不学则殆",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（散文笔法）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      }
+    ],
+    "g8-upper-chinese-u5": [
+      {
+        "id": "g8-upper-chinese-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中语文（8年级·第五单元 说明文）：研读本单元“说明方法”时，最有效的阅读方法是？",
+        "options": [
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
+        ],
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（说明方法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“说明方法”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL"
+      },
+      {
+        "id": "g8-upper-chinese-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语文判断（8年级·第五单元 说明文）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（说明方法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL"
+      },
+      {
+        "id": "g8-upper-chinese-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "名句积累（8年级·第五单元 说明文）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
           "keyPointHint": "本题重点考查【文言文字义与名著常识】（说明方法）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      }
+    ],
+    "g8-upper-chinese-u6": [
+      {
+        "id": "g8-upper-chinese-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中语文（8年级·第六单元 经典文言）：研读本单元“古文积累”时，最有效的阅读方法是？",
+        "options": [
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
+        ],
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古文积累）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“古文积累”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "g8-upper-chinese-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语文判断（8年级·第六单元 经典文言）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古文积累）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "g8-upper-chinese-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "名句积累（8年级·第六单元 经典文言）：补全《论语》名句：“学而不思则罔，____。”",
+        "answer": "思而不学则殆",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古文积累）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -335,81 +367,59 @@
     "g8-lower-chinese-u1": [
       {
         "id": "g8-lower-chinese-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第一单元 民俗风情）：阅读本单元课文时，把握“民俗文化”最有效的方法是？",
+        "stem": "初中语文（8年级·第一单元 民俗文化）：研读本单元“民俗风情”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（民俗文化）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“民俗文化”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（民俗风情）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“民俗风情”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
         "id": "g8-lower-chinese-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第一单元 民俗风情）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第一单元 民俗文化）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（民俗文化）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
-        },
-        "knowledgeTag": "CH-POEM-RECITE"
-      },
-      {
-        "id": "g8-lower-chinese-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-29",
-        "freePepBookId": "1311001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第一单元 民俗风情》（民俗文化），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（民俗文化）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（民俗风情）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
-        "id": "g8-lower-chinese-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-29",
+        "id": "g8-lower-chinese-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第一单元 民俗风情）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第一单元 民俗文化）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（民俗文化）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（民俗风情）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -417,81 +427,59 @@
     "g8-lower-chinese-u2": [
       {
         "id": "g8-lower-chinese-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=30-55",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第二单元 科学探索）：阅读本单元课文时，把握“事理说明”最有效的方法是？",
+        "stem": "初中语文（8年级·第二单元 科学说明）：研读本单元“事理说明”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
           "keyPointHint": "本题重点考查【课文中心句与主旨理解】（事理说明）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“事理说明”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“事理说明”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
         "id": "g8-lower-chinese-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=30-55",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第二单元 科学探索）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第二单元 科学说明）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（事理说明）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
-        },
-        "knowledgeTag": "CH-POEM-RECITE"
-      },
-      {
-        "id": "g8-lower-chinese-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=30-55",
-        "freePepBookId": "1311001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第二单元 科学探索》（事理说明），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
           "keyPointHint": "本题重点考查【课文中心句与主旨理解】（事理说明）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
         "knowledgeTag": "CH-READ-CENTRAL"
       },
       {
-        "id": "g8-lower-chinese-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=30-55",
+        "id": "g8-lower-chinese-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第二单元 科学探索）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第二单元 科学说明）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
           "keyPointHint": "本题重点考查【文言文字义与名著常识】（事理说明）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -499,81 +487,59 @@
     "g8-lower-chinese-u3": [
       {
         "id": "g8-lower-chinese-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=56-85",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第三单元 古韵悠长）：阅读本单元课文时，把握“名篇文言”最有效的方法是？",
+        "stem": "初中语文（8年级·第三单元 古代山水游记）：研读本单元“游记与诗经”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（名篇文言）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“名篇文言”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（游记与诗经）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“游记与诗经”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       },
       {
         "id": "g8-lower-chinese-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=56-85",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第三单元 古韵悠长）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第三单元 古代山水游记）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（名篇文言）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
-        },
-        "knowledgeTag": "CH-POEM-RECITE"
-      },
-      {
-        "id": "g8-lower-chinese-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=56-85",
-        "freePepBookId": "1311001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第三单元 古韵悠长》（名篇文言），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（名篇文言）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（游记与诗经）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       },
       {
-        "id": "g8-lower-chinese-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=56-85",
+        "id": "g8-lower-chinese-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第三单元 古韵悠长）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第三单元 古代山水游记）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（名篇文言）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（游记与诗经）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }
@@ -581,81 +547,179 @@
     "g8-lower-chinese-u4": [
       {
         "id": "g8-lower-chinese-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=86-119",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中语文（8年级·第四单元 演讲与游记）：阅读本单元课文时，把握“演讲议论”最有效的方法是？",
+        "stem": "初中语文（8年级·第四单元 演讲）：研读本单元“演讲词”时，最有效的阅读方法是？",
         "options": [
-          "A. 结合时代背景与关键词句，品析作者情感与表达手法",
-          "B. 只看标题不读正文直接作答",
-          "C. 脱离语境生搬硬套字面意思",
-          "D. 跳过抒情议论句只看标点符号"
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
         ],
-        "answer": "A. 结合时代背景与关键词句，品析作者情感与表达手法",
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
         "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（演讲议论）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "结合具体语境、作者背景和关键句段来体会“演讲议论”，是初中语文阅读的核心方法。",
-          "dailyExample": "做阅读题时养成圈画中心句、过渡句和情感词的习惯，得分率会明显提高。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（演讲词）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“演讲词”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
         },
-        "knowledgeTag": "CH-READ-CENTRAL"
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
       },
       {
         "id": "g8-lower-chinese-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=86-119",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "语文判断（第四单元 演讲与游记）：在古诗文鉴赏中，借景抒情、托物言志都是常见的表现手法。",
+        "stem": "语文判断（8年级·第四单元 演讲）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】（演讲议论）。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
-          "stepByStep": "《春》《岳阳楼记》《爱莲说》等名篇都大量运用了借景抒情或托物言志，故正确。",
-          "dailyExample": "写作文时先描写雨后校园景色再引出心情，也是在用借景抒情。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（演讲词）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
         },
-        "knowledgeTag": "CH-POEM-RECITE"
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
       },
       {
         "id": "g8-lower-chinese-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=86-119",
-        "freePepBookId": "1311001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "关于8年级《第四单元 演讲与游记》（演讲议论），下列赏析或理解正确的一项是？",
-        "options": [
-          "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-          "B. 议论文不需要论据，只要提出观点就足够了",
-          "C. 文言文中的所有字词含义都和现代汉语完全一致",
-          "D. 小说的三要素是时间、地点和标点符号"
-        ],
-        "answer": "A. 抓住细节描写和修辞手法，能更准确体会人物形象或文章主旨",
-        "explanation": {
-          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（演讲议论）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
-          "stepByStep": "小说三要素是人物、情节、环境；议论文需论点、论据、论证；文言文存在古今异义。故 A 正确。",
-          "dailyExample": "分析人物时多留意神态、动作和语言细节，往往能看出人物内心。"
-        },
-        "knowledgeTag": "CH-READ-CENTRAL"
-      },
-      {
-        "id": "g8-lower-chinese-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=86-119",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
         "freePepBookId": "1311001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "经典积累（第四单元 演讲与游记）：《论语》中强调学与思相结合的句子是“学而不思则罔，____”。",
+        "stem": "名句积累（8年级·第四单元 演讲）：补全《论语》名句：“学而不思则罔，____。”",
         "answer": "思而不学则殆",
         "explanation": {
-          "keyPointHint": "本题重点考查【文言文字义与名著常识】（演讲议论）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
-          "stepByStep": "“学而不思则罔，思而不学则殆”出自《论语·为政》，说明学习与思考缺一不可。",
-          "dailyExample": "做题不能光死记硬背，也不能只空想不练题，学思结合才高效。"
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（演讲词）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      }
+    ],
+    "g8-lower-chinese-u5": [
+      {
+        "id": "g8-lower-chinese-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中语文（8年级·第五单元 游记散文）：研读本单元“游记写法”时，最有效的阅读方法是？",
+        "options": [
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
+        ],
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（游记写法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“游记写法”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL"
+      },
+      {
+        "id": "g8-lower-chinese-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语文判断（8年级·第五单元 游记散文）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】（游记写法）。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL"
+      },
+      {
+        "id": "g8-lower-chinese-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "名句积累（8年级·第五单元 游记散文）：补全《论语》名句：“学而不思则罔，____。”",
+        "answer": "思而不学则殆",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（游记写法）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      }
+    ],
+    "g8-lower-chinese-u6": [
+      {
+        "id": "g8-lower-chinese-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中语文（8年级·第六单元 寓言与哲理诗文）：研读本单元“古文哲理”时，最有效的阅读方法是？",
+        "options": [
+          "A. 结合写作背景与关键句段，体会作者情感与写法",
+          "B. 只看标题不看正文直接下结论",
+          "C. 脱离上下文断章取义理解词句",
+          "D. 忽略人物描写与结构呼应"
+        ],
+        "answer": "A. 结合写作背景与关键句段，体会作者情感与写法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古文哲理）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "初中语文阅读强调知人论世、立足文本关键句段体会“古文哲理”，故选 A。",
+          "dailyExample": "做现代文和古诗文阅读时，养成圈画中心句与情感词的习惯。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "g8-lower-chinese-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "语文判断（8年级·第六单元 寓言与哲理诗文）：借景抒情、托物言志和细节描写都是增强文章感染力的重要手法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古文哲理）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "写景抒情、托物言志与细节描写是课内名篇常见的核心表达技巧，表述正确。",
+          "dailyExample": "写记叙文时加入一两处神态或环境细节，文章会立刻生动起来！"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "g8-lower-chinese-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "名句积累（8年级·第六单元 寓言与哲理诗文）：补全《论语》名句：“学而不思则罔，____。”",
+        "answer": "思而不学则殆",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】（古文哲理）。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "“学而不思则罔，思而不学则殆”阐明了学与思相辅相成的道理。",
+          "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
       }

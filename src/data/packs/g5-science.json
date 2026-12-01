@@ -2,86 +2,64 @@
   "packId": "g5-science",
   "grade": 5,
   "subject": "science",
-  "editionName": "人教版",
+  "editionName": "人教鄂教版",
   "units": {
     "g5-upper-science-u1": [
       {
         "id": "g5-upper-science-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-23",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·光）：在“光的传播反射”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第一单元 烧水过程中的热传递）：学习“热传递”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光的传播反射）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传递）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-upper-science-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-23",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（光）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第一单元 烧水过程中的热传递）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光的传播反射）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传递）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-upper-science-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-23",
-        "freePepBookId": "1244001501261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《光》（光的传播反射），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 物理变化只改变物质形状或状态，不产生新物质",
-          "B. 水结冰后变成了另一种全新的化学物质",
-          "C. 声音可以在完全真空的宇宙空间中直接传播",
-          "D. 磁铁的同极靠近时会相互吸引"
-        ],
-        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光的传播反射）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-MATTER-EARTH"
-      },
-      {
-        "id": "g5-upper-science-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-23",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（光）：在标准大气压下，水沸腾时的温度是____℃。",
+        "stem": "科学填空（第一单元 烧水过程中的热传递）：标准大气压下，水沸腾时的温度是____℃。",
         "answer": "100",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光的传播反射）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
-          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传递）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       }
@@ -89,409 +67,359 @@
     "g5-upper-science-u2": [
       {
         "id": "g5-upper-science-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·地球表面的变化）：在“地形地貌”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第二单元 后代与亲代）：学习“遗传与化石”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地形地貌）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（遗传与化石）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       },
       {
         "id": "g5-upper-science-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（地球表面的变化）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第二单元 后代与亲代）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地形地貌）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（遗传与化石）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       },
       {
         "id": "g5-upper-science-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=24-45",
-        "freePepBookId": "1244001501261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《地球表面的变化》（地形地貌），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 物理变化只改变物质形状或状态，不产生新物质",
-          "B. 水结冰后变成了另一种全新的化学物质",
-          "C. 声音可以在完全真空的宇宙空间中直接传播",
-          "D. 磁铁的同极靠近时会相互吸引"
-        ],
-        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地形地貌）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-MATTER-EARTH"
-      },
-      {
-        "id": "g5-upper-science-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（地球表面的变化）：在标准大气压下，水沸腾时的温度是____℃。",
-        "answer": "100",
+        "stem": "科学填空（第二单元 后代与亲代）：绿色植物通过光合作用能吸收二氧化碳并释放出____。",
+        "answer": "氧气",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地形地貌）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
-          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（遗传与化石）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "绿色植物光合作用释放氧气，维持生物圈碳氧平衡。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       }
     ],
     "g5-upper-science-u3": [
       {
         "id": "g5-upper-science-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=46-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·计量时间）：在“摆的等时性”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第三单元 显微镜下的生物世界）：学习“细胞与微生物”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（摆的等时性）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（细胞与微生物）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       },
       {
         "id": "g5-upper-science-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=46-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（计量时间）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第三单元 显微镜下的生物世界）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（摆的等时性）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（细胞与微生物）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       },
       {
         "id": "g5-upper-science-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=46-67",
-        "freePepBookId": "1244001501261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《计量时间》（摆的等时性），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 物理变化只改变物质形状或状态，不产生新物质",
-          "B. 水结冰后变成了另一种全新的化学物质",
-          "C. 声音可以在完全真空的宇宙空间中直接传播",
-          "D. 磁铁的同极靠近时会相互吸引"
-        ],
-        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（摆的等时性）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-MATTER-EARTH"
-      },
-      {
-        "id": "g5-upper-science-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=46-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（计量时间）：在标准大气压下，水沸腾时的温度是____℃。",
-        "answer": "100",
+        "stem": "科学填空（第三单元 显微镜下的生物世界）：绿色植物通过光合作用能吸收二氧化碳并释放出____。",
+        "answer": "氧气",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（摆的等时性）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
-          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（细胞与微生物）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "绿色植物光合作用释放氧气，维持生物圈碳氧平衡。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       }
     ],
     "g5-upper-science-u4": [
       {
         "id": "g5-upper-science-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=68-89",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·健康生活）：在“运动与脑”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第四单元 光）：学习“光学基础”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（运动与脑）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光学基础）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
-        "knowledgeTag": "SC-LIFE-NATURE"
+        "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-upper-science-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=68-89",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（健康生活）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第四单元 光）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（运动与脑）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光学基础）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
-        "knowledgeTag": "SC-LIFE-NATURE"
+        "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-upper-science-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=68-89",
-        "freePepBookId": "1244001501261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《健康生活》（运动与脑），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 生物的生长和繁殖通常需要适宜的水分、空气与营养",
-          "B. 所有植物都不需要阳光就能长期茂盛生长",
-          "C. 生态系统中各种生物之间没有任何联系",
-          "D. 显微镜下看到的物体体积会比实际更小"
-        ],
-        "answer": "A. 生物的生长和繁殖通常需要适宜的水分、空气与营养",
-        "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（运动与脑）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "生命活动依赖适宜的环境条件（水、空气、温度和养分），故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-LIFE-NATURE"
-      },
-      {
-        "id": "g5-upper-science-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=68-89",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
         "freePepBookId": "1244001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（健康生活）：绿色植物叶片进行光合作用释放出的气体主要是____。",
-        "answer": "氧气",
+        "stem": "科学填空（第四单元 光）：标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
         "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（运动与脑）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "绿色植物吸收二氧化碳和水，利用光能合成有机物并释放氧气。",
-          "dailyExample": "公园里绿树成荫让人觉得空气清新，正是植物释放氧气的功劳。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（光学基础）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
-        "knowledgeTag": "SC-LIFE-NATURE"
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g5-upper-science-u5": [
+      {
+        "id": "g5-upper-science-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（5年级·第五单元 太阳能热水器）：学习“太阳能利用”时，下列科学实验习惯最规范的是？",
+        "options": [
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
+        ],
+        "answer": "A. 认真观察现象并如实记录实验数据",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳能利用）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g5-upper-science-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（5年级·第五单元 太阳能热水器）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳能利用）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g5-upper-science-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（第五单元 太阳能热水器）：标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（太阳能利用）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
       }
     ],
     "g5-lower-science-u1": [
       {
         "id": "g5-lower-science-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-23",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·生物与环境）：在“食物链生态”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第一单元 昼夜与四季）：学习“地球运动”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（食物链生态）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地球运动）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
-        "knowledgeTag": "SC-LIFE-NATURE"
+        "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-lower-science-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-23",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（生物与环境）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第一单元 昼夜与四季）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（食物链生态）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地球运动）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
-        "knowledgeTag": "SC-LIFE-NATURE"
+        "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-lower-science-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-23",
-        "freePepBookId": "1244001502201",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《生物与环境》（食物链生态），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 生物的生长和繁殖通常需要适宜的水分、空气与营养",
-          "B. 所有植物都不需要阳光就能长期茂盛生长",
-          "C. 生态系统中各种生物之间没有任何联系",
-          "D. 显微镜下看到的物体体积会比实际更小"
-        ],
-        "answer": "A. 生物的生长和繁殖通常需要适宜的水分、空气与营养",
-        "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（食物链生态）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "生命活动依赖适宜的环境条件（水、空气、温度和养分），故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-LIFE-NATURE"
-      },
-      {
-        "id": "g5-lower-science-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-23",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（生物与环境）：绿色植物叶片进行光合作用释放出的气体主要是____。",
-        "answer": "氧气",
+        "stem": "科学填空（第一单元 昼夜与四季）：标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
         "explanation": {
-          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（食物链生态）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
-          "stepByStep": "绿色植物吸收二氧化碳和水，利用光能合成有机物并释放氧气。",
-          "dailyExample": "公园里绿树成荫让人觉得空气清新，正是植物释放氧气的功劳。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（地球运动）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
-        "knowledgeTag": "SC-LIFE-NATURE"
+        "knowledgeTag": "SC-MATTER-EARTH"
       }
     ],
     "g5-lower-science-u2": [
       {
         "id": "g5-lower-science-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·船的研究）：在“浮力与排水量”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第二单元 能量的转换）：学习“能量转换”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（浮力与排水量）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-lower-science-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（船的研究）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第二单元 能量的转换）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（浮力与排水量）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-lower-science-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=24-45",
-        "freePepBookId": "1244001502201",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《船的研究》（浮力与排水量），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 物理变化只改变物质形状或状态，不产生新物质",
-          "B. 水结冰后变成了另一种全新的化学物质",
-          "C. 声音可以在完全真空的宇宙空间中直接传播",
-          "D. 磁铁的同极靠近时会相互吸引"
-        ],
-        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（浮力与排水量）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-MATTER-EARTH"
-      },
-      {
-        "id": "g5-lower-science-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（船的研究）：在标准大气压下，水沸腾时的温度是____℃。",
+        "stem": "科学填空（第二单元 能量的转换）：标准大气压下，水沸腾时的温度是____℃。",
         "answer": "100",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（浮力与排水量）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
-          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（能量转换）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       }
@@ -499,163 +427,179 @@
     "g5-lower-science-u3": [
       {
         "id": "g5-lower-science-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=46-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·环境与我们）：在“资源回收”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第三单元 健康生活）：学习“神经与健康”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（资源回收）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（神经与健康）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       },
       {
         "id": "g5-lower-science-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=46-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（环境与我们）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第三单元 健康生活）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（资源回收）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（神经与健康）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       },
       {
         "id": "g5-lower-science-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=46-67",
-        "freePepBookId": "1244001502201",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《环境与我们》（资源回收），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 物理变化只改变物质形状或状态，不产生新物质",
-          "B. 水结冰后变成了另一种全新的化学物质",
-          "C. 声音可以在完全真空的宇宙空间中直接传播",
-          "D. 磁铁的同极靠近时会相互吸引"
-        ],
-        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（资源回收）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-MATTER-EARTH"
-      },
-      {
-        "id": "g5-lower-science-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=46-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（环境与我们）：在标准大气压下，水沸腾时的温度是____℃。",
-        "answer": "100",
+        "stem": "科学填空（第三单元 健康生活）：绿色植物通过光合作用能吸收二氧化碳并释放出____。",
+        "answer": "氧气",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（资源回收）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
-          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+          "keyPointHint": "本题重点考查【植物动物、生命特征与生态观察】（神经与健康）。观察动植物的结构特征，理解生物与环境的相互依存关系。",
+          "stepByStep": "绿色植物光合作用释放氧气，维持生物圈碳氧平衡。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
-        "knowledgeTag": "SC-MATTER-EARTH"
+        "knowledgeTag": "SC-LIFE-NATURE"
       }
     ],
     "g5-lower-science-u4": [
       {
         "id": "g5-lower-science-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=68-89",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "科学探究（5年级·热）：在“热传导对流”观察实验中，最科学的记录方式是？",
+        "stem": "科学探究（5年级·第四单元 简单机械）：学习“简单机械”时，下列科学实验习惯最规范的是？",
         "options": [
-          "A. 如实记录观察到的现象与测量数据，不随意修改",
-          "B. 为了结果好看，自己编造实验数据",
-          "C. 只凭猜测下结论，不做对比实验",
-          "D. 忽略实验安全提示，直接用手触摸未知物品"
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
         ],
-        "answer": "A. 如实记录观察到的现象与测量数据，不随意修改",
+        "answer": "A. 认真观察现象并如实记录实验数据",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传导对流）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "科学实验的核心是实事求是，尊重客观观察与测量数据，故选 A。",
-          "dailyExample": "做科学观察日记时，哪怕实验失败了也要如实记下，这往往能帮我们找到真正原因。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（简单机械）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-lower-science-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=68-89",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "科学判断（热）：对比实验每次通常只改变一个条件，其余条件应保持相同。",
+        "stem": "科学判断（5年级·第四单元 简单机械）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传导对流）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "控制变量法要求每次只改变一个自变量，才能准确判断该因素对实验结果的影响。",
-          "dailyExample": "比如探究绿豆发芽需不需要水，两盘种子温度和空气都要相同，只有“有水/无水”不同。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（简单机械）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       },
       {
         "id": "g5-lower-science-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=68-89",
-        "freePepBookId": "1244001502201",
-        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "围绕《热》（热传导对流），以下现象或原理描述正确的是？",
-        "options": [
-          "A. 物理变化只改变物质形状或状态，不产生新物质",
-          "B. 水结冰后变成了另一种全新的化学物质",
-          "C. 声音可以在完全真空的宇宙空间中直接传播",
-          "D. 磁铁的同极靠近时会相互吸引"
-        ],
-        "answer": "A. 物理变化只改变物质形状或状态，不产生新物质",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传导对流）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "冰融化、水蒸发等状态改变属于物理变化，没有新物质生成，故选 A。",
-          "dailyExample": "用身边的自然现象验证课本规律，科学就会变得特别有趣！"
-        },
-        "knowledgeTag": "SC-MATTER-EARTH"
-      },
-      {
-        "id": "g5-lower-science-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=68-89",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
         "freePepBookId": "1244001502201",
         "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "科学填空（热）：在标准大气压下，水沸腾时的温度是____℃。",
+        "stem": "科学填空（第四单元 简单机械）：标准大气压下，水沸腾时的温度是____℃。",
         "answer": "100",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（热传导对流）。对比物理变化与化学变化的本质区别：是否产生新物质。",
-          "stepByStep": "标准大气压下，水的沸点是 100℃，冰点是 0℃。",
-          "dailyExample": "家里烧开水冒出大量“白气”时，水温就达到了 100℃。"
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（简单机械）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      }
+    ],
+    "g5-lower-science-u5": [
+      {
+        "id": "g5-lower-science-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学探究（5年级·第五单元 制作省力装置）：学习“机械工程”时，下列科学实验习惯最规范的是？",
+        "options": [
+          "A. 认真观察现象并如实记录实验数据",
+          "B. 不做实验直接凭空编造结论",
+          "C. 随意混合未知液体或材料",
+          "D. 实验失败后直接隐瞒结果"
+        ],
+        "answer": "A. 认真观察现象并如实记录实验数据",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（机械工程）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "科学探究讲究实事求是，尊重客观观察和实验数据，故选 A。",
+          "dailyExample": "养成写科学观察笔记的好习惯，能帮我们发现很多自然奥秘！"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g5-lower-science-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "科学判断（5年级·第五单元 制作省力装置）：做对比实验时，每次通常只改变一个条件，其余条件保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（机械工程）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "控制变量法是科学实验的基本原则，只改变一个条件才能确定因果关系。",
+          "dailyExample": "比如比较不同土壤的渗水性，水量和土壤高度要保持一致。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "g5-lower-science-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学填空（第五单元 制作省力装置）：标准大气压下，水沸腾时的温度是____℃。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质变化、力学现象与地球宇宙】（机械工程）。对比物理变化与化学变化的本质区别：是否产生新物质。",
+          "stepByStep": "标准大气压下水的沸点是 100℃。",
+          "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
       }

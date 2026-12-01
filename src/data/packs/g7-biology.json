@@ -7,81 +7,59 @@
     "g7-upper-biology-u1": [
       {
         "id": "g7-upper-biology-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-39",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-13",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第1单元 生物和细胞）：围绕“细胞结构”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第1单元 第1章 认识生物）：围绕“生物特征”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生物特征）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-39",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-13",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第1单元 生物和细胞）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第1单元 第1章 认识生物）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生物特征）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-39",
-        "freePepBookId": "1343001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第1单元 生物和细胞）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-upper-biology-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-39",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=2-13",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第1单元 生物和细胞）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第1单元 第1章 认识生物）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生物特征）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -89,81 +67,59 @@
     "g7-upper-biology-u2": [
       {
         "id": "g7-upper-biology-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=40-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=14-31",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第2单元 生物体的结构层次）：围绕“结构层次”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第1单元 第2章 认识细胞）：围绕“细胞结构”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=40-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=14-31",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第2单元 生物体的结构层次）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第1单元 第2章 认识细胞）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=40-67",
-        "freePepBookId": "1343001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第2单元 生物体的结构层次）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-upper-biology-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=40-67",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=14-31",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第2单元 生物体的结构层次）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第1单元 第2章 认识细胞）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（细胞结构）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -171,81 +127,59 @@
     "g7-upper-biology-u3": [
       {
         "id": "g7-upper-biology-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-95",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=32-47",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第3单元 生物圈中的绿色植物）：围绕“植物类群”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第1单元 第3章 从细胞到生物体）：围绕“结构层次”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-95",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=32-47",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第3单元 生物圈中的绿色植物）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第1单元 第3章 从细胞到生物体）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-95",
-        "freePepBookId": "1343001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第3单元 生物圈中的绿色植物）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-upper-biology-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-95",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=32-47",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第3单元 生物圈中的绿色植物）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第1单元 第3章 从细胞到生物体）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（结构层次）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -253,81 +187,239 @@
     "g7-upper-biology-u4": [
       {
         "id": "g7-upper-biology-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=96-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=48-67",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第4单元 绿色植物的光合作用与呼吸作用）：围绕“光合呼吸”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第2单元 第1章 藻类与植物的类群）：围绕“植物类群”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=96-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=48-67",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第4单元 绿色植物的光合作用与呼吸作用）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第2单元 第1章 藻类与植物的类群）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-upper-biology-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=96-125",
-        "freePepBookId": "1343001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第4单元 绿色植物的光合作用与呼吸作用）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-upper-biology-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=96-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=48-67",
         "freePepBookId": "1343001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第4单元 绿色植物的光合作用与呼吸作用）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第2单元 第1章 藻类与植物的类群）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（植物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      }
+    ],
+    "g7-upper-biology-u5": [
+      {
+        "id": "g7-upper-biology-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-89",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物探究（7年级·第2单元 第2章 动物的类群）：围绕“动物类群”，下列生物学观点正确的是？",
+        "options": [
+          "A. 生物体的结构与功能总是相适应的",
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
+        ],
+        "answer": "A. 生物体的结构与功能总是相适应的",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（动物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-upper-biology-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-89",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "生物判断（7年级·第2单元 第2章 动物的类群）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（动物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-upper-biology-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=68-89",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物填空（第2单元 第2章 动物的类群）：细胞中控制生物发育和遗传的中心是____。",
+        "answer": "细胞核",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（动物类群）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      }
+    ],
+    "g7-upper-biology-u6": [
+      {
+        "id": "g7-upper-biology-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=90-105",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物探究（7年级·第2单元 第3章 微生物）：围绕“微生物”，下列生物学观点正确的是？",
+        "options": [
+          "A. 生物体的结构与功能总是相适应的",
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
+        ],
+        "answer": "A. 生物体的结构与功能总是相适应的",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（微生物）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-upper-biology-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=90-105",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "生物判断（7年级·第2单元 第3章 微生物）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（微生物）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-upper-biology-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=90-105",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物填空（第2单元 第3章 微生物）：细胞中控制生物发育和遗传的中心是____。",
+        "answer": "细胞核",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（微生物）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      }
+    ],
+    "g7-upper-biology-u7": [
+      {
+        "id": "g7-upper-biology-u7-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=106-118",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物探究（7年级·第2单元 第4章 生物分类的方法）：围绕“生物分类”，下列生物学观点正确的是？",
+        "options": [
+          "A. 生物体的结构与功能总是相适应的",
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
+        ],
+        "answer": "A. 生物体的结构与功能总是相适应的",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生物分类）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-upper-biology-u7-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=106-118",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "生物判断（7年级·第2单元 第4章 生物分类的方法）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生物分类）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-upper-biology-u7-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书生物学七年级上册.pdf#page=106-118",
+        "freePepBookId": "1343001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物填空（第2单元 第4章 生物分类的方法）：细胞中控制生物发育和遗传的中心是____。",
+        "answer": "细胞核",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生物分类）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -335,81 +427,59 @@
     "g7-lower-biology-u1": [
       {
         "id": "g7-lower-biology-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-21",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-23",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第1章 人的由来与青春期发育）：围绕“生殖与发育”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第3单元 第1章 被子植物的一生）：围绕“被子植物”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生殖与发育）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（被子植物）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-21",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-23",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第1章 人的由来与青春期发育）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第3单元 第1章 被子植物的一生）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生殖与发育）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（被子植物）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-21",
-        "freePepBookId": "1343001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第1章 人的由来与青春期发育）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生殖与发育）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-lower-biology-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-21",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=2-23",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第1章 人的由来与青春期发育）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第3单元 第1章 被子植物的一生）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（生殖与发育）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（被子植物）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -417,81 +487,59 @@
     "g7-lower-biology-u2": [
       {
         "id": "g7-lower-biology-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=22-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=24-45",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第2章 人体的营养与呼吸）：围绕“消化与呼吸”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第3单元 第2章 植物体内的物质与能量变化）：围绕“光合与呼吸”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=22-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=24-45",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第2章 人体的营养与呼吸）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第3单元 第2章 植物体内的物质与能量变化）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=22-51",
-        "freePepBookId": "1343001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第2章 人体的营养与呼吸）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-lower-biology-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=22-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=24-45",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第2章 人体的营养与呼吸）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第3单元 第2章 植物体内的物质与能量变化）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（光合与呼吸）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -499,81 +547,59 @@
     "g7-lower-biology-u3": [
       {
         "id": "g7-lower-biology-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=52-83",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=46-61",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第3章 人体内物质的运输与废物排出）：围绕“循环与泌尿”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第4单元 第1章 人的由来）：围绕“人的由来”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（循环与泌尿）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（人的由来）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=52-83",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=46-61",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第3章 人体内物质的运输与废物排出）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第4单元 第1章 人的由来）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（循环与泌尿）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（人的由来）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=52-83",
-        "freePepBookId": "1343001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第3章 人体内物质的运输与废物排出）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（循环与泌尿）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-lower-biology-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=52-83",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=46-61",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第3章 人体内物质的运输与废物排出）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第4单元 第1章 人的由来）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（循环与泌尿）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（人的由来）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }
@@ -581,81 +607,239 @@
     "g7-lower-biology-u4": [
       {
         "id": "g7-lower-biology-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=84-111",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=62-79",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（7年级·第4章 人体生命活动的调节）：围绕“反射弧与激素”，下列说法正确的是？",
+        "stem": "生物探究（7年级·第4单元 第2章 人体的营养）：围绕“消化吸收”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（反射弧与激素）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化吸收）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=84-111",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=62-79",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（7年级·第4章 人体生命活动的调节）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（7年级·第4单元 第2章 人体的营养）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（反射弧与激素）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化吸收）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       },
       {
         "id": "g7-lower-biology-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=84-111",
-        "freePepBookId": "1343001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级生物（第4章 人体生命活动的调节）：植物细胞中进行光合作用、把光能转化为化学能的“能量转换器”是？",
-        "options": [
-          "A. 叶绿体",
-          "B. 线粒体",
-          "C. 液泡",
-          "D. 细胞壁"
-        ],
-        "answer": "A. 叶绿体",
-        "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（反射弧与激素）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "叶绿体是光合作用场所，线粒体是呼吸作用释放能量的场所。",
-          "dailyExample": "记住：叶绿体是“生产车间”，线粒体是“动力工厂”。"
-        },
-        "knowledgeTag": "BI-CELL-PLANT"
-      },
-      {
-        "id": "g7-lower-biology-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=84-111",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=62-79",
         "freePepBookId": "1343001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第4章 人体生命活动的调节）：细胞中控制生物发育和遗传的信息中心是____。",
+        "stem": "生物填空（第4单元 第2章 人体的营养）：细胞中控制生物发育和遗传的中心是____。",
         "answer": "细胞核",
         "explanation": {
-          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（反射弧与激素）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
-          "stepByStep": "细胞核内含有遗传物质 DNA，控制着生物的发育和遗传。",
-          "dailyExample": "细胞核就像细胞的“司令部”。"
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（消化吸收）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      }
+    ],
+    "g7-lower-biology-u5": [
+      {
+        "id": "g7-lower-biology-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=80-91",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物探究（7年级·第4单元 第3章 人体的呼吸）：围绕“气体交换”，下列生物学观点正确的是？",
+        "options": [
+          "A. 生物体的结构与功能总是相适应的",
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
+        ],
+        "answer": "A. 生物体的结构与功能总是相适应的",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（气体交换）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-lower-biology-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=80-91",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "生物判断（7年级·第4单元 第3章 人体的呼吸）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（气体交换）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-lower-biology-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=80-91",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物填空（第4单元 第3章 人体的呼吸）：细胞中控制生物发育和遗传的中心是____。",
+        "answer": "细胞核",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（气体交换）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      }
+    ],
+    "g7-lower-biology-u6": [
+      {
+        "id": "g7-lower-biology-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=92-109",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物探究（7年级·第4单元 第4章 人体内物质的运输）：围绕“血液循环”，下列生物学观点正确的是？",
+        "options": [
+          "A. 生物体的结构与功能总是相适应的",
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
+        ],
+        "answer": "A. 生物体的结构与功能总是相适应的",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（血液循环）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-lower-biology-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=92-109",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "生物判断（7年级·第4单元 第4章 人体内物质的运输）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（血液循环）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-lower-biology-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=92-109",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物填空（第4单元 第4章 人体内物质的运输）：细胞中控制生物发育和遗传的中心是____。",
+        "answer": "细胞核",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（血液循环）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      }
+    ],
+    "g7-lower-biology-u7": [
+      {
+        "id": "g7-lower-biology-u7-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=110-120",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物探究（7年级·第4单元 第5章 人体内废物的排出）：围绕“尿的形成”，下列生物学观点正确的是？",
+        "options": [
+          "A. 生物体的结构与功能总是相适应的",
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
+        ],
+        "answer": "A. 生物体的结构与功能总是相适应的",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（尿的形成）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-lower-biology-u7-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=110-120",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "生物判断（7年级·第4单元 第5章 人体内废物的排出）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（尿的形成）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
+        },
+        "knowledgeTag": "BI-CELL-PLANT"
+      },
+      {
+        "id": "g7-lower-biology-u7-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 生物学 七年级下册.pdf#page=110-120",
+        "freePepBookId": "1343001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物填空（第4单元 第5章 人体内废物的排出）：细胞中控制生物发育和遗传的中心是____。",
+        "answer": "细胞核",
+        "explanation": {
+          "keyPointHint": "本题重点考查【细胞结构、显微镜与植物生理】（尿的形成）。植物细胞比动物细胞多细胞壁、叶绿体和液泡；光合作用产有机物放氧气。",
+          "stepByStep": "细胞核内含遗传物质 DNA，是细胞的控制中心。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-CELL-PLANT"
       }

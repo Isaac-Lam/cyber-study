@@ -7,81 +7,59 @@
     "g7-upper-math-u1": [
       {
         "id": "g7-upper-math-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-35",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第1章 有理数）：围绕“有理数运算”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第1章 有理数）：围绕“有理数概念”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“有理数运算”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“有理数概念”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-35",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第1章 有理数）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（7年级·第1章 有理数）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-35",
-        "freePepBookId": "1321001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（7年级·第1章 有理数）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g7-upper-math-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-35",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第1章 有理数）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第1章 有理数）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -89,81 +67,59 @@
     "g7-upper-math-u2": [
       {
         "id": "g7-upper-math-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=36-65",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第2章 整式的加减）：围绕“整式化简”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第2章 有理数的运算）：围绕“有理数运算”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式化简）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“整式化简”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“有理数运算”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=36-65",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第2章 整式的加减）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（7年级·第2章 有理数的运算）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式化简）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=36-65",
-        "freePepBookId": "1321001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（7年级·第2章 整式的加减）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式化简）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g7-upper-math-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=36-65",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第2章 整式的加减）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第2章 有理数的运算）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式化简）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -171,81 +127,59 @@
     "g7-upper-math-u3": [
       {
         "id": "g7-upper-math-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-99",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第3章 一元一次方程）：围绕“方程建模”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第3章 代数式）：围绕“代数式”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程建模）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“方程建模”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（代数式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“代数式”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-99",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第3章 一元一次方程）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（7年级·第3章 代数式）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程建模）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（代数式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-99",
-        "freePepBookId": "1321001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（7年级·第3章 一元一次方程）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程建模）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g7-upper-math-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-99",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第3章 一元一次方程）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第3章 代数式）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程建模）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（代数式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -253,81 +187,179 @@
     "g7-upper-math-u4": [
       {
         "id": "g7-upper-math-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=100-135",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第4章 几何图形初步）：围绕“几何入门”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第4章 整式的加减）：围绕“整式加减”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何入门）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“几何入门”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式加减）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“整式加减”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
-        "knowledgeTag": "MA-GEO-PROOF"
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=100-135",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第4章 几何图形初步）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "代数判断（7年级·第4章 整式的加减）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何入门）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式加减）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
-        "knowledgeTag": "MA-GEO-PROOF"
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-upper-math-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=100-135",
-        "freePepBookId": "1321001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（7年级·第4章 几何图形初步）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何入门）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g7-upper-math-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=100-135",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第4章 几何图形初步）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "代数填空（第4章 整式的加减）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何入门）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式加减）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g7-upper-math-u5": [
+      {
+        "id": "g7-upper-math-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（7年级·第5章 一元一次方程）：围绕“一元一次方程”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元一次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“一元一次方程”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g7-upper-math-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（7年级·第5章 一元一次方程）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元一次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g7-upper-math-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第5章 一元一次方程）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一元一次方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g7-upper-math-u6": [
+      {
+        "id": "g7-upper-math-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（7年级·第6章 几何图形初步）：围绕“几何初步”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何初步）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学“几何初步”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g7-upper-math-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "几何判断（7年级·第6章 几何图形初步）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何初步）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "g7-upper-math-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "几何填空（第6章 几何图形初步）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（几何初步）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -335,34 +367,34 @@
     "g7-lower-math-u1": [
       {
         "id": "g7-lower-math-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-35",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第5章 相交线与平行线）：围绕“平行推理”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第7章 相交线与平行线）：围绕“平行推理”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（平行推理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“平行推理”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“平行推理”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g7-lower-math-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-35",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第5章 相交线与平行线）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "几何判断（7年级·第7章 相交线与平行线）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
         "options": [
           "正确",
           "错误"
@@ -370,46 +402,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（平行推理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g7-lower-math-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-35",
-        "freePepBookId": "1321001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（7年级·第5章 相交线与平行线）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（平行推理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g7-lower-math-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-35",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第5章 相交线与平行线）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "几何填空（第7章 相交线与平行线）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（平行推理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -417,34 +427,34 @@
     "g7-lower-math-u2": [
       {
         "id": "g7-lower-math-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=36-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第6章 实数）：围绕“实数运算”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第8章 实数）：围绕“实数运算”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（实数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“实数运算”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“实数运算”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-lower-math-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=36-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第6章 实数）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（7年级·第8章 实数）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
@@ -452,46 +462,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（实数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-lower-math-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=36-61",
-        "freePepBookId": "1321001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（7年级·第6章 实数）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（实数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g7-lower-math-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=36-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第6章 实数）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第8章 实数）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（实数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -499,81 +487,59 @@
     "g7-lower-math-u3": [
       {
         "id": "g7-lower-math-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=62-87",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第7章 平面直角坐标系）：围绕“数形结合”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第9章 平面直角坐标系）：围绕“平面坐标系”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（数形结合）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“数形结合”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（平面坐标系）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“平面坐标系”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-lower-math-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=62-87",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第7章 平面直角坐标系）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（7年级·第9章 平面直角坐标系）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（数形结合）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（平面坐标系）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-lower-math-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=62-87",
-        "freePepBookId": "1321001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（7年级·第7章 平面直角坐标系）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（数形结合）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g7-lower-math-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=62-87",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第7章 平面直角坐标系）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第9章 平面直角坐标系）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（数形结合）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（平面坐标系）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -581,83 +547,181 @@
     "g7-lower-math-u4": [
       {
         "id": "g7-lower-math-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=88-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第8章 二元一次方程组与不等式）：围绕“方程组与不等式”，下列解题思路最规范的是？",
+        "stem": "初中数学（7年级·第10章 二元一次方程组）：围绕“二元一次方程组”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程组与不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“方程组与不等式”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二元一次方程组）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“二元一次方程组”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-lower-math-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=88-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第8章 二元一次方程组与不等式）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（7年级·第10章 二元一次方程组）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程组与不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二元一次方程组）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g7-lower-math-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=88-125",
-        "freePepBookId": "1321001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（7年级·第8章 二元一次方程组与不等式）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程组与不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g7-lower-math-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=88-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第8章 二元一次方程组与不等式）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第10章 二元一次方程组）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（方程组与不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二元一次方程组）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g7-lower-math-u5": [
+      {
+        "id": "g7-lower-math-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（7年级·第11章 不等式与不等式组）：围绕“不等式”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“不等式”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g7-lower-math-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（7年级·第11章 不等式与不等式组）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g7-lower-math-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第11章 不等式与不等式组）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（不等式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g7-lower-math-u6": [
+      {
+        "id": "g7-lower-math-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（7年级·第12章 数据的收集、整理与描述）：围绕“统计图表”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（统计图表）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "初中数学“统计图表”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g7-lower-math-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（7年级·第12章 数据的收集、整理与描述）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（统计图表）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g7-lower-math-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第12章 数据的收集、整理与描述）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（统计图表）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
       }
     ]
   }

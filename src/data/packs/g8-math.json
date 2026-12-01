@@ -7,34 +7,34 @@
     "g8-upper-math-u1": [
       {
         "id": "g8-upper-math-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-31",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第11章 三角形）：围绕“三角形性质”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第13章 三角形）：围绕“三角形性质”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角形性质）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“三角形性质”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“三角形性质”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-upper-math-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-31",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第11章 三角形）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "几何判断（8年级·第13章 三角形）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
         "options": [
           "正确",
           "错误"
@@ -42,46 +42,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角形性质）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-upper-math-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-31",
-        "freePepBookId": "1321001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（8年级·第11章 三角形）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角形性质）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g8-upper-math-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-31",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第11章 三角形）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "几何填空（第13章 三角形）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（三角形性质）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -89,34 +67,34 @@
     "g8-upper-math-u2": [
       {
         "id": "g8-upper-math-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=32-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第12章 全等三角形）：围绕“全等证明”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第14章 全等三角形）：围绕“全等证明”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（全等证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“全等证明”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“全等证明”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-upper-math-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=32-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第12章 全等三角形）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "几何判断（8年级·第14章 全等三角形）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
         "options": [
           "正确",
           "错误"
@@ -124,46 +102,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（全等证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-upper-math-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=32-61",
-        "freePepBookId": "1321001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（8年级·第12章 全等三角形）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（全等证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g8-upper-math-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=32-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第12章 全等三角形）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "几何填空（第14章 全等三角形）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（全等证明）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -171,81 +127,59 @@
     "g8-upper-math-u3": [
       {
         "id": "g8-upper-math-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=62-93",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第13章 轴对称与等腰三角形）：围绕“轴对称变换”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第15章 轴对称）：围绕“轴对称”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称变换）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“轴对称变换”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "初中数学“轴对称”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-upper-math-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=62-93",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第13章 轴对称与等腰三角形）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "几何判断（8年级·第15章 轴对称）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称变换）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-upper-math-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=62-93",
-        "freePepBookId": "1321001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（8年级·第13章 轴对称与等腰三角形）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称变换）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g8-upper-math-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=62-93",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第13章 轴对称与等腰三角形）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "几何填空（第15章 轴对称）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
         "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称变换）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（轴对称）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -253,34 +187,94 @@
     "g8-upper-math-u4": [
       {
         "id": "g8-upper-math-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=94-129",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第14章 整式的乘法与因式分解）：围绕“因式分解”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第16章 整式的乘法）：围绕“整式乘法”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（因式分解）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“因式分解”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式乘法）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“整式乘法”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g8-upper-math-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=94-129",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第14章 整式的乘法与因式分解）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（8年级·第16章 整式的乘法）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式乘法）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g8-upper-math-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第16章 整式的乘法）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（整式乘法）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g8-upper-math-u5": [
+      {
+        "id": "g8-upper-math-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（8年级·第17章 因式分解）：围绕“因式分解”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（因式分解）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“因式分解”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g8-upper-math-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（8年级·第17章 因式分解）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
@@ -288,46 +282,84 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（因式分解）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
-        "id": "g8-upper-math-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=94-129",
-        "freePepBookId": "1321001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（8年级·第14章 整式的乘法与因式分解）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（因式分解）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g8-upper-math-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=94-129",
+        "id": "g8-upper-math-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第14章 整式的乘法与因式分解）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第17章 因式分解）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（因式分解）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g8-upper-math-u6": [
+      {
+        "id": "g8-upper-math-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（8年级·第18章 分式）：围绕“分式与方程”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（分式与方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“分式与方程”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g8-upper-math-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（8年级·第18章 分式）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（分式与方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g8-upper-math-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第18章 分式）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（分式与方程）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -340,18 +372,18 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第16章 二次根式）：围绕“二次根式”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第19章 二次根式）：围绕“二次根式”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次根式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“二次根式”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“二次根式”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
@@ -362,7 +394,7 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第16章 二次根式）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（8年级·第19章 二次根式）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
@@ -370,8 +402,8 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次根式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
@@ -380,36 +412,14 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=2-23",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（8年级·第16章 二次根式）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次根式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-ALGEBRA-FUNC"
-      },
-      {
-        "id": "g8-lower-math-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=2-23",
-        "freePepBookId": "1321001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第16章 二次根式）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第19章 二次根式）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
           "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（二次根式）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       }
@@ -417,34 +427,34 @@
     "g8-lower-math-u2": [
       {
         "id": "g8-lower-math-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第17章 勾股定理）：围绕“勾股定理”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第20章 勾股定理）：围绕“勾股定理”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（勾股定理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“勾股定理”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“勾股定理”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-lower-math-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第17章 勾股定理）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "几何判断（8年级·第20章 勾股定理）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
         "options": [
           "正确",
           "错误"
@@ -452,46 +462,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（勾股定理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-lower-math-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-45",
-        "freePepBookId": "1321001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（8年级·第17章 勾股定理）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（勾股定理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g8-lower-math-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第17章 勾股定理）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "几何填空（第20章 勾股定理）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（勾股定理）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -499,34 +487,34 @@
     "g8-lower-math-u3": [
       {
         "id": "g8-lower-math-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=46-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第18章 平行四边形）：围绕“特殊四边形”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第21章 四边形）：围绕“特殊四边形”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（特殊四边形）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“特殊四边形”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "stepByStep": "初中数学“特殊四边形”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-lower-math-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=46-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "几何判断（第18章 平行四边形）：两直线平行时，同位角相等、内错角相等、同旁内角互补。",
+        "stem": "几何判断（8年级·第21章 四边形）：两直线平行，同位角相等，内错角相等，同旁内角互补。",
         "options": [
           "正确",
           "错误"
@@ -534,46 +522,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（特殊四边形）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "平行线的三大性质定理：同位角相等、内错角相等、同旁内角互补，表述完全正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "stepByStep": "平行线性质定理表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       },
       {
         "id": "g8-lower-math-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=46-79",
-        "freePepBookId": "1321001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学应用（8年级·第18章 平行四边形）：若一个直角三角形的两条直角边长分别为 3 和 4，则斜边长为？",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 7",
-          "D. 12"
-        ],
-        "answer": "A. 5",
-        "explanation": {
-          "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（特殊四边形）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "由勾股定理 c² = a² + b² = 3² + 4² = 9 + 16 = 25，故斜边 c = 5。",
-          "dailyExample": "“勾三股四弦五”是最经典的直角三角形边长组合！"
-        },
-        "knowledgeTag": "MA-GEO-PROOF"
-      },
-      {
-        "id": "g8-lower-math-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=46-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "几何填空（第18章 平行四边形）：任意三角形的内角和等于____度。",
-        "answer": "180",
+        "stem": "几何填空（第21章 四边形）：直角三角形两直角边分别为 3 和 4，则斜边长为____。",
+        "answer": "5",
         "explanation": {
           "keyPointHint": "本题重点考查【全等相似、四边形与几何证明】（特殊四边形）。证明全等找 SSS/SAS/ASA/AAS，直角三角形别忘勾股定理与斜边中线。",
-          "stepByStep": "三角形内角和恒等于 180°。",
-          "dailyExample": "四边形可以分成两个三角形，所以四边形内角和是 360°。"
+          "stepByStep": "由勾股定理 √(3² + 4²) = 5。",
+          "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
       }
@@ -581,81 +547,179 @@
     "g8-lower-math-u4": [
       {
         "id": "g8-lower-math-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=80-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（8年级·第19章 一次函数与第20章 数据的分析）：围绕“函数与方差”，下列解题思路最规范的是？",
+        "stem": "初中数学（8年级·第22章 函数）：围绕“函数概念”，下列解题思路最严谨的是？",
         "options": [
-          "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
-          "B. 几何题直接用直尺量出近似值当作证明过程",
-          "C. 解方程移项时只移动项，不改变正负号",
-          "D. 忽略取值范围和分类讨论直接写唯一答案"
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
         ],
-        "answer": "A. 先审清已知与未知条件，再严格依据定义、定理或方程逐步推导",
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
         "explanation": {
-          "keyPointHint": "本题重点考查【数据分析与概率统计】（函数与方差）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
-          "stepByStep": "初中数学重视严谨推理与规范演算，在“函数与方差”中需严格依据公式与定理步骤推导。",
-          "dailyExample": "养成“写清每一步依据”的习惯，不仅不丢步骤分，还能快速排查计算失误。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（函数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“函数概念”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
         },
-        "knowledgeTag": "MA-PROB-STAT"
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g8-lower-math-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=80-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（第19章 一次函数与第20章 数据的分析）：一个正数的绝对值是它本身，负数的绝对值是它的相反数，0 的绝对值是 0。",
+        "stem": "代数判断（8年级·第22章 函数）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【数据分析与概率统计】（函数与方差）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
-          "stepByStep": "绝对值具有非负性，正数绝对值为本身，负数为相反数，0 为 0，表述正确。",
-          "dailyExample": "记住基本定理的成立条件，做选择和证明题就能又快又稳。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（函数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
         },
-        "knowledgeTag": "MA-PROB-STAT"
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
         "id": "g8-lower-math-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=80-125",
-        "freePepBookId": "1321001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "数学运算（8年级·第19章 一次函数与第20章 数据的分析）：方程 2x - 6 = 8 的解是？",
-        "options": [
-          "A. x = 1",
-          "B. x = 7",
-          "C. x = 4",
-          "D. x = 14"
-        ],
-        "answer": "B. x = 7",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数据分析与概率统计】（函数与方差）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
-          "stepByStep": "移项得 2x = 8 + 6 = 14，两边同除以 2 得 x = 7。",
-          "dailyExample": "解完方程把 x=7 代回左边 2×7-6=8，立刻就能验算对不对。"
-        },
-        "knowledgeTag": "MA-PROB-STAT"
-      },
-      {
-        "id": "g8-lower-math-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=80-125",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第19章 一次函数与第20章 数据的分析）：计算 (-3) + 7 = ____。",
-        "answer": "4",
+        "stem": "代数填空（第22章 函数）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
         "explanation": {
-          "keyPointHint": "本题重点考查【数据分析与概率统计】（函数与方差）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
-          "stepByStep": "异号两数相加，取绝对值较大数的符号并用大绝对值减去小绝对值：7 - 3 = 4。",
-          "dailyExample": "温度从 -3℃ 上升 7℃，正好到达零上 4℃。"
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（函数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g8-lower-math-u5": [
+      {
+        "id": "g8-lower-math-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（8年级·第23章 一次函数）：围绕“一次函数”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "初中数学“一次函数”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g8-lower-math-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（8年级·第23章 一次函数）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "g8-lower-math-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第23章 一次函数）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（一次函数）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      }
+    ],
+    "g8-lower-math-u6": [
+      {
+        "id": "g8-lower-math-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中数学（8年级·第24章 数据的分析）：围绕“数据分析”，下列解题思路最严谨的是？",
+        "options": [
+          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
+          "C. 解方程或不等式时随意忽略符号变化",
+          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+        ],
+        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（数据分析）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "初中数学“数据分析”讲究逻辑严谨与隐含条件检验，故选 A。",
+          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g8-lower-math-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "代数判断（8年级·第24章 数据的分析）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（数据分析）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "绝对值定义与非负性表述完全准确。",
+          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+        },
+        "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "g8-lower-math-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "代数填空（第24章 数据的分析）：解方程 2x - 6 = 8，得 x = ____。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "本题重点考查【数据分析与概率统计】（数据分析）。方差越小数据越稳定；求概率可用列表法或画树状图不重不漏。",
+          "stepByStep": "2x = 14，解得 x = 7。",
+          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-PROB-STAT"
       }

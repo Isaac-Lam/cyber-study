@@ -7,81 +7,59 @@
     "g8-upper-biology-u1": [
       {
         "id": "g8-upper-biology-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-39",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第5单元 生物圈中的其他生物）：围绕“动物类群”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第4单元 第6章 人体生命活动的调节）：围绕“神经与激素”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（动物类群）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（神经与激素）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-39",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第5单元 生物圈中的其他生物）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第4单元 第6章 人体生命活动的调节）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（动物类群）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（神经与激素）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-39",
-        "freePepBookId": "1343001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第5单元 生物圈中的其他生物）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（动物类群）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-upper-biology-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-39",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第5单元 生物圈中的其他生物）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第4单元 第6章 人体生命活动的调节）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（动物类群）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（神经与激素）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -89,81 +67,59 @@
     "g8-upper-biology-u2": [
       {
         "id": "g8-upper-biology-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=40-65",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第6单元 动物的运动和行为）：围绕“运动与行为”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第4单元 第7章 健康地生活）：围绕“免疫与健康”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（运动与行为）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与健康）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=40-65",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第6单元 动物的运动和行为）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第4单元 第7章 健康地生活）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（运动与行为）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与健康）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=40-65",
-        "freePepBookId": "1343001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第6单元 动物的运动和行为）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（运动与行为）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-upper-biology-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=40-65",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第6单元 动物的运动和行为）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第4单元 第7章 健康地生活）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（运动与行为）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与健康）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -171,81 +127,59 @@
     "g8-upper-biology-u3": [
       {
         "id": "g8-upper-biology-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=66-95",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第7单元 细菌和真菌及病毒）：围绕“微生物”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第5单元 第1章 生态系统）：围绕“生态系统”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（微生物）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生态系统）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=66-95",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第7单元 细菌和真菌及病毒）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第5单元 第1章 生态系统）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（微生物）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生态系统）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=66-95",
-        "freePepBookId": "1343001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第7单元 细菌和真菌及病毒）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（微生物）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-upper-biology-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=66-95",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第7单元 细菌和真菌及病毒）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第5单元 第1章 生态系统）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（微生物）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生态系统）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -253,81 +187,59 @@
     "g8-upper-biology-u4": [
       {
         "id": "g8-upper-biology-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=96-117",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第8单元 生物的多样性及其保护）：围绕“生物分类”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第5单元 第2章 生态安全）：围绕“生态安全”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物分类）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生态安全）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=96-117",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第8单元 生物的多样性及其保护）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第5单元 第2章 生态安全）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物分类）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生态安全）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-upper-biology-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=96-117",
-        "freePepBookId": "1343001201251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第8单元 生物的多样性及其保护）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物分类）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-upper-biology-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=96-117",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第8单元 生物的多样性及其保护）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第5单元 第2章 生态安全）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物分类）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生态安全）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -335,34 +247,34 @@
     "g8-lower-biology-u1": [
       {
         "id": "g8-lower-biology-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第7单元 生物的生殖和发育）：围绕“生殖发育”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第6单元 第1章 生物的生殖与发育）：围绕“生殖发育”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生殖发育）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第7单元 生物的生殖和发育）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第6单元 第1章 生物的生殖与发育）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
@@ -370,46 +282,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生殖发育）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-29",
-        "freePepBookId": "1343001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第7单元 生物的生殖和发育）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生殖发育）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-lower-biology-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第7单元 生物的生殖和发育）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第6单元 第1章 生物的生殖与发育）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生殖发育）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -417,34 +307,34 @@
     "g8-lower-biology-u2": [
       {
         "id": "g8-lower-biology-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=30-57",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第8单元 生物的遗传和变异）：围绕“遗传变异”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第6单元 第2章 生物的遗传与变异）：围绕“遗传变异”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（遗传变异）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=30-57",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第8单元 生物的遗传和变异）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第6单元 第2章 生物的遗传与变异）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
@@ -452,46 +342,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（遗传变异）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=30-57",
-        "freePepBookId": "1343001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第8单元 生物的遗传和变异）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（遗传变异）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-lower-biology-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=30-57",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第8单元 生物的遗传和变异）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第6单元 第2章 生物的遗传与变异）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（遗传变异）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -499,34 +367,34 @@
     "g8-lower-biology-u3": [
       {
         "id": "g8-lower-biology-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=58-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第9单元 生命的起源和生物进化）：围绕“生物进化”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第6单元 第3章 生物的进化）：围绕“生物进化”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物进化）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=58-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第9单元 生命的起源和生物进化）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第6单元 第3章 生物的进化）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
@@ -534,46 +402,24 @@
         "answer": "正确",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物进化）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=58-79",
-        "freePepBookId": "1343001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第9单元 生命的起源和生物进化）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物进化）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-lower-biology-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=58-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第9单元 生命的起源和生物进化）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第6单元 第3章 生物的进化）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
           "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物进化）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }
@@ -581,81 +427,59 @@
     "g8-lower-biology-u4": [
       {
         "id": "g8-lower-biology-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=80-107",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "生物探究（8年级·第10单元 健康地生活）：围绕“免疫与急救”，下列说法正确的是？",
+        "stem": "生物探究（8年级·第6单元 第4章 生物多样性及其保护）：围绕“生物多样性”，下列生物学观点正确的是？",
         "options": [
           "A. 生物体的结构与功能总是相适应的",
-          "B. 病毒具有完整的细胞壁和细胞核结构",
-          "C. 动脉里流动的一定全是动脉血",
-          "D. 反射活动不需要完整的反射弧就能完成"
+          "B. 病毒具有完整的细胞壁和细胞核",
+          "C. 肺动脉里流动的是含氧丰富的动脉血",
+          "D. 反射活动不需要完整反射弧就能完成"
         ],
         "answer": "A. 生物体的结构与功能总是相适应的",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与急救）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "结构与功能相适应是生物学核心观点；病毒无细胞结构，肺动脉流静脉血，反射依赖完整反射弧。",
-          "dailyExample": "切西瓜流出的甜汁来自细胞里的液泡，而植物挺立离不开细胞壁的支撑！"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物多样性）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "结构与功能相适应是生物学核心观念，故选 A。",
+          "dailyExample": "学习生物器官和细胞时，多思考“为什么它长成这样”。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=80-107",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "生物判断（8年级·第10单元 健康地生活）：除病毒外，绝大多数生物体都是由细胞构成的。",
+        "stem": "生物判断（8年级·第6单元 第4章 生物多样性及其保护）：除病毒外，绝大多数生物体都是由细胞构成的。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与急救）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒除外，由蛋白质外壳和内部遗传物质组成）。",
-          "dailyExample": "用显微镜观察洋葱表皮细胞和人口腔上皮细胞，能亲眼看见这些微小“砖块”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物多样性）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "细胞是生物体结构和功能的基本单位（病毒无细胞结构），表述正确。",
+          "dailyExample": "显微镜下的洋葱表皮细胞就是一个个紧密排列的小格子。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       },
       {
         "id": "g8-lower-biology-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=80-107",
-        "freePepBookId": "1343001202251",
-        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "八年级生物（第10单元 健康地生活）：人体的体细胞中染色体成对存在，若体细胞有 46 条染色体，则精子或卵细胞中有几条？",
-        "options": [
-          "A. 23 条",
-          "B. 46 条",
-          "C. 92 条",
-          "D. 12 条"
-        ],
-        "answer": "A. 23 条",
-        "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与急救）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "形成生殖细胞（精子和卵细胞）时染色体数目减半，为 23 条；受精卵又恢复为 46 条。",
-          "dailyExample": "父母各传递一半染色体给孩子，所以孩子既像爸爸又像妈妈。"
-        },
-        "knowledgeTag": "BI-HUMAN-HEREDITY"
-      },
-      {
-        "id": "g8-lower-biology-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=80-107",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
         "freePepBookId": "1343001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "生物填空（第10单元 健康地生活）：预防传染病的三大措施是控制传染源、切断____和保护易感人群。",
+        "stem": "生物填空（第6单元 第4章 生物多样性及其保护）：预防传染病的三个措施是控制传染源、切断____和保护易感人群。",
         "answer": "传播途径",
         "explanation": {
-          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（免疫与急救）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
-          "stepByStep": "传染病预防三措施：控制传染源、切断传播途径、保护易感人群。",
-          "dailyExample": "勤洗手、戴口罩、室内常通风，就是在“切断传播途径”。"
+          "keyPointHint": "本题重点考查【人体系统、遗传变异与传染病预防】（生物多样性）。区分反射弧五部分，体细胞染色体成对、生殖细胞成单。",
+          "stepByStep": "传染病预防三环节：控制传染源、切断传播途径、保护易感人群。",
+          "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
       }

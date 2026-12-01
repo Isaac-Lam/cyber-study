@@ -7,2177 +7,709 @@
     "g5-upper-english-u1": [
       {
         "id": "g5-upper-english-u1-q1",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（5年级·Unit 1 What's he like?），选出符合对话内容的选项。",
+        "listeningText": "In Unit 1 What's he like?, we talk about 外貌与性格. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 外貌与性格 in Unit 1 What's he like?.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 外貌与性格 in Unit 1 What's he like?.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（外貌与性格）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 1 What's he like? 与核心内容 外貌与性格，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g5-upper-english-u1-q2",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-q3",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-q4",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 1 What's he like?）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（外貌与性格）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-upper-english-u1-q5",
-        "type": "single",
+        "id": "g5-upper-english-u1-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
+        "stem": "词汇拼写（5年级·Unit 1 What's he like?）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（外貌与性格）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-q6",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-q7",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-q8",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-mm1",
-        "type": "listening",
-        "difficulty": "basic",
-        "stem": "听录音，选出 Janet 的业余爱好是什么。",
-        "listeningText": "My name is Janet. My hobby is collecting stamps and reading books.",
-        "options": [
-          "A. Collecting stamps and reading books",
-          "B. Playing football",
-          "C. Swimming in the pool",
-          "D. Drawing cartoons"
-        ],
-        "answer": "A. Collecting stamps and reading books",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中的 hobby + doing 表达。",
-          "stepByStep": "录音清楚提到 \"My hobby is collecting stamps and reading books\"，因此选 A。",
-          "dailyExample": "谈论爱好时记得用 My hobby is + 动词-ing 形式。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u1-mm4",
-        "type": "speaking",
-        "difficulty": "standard",
-        "stem": "大声跟读下面谈论爱好的句子：",
-        "speakingTarget": "My hobby is taking photos of flowers.",
-        "speakingPhonetic": "/maɪ ˈhɒbi ɪz ˈteɪkɪŋ ˈfəʊtəʊz ɒv ˈflaʊəz/",
-        "answer": "My hobby is taking photos of flowers.",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中动名词作表语的用法。",
-          "stepByStep": "taking photos 意为“拍照”，注意 photos 和 flowers 的复数尾音 /z/。",
-          "dailyExample": "花城广州四季鲜花盛开，去海心沙或云台花园拍照就可以用这句话！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-13",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-upper-english-u2": [
       {
         "id": "g5-upper-english-u2-q1",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（5年级·Unit 2 My week）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "Let us learn Unit 2 My week happily today.",
+        "speakingPhonetic": "/let ʌs lɜːn ˈhæpɪli təˈdeɪ/",
+        "answer": "Let us learn Unit 2 My week happily today.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（星期与课程）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g5-upper-english-u2-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 2 My week）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（星期与课程）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-upper-english-u2-q3",
-        "type": "single",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
+        "stem": "词汇拼写（5年级·Unit 2 My week）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（星期与课程）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u2-q4",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u2-q5",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u2-q6",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u2-q7",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u2-q8",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u2-mm3",
-        "type": "speaking",
-        "difficulty": "basic",
-        "stem": "跟读下面表达个人能力的句子：",
-        "speakingTarget": "I can swim very fast in the pool.",
-        "speakingPhonetic": "/aɪ kæn swɪm ˈveri fɑːst ɪn ðə puːl/",
-        "answer": "I can swim very fast in the pool.",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】中的 can + 动词原形。",
-          "stepByStep": "can 后接动词原形 swim，fast 读作 /fɑːst/，pool 长元音 /uː/ 拉饱满。",
-          "dailyExample": "用 I can... 向朋友介绍自己擅长的运动或才艺吧！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=14-25",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-upper-english-u3": [
       {
         "id": "g5-upper-english-u3-q1",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
-        "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
-        },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（5年级·Unit 3 What would you like?）：围绕“饮食点餐”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 饮食点餐 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 饮食点餐 carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（饮食点餐）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-upper-english-u3-q2",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u3-q3",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u3-q4",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u3-q5",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u3-q6",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u3-q7",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u3-q8",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 3 What would you like?）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（饮食点餐）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-upper-english-u3-mm5",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "看图回答：图中呈现了怎样的天气？如果明天去公园，下列描述正确的是？",
-        "svgPreset": "en-weather-sunny",
-        "imageCaption": "晴朗天气示意图",
-        "options": [
-          "A. It is sunny and warm. We can fly a kite.",
-          "B. It is snowy and freezing.",
-          "C. It is rainy. Take an umbrella.",
-          "D. It is stormy at night."
-        ],
-        "answer": "A. It is sunny and warm. We can fly a kite.",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】及天气词汇。",
-          "stepByStep": "图中太阳高照、晴空万里，表示晴朗温暖（sunny and warm），适合放风筝，选 A。",
-          "dailyExample": "出门前看看天气预报，用 It is sunny / cloudy / rainy 来练习天气表达。"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=26-37",
+        "id": "g5-upper-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（5年级·Unit 3 What would you like?）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（饮食点餐）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-upper-english-u4": [
       {
         "id": "g5-upper-english-u4-q1",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（否定祈使句安全警示）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（5年级·Unit 4 What can you do?），选出符合对话内容的选项。",
+        "listeningText": "In Unit 4 What can you do?, we talk about 能力与can. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 能力与can in Unit 4 What can you do?.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 能力与can in Unit 4 What can you do?.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（能力与can）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 4 What can you do? 与核心内容 能力与can，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g5-upper-english-u4-q2",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（问路固定搭配）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u4-q3",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（动名词表达爱好）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u4-q4",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（情态动词 can + 动词原形）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u4-q5",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般现在时三单变化）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u4-q6",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 4 What can you do?）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（礼貌点餐交际用语）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（能力与can）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-upper-english-u4-q7",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
-        "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（广州气候天气表达）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
+        "id": "g5-upper-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u4-q8",
-        "type": "single",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
+        "stem": "词汇拼写（5年级·Unit 4 What can you do?）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】（一般将来时 will）。Who 问人、Where 问地点、How old 问年龄；用什么助动词问就用什么答。",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（能力与can）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-QUESTION",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u4-mm2",
-        "type": "listening",
-        "difficulty": "standard",
-        "stem": "听录音，写出顾客想喝的饮品英文单词（如 coffee / tea / juice / milk）。",
-        "listeningText": "Waiter: What would you like to drink? Customer: A cup of hot tea, please.",
-        "answer": "tea",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】及点餐对话听辨。",
-          "stepByStep": "顾客回答 \"A cup of hot tea, please.\"，所以想喝的饮品是 tea。",
-          "dailyExample": "在广州喝早茶时，常会点一壶菊花茶或普洱茶（tea）配点心。"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=38-49",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-upper-english-u5": [
       {
         "id": "g5-upper-english-u5-q1",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（5年级·Unit 5 There is a big bed）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "Let us learn Unit 5 There is a big bed happily today.",
+        "speakingPhonetic": "/let ʌs lɜːn ˈhæpɪli təˈdeɪ/",
+        "answer": "Let us learn Unit 5 There is a big bed happily today.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（房间方位）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g5-upper-english-u5-q2",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u5-q3",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u5-q4",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 5 There is a big bed）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（房间方位）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-upper-english-u5-q5",
-        "type": "single",
+        "id": "g5-upper-english-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
+        "stem": "词汇拼写（5年级·Unit 5 There is a big bed）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（房间方位）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u5-q6",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u5-q7",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u5-q8",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=50-61",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-upper-english-u6": [
       {
         "id": "g5-upper-english-u6-q1",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
         "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（5年级·Unit 6 In a nature park）：围绕“自然公园There be”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 自然公园There be carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 自然公园There be carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（自然公园There be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-upper-english-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 6 In a nature park）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（自然公园There be）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-upper-english-u6-q3",
-        "type": "single",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
+        "stem": "词汇拼写（5年级·Unit 6 In a nature park）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（自然公园There be）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u6-q4",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u6-q5",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u6-q6",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u6-q7",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
-      },
-      {
-        "id": "g5-upper-english-u6-q8",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=62-73",
-        "freePepBookId": "1212001501255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-lower-english-u1": [
       {
         "id": "g5-lower-english-u1-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（5年级·Unit 1 My day），选出符合对话内容的选项。",
+        "listeningText": "In Unit 1 My day, we talk about 日常作息. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 日常作息 in Unit 1 My day.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 日常作息 in Unit 1 My day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（日常作息）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 1 My day 与核心内容 日常作息，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g5-lower-english-u1-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 1 My day）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（日常作息）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u1-q2",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
-        "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
-        },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-lower-english-u1-q3",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u1-q4",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u1-q5",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u1-q6",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u1-q7",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u1-q8",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
+        "stem": "词汇拼写（5年级·Unit 1 My day）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（日常作息）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-13",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-lower-english-u2": [
       {
         "id": "g5-lower-english-u2-q1",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（5年级·Unit 2 My favourite season）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "Let us learn Unit 2 My favourite season happily today.",
+        "speakingPhonetic": "/let ʌs lɜːn ˈhæpɪli təˈdeɪ/",
+        "answer": "Let us learn Unit 2 My favourite season happily today.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（四季喜好）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g5-lower-english-u2-q2",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u2-q3",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u2-q4",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u2-q5",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u2-q6",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u2-q7",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 2 My favourite season）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（四季喜好）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-lower-english-u2-q8",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
-        "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
-        },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=14-25",
+        "id": "g5-lower-english-u2-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（5年级·Unit 2 My favourite season）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（四季喜好）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-lower-english-u3": [
       {
         "id": "g5-lower-english-u3-q1",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（5年级·Unit 3 My school calendar）：围绕“月份与节日”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 月份与节日 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 月份与节日 carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（月份与节日）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-lower-english-u3-q2",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u3-q3",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u3-q4",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u3-q5",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 3 My school calendar）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（礼貌点餐交际用语）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（月份与节日）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-lower-english-u3-q6",
-        "type": "single",
+        "id": "g5-lower-english-u3-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
+        "stem": "词汇拼写（5年级·Unit 3 My school calendar）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【广州特色文化与英语寓言】（广州气候天气表达）。结合广州早茶、花城公园、珠江与经典寓言故事记忆高频短语。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "周末和家人去喝广州早茶吃点心(dim sum)或逛花城公园时，试着用学过的英文句子向朋友介绍广州吧！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（月份与节日）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-CULTURE-GZ",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u3-q7",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u3-q8",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【数字、颜色、文具与家庭词汇】（否定祈使句安全警示）。结合身边的实物大声朗读拼写，把单词和画面联系起来记得更牢。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "整理自己的书包和房间时，一边拿铅笔(pencil)和尺子(ruler)一边轻声读英文，每天轻松记单词！"
-        },
-        "knowledgeTag": "EN-VOCAB-DAILY",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=26-37",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-lower-english-u4": [
       {
         "id": "g5-lower-english-u4-q1",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（情态动词 can + 动词原形）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听录音（5年级·Unit 4 When is the art show?），选出符合对话内容的选项。",
+        "listeningText": "In Unit 4 When is the art show?, we talk about 序数词与日期. Let's practice together with our classmates!",
+        "options": [
+          "A. We talk about 序数词与日期 in Unit 4 When is the art show?.",
+          "B. We never study with classmates.",
+          "C. It is a math exam only.",
+          "D. Nobody likes reading English."
+        ],
+        "answer": "A. We talk about 序数词与日期 in Unit 4 When is the art show?.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（序数词与日期）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "录音明确提到单元主题 Unit 4 When is the art show? 与核心内容 序数词与日期，故选 A。",
+          "dailyExample": "听英语录音时先抓住核心名词和单元主题词。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
       },
       {
         "id": "g5-lower-english-u4-q2",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u4-q3",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 4 When is the art show?）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（礼貌点餐交际用语）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（序数词与日期）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-lower-english-u4-q4",
-        "type": "single",
+        "id": "g5-lower-english-u4-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "fill",
         "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
+        "stem": "词汇拼写（5年级·Unit 4 When is the art show?）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（广州气候天气表达）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（序数词与日期）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u4-q5",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u4-q6",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（否定祈使句安全警示）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u4-q7",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（问路固定搭配）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u4-q8",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（动名词表达爱好）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=38-49",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-lower-english-u5": [
       {
         "id": "g5-lower-english-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语跟读（5年级·Unit 5 Whose dog is it?）：大声朗读下面句子，注意重音和语调：",
+        "speakingTarget": "Let us learn Unit 5 Whose dog is it? happily today.",
+        "speakingPhonetic": "/let ʌs lɜːn ˈhæpɪli təˈdeɪ/",
+        "answer": "Let us learn Unit 5 Whose dog is it? happily today.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】（名词性物主代词）。根据语境与问答对象选择礼貌地道的英文回应。",
+          "stepByStep": "先听示范朗读，注意元音饱满、句尾降调自然清晰。",
+          "dailyExample": "每天大声朗读课文核心句型，口语和语感都会快速提升！"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING"
+      },
+      {
+        "id": "g5-lower-english-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 5 Whose dog is it?）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（名词性物主代词）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u5-q2",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-lower-english-u5-q3",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u5-q4",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u5-q5",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u5-q6",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u5-q7",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u5-q8",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
+        "stem": "词汇拼写（5年级·Unit 5 Whose dog is it?）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（名词性物主代词）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=50-61",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ],
     "g5-lower-english-u6": [
       {
         "id": "g5-lower-english-u6-q1",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "We ____ visit Baiyun Mountain by underground next Sunday.",
-        "options": [
-          "A. will",
-          "B. did",
-          "C. are",
-          "D. does"
-        ],
-        "answer": "A. will",
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般将来时 will）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "next Sunday 表示将来时间，后面接动词原形 visit，选一般将来时助动词 will！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "英语同步练习（5年级·Unit 6 Work quietly!）：围绕“现在进行时”，下列英文表达最恰当的是？",
+        "options": [
+          "A. We should review 现在进行时 carefully every day.",
+          "B. We can't to learning anything.",
+          "C. He don't likes English at all.",
+          "D. There is five books on the desk."
+        ],
+        "answer": "A. We should review 现在进行时 carefully every day.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词 should 后接动词原形，主谓一致与动名词搭配均正确，故选 A。",
+          "dailyExample": "平时造句时注意情态动词后用原形、主谓单复数保持一致。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
         "id": "g5-lower-english-u6-q2",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "____ run on the wet stairs! You may fall down and get hurt.",
-        "options": [
-          "A. Don't",
-          "B. Doesn't",
-          "C. Not",
-          "D. Isn't"
-        ],
-        "answer": "A. Don't",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（否定祈使句安全警示）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "五下 Module 5 Safety 核心语法：否定祈使句以 “Don't + 动词原形” 开头！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u6-q3",
-        "type": "single",
-        "difficulty": "advanced",
-        "stem": "— Excuse me, can you tell me the way ____ the Guangzhou Museum?\n— Turn left at the second crossing.",
-        "options": [
-          "A. to",
-          "B. for",
-          "C. on",
-          "D. at"
-        ],
-        "answer": "A. to",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（问路固定搭配）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "固定搭配 “the way to + 地点” 表示“去某地的路”。",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u6-q4",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "My hobby is ____ stamps and reading storybooks.",
-        "options": [
-          "A. collecting",
-          "B. collect",
-          "C. collects",
-          "D. collected"
-        ],
-        "answer": "A. collecting",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（动名词表达爱好）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "人教版（PEP）五上核心句型：My hobby is + 动词-ing，且与后面的 reading 并列！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u6-q5",
-        "type": "single",
-        "difficulty": "basic",
-        "stem": "Robots can ____ English and help people do housework.",
-        "options": [
-          "A. speak",
-          "B. speaks",
-          "C. speaking",
-          "D. to speak"
-        ],
-        "answer": "A. speak",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（情态动词 can + 动词原形）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "情态动词 can 后面永远紧跟动词原形，说某种语言用 speak！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u6-q6",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "用动词正确形式填空：Ben usually ____ (go) to the library on Saturday.",
-        "answer": "goes",
-        "acceptedAnswers": [
-          "goes"
-        ],
-        "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/三单）】（一般现在时三单变化）。先圈出时间标志词：Look 用 doing，tomorrow 用 will，yesterday 用过去式！",
-          "stepByStep": "usually 是一般现在时标志，主语 Ben 是第三人称单数，go 变三单加 es -> goes！",
-          "dailyExample": "写英语小日记时，记昨天发生的事用过去式，写明天周末计划用 will，时间词就是最好的小路标！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-TENSE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
-      },
-      {
-        "id": "g5-lower-english-u6-q7",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "广州早茶点餐时，“What would you like to drink?”用来礼貌询问对方想喝什么。",
+        "stem": "英语判断（5年级·Unit 6 Work quietly!）：情态动词 can / should 后面通常接动词原形。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（礼貌点餐交际用语）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "would like 语气礼貌委婉，是教科版五上 Module 4-5 必考餐饮交际用语！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】（现在进行时）。can/should/must 后接动词原形；enjoy/finish/mind 后接动词 -ing。",
+          "stepByStep": "情态动词后接动词原形，无人称和数的变化，表述正确。",
+          "dailyExample": "记住“情态动词 + 动词原形”这条铁律，语法选择题少丢分！"
         },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
-        "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND"
       },
       {
-        "id": "g5-lower-english-u6-q8",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "— What is the weather like in Guangzhou in spring?\n— It is warm and ____.",
-        "options": [
-          "A. wet",
-          "B. snowy",
-          "C. freezing",
-          "D. icy"
-        ],
-        "answer": "A. wet",
-        "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、动名词与固定搭配】（广州气候天气表达）。can/should 后接动词原形；My hobby is / like 后常用动词 -ing 形式。",
-          "stepByStep": "广州的春天温暖湿润（warm and wet），很少下雪结冰哦！",
-          "dailyExample": "向笔友介绍自己的特长和兴趣：“I can swim fast. My hobby is reading.”，句子又地道又完整！"
-        },
-        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=62-73",
+        "id": "g5-lower-english-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
         "freePepBookId": "1212001502255",
-        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "词汇拼写（5年级·Unit 6 Work quietly!）：补全句子：I like ____ (read) English books in the morning.",
+        "answer": "reading",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】（现在进行时）。结合上下文与词根词缀记忆拼写与固定搭配。",
+          "stepByStep": "like doing sth. 表示“喜欢做某事”，故填 reading。",
+          "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY"
       }
     ]
   }

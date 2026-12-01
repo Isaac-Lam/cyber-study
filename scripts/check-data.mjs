@@ -43,7 +43,8 @@ const VALID_SVG_PRESETS = new Set([
   'his-dynasty-timeline',
 ]);
 
-const FORBIDDEN_LEGACY_RE = /ChinaTextbook|TapXWorld|广州教科版/;
+const FORBIDDEN_LEGACY_RE =
+  /ChinaTextbook|TapXWorld|广州教科版|Module 1 Hobbies|Dim Sum|Where are you from\? Guangzhou|Dr Sun Yatsen|Where did you go on vacation\?/;
 
 const textbookTree = JSON.parse(fs.readFileSync(path.join(dataDir, 'textbookTree.json'), 'utf8'));
 const taxonomy = JSON.parse(fs.readFileSync(path.join(dataDir, 'taxonomy.json'), 'utf8'));
@@ -258,15 +259,19 @@ for (const file of packFiles) {
 }
 
 let zeroQuestionUnits = 0;
+let underMinUnits = 0;
 for (const [unitId, unit] of treeUnits.entries()) {
   if (unit.questionCount === 0) {
     zeroQuestionUnits++;
     pushError(`textbookTree unit "${unitId}" has 0 questions`);
+  } else if (unit.questionCount < 2) {
+    underMinUnits++;
+    pushError(`textbookTree unit "${unitId}" has only ${unit.questionCount} question(s) (minimum 2 required)`);
   }
 }
 
 console.log(
-  `Data check: ${packFiles.length} packs, ${totalQuestions} questions, ${treeUnits.size} units, ${Object.keys(taxonomyTags).length} tags, ${freepepCatalog.books.length} FreePEP books, ${zeroQuestionUnits} zero-question units, ${errors.length} errors.`
+  `Data check: ${packFiles.length} packs, ${totalQuestions} questions, ${treeUnits.size} units, ${Object.keys(taxonomyTags).length} tags, ${freepepCatalog.books.length} FreePEP books, ${zeroQuestionUnits} zero-question units, ${underMinUnits} under-min units, ${errors.length} errors.`
 );
 
 if (errors.length > 0) {

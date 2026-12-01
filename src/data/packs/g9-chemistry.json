@@ -7,81 +7,59 @@
     "g9-upper-chemistry-u1": [
       {
         "id": "g9-upper-chemistry-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-23",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第1单元 走进化学世界与第2单元 我们周围的空气）：围绕“化学变化与制氧”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第1单元 走进化学世界）：围绕“化学实验入门”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学变化与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学实验入门）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-23",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第1单元 走进化学世界与第2单元 我们周围的空气）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第1单元 走进化学世界）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学变化与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学实验入门）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-45",
-        "freePepBookId": "1342001301241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第1单元 走进化学世界与第2单元 我们周围的空气）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学变化与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-upper-chemistry-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-45",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=2-23",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第1单元 走进化学世界与第2单元 我们周围的空气）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第1单元 走进化学世界）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学变化与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学实验入门）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -89,81 +67,59 @@
     "g9-upper-chemistry-u2": [
       {
         "id": "g9-upper-chemistry-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-73",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=24-45",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第3单元 物质构成的奥秘）：围绕“微观粒子”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第2单元 空气和氧气）：围绕“空气与制氧”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（空气与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-73",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=24-45",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第3单元 物质构成的奥秘）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第2单元 空气和氧气）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（空气与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-73",
-        "freePepBookId": "1342001301241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第3单元 物质构成的奥秘）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-upper-chemistry-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-73",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=24-45",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第3单元 物质构成的奥秘）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第2单元 空气和氧气）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（空气与制氧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -171,81 +127,59 @@
     "g9-upper-chemistry-u3": [
       {
         "id": "g9-upper-chemistry-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=74-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-67",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第4单元 自然界的水与第5单元 化学方程式）：围绕“质量守恒与配平”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第3单元 物质构成的奥秘）：围绕“微观粒子”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（质量守恒与配平）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=74-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-67",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第4单元 自然界的水与第5单元 化学方程式）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第3单元 物质构成的奥秘）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（质量守恒与配平）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=74-105",
-        "freePepBookId": "1342001301241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第4单元 自然界的水与第5单元 化学方程式）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（质量守恒与配平）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-upper-chemistry-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=74-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=46-67",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第4单元 自然界的水与第5单元 化学方程式）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第3单元 物质构成的奥秘）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（质量守恒与配平）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（微观粒子）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -253,81 +187,239 @@
     "g9-upper-chemistry-u4": [
       {
         "id": "g9-upper-chemistry-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=106-145",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=68-89",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第6单元 碳和碳的氧化物与第7单元 燃料及其利用）：围绕“二氧化碳与燃烧”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第4单元 自然界的水）：围绕“水与化学式”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（二氧化碳与燃烧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（水与化学式）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=106-145",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=68-89",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第6单元 碳和碳的氧化物与第7单元 燃料及其利用）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第4单元 自然界的水）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（二氧化碳与燃烧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（水与化学式）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-upper-chemistry-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=106-145",
-        "freePepBookId": "1342001301241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第6单元 碳和碳的氧化物与第7单元 燃料及其利用）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（二氧化碳与燃烧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-upper-chemistry-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=106-145",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=68-89",
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第6单元 碳和碳的氧化物与第7单元 燃料及其利用）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第4单元 自然界的水）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（二氧化碳与燃烧）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（水与化学式）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      }
+    ],
+    "g9-upper-chemistry-u5": [
+      {
+        "id": "g9-upper-chemistry-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=90-109",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中化学（第5单元 化学反应的定量关系）：围绕“化学方程式”，下列实验操作或说法正确的是？",
+        "options": [
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
+        ],
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学方程式）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      },
+      {
+        "id": "g9-upper-chemistry-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=90-109",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "化学判断（第5单元 化学反应的定量关系）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学方程式）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      },
+      {
+        "id": "g9-upper-chemistry-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=90-109",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "化学填空（第5单元 化学反应的定量关系）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
+        "answer": "澄清石灰水",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学方程式）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      }
+    ],
+    "g9-upper-chemistry-u6": [
+      {
+        "id": "g9-upper-chemistry-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=110-131",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中化学（第6单元 碳和碳的氧化物）：围绕“碳及氧化物”，下列实验操作或说法正确的是？",
+        "options": [
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
+        ],
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（碳及氧化物）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      },
+      {
+        "id": "g9-upper-chemistry-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=110-131",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "化学判断（第6单元 碳和碳的氧化物）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（碳及氧化物）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      },
+      {
+        "id": "g9-upper-chemistry-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=110-131",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "化学填空（第6单元 碳和碳的氧化物）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
+        "answer": "澄清石灰水",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（碳及氧化物）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      }
+    ],
+    "g9-upper-chemistry-u7": [
+      {
+        "id": "g9-upper-chemistry-u7-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=132-148",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "初中化学（第7单元 能源的合理利用与开发）：围绕“燃烧与能源”，下列实验操作或说法正确的是？",
+        "options": [
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
+        ],
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（燃烧与能源）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      },
+      {
+        "id": "g9-upper-chemistry-u7-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=132-148",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "化学判断（第7单元 能源的合理利用与开发）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（燃烧与能源）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
+        },
+        "knowledgeTag": "CHM-MATTER-REACT"
+      },
+      {
+        "id": "g9-upper-chemistry-u7-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级 上册.pdf#page=132-148",
+        "freePepBookId": "1342001301241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "化学填空（第7单元 能源的合理利用与开发）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
+        "answer": "澄清石灰水",
+        "explanation": {
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（燃烧与能源）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -335,81 +427,59 @@
     "g9-lower-chemistry-u1": [
       {
         "id": "g9-lower-chemistry-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-27",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-25",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第8单元 金属和金属材料）：围绕“金属与合金”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第8单元 金属和金属材料）：围绕“金属活动性”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属与合金）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属活动性）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-27",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-25",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第8单元 金属和金属材料）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第8单元 金属和金属材料）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属与合金）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属活动性）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-27",
-        "freePepBookId": "1342001302241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第8单元 金属和金属材料）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属与合金）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-lower-chemistry-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-27",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=2-25",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第8单元 金属和金属材料）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第8单元 金属和金属材料）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属与合金）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（金属活动性）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -417,81 +487,59 @@
     "g9-lower-chemistry-u2": [
       {
         "id": "g9-lower-chemistry-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=28-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=26-49",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第9单元 溶液）：围绕“溶液计算”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第9单元 溶液）：围绕“溶液与溶解度”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液计算）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液与溶解度）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=28-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=26-49",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第9单元 溶液）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第9单元 溶液）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液计算）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液与溶解度）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=28-51",
-        "freePepBookId": "1342001302241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第9单元 溶液）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液计算）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-lower-chemistry-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=28-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=26-49",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第9单元 溶液）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第9单元 溶液）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液计算）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（溶液与溶解度）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -499,81 +547,59 @@
     "g9-lower-chemistry-u3": [
       {
         "id": "g9-lower-chemistry-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=52-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=50-83",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第10单元 酸和碱）：围绕“酸碱性质”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第10单元 常见的酸、碱、盐）：围绕“酸碱盐综合”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱性质）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱盐综合）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=52-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=50-83",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第10单元 酸和碱）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第10单元 常见的酸、碱、盐）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱性质）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱盐综合）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=52-75",
-        "freePepBookId": "1342001302241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第10单元 酸和碱）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱性质）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-lower-chemistry-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=52-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=50-83",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第10单元 酸和碱）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第10单元 常见的酸、碱、盐）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱性质）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（酸碱盐综合）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }
@@ -581,81 +607,59 @@
     "g9-lower-chemistry-u4": [
       {
         "id": "g9-lower-chemistry-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=76-109",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=84-104",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中化学（第11单元 盐 化肥与第12单元 化学与生活）：围绕“复分解与化学生活”，下列实验操作或认识正确的是？",
+        "stem": "初中化学（第11单元 化学与社会）：围绕“化学与社会”，下列实验操作或说法正确的是？",
         "options": [
-          "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
-          "B. 用嘴直接吹灭正在燃烧的酒精灯",
-          "C. 尝一尝未知白色粉末的味道来鉴别物质",
-          "D. 实验室剩余药品直接倒回原试剂瓶以免浪费"
+          "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+          "B. 用嘴直接吹灭燃着的酒精灯",
+          "C. 用手直接拿取实验室固体药品",
+          "D. 将剩余药品直接倒回原试剂瓶"
         ],
-        "answer": "A. 稀释浓硫酸时应把浓硫酸沿器壁慢慢注入水中并不断搅拌",
+        "answer": "A. 稀释浓硫酸时要把浓硫酸沿器壁慢慢注入水中并不断搅拌",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（复分解与化学生活）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "稀释浓硫酸口诀“酸入水、沿器壁、慢倾倒、不断搅”；严禁嘴吹酒精灯、品尝药品或倒回原瓶。",
-          "dailyExample": "规范实验操作是化学学习的第一课，安全永远排在第一位！"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学与社会）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "实验室安全规范：酸入水、灯帽盖灭酒精灯、药匙镊子取药、剩余药品放指定容器。",
+          "dailyExample": "规范的实验操作是化学实验安全与准确的前提！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=76-109",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=84-104",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "化学判断（第11单元 盐 化肥与第12单元 化学与生活）：所有化学反应都遵循质量守恒定律，反应前后原子的种类和数目都不变。",
+        "stem": "化学判断（第11单元 化学与社会）：在任何化学反应前后，原子的种类、数目和总质量都不发生改变。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（复分解与化学生活）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "化学反应的本质是分子分裂、原子重新组合，反应前后原子种类、数目和质量均不变。",
-          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等，依据正是质量守恒定律。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学与社会）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "质量守恒定律的微观本质就是反应前后原子种类、数目、质量不变，正确。",
+          "dailyExample": "配平化学方程式时左右两边各原子个数必须相等。"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       },
       {
         "id": "g9-lower-chemistry-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=76-109",
-        "freePepBookId": "1342001302241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "九年级化学（第11单元 盐 化肥与第12单元 化学与生活）：空气中体积分数最大、约占 78% 的气体是？",
-        "options": [
-          "A. 氮气 (N₂)",
-          "B. 氧气 (O₂)",
-          "C. 二氧化碳 (CO₂)",
-          "D. 稀有气体"
-        ],
-        "answer": "A. 氮气 (N₂)",
-        "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（复分解与化学生活）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "空气成分按体积分数计算：氮气约 78%，氧气约 21%，稀有气体约 0.94%，二氧化碳约 0.03%。",
-          "dailyExample": "食品包装袋里常充入氮气防腐，因为氮气化学性质不活泼。"
-        },
-        "knowledgeTag": "CHM-MATTER-REACT"
-      },
-      {
-        "id": "g9-lower-chemistry-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=76-109",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 化学 九年级下册.pdf#page=84-104",
         "freePepBookId": "1342001302241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001302241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "化学填空（第11单元 盐 化肥与第12单元 化学与生活）：实验室检验二氧化碳气体通常使用的澄清溶液是____（填名称，如澄清石灰水）。",
+        "stem": "化学填空（第11单元 化学与社会）：实验室检验二氧化碳气体通常使用的澄清溶液是____。",
         "answer": "澄清石灰水",
         "explanation": {
-          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（复分解与化学生活）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
-          "stepByStep": "二氧化碳能使澄清石灰水变浑浊（生成碳酸钙白色沉淀），这是检验 CO₂ 的经典方法。",
-          "dailyExample": "往澄清石灰水里吹气，石灰水变浑浊，证明呼出的气体含较多二氧化碳。"
+          "keyPointHint": "本题重点考查【物质构成、化学方程式与基本实验】（化学与社会）。配平化学方程式要守恒原子个数，实验室制氧气和二氧化碳注意装置选择。",
+          "stepByStep": "二氧化碳使澄清石灰水变浑浊，故用澄清石灰水检验。",
+          "dailyExample": "记准经典实验现象和反应类型，化学推断题就迎刃而解！"
         },
         "knowledgeTag": "CHM-MATTER-REACT"
       }

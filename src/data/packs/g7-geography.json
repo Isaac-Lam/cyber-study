@@ -7,81 +7,59 @@
     "g7-upper-geography-u1": [
       {
         "id": "g7-upper-geography-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第1章 地球和地图）：学习“经纬网与等高线”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第1章 地球）：学习“地球与经纬网”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（经纬网与等高线）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（地球与经纬网）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第1章 地球和地图）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第1章 地球）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（经纬网与等高线）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（地球与经纬网）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-29",
-        "freePepBookId": "1338001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第1章 地球和地图）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（经纬网与等高线）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-upper-geography-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-29",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第1章 地球和地图）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第1章 地球）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（经纬网与等高线）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（地球与经纬网）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -89,81 +67,59 @@
     "g7-upper-geography-u2": [
       {
         "id": "g7-upper-geography-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=30-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第2章 陆地和海洋）：学习“海陆变迁”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第2章 地图）：学习“等高线与地图”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆变迁）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（等高线与地图）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=30-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第2章 陆地和海洋）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第2章 地图）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆变迁）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（等高线与地图）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=30-49",
-        "freePepBookId": "1338001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第2章 陆地和海洋）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆变迁）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-upper-geography-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=30-49",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第2章 陆地和海洋）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第2章 地图）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆变迁）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（等高线与地图）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -171,81 +127,59 @@
     "g7-upper-geography-u3": [
       {
         "id": "g7-upper-geography-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=50-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第3章 天气与气候）：学习“气候判读”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第3章 陆地和海洋）：学习“海陆分布”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（气候判读）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆分布）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=50-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第3章 天气与气候）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第3章 陆地和海洋）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（气候判读）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆分布）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=50-75",
-        "freePepBookId": "1338001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第3章 天气与气候）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（气候判读）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-upper-geography-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=50-75",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第3章 天气与气候）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第3章 陆地和海洋）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（气候判读）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（海陆分布）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -253,81 +187,179 @@
     "g7-upper-geography-u4": [
       {
         "id": "g7-upper-geography-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=76-99",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第4章 居民与聚落）：学习“人文地理”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第4章 天气与气候）：学习“世界气候”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（人文地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（世界气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=76-99",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第4章 居民与聚落）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第4章 天气与气候）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（人文地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（世界气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-upper-geography-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=76-99",
-        "freePepBookId": "1338001101241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第4章 居民与聚落）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（人文地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-upper-geography-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=76-99",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
         "freePepBookId": "1338001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第4章 居民与聚落）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第4章 天气与气候）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（人文地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（世界气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      }
+    ],
+    "g7-upper-geography-u5": [
+      {
+        "id": "g7-upper-geography-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地理识图（7年级·第5章 居民与文化）：学习“居民文化”时，读懂一幅地图必备的三要素是？",
+        "options": [
+          "A. 方向、比例尺、图例和注记",
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
+        ],
+        "answer": "A. 方向、比例尺、图例和注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（居民文化）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "g7-upper-geography-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地理判断（7年级·第5章 居民与文化）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（居民文化）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "g7-upper-geography-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地理填空（第5章 居民与文化）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
+        "answer": "陡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（居民文化）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      }
+    ],
+    "g7-upper-geography-u6": [
+      {
+        "id": "g7-upper-geography-u6-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地理识图（7年级·第6章 发展与合作）：学习“国际合作”时，读懂一幅地图必备的三要素是？",
+        "options": [
+          "A. 方向、比例尺、图例和注记",
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
+        ],
+        "answer": "A. 方向、比例尺、图例和注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（国际合作）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "g7-upper-geography-u6-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地理判断（7年级·第6章 发展与合作）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（国际合作）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "g7-upper-geography-u6-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地理填空（第6章 发展与合作）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
+        "answer": "陡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（国际合作）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -335,29 +367,29 @@
     "g7-lower-geography-u1": [
       {
         "id": "g7-lower-geography-u1-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-21",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第6章 我们生活的大洲——亚洲）：学习“亚洲地形气候”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第6章 我们生活的大洲——亚洲）：学习“亚洲自然地理”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲地形气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲自然地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u1-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-21",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "boolean",
@@ -369,47 +401,25 @@
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲地形气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲自然地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u1-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-21",
-        "freePepBookId": "1338001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第6章 我们生活的大洲——亚洲）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲地形气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-lower-geography-u1-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-21",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第6章 我们生活的大洲——亚洲）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第6章 我们生活的大洲——亚洲）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲地形气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（亚洲自然地理）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -417,81 +427,59 @@
     "g7-lower-geography-u2": [
       {
         "id": "g7-lower-geography-u2-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=22-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第7章 我们邻近的国家和地区）：学习“区域特征”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第7章 我们邻近的地区和国家）：学习“邻近国家”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（区域特征）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（邻近国家）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u2-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=22-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第7章 我们邻近的国家和地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第7章 我们邻近的地区和国家）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（区域特征）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（邻近国家）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u2-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=22-51",
-        "freePepBookId": "1338001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第7章 我们邻近的国家和地区）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（区域特征）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-lower-geography-u2-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=22-51",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第7章 我们邻近的国家和地区）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第7章 我们邻近的地区和国家）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（区域特征）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（邻近国家）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -499,81 +487,59 @@
     "g7-lower-geography-u3": [
       {
         "id": "g7-lower-geography-u3-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=52-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第8章 东半球其他的国家和地区）：学习“资源与气候”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第8章 东半球其他的地区和国家）：学习“东半球区域”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（资源与气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（东半球区域）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u3-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=52-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第8章 东半球其他的国家和地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第8章 东半球其他的地区和国家）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（资源与气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（东半球区域）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u3-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=52-79",
-        "freePepBookId": "1338001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第8章 东半球其他的国家和地区）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（资源与气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-lower-geography-u3-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=52-79",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第8章 东半球其他的国家和地区）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第8章 东半球其他的地区和国家）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（资源与气候）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（东半球区域）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
@@ -581,81 +547,119 @@
     "g7-lower-geography-u4": [
       {
         "id": "g7-lower-geography-u4-q1",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=80-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "地理识图（7年级·第9章 西半球的国家与极地地区）：学习“极地科考”时，判读地图必须首先看清的三要素是？",
+        "stem": "地理识图（7年级·第9章 西半球的国家）：学习“美洲国家”时，读懂一幅地图必备的三要素是？",
         "options": [
           "A. 方向、比例尺、图例和注记",
-          "B. 颜色、纸张大小和出版年份",
-          "C. 人口数量、GDP 和车牌号",
-          "D. 经度、温度和风速"
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
         ],
         "answer": "A. 方向、比例尺、图例和注记",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（极地科考）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "方向、比例尺、图例和注记是地图的三要素，读图必须先看它们。",
-          "dailyExample": "平时用手机地图导航，其实也在不断用到方向、比例尺和图例哦！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（美洲国家）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u4-q2",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=80-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "地理判断（7年级·第9章 西半球的国家与极地地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "stem": "地理判断（7年级·第9章 西半球的国家）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（极地科考）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "记住口诀“横纬竖经”：纬线是横着的圈指示东西方向，经线连接南北两极指示南北方向。",
-          "dailyExample": "看世界地图定位广州（约 23°N, 113°E）时，23°N 是纬度，113°E 是经度。"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（美洲国家）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       },
       {
         "id": "g7-lower-geography-u4-q3",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=80-105",
-        "freePepBookId": "1338001102241",
-        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
-        "type": "single",
-        "difficulty": "standard",
-        "stem": "七年级地理（第9章 西半球的国家与极地地区）：世界上面积最大、人口最多的大洲是？",
-        "options": [
-          "A. 亚洲",
-          "B. 非洲",
-          "C. 欧洲",
-          "D. 大洋洲"
-        ],
-        "answer": "A. 亚洲",
-        "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（极地科考）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "亚洲面积约 4400 万平方千米，是七大洲中面积最大、跨纬度最广的大洲。",
-          "dailyExample": "区分“时间不均修水库、空间不均跨流域调水”，这是中考地理高频考点！"
-        },
-        "knowledgeTag": "GE-EARTH-MAP"
-      },
-      {
-        "id": "g7-lower-geography-u4-q4",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=80-105",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
         "freePepBookId": "1338001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "地理填空（第9章 西半球的国家与极地地区）：在等高线地形图上，等高线越密集的地方，表示坡度越____（填“陡”或“缓”）。",
+        "stem": "地理填空（第9章 西半球的国家）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
         "answer": "陡",
         "explanation": {
-          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（极地科考）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
-          "stepByStep": "等高线密集表示水平距离短而高差大，坡度陡；稀疏则坡度缓。",
-          "dailyExample": "爬白云山看等高线图，线路穿过密集区会比较累！"
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（美洲国家）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      }
+    ],
+    "g7-lower-geography-u5": [
+      {
+        "id": "g7-lower-geography-u5-q1",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地理识图（7年级·第10章 极地地区）：学习“南极北极”时，读懂一幅地图必备的三要素是？",
+        "options": [
+          "A. 方向、比例尺、图例和注记",
+          "B. 纸张厚度、颜色和页码",
+          "C. 温度、湿度和风向",
+          "D. 人口、面积和车牌"
+        ],
+        "answer": "A. 方向、比例尺、图例和注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（南极北极）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "方向、比例尺、图例和注记是地图三要素，故选 A。",
+          "dailyExample": "看手机地图或旅游导览图时，也会用到方向和比例尺哦！"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "g7-lower-geography-u5-q2",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地理判断（7年级·第10章 极地地区）：在地球仪上，纬线指示东西方向，经线指示南北方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（南极北极）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "“横纬竖经”，纬线指示东西、经线指示南北，表述正确。",
+          "dailyExample": "记住“横纬竖经”四字口诀，定位经纬度从不出错。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "g7-lower-geography-u5-q3",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地理填空（第10章 极地地区）：在等高线地形图上，等高线越密集，表示地面坡度越____（填“陡”或“缓”）。",
+        "answer": "陡",
+        "explanation": {
+          "keyPointHint": "本题重点考查【地球仪、经纬网与世界气候】（南极北极）。牢记“横纬竖经”、五带划分与等高线疏密判读坡度。",
+          "stepByStep": "等高线密集说明高差大、水平距离短，坡度陡。",
+          "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
       }
