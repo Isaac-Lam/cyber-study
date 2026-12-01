@@ -516,6 +516,90 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=26-45",
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-16",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1千米 =（  ）米。",
+        "options": [
+          "A. 10",
+          "B. 100",
+          "C. 1000"
+        ],
+        "answer": "C. 1000",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "1千米 = 1000米。",
+          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=26-45",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-17",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1分米 =（  ）毫米。",
+        "options": [
+          "A. 10",
+          "B. 100",
+          "C. 1000"
+        ],
+        "answer": "B. 100",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "1分米 = 10厘米 = 100毫米。",
+          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=26-45",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-18",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一本数学书的厚度大约是8（  ）。",
+        "options": [
+          "A. 毫米",
+          "B. 厘米",
+          "C. 分米"
+        ],
+        "answer": "A. 毫米",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "数学书大约厚8毫米。8厘米太厚，8分米更不对。",
+          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=26-45",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-20",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一头大象大约重4（  ）。",
+        "options": [
+          "A. 千克",
+          "B. 吨",
+          "C. 克"
+        ],
+        "answer": "B. 吨",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "大象非常重，用吨作单位。4千克太轻了。",
+          "dailyExample": "在直尺上找出一厘米，再数一数它占几个毫米小格。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=26-45",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
       }
     ],
     "g3-upper-math-u4": [
@@ -679,6 +763,132 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-10",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "312 × 3 =（  ）",
+        "options": [
+          "A. 936",
+          "B. 636",
+          "C. 939"
+        ],
+        "answer": "A. 936",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "312 × 3 = 936。",
+          "dailyExample": "一本练习册有一百二十页，三本同样的练习册共有多少页？先估算，再乘。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-11",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "125 × 8 =（  ）",
+        "options": [
+          "A. 800",
+          "B. 1000",
+          "C. 900"
+        ],
+        "answer": "B. 1000",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "125 × 8 = 1000。",
+          "dailyExample": "一本练习册有一百二十页，三本同样的练习册共有多少页？先估算，再乘。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-12",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个因数是205，另一个因数是4，积是（  ）。",
+        "options": [
+          "A. 800",
+          "B. 820",
+          "C. 810"
+        ],
+        "answer": "B. 820",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "205 × 4 = 820。注意0的处理。",
+          "dailyExample": "一本练习册有一百二十页，三本同样的练习册共有多少页？先估算，再乘。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-13",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "298 × 5 最接近（  ）。",
+        "options": [
+          "A. 1000",
+          "B. 1500",
+          "C. 2000"
+        ],
+        "answer": "B. 1500",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "298 ≈ 300，300 × 5 = 1500。",
+          "dailyExample": "一本练习册有一百二十页，三本同样的练习册共有多少页？先估算，再乘。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-28",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "工厂每天生产145个零件，一周（7天）生产（  ）个。",
+        "options": [
+          "A. 915",
+          "B. 1015",
+          "C. 1050"
+        ],
+        "answer": "B. 1015",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "145 × 7 = 1015个。",
+          "dailyExample": "一本练习册有一百二十页，三本同样的练习册共有多少页？先估算，再乘。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
+        "freePepBookId": "1221001301251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
+      },
+      {
+        "id": "thl529-3mu-29",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "0 × 125 =（  ）",
+        "options": [
+          "A. 0",
+          "B. 125",
+          "C. 1"
+        ],
+        "answer": "A. 0",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "0乘以任何数都等于0。",
+          "dailyExample": "一本练习册有一百二十页，三本同样的练习册共有多少页？先估算，再乘。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书数学三年级上册.pdf#page=46-67",
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/"
@@ -1756,6 +1966,196 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "852 ÷ 8 的商的特点是（  ）。",
+        "options": [
+          "A. 中间有0",
+          "B. 中间没有0",
+          "C. 末尾有0"
+        ],
+        "answer": "A. 中间有0",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "852 ÷ 8 = 106…4，商106的中间有0。（注：852 ÷ 8 实际商为106余4）",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "704 ÷ 7 的结果是（  ）。",
+        "options": [
+          "A. 10……4",
+          "B. 100……4",
+          "C. 1000……4"
+        ],
+        "answer": "B. 100……4",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "704 ÷ 7 = 100…4。7 ÷ 7 = 1，0 ÷ 7 = 0，04 ÷ 7 = 0余4，商为100余4。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "在除法算式 524 ÷ □ 中，要使商是两位数，□里最小应填（  ）。",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "要使商是两位数，除数必须大于被除数的最高位数字5。所以□最小填6，524 ÷ 6 = 87…2，商是两位数。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两个数相除，余数是8，除数最小是（  ）。",
+        "options": [
+          "A. 7",
+          "B. 8",
+          "C. 9"
+        ],
+        "answer": "C. 9",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "余数必须比除数小，余数是8，除数必须大于8，所以除数最小是9。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-9",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列商最接近80的算式是（  ）。",
+        "options": [
+          "A. 481 ÷ 6",
+          "B. 550 ÷ 7",
+          "C. 600 ÷ 8",
+          "D. 959 ÷ 9"
+        ],
+        "answer": "A. 481 ÷ 6",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "A: 481÷6≈80；B: 550÷7≈78.6；C: 600÷8=75；D: 959÷9≈106.6。A的商最接近80。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-20",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "从864里面连续减9，减（  ）次才能得到0。",
+        "options": [
+          "A. 95",
+          "B. 96",
+          "C. 97"
+        ],
+        "answer": "B. 96",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "864 ÷ 9 = 96，所以需要减96次。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-35",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "0除以任何非零数都得（  ）。",
+        "options": [
+          "A. 0",
+          "B. 1",
+          "C. 那个非零数本身"
+        ],
+        "answer": "A. 0",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "0除以任何非零数，结果都等于0。例如 0 ÷ 5 = 0，0 ÷ 9 = 0。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-36",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个数除以7，商是12，余数最大是（  ）。",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7"
+        ],
+        "answer": "B. 6",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "余数必须比除数小，除数是7，所以余数最大是6。此时被除数 = 7 × 12 + 6 = 90。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-37",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "246 ÷ 3 的商是（  ）位数。",
+        "options": [
+          "A. 一",
+          "B. 二",
+          "C. 三"
+        ],
+        "answer": "B. 二",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "246 ÷ 3 = 82。被除数最高位2小于除数3，所以要看前两位24÷3=8，商是两位数。",
+          "dailyExample": "把练习本平均分给几个小组，用乘法加余数检查总数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=11-35",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
       }
     ],
     "g3-lower-math-u3": [
@@ -2064,6 +2464,111 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=41-59",
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-10",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "25 × 40 积的末尾有（  ）个0。",
+        "options": [
+          "A. 3个",
+          "B. 2个",
+          "C. 1个"
+        ],
+        "answer": "A. 3个",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "25 × 40 = 1000，末尾有3个0。25 × 4 = 100，再乘10，所以有3个0。",
+          "dailyExample": "礼堂有二十四排座位，每排三十二个，你会怎样估算总座位数？"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=41-59",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-12",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "36 × 50 的简便算法是（  ）。",
+        "options": [
+          "A. 36 × 5 × 10",
+          "B. 36 × 5 + 10",
+          "C. 36 + 50"
+        ],
+        "answer": "A. 36 × 5 × 10",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "50 = 5 × 10，所以 36 × 50 = 36 × 5 × 10 = 180 × 10 = 1800。",
+          "dailyExample": "礼堂有二十四排座位，每排三十二个，你会怎样估算总座位数？"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=41-59",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-38",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "两位数乘两位数，积最多是（  ）位数。",
+        "options": [
+          "A. 三",
+          "B. 四",
+          "C. 五"
+        ],
+        "answer": "B. 四",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "两位数最大是99，99 × 99 = 9801，是四位数。所以两位数乘两位数积最多是四位数。",
+          "dailyExample": "礼堂有二十四排座位，每排三十二个，你会怎样估算总座位数？"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=41-59",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-39",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "48 × 25 的简便算法是（  ）。",
+        "options": [
+          "A. 48 × 20 + 48 × 5",
+          "B. 48 × 20 × 5",
+          "C. 48 + 25"
+        ],
+        "answer": "A. 48 × 20 + 48 × 5",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "利用乘法分配律：48 × 25 = 48 × (20 + 5) = 48 × 20 + 48 × 5 = 960 + 240 = 1200。",
+          "dailyExample": "礼堂有二十四排座位，每排三十二个，你会怎样估算总座位数？"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=41-59",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-40",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个因数不变，另一个因数扩大3倍，积（  ）。",
+        "options": [
+          "A. 不变",
+          "B. 扩大3倍",
+          "C. 扩大6倍"
+        ],
+        "answer": "B. 扩大3倍",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "根据乘法的性质，一个因数不变，另一个因数扩大几倍，积就扩大几倍。",
+          "dailyExample": "礼堂有二十四排座位，每排三十二个，你会怎样估算总座位数？"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=41-59",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
       }
     ],
     "g3-lower-math-u5": [
@@ -2218,6 +2723,111 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=60-75",
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-14",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "正方形的边长是4米，它的面积是（  ）。",
+        "options": [
+          "A. 16米",
+          "B. 8平方米",
+          "C. 16平方米"
+        ],
+        "answer": "C. 16平方米",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "正方形面积 = 边长 × 边长 = 4 × 4 = 16平方米。注意面积单位是平方米，不是米。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=60-75",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-15",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个长方形的长是8米，是宽的2倍，它的面积是（  ）。",
+        "options": [
+          "A. 16平方米",
+          "B. 128平方米",
+          "C. 32平方米"
+        ],
+        "answer": "C. 32平方米",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "长是8米，是宽的2倍，所以宽 = 8 ÷ 2 = 4米。面积 = 8 × 4 = 32平方米。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=60-75",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-18",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我们学校阶梯教室的面积大约是100（  ）。",
+        "options": [
+          "A. 平方分米",
+          "B. 平方米",
+          "C. 米"
+        ],
+        "answer": "B. 平方米",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "阶梯教室面积用平方米作单位比较合适。100平方分米只有1平方米，太小了。米是长度单位。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=60-75",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-42",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1平方米 =（  ）平方分米。",
+        "options": [
+          "A. 10",
+          "B. 100",
+          "C. 1000"
+        ],
+        "answer": "B. 100",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "1米 = 10分米，1平方米 = 10 × 10 = 100平方分米。面积单位之间的进率是长度单位进率的平方。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=60-75",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-43",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用两个长5厘米、宽3厘米的长方形拼成一个大长方形，拼成的大长方形的面积是（  ）平方厘米。",
+        "options": [
+          "A. 15",
+          "B. 30",
+          "C. 40"
+        ],
+        "answer": "B. 30",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "无论怎样拼，总面积不变。两个长方形面积之和 = 5 × 3 × 2 = 30平方厘米。",
+          "dailyExample": "在方格纸上画两个形状不同但面积相等的图形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=60-75",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
       }
     ],
     "g3-lower-math-u6": [
@@ -2367,6 +2977,175 @@
           "keyPointHint": "本题重点考查【时分秒与年月日换算】（平年闰年）。时间单位是 60 进制：1 时 = 60 分，1 分 = 60 秒，千万别当成 100！",
           "stepByStep": "从个位依次乘起并注意进位，297 × 6 = 1782！",
           "dailyExample": "坐广州地铁算通勤时间，或者看动画片倒计时，满 60 秒进 1 分、满 60 分进 1 小时，出门再也不迟到！"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-21",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "6:00—16:00 表示（  ）。",
+        "options": [
+          "A. 上午6时到下午6时",
+          "B. 上午6时到下午4时",
+          "C. 上午6时到下午8时"
+        ],
+        "answer": "B. 上午6时到下午4时",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "16:00用24时计时法表示下午4时（16 - 12 = 4）。所以是上午6时到下午4时。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-22",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "从晚上9时到第二天早上7时，经过了（  ）个小时。",
+        "options": [
+          "A. 9小时",
+          "B. 10小时",
+          "C. 11小时"
+        ],
+        "answer": "B. 10小时",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "晚上9时到午夜12时是3小时，午夜12时到早上7时是7小时，共3 + 7 = 10小时。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-23",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小明9点10分到影院看电影，电影已经开始了20分钟，电影开始的时间是（  ）。",
+        "options": [
+          "A. 8点50分",
+          "B. 9点00分",
+          "C. 9点30分"
+        ],
+        "answer": "A. 8点50分",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "电影开始时间 = 9:10 - 20分钟 = 8:50。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-24",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "平年全年有（  ）天。",
+        "options": [
+          "A. 366",
+          "B. 365",
+          "C. 360"
+        ],
+        "answer": "B. 365",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "平年2月有28天，全年365天。闰年2月有29天，全年366天。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-45",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下面哪一年是闰年？（  ）",
+        "options": [
+          "A. 2019年",
+          "B. 2020年",
+          "C. 2021年",
+          "D. 2022年"
+        ],
+        "answer": "B. 2020年",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "判断闰年：年份能被4整除且不能被100整除，或者能被400整除。2020 ÷ 4 = 505，能被4整除且不能被100整除，所以2020年是闰年。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-46",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一年中有（  ）个大月。",
+        "options": [
+          "A. 5个",
+          "B. 6个",
+          "C. 7个"
+        ],
+        "answer": "C. 7个",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "大月（31天）有：1月、3月、5月、7月、8月、10月、12月，共7个月。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-48",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下午5时用24时计时法表示是（  ）。",
+        "options": [
+          "A. 5时",
+          "B. 15时",
+          "C. 17时"
+        ],
+        "answer": "C. 17时",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "下午的时间转换为24时计时法需要加12。下午5时 = 5 + 12 = 17时。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",
+        "freePepBookId": "1221001302251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/"
+      },
+      {
+        "id": "thl529-3ml-49",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "2月份有29天的那一年一定是（  ）。",
+        "options": [
+          "A. 平年",
+          "B. 闰年",
+          "C. 无法确定"
+        ],
+        "answer": "B. 闰年",
+        "explanation": {
+          "keyPointHint": "把两个时刻或日期放到同一条时间线上再判断。",
+          "stepByStep": "平年2月有28天，闰年2月有29天。2月有29天说明那一年是闰年。",
+          "dailyExample": "在家里的日历或钟表上找到题中的日期或时刻，再核对一次。"
         },
         "knowledgeTag": "MA-UNIT-TIME",
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 数学 三年级下册.pdf#page=76-90",

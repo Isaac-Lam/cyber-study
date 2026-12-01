@@ -117,6 +117,7 @@ for (const s of VALID_SUBJECTS) {
 
 const taxonomyTags = taxonomy.tags || {};
 const seenQuestionIds = new Map();
+const seenStems = new Map();
 let totalQuestions = 0;
 
 if (packFiles.length === 0) {
@@ -154,6 +155,17 @@ for (const file of packFiles) {
       const q = questions[i];
       totalQuestions++;
       const loc = `${file}:${unitId}[${i}] (${q.id || 'no-id'})`;
+      if (typeof q.stem === 'string') {
+        const key = q.stem.normalize('NFKC').toLowerCase()
+          .replace(/【[^】]{1,30}】/gu, '')
+          .replace(/[\s，。！？、；：“”‘’（）()_\[\]"'?!]/gu, '');
+        const previous = seenStems.get(key);
+        const imported = typeof q.id === 'string' && q.id.startsWith('thl529-');
+        if (previous && (previous.imported || imported)) {
+          pushError(`${loc}: imported question repeats stem of ${previous.loc}`);
+        }
+        if (!previous || imported) seenStems.set(key, { imported, loc });
+      }
 
       if (typeof q.id !== 'string' || !q.id.trim()) {
         pushError(`${loc}: missing/empty id`);

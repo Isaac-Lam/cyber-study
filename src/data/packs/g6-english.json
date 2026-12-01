@@ -63,6 +63,48 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-6eu-5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Turn left _____ the hospital, then go straight.",
+        "options": [
+          "A. in",
+          "B. at",
+          "C. on"
+        ],
+        "answer": "B. at",
+        "explanation": {
+          "keyPointHint": "结合地点和前后词语，判断位置关系。",
+          "stepByStep": "在某个地点转弯用介词at。turn left at the hospital在医院处左转。",
+          "dailyExample": "画一张街区小地图，用英语说明书店和学校的位置。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/"
+      },
+      {
+        "id": "thl529-6eu-27",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "— How can I get to the museum? — ____.",
+        "options": [
+          "A. You can go by bus.",
+          "B. It's very big.",
+          "C. I like it."
+        ],
+        "answer": "A. You can go by bus.",
+        "explanation": {
+          "keyPointHint": "先判断说话的场合和对方的意思，再选能接上话的表达。",
+          "stepByStep": "问怎么到达，回答交通方式或路线。",
+          "dailyExample": "和同桌交换角色，一人开口，另一人用完整的句子回应。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/"
       }
     ],
     "g6-upper-english-u2": [
@@ -417,6 +459,90 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-6el-17",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Tom is 160 cm. Jim is 165 cm. Jim is _____ than Tom.",
+        "options": [
+          "A. tall",
+          "B. taller",
+          "C. tallest"
+        ],
+        "answer": "B. taller",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "两个人比较身高，用比较级taller + than。",
+          "dailyExample": "量两个文具盒的长度，用 than 比较；再放入第三个，比一比哪个最长。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-18",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "My shoes are _____ than yours.",
+        "options": [
+          "A. big",
+          "B. bigger",
+          "C. biggest"
+        ],
+        "answer": "B. bigger",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "有than表示两者比较，用比较级bigger。big双写g加er。",
+          "dailyExample": "量两个文具盒的长度，用 than 比较；再放入第三个，比一比哪个最长。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-19",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I am _____ than my brother, but he is _____ than me.",
+        "options": [
+          "A. thinner; stronger",
+          "B. thin; strong",
+          "C. thiner; stronger"
+        ],
+        "answer": "A. thinner; stronger",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "两个人比较用比较级。thin的比较级是thinner（双写n加er），strong的比较级是stronger。",
+          "dailyExample": "量两个文具盒的长度，用 than 比较；再放入第三个，比一比哪个最长。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-20",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "Zhang Peng is the _____ student in our class.",
+        "options": [
+          "A. tall",
+          "B. taller",
+          "C. tallest"
+        ],
+        "answer": "C. tallest",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "in our class表示在全班范围内，三者以上比较用最高级tallest，前面加the。",
+          "dailyExample": "量两个文具盒的长度，用 than 比较；再放入第三个，比一比哪个最长。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
       }
     ],
     "g6-lower-english-u2": [
@@ -473,6 +599,260 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-6el-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "_____ you have a good time yesterday?",
+        "options": [
+          "A. Does",
+          "B. Do",
+          "C. Did",
+          "D. Were"
+        ],
+        "answer": "C. Did",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "yesterday是过去时间标志词，一般过去时的疑问句用Did开头。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-10",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "We _____ his son on the street yesterday.",
+        "options": [
+          "A. see",
+          "B. sees",
+          "C. saw",
+          "D. will see"
+        ],
+        "answer": "C. saw",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "yesterday表示过去，see的过去式是saw。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-13",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "What _____ you do last weekend?",
+        "options": [
+          "A. do",
+          "B. did",
+          "C. does"
+        ],
+        "answer": "B. did",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "last weekend是过去时间，用一般过去时疑问句Did + 主语 + 动词原形。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-14",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I _____ a cold last night, so I _____ stay at home.",
+        "options": [
+          "A. have; have to",
+          "B. had; had to",
+          "C. had; have to"
+        ],
+        "answer": "B. had; had to",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "last night是过去时间，have的过去式是had，have to的过去式是had to。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-15",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Did she _____ swimming yesterday?",
+        "options": [
+          "A. went",
+          "B. go",
+          "C. goes"
+        ],
+        "answer": "B. go",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "Did开头的疑问句，后面动词用原形。go swimming意为\"去游泳\"。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-16",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "We _____ many pictures in the park last Sunday.",
+        "options": [
+          "A. take",
+          "B. took",
+          "C. are taking"
+        ],
+        "answer": "B. took",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "last Sunday是过去时间标志词，take的过去式是took。take pictures意为\"拍照\"。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-23",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "How was your weekend? It _____ good. I _____ fishing.",
+        "options": [
+          "A. is; go",
+          "B. was; went",
+          "C. was; go"
+        ],
+        "answer": "B. was; went",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "How was询问过去的情况，回答用It was。go的过去式是went。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-24",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "She _____ a lot of food for the party yesterday.",
+        "options": [
+          "A. buys",
+          "B. bought",
+          "C. will buy"
+        ],
+        "answer": "B. bought",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "yesterday表示过去时间，buy的过去式是bought。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-25",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Mike didn't _____ to school yesterday because he was ill.",
+        "options": [
+          "A. come",
+          "B. came",
+          "C. comes"
+        ],
+        "answer": "A. come",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "didn't后面接动词原形。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-28",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Last night I _____ TV with my parents.",
+        "options": [
+          "A. watch",
+          "B. watched",
+          "C. watches"
+        ],
+        "answer": "B. watched",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "Last night是过去时间标志，watch的过去式是watched（规则变化加ed）。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-29",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I _____ my room and _____ my clothes yesterday.",
+        "options": [
+          "A. cleaned; washed",
+          "B. clean; wash",
+          "C. cleaned; wash"
+        ],
+        "answer": "A. cleaned; washed",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "yesterday表示过去时间，两个动词都要用过去式。clean→cleaned, wash→washed。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-32",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "She _____ to music and _____ a picture last night.",
+        "options": [
+          "A. listened; drew",
+          "B. listen; draw",
+          "C. listened; drawed"
+        ],
+        "answer": "A. listened; drew",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "last night是过去时间。listen→listened是规则变化；draw→drew是不规则变化，不是drawed。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
       }
     ],
     "g6-lower-english-u3": [
@@ -533,6 +913,49 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-6el-8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "They _____ themselves in America last year.",
+        "options": [
+          "A. enjoy",
+          "B. will enjoy",
+          "C. enjoyed",
+          "D. enjoys"
+        ],
+        "answer": "C. enjoyed",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "last year是过去时间标志，用一般过去时enjoyed。enjoy oneself意为\"玩得开心\"。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-22",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Last summer holiday, my family _____ to Hainan.",
+        "options": [
+          "A. go",
+          "B. went",
+          "C. will go"
+        ],
+        "answer": "B. went",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "Last summer holiday表示过去时间，go的过去式是went。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
       }
     ],
     "g6-lower-english-u4": [
@@ -594,6 +1017,48 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "thl529-6el-33",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There _____ no library in my old school three years ago.",
+        "options": [
+          "A. is",
+          "B. was",
+          "C. were"
+        ],
+        "answer": "B. was",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "three years ago是过去时间，library是单数，there be的过去式用was。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "thl529-6el-34",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "There _____ many trees here before, but now there _____ many tall buildings.",
+        "options": [
+          "A. were; are",
+          "B. are; were",
+          "C. was; is"
+        ],
+        "answer": "A. were; are",
+        "explanation": {
+          "keyPointHint": "圈出时间线索，核对主语和动词形式。",
+          "stepByStep": "before表示以前用过去时were，now表示现在用一般现在时are。many + 复数名词用were/are。",
+          "dailyExample": "分别用 yesterday 和 now 描述同一件事，比较两句话里的动词。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
       }
     ]
   }

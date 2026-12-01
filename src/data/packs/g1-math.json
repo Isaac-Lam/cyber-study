@@ -314,6 +314,27 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "thl529-1mu-5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "5 + 0 =（  ）",
+        "options": [
+          "A. 0",
+          "B. 5",
+          "C. 50"
+        ],
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "任何数加0还等于它本身，所以5+0=5。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
       }
     ],
     "g1-upper-math-u3": [
@@ -489,6 +510,111 @@
           "keyPointHint": "本题重点考查【20以内进位加与退位减】中的数轴加法理解。",
           "stepByStep": "在数轴上向右跳表示加法：3 + 4 = 7，所以小青蛙跳到 7。",
           "dailyExample": "玩跳格子或看直尺刻度时，从 3 厘米往右数 4 厘米就是 7 厘米！"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "thl529-1mu-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "9 - 5 =（  ）",
+        "options": [
+          "A. 3",
+          "B. 4",
+          "C. 5"
+        ],
+        "answer": "B. 4",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "9减5等于4。可以从9开始往前数5个数：8、7、6、5、4。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "thl529-1mu-4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "10 - 3 =（  ）",
+        "options": [
+          "A. 6",
+          "B. 7",
+          "C. 8"
+        ],
+        "answer": "B. 7",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "10减3等于7。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "thl529-1mu-6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "8 - 8 =（  ）",
+        "options": [
+          "A. 0",
+          "B. 1",
+          "C. 8"
+        ],
+        "answer": "A. 0",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "相同的两个数相减等于0，所以8-8=0。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "thl529-1mu-8",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "7 -（  ）= 2",
+        "options": [
+          "A. 4",
+          "B. 5",
+          "C. 6"
+        ],
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "7 - 2 = 5，所以括号里应填5。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "thl529-1mu-28",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "树上有8只小鸟，飞走了3只，又飞来了2只，现在有（  ）只。",
+        "options": [
+          "A. 5",
+          "B. 7",
+          "C. 9"
+        ],
+        "answer": "B. 7",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "8 - 3 + 2 = 7，现在树上有7只小鸟。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
         },
         "knowledgeTag": "MA-NUM-CALC20",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
@@ -1608,6 +1734,90 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "15 - 8 =（  ）",
+        "options": [
+          "A. 6",
+          "B. 7",
+          "C. 8"
+        ],
+        "answer": "B. 7",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "15-8，用破十法：15分成10和5，10-8=2，2+5=7。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "13 - 6 =（  ）",
+        "options": [
+          "A. 7",
+          "B. 8",
+          "C. 9"
+        ],
+        "answer": "A. 7",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "13-6，用破十法：13分成10和3，10-6=4，4+3=7。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-3",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "16 - 9 =（  ）",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 7"
+        ],
+        "answer": "C. 7",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "16-9，用破十法：16分成10和6，10-9=1，1+6=7。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-5",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "停车场原来有15辆车，开走了6辆，还剩（  ）辆。",
+        "options": [
+          "A. 9",
+          "B. 10",
+          "C. 11"
+        ],
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "可以在数轴上从第一个数出发，按加减号决定方向。",
+          "stepByStep": "15 - 6 = 9，还剩9辆车。",
+          "dailyExample": "在桌上摆十枚棋子，移走三枚，再数一数剩下几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
       }
     ],
     "g1-lower-math-u3": [
@@ -2383,6 +2593,132 @@
           "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（20 以内减法应用）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
           "stepByStep": "求“还剩多少”用减法：18 - 7 = 11（本）！",
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-15",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1元 =（  ）角。",
+        "options": [
+          "A. 1",
+          "B. 10",
+          "C. 100"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "1元等于10角。",
+          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-16",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "1角 =（  ）分。",
+        "options": [
+          "A. 1",
+          "B. 10",
+          "C. 100"
+        ],
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "1角等于10分。",
+          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-18",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小明有1元钱，买一块橡皮用了3角，还剩（  ）。",
+        "options": [
+          "A. 5角",
+          "B. 7角",
+          "C. 3角"
+        ],
+        "answer": "B. 7角",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "1元=10角，10角-3角=7角。",
+          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-19",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一支铅笔5角，买2支铅笔需要（  ）。",
+        "options": [
+          "A. 5角",
+          "B. 1元",
+          "C. 2元"
+        ],
+        "answer": "B. 1元",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "5角+5角=10角=1元。",
+          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-20",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下面哪种付钱方法正好是8角？（  ）",
+        "options": [
+          "A. 1个5角和2个1角",
+          "B. 1个5角和3个1角",
+          "C. 2个5角"
+        ],
+        "answer": "B. 1个5角和3个1角",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "A是5+2=7角，B是5+3=8角，C是5+5=10角。所以B正好是8角。",
+          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "thl529-1ml-26",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小华有2元钱，买了一个练习本花了1元2角，还剩（  ）。",
+        "options": [
+          "A. 6角",
+          "B. 8角",
+          "C. 1元8角"
+        ],
+        "answer": "B. 8角",
+        "explanation": {
+          "keyPointHint": "先看清要用的单位。换算时，数量的大小应保持不变。",
+          "stepByStep": "2元=20角，1元2角=12角，20角-12角=8角。",
+          "dailyExample": "把一元硬币换成角，再算买一支铅笔后还能找回多少。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",

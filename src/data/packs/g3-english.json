@@ -216,6 +216,90 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "—Hello! I'm Mike. —________",
+        "options": [
+          "A. Hello! I'm Sarah.",
+          "B. Goodbye!",
+          "C. Thank you."
+        ],
+        "answer": "A. Hello! I'm Sarah.",
+        "explanation": {
+          "keyPointHint": "先判断说话的场合和对方的意思，再选能接上话的表达。",
+          "stepByStep": "对方介绍自己，应该回应并也介绍自己。",
+          "dailyExample": "和同桌交换角色，一人开口，另一人用完整的句子回应。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-6",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下午好！用英语怎么说？",
+        "options": [
+          "A. Good morning!",
+          "B. Good afternoon!",
+          "C. Good evening!"
+        ],
+        "answer": "B. Good afternoon!",
+        "explanation": {
+          "keyPointHint": "先判断说话的场合和对方的意思，再选能接上话的表达。",
+          "stepByStep": "Good afternoon!是下午好的意思。morning是早上，evening是晚上。",
+          "dailyExample": "和同桌交换角色，一人开口，另一人用完整的句子回应。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "当你和朋友告别时，应该说：",
+        "options": [
+          "A. Hello!",
+          "B. Hi!",
+          "C. Goodbye!"
+        ],
+        "answer": "C. Goodbye!",
+        "explanation": {
+          "keyPointHint": "先判断说话的场合和对方的意思，再选能接上话的表达。",
+          "stepByStep": "Goodbye是再见的意思，用于告别场景。",
+          "dailyExample": "和同桌交换角色，一人开口，另一人用完整的句子回应。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-9",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "—See you! —________",
+        "options": [
+          "A. See you!",
+          "B. I'm fine.",
+          "C. Thank you."
+        ],
+        "answer": "A. See you!",
+        "explanation": {
+          "keyPointHint": "先判断说话的场合和对方的意思，再选能接上话的表达。",
+          "stepByStep": "See you!是再见的意思，回应也用See you!",
+          "dailyExample": "和同桌交换角色，一人开口，另一人用完整的句子回应。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
       }
     ],
     "g3-upper-english-u2": [
@@ -629,6 +713,27 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-44",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "—________ is that? —That is a bird.",
+        "options": [
+          "A. Who",
+          "B. What",
+          "C. How"
+        ],
+        "answer": "B. What",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "询问那是什么用What is that?",
+          "dailyExample": "用教室里的物品练习一问一答，分别问颜色、位置和数量。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
       }
     ],
     "g3-upper-english-u4": [
@@ -1000,6 +1105,111 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-12",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "I can see a ________ pencil.（绿色的铅笔）",
+        "options": [
+          "A. green",
+          "B. yellow",
+          "C. blue"
+        ],
+        "answer": "A. green",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "绿色的英文是green。yellow是黄色，blue是蓝色。",
+          "dailyExample": "指着书包或文具说出颜色，再找一个颜色相同的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-14",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "Colour the apple ________.(把苹果涂成红色)",
+        "options": [
+          "A. red",
+          "B. green",
+          "C. white"
+        ],
+        "answer": "A. red",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "红色的英文是red。",
+          "dailyExample": "指着书包或文具说出颜色，再找一个颜色相同的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-15",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I like the ________ bag. It's nice!（白色的书包）",
+        "options": [
+          "A. black",
+          "B. brown",
+          "C. white"
+        ],
+        "answer": "C. white",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "白色的英文是white。black是黑色，brown是棕色。",
+          "dailyExample": "指着书包或文具说出颜色，再找一个颜色相同的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-16",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列哪个单词表示\"橙色\"？",
+        "options": [
+          "A. orange",
+          "B. purple",
+          "C. pink"
+        ],
+        "answer": "A. orange",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "orange既表示橙子，也表示橙色。purple是紫色，pink是粉色。",
+          "dailyExample": "指着书包或文具说出颜色，再找一个颜色相同的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-18",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "The sky(天空) is ________ and the grass(草) is ________.",
+        "options": [
+          "A. blue; green",
+          "B. green; blue",
+          "C. red; yellow"
+        ],
+        "answer": "A. blue; green",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "天空是蓝色的（blue），草是绿色的（green）。",
+          "dailyExample": "指着书包或文具说出颜色，再找一个颜色相同的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
       }
     ],
     "g3-upper-english-u6": [
@@ -1171,6 +1381,90 @@
           "dailyExample": "在电梯里或校园里碰到外教老师时，微笑着说一句“Good morning!”或“Fine, thank you.”，超有礼貌！"
         },
         "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-20",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I have ________ fingers(手指). (10根手指)",
+        "options": [
+          "A. eight",
+          "B. ten",
+          "C. twelve"
+        ],
+        "answer": "B. ten",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "人有10根手指，ten是10的英文。",
+          "dailyExample": "用英文给铅笔计数，再把数量写成英文单词。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-38",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "3 + 2 = ________",
+        "options": [
+          "A. four",
+          "B. five",
+          "C. six"
+        ],
+        "answer": "B. five",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "3加2等于5，five是5的英文。",
+          "dailyExample": "用英文给铅笔计数，再把数量写成英文单词。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-40",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列哪个是数字\"8\"的英文？",
+        "options": [
+          "A. six",
+          "B. seven",
+          "C. eight"
+        ],
+        "answer": "C. eight",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "eight是8的英文。six是6，seven是7。",
+          "dailyExample": "用英文给铅笔计数，再把数量写成英文单词。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "thl529-3eu-42",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "six + ________ = eleven",
+        "options": [
+          "A. four",
+          "B. five",
+          "C. six"
+        ],
+        "answer": "B. five",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "6加5等于11，five是5的英文，eleven是11。",
+          "dailyExample": "用英文给铅笔计数，再把数量写成英文单词。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
@@ -1870,6 +2164,132 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-10",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "I like ________. (面包)",
+        "options": [
+          "A. bread",
+          "B. milk",
+          "C. juice"
+        ],
+        "answer": "A. bread",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "bread是面包。milk是牛奶，juice是果汁。",
+          "dailyExample": "用英语向同桌点一种想吃的食物，再交换角色回应。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-12",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "I'd like some ________. (鸡蛋)",
+        "options": [
+          "A. eggs",
+          "B. fish",
+          "C. rice"
+        ],
+        "answer": "A. eggs",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "eggs是鸡蛋。fish是鱼，rice是米饭。",
+          "dailyExample": "用英语向同桌点一种想吃的食物，再交换角色回应。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-13",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "—Have some ________.（喝点牛奶） —Thank you.",
+        "options": [
+          "A. cake",
+          "B. milk",
+          "C. bread"
+        ],
+        "answer": "B. milk",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "milk是牛奶。cake是蛋糕，bread是面包。",
+          "dailyExample": "用英语向同桌点一种想吃的食物，再交换角色回应。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-14",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "I like ________.（我喜欢苹果。）",
+        "options": [
+          "A. apples",
+          "B. pears",
+          "C. bananas"
+        ],
+        "answer": "A. apples",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "apples是苹果。pears是梨，bananas是香蕉。",
+          "dailyExample": "用英语向同桌点一种想吃的食物，再交换角色回应。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-15",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "—Do you like oranges? —________",
+        "options": [
+          "A. Yes, I do.",
+          "B. Yes, I am.",
+          "C. Yes, it is."
+        ],
+        "answer": "A. Yes, I do.",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "Do you like...?的肯定回答是Yes, I do.",
+          "dailyExample": "用英语向同桌点一种想吃的食物，再交换角色回应。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-29",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "—Do you like pears? —________, I don't. I like watermelons.",
+        "options": [
+          "A. Yes",
+          "B. No",
+          "C. OK"
+        ],
+        "answer": "B. No",
+        "explanation": {
+          "keyPointHint": "先听清问题要问什么，再检查问句与答句是否对应。",
+          "stepByStep": "后面说I don't和I like watermelons，说明不喜欢梨，所以是No。",
+          "dailyExample": "用英语向同桌点一种想吃的食物，再交换角色回应。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
       }
     ],
     "g3-lower-english-u5": [
@@ -2215,6 +2635,27 @@
           "dailyExample": "交到新朋友时，用 “What is your name?”“How old are you?” 聊天，一问一答特别自然！"
         },
         "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "thl529-3el-1",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列哪个数字最大？",
+        "options": [
+          "A. fifteen",
+          "B. thirteen",
+          "C. twenty"
+        ],
+        "answer": "C. twenty",
+        "explanation": {
+          "keyPointHint": "把备选词放回句子，检查词义和上下文是否相符。",
+          "stepByStep": "fifteen是15，thirteen是13，twenty是20。20最大。",
+          "dailyExample": "把选中的单词换进另一个熟悉的句子，再读给同学听。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"

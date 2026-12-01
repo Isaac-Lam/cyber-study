@@ -506,6 +506,72 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "thl529-4mu-8",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "125×80的积的末尾有（  ）个0。",
+        "options": [
+          "A. 2",
+          "B. 3",
+          "C. 4",
+          "D. 1"
+        ],
+        "answer": "C. 4",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "125×80=125×8×10=1000×10=10000，末尾有4个0。",
+          "dailyExample": "把十二盒彩笔每盒的支数相加，也可以用一道乘法算出总支数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "thl529-4mu-9",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一辆汽车每小时行驶115千米，12小时行驶（  ）千米。",
+        "options": [
+          "A. 1150",
+          "B. 1380",
+          "C. 1280",
+          "D. 1350"
+        ],
+        "answer": "B. 1380",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "115×12=115×10+115×2=1150+230=1380千米。",
+          "dailyExample": "把十二盒彩笔每盒的支数相加，也可以用一道乘法算出总支数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "thl529-4mu-10",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两个因数分别是208和35，积是（  ）。",
+        "options": [
+          "A. 7280",
+          "B. 7380",
+          "C. 7180",
+          "D. 6280"
+        ],
+        "answer": "A. 7280",
+        "explanation": {
+          "keyPointHint": "先估计结果的范围，再用乘除关系验算。",
+          "stepByStep": "208×35=208×30+208×5=6240+1040=7280。",
+          "dailyExample": "把十二盒彩笔每盒的支数相加，也可以用一道乘法算出总支数。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
       }
     ],
     "g4-upper-math-u4": [
@@ -811,6 +877,72 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "thl529-4mu-19",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "只有一组对边平行的四边形是（  ）。",
+        "options": [
+          "A. 平行四边形",
+          "B. 梯形",
+          "C. 长方形",
+          "D. 正方形"
+        ],
+        "answer": "B. 梯形",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "只有一组对边平行的四边形是梯形。平行四边形有两组对边平行。",
+          "dailyExample": "沿着方格纸画两组平行线，看看围起来的四边形有什么特点。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "thl529-4mu-21",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "两组对边分别平行的四边形叫做（  ）。",
+        "options": [
+          "A. 梯形",
+          "B. 平行四边形",
+          "C. 三角形",
+          "D. 五边形"
+        ],
+        "answer": "B. 平行四边形",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "两组对边分别平行的四边形是平行四边形的定义。",
+          "dailyExample": "沿着方格纸画两组平行线，看看围起来的四边形有什么特点。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "thl529-4mu-32",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下面哪个说法正确？（  ）",
+        "options": [
+          "A. 长方形是特殊的平行四边形",
+          "B. 梯形是特殊的平行四边形",
+          "C. 平行四边形是特殊的梯形",
+          "D. 正方形不是平行四边形"
+        ],
+        "answer": "A. 长方形是特殊的平行四边形",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "长方形的两组对边分别平行且相等，且四个角都是直角，是特殊的平行四边形。梯形只有一组对边平行，不是平行四边形。正方形也是平行四边形。",
+          "dailyExample": "沿着方格纸画两组平行线，看看围起来的四边形有什么特点。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
@@ -1430,6 +1562,116 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-1",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在没有括号的算式中，如果既有乘、除法又有加、减法，要先算（  ）。",
+        "options": [
+          "A. 加、减法",
+          "B. 乘、除法",
+          "C. 从左到右依次计算",
+          "D. 从右到左依次计算"
+        ],
+        "answer": "B. 乘、除法",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "四则运算的顺序：在没有括号的算式中，有乘、除法和加、减法，要先算乘、除法，再算加、减法。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-2",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "100-36+64的结果是（  ）。",
+        "options": [
+          "A. 0",
+          "B. 128",
+          "C. 200",
+          "D. 28"
+        ],
+        "answer": "B. 128",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "从左到右依次计算：100-36=64，64+64=128。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-3",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "56×（200-196）÷8=（  ）。",
+        "options": [
+          "A. 24",
+          "B. 28",
+          "C. 32",
+          "D. 36"
+        ],
+        "answer": "B. 28",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "先算括号内：200-196=4，再从左到右：56×4=224，224÷8=28。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-4",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "600÷（12+13）的结果是（  ）。",
+        "options": [
+          "A. 24",
+          "B. 25",
+          "C. 30",
+          "D. 20"
+        ],
+        "answer": "A. 24",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "先算括号内：12+13=25，再算除法：600÷25=24。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-28",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "350÷（14×5）=（  ）。",
+        "options": [
+          "A. 5",
+          "B. 25",
+          "C. 125",
+          "D. 50"
+        ],
+        "answer": "A. 5",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "先算括号内：14×5=70，再算除法：350÷70=5。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       }
     ],
     "g4-lower-math-u2": [
@@ -1738,6 +1980,116 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-5",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "25×（4×9）=（25×4）×9，这运用了（  ）。",
+        "options": [
+          "A. 乘法交换律",
+          "B. 乘法结合律",
+          "C. 乘法分配律",
+          "D. 加法结合律"
+        ],
+        "answer": "B. 乘法结合律",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "三个数相乘，先乘前两个数或先乘后两个数，积不变，这是乘法结合律。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-6",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "78×101=78×100+78×1，这运用了（  ）。",
+        "options": [
+          "A. 乘法交换律",
+          "B. 乘法结合律",
+          "C. 乘法分配律",
+          "D. 加法交换律"
+        ],
+        "answer": "C. 乘法分配律",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "78×101=78×(100+1)=78×100+78×1，这是乘法分配律：a×(b+c)=a×b+a×c。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-7",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用简便方法计算25×32的结果是（  ）。",
+        "options": [
+          "A. 700",
+          "B. 750",
+          "C. 800",
+          "D. 850"
+        ],
+        "answer": "C. 800",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "25×32=25×4×8=100×8=800。利用乘法结合律简便计算。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-9",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "a+b=b+a，这是（  ）。",
+        "options": [
+          "A. 加法交换律",
+          "B. 加法结合律",
+          "C. 乘法交换律",
+          "D. 乘法结合律"
+        ],
+        "answer": "A. 加法交换律",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "两个加数交换位置，和不变，这是加法交换律。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-10",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "简便计算 376+589+224=（  ）。",
+        "options": [
+          "A. 1189",
+          "B. 1179",
+          "C. 1199",
+          "D. 1169"
+        ],
+        "answer": "A. 1189",
+        "explanation": {
+          "keyPointHint": "先读括号和运算符号，再决定运算顺序。",
+          "stepByStep": "利用加法交换律和结合律：376+224+589=600+589=1189。",
+          "dailyExample": "计算四包各二十五支的吸管时，先算出一百支，再算其他整包。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       }
     ],
     "g4-lower-math-u4": [
@@ -2027,6 +2379,138 @@
           "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-20",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "三角形的内角和是（  ）度。",
+        "options": [
+          "A. 90",
+          "B. 180",
+          "C. 270",
+          "D. 360"
+        ],
+        "answer": "B. 180",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "三角形的内角和等于180度，这是三角形的一个基本性质。",
+          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-21",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个三角形有一个角是90°，这个三角形是（  ）三角形。",
+        "options": [
+          "A. 锐角",
+          "B. 直角",
+          "C. 钝角",
+          "D. 等腰"
+        ],
+        "answer": "B. 直角",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "有一个角是90°的三角形是直角三角形。",
+          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-22",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个三角形的两个角分别是35°和55°，这个三角形是（  ）三角形。",
+        "options": [
+          "A. 锐角",
+          "B. 直角",
+          "C. 钝角",
+          "D. 等边"
+        ],
+        "answer": "B. 直角",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "第三个角=180°-35°-55°=90°，有一个角是90°，所以是直角三角形。",
+          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-23",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下面哪组线段不能围成三角形？（  ）",
+        "options": [
+          "A. 3cm、4cm、5cm",
+          "B. 5cm、5cm、5cm",
+          "C. 2cm、3cm、6cm",
+          "D. 4cm、5cm、6cm"
+        ],
+        "answer": "C. 2cm、3cm、6cm",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "三角形任意两边之和大于第三边。C选项：2+3=5<6，不满足条件，不能围成三角形。",
+          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-24",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "等边三角形每个角都是（  ）度。",
+        "options": [
+          "A. 45",
+          "B. 60",
+          "C. 90",
+          "D. 120"
+        ],
+        "answer": "B. 60",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "等边三角形三个角相等，内角和180°÷3=60°，所以每个角都是60°。",
+          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "thl529-4ml-31",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个等腰三角形的一个底角是70°，它的顶角是（  ）度。",
+        "options": [
+          "A. 40",
+          "B. 50",
+          "C. 55",
+          "D. 70"
+        ],
+        "answer": "A. 40",
+        "explanation": {
+          "keyPointHint": "画出题中的平面图形，标好已知长度或角度。",
+          "stepByStep": "等腰三角形两个底角相等，都是70°。顶角=180°-70°-70°=40°。",
+          "dailyExample": "用三根纸条拼三角形，试着改变边长，再量三个内角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
