@@ -201,9 +201,10 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           volumeLabel={question.volumeLabel}
           unitTitle={question.unitTitle}
           pageRange={question.pageRange}
+          grade={question.grade}
           textbookPdfPath={question.textbookPdfPath}
+          freePepBookId={question.freePepBookId}
           freePepBookTitle={question.freePepBookTitle}
-          freePepReaderUrl={question.freePepReaderUrl}
         />
       </div>
 

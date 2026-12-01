@@ -428,9 +428,10 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
                   volumeLabel={q.volumeLabel}
                   unitTitle={q.unitTitle}
                   pageRange={q.pageRange}
+                  grade={q.grade}
                   textbookPdfPath={q.textbookPdfPath}
+                  freePepBookId={q.freePepBookId}
                   freePepBookTitle={q.freePepBookTitle}
-                  freePepReaderUrl={q.freePepReaderUrl}
                 />
 
                 <p className="whitespace-pre-line font-body text-base md:text-lg font-semibold leading-relaxed text-on-surface dark:text-dark-on-surface">

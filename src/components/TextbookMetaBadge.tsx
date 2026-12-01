@@ -1,12 +1,16 @@
 import React from 'react';
 import { BookOpen, ExternalLink } from 'lucide-react';
+import { getFreePepIndexUrl, PEP_PORTAL_URL } from '../data/curriculumData';
+import type { GradeNumber } from '../types/study';
 
 export interface TextbookMetaBadgeProps {
   readonly editionName: string;
   readonly volumeLabel: string;
   readonly unitTitle: string;
   readonly pageRange?: string;
+  readonly grade?: GradeNumber;
   readonly textbookPdfPath?: string;
+  readonly freePepBookId?: string;
   readonly freePepBookTitle?: string;
   readonly freePepReaderUrl?: string;
   readonly compact?: boolean;
@@ -17,12 +21,14 @@ export const TextbookMetaBadge: React.FC<TextbookMetaBadgeProps> = ({
   volumeLabel,
   unitTitle,
   pageRange,
+  grade = 3,
   textbookPdfPath,
+  freePepBookId,
   freePepBookTitle,
-  freePepReaderUrl,
   compact = false,
 }) => {
-  const linkLabel = freePepBookTitle || textbookPdfPath || '人教社官方电子课本';
+  const linkLabel = freePepBookTitle || textbookPdfPath || '人教社电子课本';
+  const indexUrl = getFreePepIndexUrl(grade);
 
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -36,17 +42,35 @@ export const TextbookMetaBadge: React.FC<TextbookMetaBadgeProps> = ({
         {unitTitle}
         {pageRange ? ` (${pageRange})` : ''}
       </span>
-      {!compact && freePepReaderUrl && (
-        <a
-          href={freePepReaderUrl}
-          target="_blank"
-          rel="noreferrer"
-          title={`FreePEP 人教社电子课本：${linkLabel}`}
-          className="inline-flex items-center gap-1 font-mono text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant hover:text-primary hover:underline"
-        >
-          <span className="max-w-[260px] truncate">{linkLabel}</span>
-          <ExternalLink className="h-3 w-3 shrink-0" strokeWidth={1.5} />
-        </a>
+      {!compact && (
+        <div className="flex flex-wrap items-center gap-2 text-[11px] no-print">
+          <span className="max-w-[220px] truncate text-on-surface-variant dark:text-dark-on-surface-variant">
+            {linkLabel}
+          </span>
+          {freePepBookId && (
+            <span className="rounded-sm border border-surface-border dark:border-dark-surface-border px-1.5 py-0.5 font-mono text-[10px] text-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+              书号 {freePepBookId}
+            </span>
+          )}
+          <a
+            href={PEP_PORTAL_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 font-semibold text-primary hover:underline"
+          >
+            人教社官方查阅
+            <ExternalLink className="h-3 w-3 shrink-0" strokeWidth={1.5} />
+          </a>
+          <a
+            href={indexUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 font-mono text-on-surface-variant dark:text-dark-on-surface-variant hover:text-primary hover:underline"
+          >
+            FreePEP 目录
+            <ExternalLink className="h-3 w-3 shrink-0" strokeWidth={1.5} />
+          </a>
+        </div>
       )}
     </div>
   );

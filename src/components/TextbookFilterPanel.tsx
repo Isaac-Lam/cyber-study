@@ -103,7 +103,6 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
   const availableSubjects = getSubjectsForGrade(grade);
   const pepInfo = getVolumeFreePepInfo(grade, semester, subject);
   const currentPdfPath = pepInfo.bookTitle || pepInfo.textbookPdfPath;
-  const currentPdfUrl = pepInfo.readerUrl;
 
   const selectedTotalQuestions = units
     .filter((u) => selectedUnitIds.includes(u.id))
@@ -284,30 +283,43 @@ export const TextbookFilterPanel: React.FC<TextbookFilterPanelProps> = ({
             })}
           </div>
 
-          {/* Single-Line Textbook PDF Citation Bar */}
-          <a
-            href={currentPdfUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-rule-divider dark:border-dark-rule-divider bg-surface-muted/50 dark:bg-dark-surface-muted/60 px-3 py-2 text-xs hover:border-primary transition-colors"
-          >
-            <div className="flex items-center gap-2 min-w-0">
+          {/* Single-Line Textbook Citation Bar with Working Portal & FreePEP Index Links */}
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-rule-divider dark:border-dark-rule-divider bg-surface-muted/50 dark:bg-dark-surface-muted/60 px-3 py-2 text-xs">
+            <div className="flex flex-wrap items-center gap-2 min-w-0">
               <FileText
                 className="h-3.5 w-3.5 text-on-surface-variant dark:text-dark-on-surface-variant shrink-0"
                 strokeWidth={1.5}
               />
-              <span className="font-medium text-on-surface-variant dark:text-dark-on-surface-variant shrink-0">
-                课本 PDF 路径：
-              </span>
-              <code className="truncate font-mono text-[11px] text-on-surface dark:text-dark-on-surface">
+              <span className="truncate font-medium text-on-surface dark:text-dark-on-surface">
                 {currentPdfPath}
-              </code>
+              </span>
+              {pepInfo.bookId && (
+                <span className="rounded-sm border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-1.5 py-0.5 font-mono text-[10px] text-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                  书号 {pepInfo.bookId}
+                </span>
+              )}
             </div>
-            <span className="inline-flex items-center gap-1 font-medium text-primary shrink-0">
-              查验源文件
-              <ExternalLink className="h-3 w-3" strokeWidth={1.5} />
-            </span>
-          </a>
+            <div className="flex flex-wrap items-center gap-3 shrink-0 no-print">
+              <a
+                href={pepInfo.portalUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-primary hover:underline"
+              >
+                人教社官方查阅
+                <ExternalLink className="h-3 w-3" strokeWidth={1.5} />
+              </a>
+              <a
+                href={pepInfo.indexUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 font-medium text-on-surface-variant dark:text-dark-on-surface-variant hover:text-primary hover:underline"
+              >
+                FreePEP 目录
+                <ExternalLink className="h-3 w-3" strokeWidth={1.5} />
+              </a>
+            </div>
+          </div>
         </div>
 
         {/* Fine Horizontal Rule Separator */}

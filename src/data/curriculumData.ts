@@ -14,6 +14,7 @@ import type {
 } from '../types/study';
 
 export const FREEPEP_REPO_URL = 'https://github.com/siknet/FreePEP';
+export const PEP_PORTAL_URL = 'https://jc.pep.com.cn/';
 export const PEP_READER_BASE_URL = 'https://book.pep.com.cn';
 
 // 严格对齐 siknet/FreePEP 人民教育出版社义务教育（六三学制）树形目录
@@ -245,6 +246,12 @@ export function getSubjectEditionForGrade(
   return getSemesterTreeNode(grade, 'upper', subject).editionName;
 }
 
+export function getFreePepIndexUrl(grade: GradeNumber): string {
+  return getStageForGrade(grade) === 'junior'
+    ? 'https://github.com/siknet/FreePEP/blob/main/789txtlist.md'
+    : 'https://github.com/siknet/FreePEP/blob/main/txtlist.md';
+}
+
 export function getVolumeFreePepInfo(
   grade: GradeNumber,
   semester: Semester,
@@ -252,15 +259,21 @@ export function getVolumeFreePepInfo(
 ): {
   readonly bookId?: string;
   readonly bookTitle?: string;
+  readonly portalUrl: string;
+  readonly indexUrl: string;
   readonly readerUrl: string;
   readonly pdfUrl?: string;
   readonly textbookPdfPath: string;
 } {
+  const portalUrl = PEP_PORTAL_URL;
+  const indexUrl = getFreePepIndexUrl(grade);
   const { semNode } = getSemesterTreeNode(grade, semester, subject);
   if (semNode) {
     return {
       bookId: semNode.freePepBookId,
       bookTitle: semNode.freePepBookTitle,
+      portalUrl,
+      indexUrl,
       readerUrl: semNode.freePepReaderUrl || buildFreePepReaderUrl(semNode.freePepBookId),
       pdfUrl: semNode.freePepPdfUrl,
       textbookPdfPath: semNode.textbookPdfPath,
@@ -270,6 +283,8 @@ export function getVolumeFreePepInfo(
   const semesterLabel = getSemesterLabel(semester);
   const meta = SUBJECT_EDITIONS[subject];
   return {
+    portalUrl,
+    indexUrl,
     readerUrl: FREEPEP_REPO_URL,
     textbookPdfPath: `downloads/义务教育（六三学制）/${gradeLabel}/义务教育教科书·${meta.name}${gradeLabel}${semesterLabel}.pdf`,
   };
