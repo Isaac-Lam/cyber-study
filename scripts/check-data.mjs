@@ -282,6 +282,26 @@ for (const [unitId, unit] of treeUnits.entries()) {
   }
 }
 
+// Verify packStats.json matches actual pack totals
+const packStatsPath = path.join(dataDir, 'packStats.json');
+if (!fs.existsSync(packStatsPath)) {
+  pushError('Missing src/data/packStats.json (run node scripts/build-pack-stats.mjs)');
+} else {
+  const packStats = JSON.parse(fs.readFileSync(packStatsPath, 'utf8'));
+  if (packStats.totalQuestions !== totalQuestions) {
+    pushError(
+      `packStats.json totalQuestions (${packStats.totalQuestions}) != actual (${totalQuestions}); run node scripts/build-pack-stats.mjs`
+    );
+  }
+  for (const [unitId, unit] of treeUnits.entries()) {
+    if ((packStats.byUnit?.[unitId] ?? 0) !== unit.questionCount) {
+      pushError(
+        `packStats.json unit "${unitId}" (${packStats.byUnit?.[unitId] ?? 0}) != actual (${unit.questionCount})`
+      );
+    }
+  }
+}
+
 // Soft quality signals (warnings): explanation template reuse + multimedia coverage.
 const dailyExampleCounts = new Map();
 let listeningCount = 0;

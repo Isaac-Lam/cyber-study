@@ -1,6 +1,7 @@
 import React from 'react';
 import { Lock } from 'lucide-react';
 import { getGradeLabel } from '../data/curriculumData';
+import { TOTAL_BUILTIN_QUESTIONS } from '../data/questionBank';
 import type { UserAccount } from '../types/study';
 
 export interface WelcomeGoalBannerProps {
@@ -26,8 +27,8 @@ export const WelcomeGoalBanner: React.FC<WelcomeGoalBannerProps> = ({
             <h1 className="font-serif text-2xl md:text-[26px] font-bold tracking-tight text-on-surface dark:text-dark-on-surface">
               {account.name} — {getGradeLabel(account.grade)}同步练习册
             </h1>
-            <span className="inline-flex items-center rounded-sm border border-primary/40 bg-primary-container dark:bg-dark-primary-container px-2 py-0.5 font-mono text-[11px] font-medium text-primary dark:text-on-primary">
-              同步题库 2,088+
+            <span className="inline-flex items-center rounded-sm border border-primary/40 bg-primary-container dark:bg-dark-primary-container px-2 py-0.5 font-mono text-[11px] font-medium text-primary dark:text-on-primary tabular-nums">
+              同步题库 {TOTAL_BUILTIN_QUESTIONS.toLocaleString()} 题
             </span>
           </div>
 

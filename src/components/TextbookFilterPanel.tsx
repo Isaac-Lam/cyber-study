@@ -70,12 +70,12 @@ const SUBJECT_ICONS: Readonly<
 };
 
 const SUBJECT_SHORT_STAMP: Readonly<Record<SubjectId, string>> = {
-  chinese: '语 · 统编',
+  chinese: '语 · 人教',
   math: '数 · 人教',
   english: '英 · 人教',
-  morality: '道法 · 统编',
+  morality: '道法 · 人教',
   science: '科 · 人教',
-  history: '历 · 统编',
+  history: '历 · 人教',
   geography: '地 · 人教',
   biology: '生 · 人教',
   physics: '物 · 人教',

@@ -1,5 +1,6 @@
-import { ALL_TEXTBOOK_UNITS, buildFreePepReaderUrl, getUnitById } from './curriculumData';
+import { buildFreePepReaderUrl, getUnitById } from './curriculumData';
 import { hydrateQuestionPack, loadGradePacks } from './packs';
+import packStatsJson from './packStats.json';
 import {
   getDefaultKnowledgeTagForSubject,
   getKnowledgeTagMeta,
@@ -14,14 +15,23 @@ import type {
   SubjectId,
 } from '../types/study';
 
-const DEFAULT_QUESTIONS_PER_UNIT = 8;
+interface PackStatsData {
+  readonly totalQuestions: number;
+  readonly bySubject: Readonly<Record<string, number>>;
+  readonly byGradeSubject: Readonly<Record<string, number>>;
+  readonly byUnit: Readonly<Record<string, number>>;
+}
+
+const PACK_STATS = packStatsJson as PackStatsData;
+
+export const TOTAL_BUILTIN_QUESTIONS: number = PACK_STATS.totalQuestions;
 
 // Minimal seed items required synchronously by initial demo accounts in mockData.ts
 const DEMO_SEED_PACK: ModularQuestionPack = {
   packId: 'demo-seed',
   grade: 3,
   subject: 'math',
-  editionName: '广州同步',
+  editionName: '人教版',
   units: {
     'g3-upper-math-u1': [
       {
@@ -473,8 +483,7 @@ export function getQuestionCountByUnit(
   unitId: string,
   customQuestions: readonly QuestionItem[] = []
 ): { readonly total: number; readonly custom: number } {
-  const builtin =
-    loadedUnitCounts.get(unitId) ?? (getUnitById(unitId) ? DEFAULT_QUESTIONS_PER_UNIT : 0);
+  const builtin = loadedUnitCounts.get(unitId) ?? PACK_STATS.byUnit[unitId] ?? 0;
   const custom = customQuestions.filter((q) => q.unitId === unitId).length;
   return { total: builtin + custom, custom };
 }
@@ -483,11 +492,7 @@ export function getSubjectBankCount(
   subject: SubjectId,
   customQuestions: readonly QuestionItem[] = []
 ): number {
-  let builtin = 0;
-  for (const unit of ALL_TEXTBOOK_UNITS) {
-    if (unit.subject !== subject) continue;
-    builtin += loadedUnitCounts.get(unit.id) ?? DEFAULT_QUESTIONS_PER_UNIT;
-  }
+  const builtin = PACK_STATS.bySubject[subject] ?? 0;
   return builtin + customQuestions.filter((q) => q.subject === subject).length;
 }
 
