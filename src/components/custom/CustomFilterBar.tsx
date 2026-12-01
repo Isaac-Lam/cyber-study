@@ -132,7 +132,7 @@ export const CustomFilterBar: React.FC<CustomFilterBarProps> = ({
       {/* 4-Column Taxonomy & Metadata Filters */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-rule-divider dark:border-dark-rule-divider">
         <label className="space-y-1.5">
-          <span className="inline-flex items-center gap-1 text-xs font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
+          <span className="flex items-center gap-1 text-xs font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
             <Filter className="h-3.5 w-3.5" strokeWidth={1.5} />
             按年级筛选
           </span>
@@ -201,7 +201,7 @@ export const CustomFilterBar: React.FC<CustomFilterBarProps> = ({
         </label>
 
         <label className="space-y-1.5">
-          <span className="inline-flex items-center gap-1 text-xs font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
+          <span className="flex items-center gap-1 text-xs font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
             <Tag className="h-3.5 w-3.5" strokeWidth={1.5} />
             按 K12 知识点筛选
           </span>
