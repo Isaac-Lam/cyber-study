@@ -62,6 +62,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个三角形的两个内角为 35° 和 65°，第三个内角及这个三角形的类型分别是什么？",
+        "answer": "80°，锐角三角形",
+        "explanation": {
+          "keyPointHint": "三角形三边关系、内角和与外角性质要结合图形分析。",
+          "stepByStep": "第三角 180° - 35° - 65° = 80°，三个角都小于 90°，是锐角三角形。",
+          "dailyExample": "搭建三角支架、测量屋顶角度，都会用到三角形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "70°，锐角三角形",
+          "80°，锐角三角形",
+          "80°，直角三角形",
+          "100°，钝角三角形"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "三角形的一个外角为 120°，与它不相邻的两个内角之和为多少，填“____”。",
+        "answer": "120",
+        "explanation": {
+          "keyPointHint": "三角形三边关系、内角和与外角性质要结合图形分析。",
+          "stepByStep": "三角形外角等于与它不相邻的两个内角之和，所以和为 120°。",
+          "dailyExample": "搭建三角支架、测量屋顶角度，都会用到三角形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "120"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两根长度分别为 5 和 9 的木棒，第三根木棒长度可以是下列哪一个？",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "三角形三边关系、内角和与外角性质要结合图形分析。",
+          "stepByStep": "第三边需满足 4 < x < 14，只有 6 符合。",
+          "dailyExample": "搭建三角支架、测量屋顶角度，都会用到三角形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "3",
+          "4",
+          "15",
+          "6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：三角形的一个外角大于任何一个与它不相邻的内角。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "三角形三边关系、内角和与外角性质要结合图形分析。",
+          "stepByStep": "外角等于不相邻两内角之和，因此大于其中任何一个。",
+          "dailyExample": "搭建三角支架、测量屋顶角度，都会用到三角形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=2-25",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-math-u2": [
@@ -122,6 +205,90 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "在△ABC 和△DEF 中，AB = DE，AC = DF，还需补充哪个条件才能用 SSS 判定全等？",
+        "answer": "BC = EF",
+        "explanation": {
+          "keyPointHint": "证明全等要找准对应边和对应角，SSS、SAS、ASA、AAS 各有条件。",
+          "stepByStep": "已有两组对应边相等，再补第三组边 BC = EF，即满足 SSS。",
+          "dailyExample": "检查两块模具是否完全一样，可以对应测量边和角。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "BC = EF",
+          "∠A = ∠D",
+          "∠B = ∠E",
+          "∠C = ∠F"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "在△ABC 和△DEF 中，AB = DE，∠A = ∠D，还需补充哪个条件才能用 SAS 判定全等，填“____”。",
+        "answer": "AC = DF",
+        "explanation": {
+          "keyPointHint": "证明全等要找准对应边和对应角，SSS、SAS、ASA、AAS 各有条件。",
+          "stepByStep": "AB、AC 夹着∠A，DE、DF 夹着∠D，补 AC = DF 即满足 SAS。",
+          "dailyExample": "检查两块模具是否完全一样，可以对应测量边和角。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "AC = DF",
+          "AC=DF"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两个全等三角形的面积分别为 S₁ 和 S₂，S₁ 与 S₂ 有什么关系？",
+        "answer": "S₁ = S₂",
+        "explanation": {
+          "keyPointHint": "证明全等要找准对应边和对应角，SSS、SAS、ASA、AAS 各有条件。",
+          "stepByStep": "全等三角形能够完全重合，所以面积相等。",
+          "dailyExample": "检查两块模具是否完全一样，可以对应测量边和角。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "S₁ > S₂",
+          "S₁ + S₂ = 0",
+          "S₁ = S₂",
+          "S₁ = 2S₂"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：两边及其中一边的对角分别相等，不一定能判定两个三角形全等。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "证明全等要找准对应边和对应角，SSS、SAS、ASA、AAS 各有条件。",
+          "stepByStep": "SSA 不能作为一般的三角形全等判定定理。",
+          "dailyExample": "检查两块模具是否完全一样，可以对应测量边和角。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=26-53",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-math-u3": [
@@ -182,6 +349,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "等腰三角形底边上的高把顶角分成两个 35° 的角，顶角是多少度？",
+        "answer": "70",
+        "explanation": {
+          "keyPointHint": "轴对称图形对应点连线被对称轴垂直平分，等腰三角形三线合一。",
+          "stepByStep": "顶角被高平分，所以顶角为 35° × 2 = 70°。",
+          "dailyExample": "剪纸、建筑对称设计都体现轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "35",
+          "55",
+          "140",
+          "70"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "点 A 与点 B 关于直线 l 对称，AB 与 l 有什么关系，填“____”。",
+        "answer": "AB被l垂直平分",
+        "explanation": {
+          "keyPointHint": "轴对称图形对应点连线被对称轴垂直平分，等腰三角形三线合一。",
+          "stepByStep": "轴对称对应点连线被对称轴垂直平分。",
+          "dailyExample": "剪纸、建筑对称设计都体现轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "AB被l垂直平分"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个等腰三角形顶角 50°，它的一个底角是多少度？",
+        "answer": "65",
+        "explanation": {
+          "keyPointHint": "轴对称图形对应点连线被对称轴垂直平分，等腰三角形三线合一。",
+          "stepByStep": "底角 = (180° - 50°) ÷ 2 = 65°。",
+          "dailyExample": "剪纸、建筑对称设计都体现轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "130",
+          "65",
+          "50",
+          "75"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：等腰三角形底边上的中线、高和顶角平分线互相重合。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "轴对称图形对应点连线被对称轴垂直平分，等腰三角形三线合一。",
+          "stepByStep": "这是等腰三角形的“三线合一”性质。",
+          "dailyExample": "剪纸、建筑对称设计都体现轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=54-79",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-math-u4": [
@@ -242,6 +492,105 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 a³ · a⁴，结果是多少？",
+        "answer": "a⁷",
+        "explanation": {
+          "keyPointHint": "幂的运算要分清指数，整式乘法可用公式简化，乘法公式不能记错中间项。",
+          "stepByStep": "同底数幂相乘，底数不变、指数相加，3 + 4 = 7。",
+          "dailyExample": "计算面积、批量计数时，平方差和完全平方公式很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "a¹",
+          "2a⁷",
+          "a⁷",
+          "a¹²"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "计算 (2x²)³，结果是多少，填“____”。",
+        "answer": "8x⁶",
+        "explanation": {
+          "keyPointHint": "幂的运算要分清指数，整式乘法可用公式简化，乘法公式不能记错中间项。",
+          "stepByStep": "系数 2³ = 8，指数 (x²)³ = x⁶，所以是 8x⁶。",
+          "dailyExample": "计算面积、批量计数时，平方差和完全平方公式很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "8x⁶"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "利用乘法公式计算 103 × 97，结果是多少，填“____”。",
+        "answer": "9991",
+        "explanation": {
+          "keyPointHint": "幂的运算要分清指数，整式乘法可用公式简化，乘法公式不能记错中间项。",
+          "stepByStep": "103 × 97 = (100 + 3)(100 - 3) = 10000 - 9 = 9991。",
+          "dailyExample": "计算面积、批量计数时，平方差和完全平方公式很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "9991"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "化简 (x + 3)² - x²，结果是多少，填“____”。",
+        "answer": "6x+9",
+        "explanation": {
+          "keyPointHint": "幂的运算要分清指数，整式乘法可用公式简化，乘法公式不能记错中间项。",
+          "stepByStep": "(x + 3)² = x² + 6x + 9，减去 x² 得 6x + 9。",
+          "dailyExample": "计算面积、批量计数时，平方差和完全平方公式很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "6x+9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算 (x - 2)(x + 2)，结果是多少，填“____”。",
+        "answer": "x²-4",
+        "explanation": {
+          "keyPointHint": "幂的运算要分清指数，整式乘法可用公式简化，乘法公式不能记错中间项。",
+          "stepByStep": "符合平方差公式，结果为 x² - 4。",
+          "dailyExample": "计算面积、批量计数时，平方差和完全平方公式很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=80-103",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "x²-4",
+          "x²−4"
+        ]
       }
     ],
     "g8-upper-math-u5": [
@@ -302,6 +651,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把 x² - 9 因式分解，结果是多少？",
+        "answer": "(x+3)(x-3)",
+        "explanation": {
+          "keyPointHint": "因式分解要分解到每个因式不能再分解为止，注意整体思想。",
+          "stepByStep": "x² - 9 = x² - 3²，符合平方差公式，得 (x + 3)(x - 3)。",
+          "dailyExample": "把多项式分解成因式乘积，可以简化计算和求值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "x(x-9)",
+          "(x+3)(x-3)",
+          "(x-3)²",
+          "(x+9)(x-9)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "把 x² + 6x + 9 因式分解，结果是多少，填“____”。",
+        "answer": "(x+3)²",
+        "explanation": {
+          "keyPointHint": "因式分解要分解到每个因式不能再分解为止，注意整体思想。",
+          "stepByStep": "x² + 6x + 9 = x² + 2·x·3 + 3² = (x + 3)²。",
+          "dailyExample": "把多项式分解成因式乘积，可以简化计算和求值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "(x+3)²"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 3x² - 12x 因式分解，结果是多少？",
+        "answer": "3x(x-4)",
+        "explanation": {
+          "keyPointHint": "因式分解要分解到每个因式不能再分解为止，注意整体思想。",
+          "stepByStep": "提取公因式 3x，得 3x(x - 4)。",
+          "dailyExample": "把多项式分解成因式乘积，可以简化计算和求值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "3(x²-4)",
+          "3x(x+4)",
+          "x(3x-12)",
+          "3x(x-4)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：把 x² + 4x + 4 分解为 (x + 2)² 属于公式法。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "因式分解要分解到每个因式不能再分解为止，注意整体思想。",
+          "stepByStep": "它符合完全平方公式 a² + 2ab + b²。",
+          "dailyExample": "把多项式分解成因式乘积，可以简化计算和求值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=104-119",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-math-u6": [
@@ -362,6 +794,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "当 x 取什么值时，分式 1/(x - 3) 无意义？",
+        "answer": "x = 3",
+        "explanation": {
+          "keyPointHint": "分式有意义要求分母不为 0，约分和通分要因式分解，解分式方程必须检验。",
+          "stepByStep": "分母为 0 时无意义，所以 x - 3 = 0，即 x = 3。",
+          "dailyExample": "计算单位成本、平均速度时，常会用到分式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "x = 3",
+          "x = 0",
+          "x = -3",
+          "x = 1"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "化简 (x² - 9)/(x - 3)，结果是多少？（x ≠ 3）____。",
+        "answer": "x+3",
+        "explanation": {
+          "keyPointHint": "分式有意义要求分母不为 0，约分和通分要因式分解，解分式方程必须检验。",
+          "stepByStep": "x² - 9 = (x + 3)(x - 3)，约去 x - 3 得 x + 3。",
+          "dailyExample": "计算单位成本、平均速度时，常会用到分式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "acceptedAnswers": [
+          "x+3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u6-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "解分式方程 2/(x - 1) = 3，并检验，x 等于多少？",
+        "answer": "5/3",
+        "explanation": {
+          "keyPointHint": "分式有意义要求分母不为 0，约分和通分要因式分解，解分式方程必须检验。",
+          "stepByStep": "2 = 3(x - 1)，得 x = 5/3；代入时分母 2/3 不为 0，是原方程的解。",
+          "dailyExample": "计算单位成本、平均速度时，常会用到分式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "1",
+          "-5/3",
+          "5/3",
+          "3/2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-upper-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：分式方程去分母后得到的整式方程的根，可能使原分母为 0，因此必须检验。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "分式有意义要求分母不为 0，约分和通分要因式分解，解分式方程必须检验。",
+          "stepByStep": "检验可以把根代入最简公分母，若为 0 则是增根。",
+          "dailyExample": "计算单位成本、平均速度时，常会用到分式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书数学八年级上册.pdf#page=120-146",
+        "freePepBookId": "1321001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-math-u1": [
@@ -422,6 +937,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "计算 √18 - √8，结果是多少？",
+        "answer": "√2",
+        "explanation": {
+          "keyPointHint": "二次根式加减要先把各根式化成最简二次根式，再合并同类根式。",
+          "stepByStep": "√18 = 3√2，√8 = 2√2，相减得 √2。",
+          "dailyExample": "计算正方形对角线、路线长度时，会遇到二次根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "√10",
+          "2√2",
+          "10",
+          "√2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算 2√3 × 3√2，结果是多少，填“____”。",
+        "answer": "6√6",
+        "explanation": {
+          "keyPointHint": "二次根式加减要先把各根式化成最简二次根式，再合并同类根式。",
+          "stepByStep": "系数相乘 2 × 3 = 6，根号内 3 × 2 = 6，得 6√6。",
+          "dailyExample": "计算正方形对角线、路线长度时，会遇到二次根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "6√6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "化简 √(3/4)，结果是多少？",
+        "answer": "√3/2",
+        "explanation": {
+          "keyPointHint": "二次根式加减要先把各根式化成最简二次根式，再合并同类根式。",
+          "stepByStep": "√(3/4) = √3/√4 = √3/2。",
+          "dailyExample": "计算正方形对角线、路线长度时，会遇到二次根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "2√3",
+          "√3/2",
+          "√3/4",
+          "3/2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：最简二次根式中，被开方数不能含有能开得尽方的因数。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "二次根式加减要先把各根式化成最简二次根式，再合并同类根式。",
+          "stepByStep": "例如 √12 = 2√3，还可以继续化简。",
+          "dailyExample": "计算正方形对角线、路线长度时，会遇到二次根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-math-u2": [
@@ -482,6 +1080,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "直角三角形两直角边为 6 和 8，斜边长多少？",
+        "answer": "10",
+        "explanation": {
+          "keyPointHint": "勾股定理只适用于直角三角形，已知两边求第三边要先判断斜边。",
+          "stepByStep": "c² = 6² + 8² = 100，所以 c = 10。",
+          "dailyExample": "测量操场对角线的最短长度时，可以构造直角三角形。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "12",
+          "14",
+          "10",
+          "7"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "直角三角形斜边 13，一条直角边 5，另一条直角边是多少，填“____”。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "勾股定理只适用于直角三角形，已知两边求第三边要先判断斜边。",
+          "stepByStep": "另一直角边² = 13² - 5² = 144，所以边长是 12。",
+          "dailyExample": "测量操场对角线的最短长度时，可以构造直角三角形。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个长方形长 9、宽 12，对角线长多少？",
+        "answer": "15",
+        "explanation": {
+          "keyPointHint": "勾股定理只适用于直角三角形，已知两边求第三边要先判断斜边。",
+          "stepByStep": "对角线² = 9² + 12² = 225，所以对角线长 15。",
+          "dailyExample": "测量操场对角线的最短长度时，可以构造直角三角形。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "15",
+          "13",
+          "21",
+          "√21"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：如果一个三角形两边的平方和等于第三边的平方，那么这个三角形是直角三角形。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "勾股定理只适用于直角三角形，已知两边求第三边要先判断斜边。",
+          "stepByStep": "这是勾股定理的逆定理。",
+          "dailyExample": "测量操场对角线的最短长度时，可以构造直角三角形。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=24-43",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-math-u3": [
@@ -542,6 +1223,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个八边形的内角和是多少度？",
+        "answer": "1080",
+        "explanation": {
+          "keyPointHint": "多边形内角和为 (n - 2)×180°，特殊四边形要抓住定义和性质。",
+          "stepByStep": "(8 - 2) × 180° = 1080°。",
+          "dailyExample": "设计地砖图案、估算多边形边框时，会用到多边形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "1440",
+          "1080",
+          "900",
+          "1260"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个平行四边形相邻两边为 7 和 9，周长是多少，填“____”。",
+        "answer": "32",
+        "explanation": {
+          "keyPointHint": "多边形内角和为 (n - 2)×180°，特殊四边形要抓住定义和性质。",
+          "stepByStep": "平行四边形对边相等，周长 = 2 × (7 + 9) = 32。",
+          "dailyExample": "设计地砖图案、估算多边形边框时，会用到多边形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "32"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个菱形两条对角线长 6 和 8，面积是多少？",
+        "answer": "24",
+        "explanation": {
+          "keyPointHint": "多边形内角和为 (n - 2)×180°，特殊四边形要抓住定义和性质。",
+          "stepByStep": "菱形面积 = 两条对角线乘积的一半，6 × 8 ÷ 2 = 24。",
+          "dailyExample": "设计地砖图案、估算多边形边框时，会用到多边形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "14",
+          "48",
+          "12",
+          "24"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：正方形既是矩形，也是菱形，因此具有两者的性质。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多边形内角和为 (n - 2)×180°，特殊四边形要抓住定义和性质。",
+          "stepByStep": "正方形四条边相等且四个角都是直角。",
+          "dailyExample": "设计地砖图案、估算多边形边框时，会用到多边形性质。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=44-75",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-math-u4": [
@@ -602,6 +1366,106 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "函数 y = 2x - 3 中，当 x = 4 时，y 等于多少？",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "函数要明确自变量取值范围，给定自变量求函数值就是代入计算。",
+          "stepByStep": "y = 2 × 4 - 3 = 5。",
+          "dailyExample": "出租车计费、水电用量计费都可用函数表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "5",
+          "3",
+          "7",
+          "11"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "某电影票每张 35 元，购买 x 张的总费用 y 元与 x 的函数关系是什么，填“____”。",
+        "answer": "y = 35x",
+        "explanation": {
+          "keyPointHint": "函数要明确自变量取值范围，给定自变量求函数值就是代入计算。",
+          "stepByStep": "每张 35 元，x 张共 35x 元，所以 y = 35x。",
+          "dailyExample": "出租车计费、水电用量计费都可用函数表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "y = 35x",
+          "y=35x"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u4-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "函数 y = √(x - 1) 的自变量取值范围是什么，填“____”。",
+        "answer": "x ≥ 1",
+        "explanation": {
+          "keyPointHint": "函数要明确自变量取值范围，给定自变量求函数值就是代入计算。",
+          "stepByStep": "根号内 x - 1 要非负，所以 x ≥ 1。",
+          "dailyExample": "出租车计费、水电用量计费都可用函数表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "x ≥ 1",
+          "x≥1"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u4-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "在关系式 s = 60t 中（t ≥ 0），当 t = 2.5 时，s 等于多少，填“____”。",
+        "answer": "150",
+        "explanation": {
+          "keyPointHint": "函数要明确自变量取值范围，给定自变量求函数值就是代入计算。",
+          "stepByStep": "s = 60 × 2.5 = 150。",
+          "dailyExample": "出租车计费、水电用量计费都可用函数表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "150"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u4-q005",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "函数 y = -3x + 2 中，当 x = -1 时，y 等于多少，填“____”。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "函数要明确自变量取值范围，给定自变量求函数值就是代入计算。",
+          "stepByStep": "y = -3 × (-1) + 2 = 5。",
+          "dailyExample": "出租车计费、水电用量计费都可用函数表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=76-91",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "5"
+        ]
       }
     ],
     "g8-lower-math-u5": [
@@ -662,6 +1526,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一次函数 y = -2x + 5 的图像经过哪一点？",
+        "answer": "(0，5)",
+        "explanation": {
+          "keyPointHint": "一次函数 y = kx + b 中，k 决定增减趋势，b 是与 y 轴交点的纵坐标。",
+          "stepByStep": "令 x = 0，得 y = 5，所以图像经过 (0，5)。",
+          "dailyExample": "比较两种套餐费用、分析车辆行程时，一次函数很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "(0，-2)",
+          "(5，0)",
+          "(2，5)",
+          "(0，5)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一次函数 y = 3x - 6 的图像与 x 轴交点的横坐标是多少，填“____”。",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "一次函数 y = kx + b 中，k 决定增减趋势，b 是与 y 轴交点的纵坐标。",
+          "stepByStep": "令 y = 0，3x - 6 = 0，解得 x = 2。",
+          "dailyExample": "比较两种套餐费用、分析车辆行程时，一次函数很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "当 k < 0、b > 0 时，直线 y = kx + b 不经过哪个象限？",
+        "answer": "第三象限",
+        "explanation": {
+          "keyPointHint": "一次函数 y = kx + b 中，k 决定增减趋势，b 是与 y 轴交点的纵坐标。",
+          "stepByStep": "直线从左到右下降，且与 y 轴正半轴相交，经过第一、二、四象限，不经过第三象限。",
+          "dailyExample": "比较两种套餐费用、分析车辆行程时，一次函数很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "第四象限",
+          "第三象限",
+          "第一象限",
+          "第二象限"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：一次函数 y = kx + b 中，若 k > 0，则 y 随 x 的增大而增大。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "一次函数 y = kx + b 中，k 决定增减趋势，b 是与 y 轴交点的纵坐标。",
+          "stepByStep": "k > 0 时直线从左到右上升。",
+          "dailyExample": "比较两种套餐费用、分析车辆行程时，一次函数很常用。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=92-119",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-math-u6": [
@@ -722,6 +1669,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "数据 2、4、6、8 的方差是多少？",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "平均数、中位数、众数从不同角度描述数据，方差越小波动越小。",
+          "stepByStep": "平均数为 5，方差为 [(2-5)²+(4-5)²+(6-5)²+(8-5)²]/4 = 20/4 = 5。",
+          "dailyExample": "比较两支队伍的成绩稳定性时，要同时看平均数和方差。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "20",
+          "√5",
+          "5",
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "甲、乙两队平均分相同，甲方差 2、乙方差 5，哪队成绩更稳定，填“____”。",
+        "answer": "甲队",
+        "explanation": {
+          "keyPointHint": "平均数、中位数、众数从不同角度描述数据，方差越小波动越小。",
+          "stepByStep": "方差越小，数据波动越小，所以甲队更稳定。",
+          "dailyExample": "比较两支队伍的成绩稳定性时，要同时看平均数和方差。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "acceptedAnswers": [
+          "甲队"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "数据 1、2、3、4、100 的中位数是多少？",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "平均数、中位数、众数从不同角度描述数据，方差越小波动越小。",
+          "stepByStep": "数据已排序，位于中间的是 3，所以中位数为 3。",
+          "dailyExample": "比较两支队伍的成绩稳定性时，要同时看平均数和方差。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "22"
+        ]
+      },
+      {
+        "id": "original-batch-math-g8-lower-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：一组数据中，极大值可能会使平均数偏离多数数据的集中水平，而中位数通常不受其明显影响。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "平均数、中位数、众数从不同角度描述数据，方差越小波动越小。",
+          "stepByStep": "中位数只由排序后中间位置决定，平均数会受每个数据大小影响。",
+          "dailyExample": "比较两支队伍的成绩稳定性时，要同时看平均数和方差。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 数学 八年级下册.pdf#page=120-142",
+        "freePepBookId": "1321001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

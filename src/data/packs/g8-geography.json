@@ -62,6 +62,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国位于世界七大洲中的？",
+        "answer": "A. 亚洲东部",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国位置。",
+          "stepByStep": "我国位于亚洲东部、太平洋西岸，是一个海陆兼备的国家。",
+          "dailyExample": "从地图上可看到我国东临太平洋。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 亚洲东部",
+          "B. 欧洲东部",
+          "C. 非洲东部",
+          "D. 北美洲西部"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国陆地领土面积约为？",
+        "answer": "D. 960万平方千米",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国疆域。",
+          "stepByStep": "我国陆地领土面积约960万平方千米，居世界前列。",
+          "dailyExample": "我国疆域辽阔，跨多个温度带和干湿地区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 300万平方千米",
+          "B. 1700万平方千米",
+          "C. 560万平方千米",
+          "D. 960万平方千米"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国人口分布的基本特点是？",
+        "answer": "C. 东多西少",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国人口。",
+          "stepByStep": "东部自然条件和经济条件较好，人口稠密。",
+          "dailyExample": "东部城市交通、就业机会相对较多。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 均匀分布",
+          "B. 只分布在沿海",
+          "C. 东多西少",
+          "D. 西多东少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国共有多少个民族？",
+        "answer": "B. 56个",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国民族。",
+          "stepByStep": "我国由56个民族组成，汉族人口最多。",
+          "dailyExample": "我国许多民族保留着独特服饰、建筑和节庆。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 36个",
+          "B. 56个",
+          "C. 46个",
+          "D. 66个"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国民族分布的基本格局是？",
+        "answer": "A. 大杂居、小聚居、交错居住",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国民族分布。",
+          "stepByStep": "各民族相互交错居住，形成你中有我、我中有你的格局。",
+          "dailyExample": "城市社区中常能看到不同民族居民共同生活。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 大杂居、小聚居、交错居住",
+          "B. 完全集中居住",
+          "C. 各民族互不往来",
+          "D. 只分布在边境"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国大陆海岸线大致起讫点所在的省级行政区是？",
+        "answer": "D. 辽宁和广西",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国疆域。",
+          "stepByStep": "我国大陆海岸线北起辽宁鸭绿江口，南至广西北仑河口。",
+          "dailyExample": "沿海省份港口众多，海运便利。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 黑龙江和云南",
+          "B. 新疆和西藏",
+          "C. 吉林和广东",
+          "D. 辽宁和广西"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q007",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国纬度位置大部分位于？",
+        "answer": "C. 北温带，小部分在热带",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国纬度位置。",
+          "stepByStep": "我国没有寒带，北回归线穿过南部。",
+          "dailyExample": "海南岛南部可见热带风光，东北冬季寒冷。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 全部位于寒带",
+          "B. 大部分位于南温带",
+          "C. 北温带，小部分在热带",
+          "D. 全部位于热带"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国内海之一是？",
+        "answer": "B. 渤海",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国海域。",
+          "stepByStep": "渤海被辽东半岛和山东半岛环抱，是我国内海。",
+          "dailyExample": "渤海沿岸有天津、秦皇岛等重要港口。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 南海",
+          "B. 渤海",
+          "C. 东海",
+          "D. 黄海"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "与我国既是陆上邻国又隔海相望的国家组合是？",
+        "answer": "A. 朝鲜和越南",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国邻国。",
+          "stepByStep": "朝鲜和越南与我国陆地相邻，也隔海相望。",
+          "dailyExample": "学习邻国位置时，要把陆界和海界结合起来。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 朝鲜和越南",
+          "B. 蒙古和日本",
+          "C. 俄罗斯和韩国",
+          "D. 印度和老挝"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国台湾岛东临？",
+        "answer": "D. 太平洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国海域。",
+          "stepByStep": "台湾岛东临太平洋，西隔台湾海峡与福建省相望。",
+          "dailyExample": "台湾岛山脉直逼东岸，平原多在西部。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 渤海",
+          "B. 黄海",
+          "C. 东海",
+          "D. 太平洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国的首都是____。",
+        "answer": "北京",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国首都。",
+          "stepByStep": "北京是全国政治中心、文化中心和国际交往中心。",
+          "dailyExample": "北京有故宫、天坛等历史文化遗存。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "北京",
+          "北京市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国陆地领土面积约____万平方千米。",
+        "answer": "960",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国疆域。",
+          "stepByStep": "我国陆地领土面积约960万平方千米。",
+          "dailyExample": "辽阔疆域使各地自然景观差异明显。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "960",
+          "九百六十"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q013",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国人口分布的基本特点是东____西少。",
+        "answer": "多",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国人口。",
+          "stepByStep": "东部人口多，西部人口少。",
+          "dailyExample": "东部沿海城市人口密集，西部高原山地人口稀疏。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "多",
+          "东多西少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国共有56个民族。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国民族。",
+          "stepByStep": "我国由56个民族组成，汉族人口最多。",
+          "dailyExample": "了解不同民族文化有助于增强民族团结。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q015",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国民族分布具有“大杂居、小____、交错居住”的特点。",
+        "answer": "聚居",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国民族分布。",
+          "stepByStep": "民族分布既相对集中又相互交错。",
+          "dailyExample": "在民族地区旅行时，应尊重当地风俗习惯。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "聚居",
+          "小聚居"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国大陆海岸线北起辽宁省鸭绿江口，南至广西____河口。",
+        "answer": "北仑",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国疆域。",
+          "stepByStep": "我国大陆海岸线北起辽宁鸭绿江口，南至广西北仑河口。",
+          "dailyExample": "广西沿海有北海、防城港等港口。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "北仑",
+          "北仑河口"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国最大的岛屿是____岛。",
+        "answer": "台湾",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国岛屿。",
+          "stepByStep": "台湾岛面积约3.6万平方千米，是我国第一大岛。",
+          "dailyExample": "台湾岛森林和农产品资源丰富。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "台湾",
+          "台湾岛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国最南的省级行政区是____省。",
+        "answer": "海南",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国疆域。",
+          "stepByStep": "海南省管辖西沙、中沙、南沙群岛及海南岛。",
+          "dailyExample": "海南岛热带农业和旅游业发达。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "海南",
+          "海南省"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国位于亚洲东部、太平洋西岸。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国位置。",
+          "stepByStep": "我国是一个海陆兼备的国家。",
+          "dailyExample": "东部沿海有利于发展海洋运输和对外贸易。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国人口分布东多西少。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国人口。",
+          "stepByStep": "东部自然和经济条件较好，人口较稠密。",
+          "dailyExample": "黑河至腾冲一线可反映我国人口分布大势。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国各民族分布具有“大杂居、小聚居、交错居住”的特点。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国民族分布。",
+          "stepByStep": "各民族相互交错居住，共同发展。",
+          "dailyExample": "尊重不同民族风俗是公民应有的素养。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国全部位于北温带，没有热带地区。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国纬度位置。",
+          "stepByStep": "北回归线穿过我国南部，我国小部分位于热带。",
+          "dailyExample": "海南岛和雷州半岛具有热带气候特征。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u1-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国陆地领土面积约960万平方千米。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国疆域。",
+          "stepByStep": "我国陆地面积居世界前列。",
+          "dailyExample": "辽阔疆域为多样自然资源和景观提供了条件。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=2-21",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-geography-u2": [
@@ -122,6 +602,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国地势的总体特征是？",
+        "answer": "A. 西高东低，呈阶梯状分布",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地形地势。",
+          "stepByStep": "我国地势分三级阶梯，总体向西升高。",
+          "dailyExample": "大河多自西向东流入太平洋。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 西高东低，呈阶梯状分布",
+          "B. 东高西低",
+          "C. 南高北低",
+          "D. 四周高中间低"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国地势第一级阶梯的主体是？",
+        "answer": "D. 青藏高原",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地形。",
+          "stepByStep": "第一级阶梯以青藏高原为主体，平均海拔4000米以上。",
+          "dailyExample": "青藏高原被称为“世界屋脊”。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 东北平原",
+          "B. 华北平原",
+          "C. 东南丘陵",
+          "D. 青藏高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国地势第二、三级阶梯的分界线是？",
+        "answer": "C. 大兴安岭—太行山—巫山—雪峰山",
+        "explanation": {
+          "keyPointHint": "本题重点考查阶梯分界。",
+          "stepByStep": "这条线也是我国第二级与第三级阶梯的分界。",
+          "dailyExample": "沿此线以西多高原盆地，以东多平原丘陵。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 秦岭—淮河",
+          "B. 大兴安岭—阴山—贺兰山",
+          "C. 大兴安岭—太行山—巫山—雪峰山",
+          "D. 昆仑山—祁连山—横断山"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国面积最大的盆地是？",
+        "answer": "B. 塔里木盆地",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地形。",
+          "stepByStep": "塔里木盆地位于新疆南部，是我国面积最大的盆地。",
+          "dailyExample": "塔里木盆地气候干旱，沙漠广布。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 准噶尔盆地",
+          "B. 塔里木盆地",
+          "C. 四川盆地",
+          "D. 柴达木盆地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国最大的平原是？",
+        "answer": "A. 东北平原",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地形。",
+          "stepByStep": "东北平原面积约35万平方千米，是我国最大平原。",
+          "dailyExample": "东北平原黑土广布，是重要商品粮基地。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 东北平原",
+          "B. 华北平原",
+          "C. 长江中下游平原",
+          "D. 宁夏平原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国最长的河流是？",
+        "answer": "D. 长江",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国河流。",
+          "stepByStep": "长江全长约6300千米，是我国第一长河。",
+          "dailyExample": "长江航运价值高，被称为“黄金水道”。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 黄河",
+          "B. 珠江",
+          "C. 黑龙江",
+          "D. 长江"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "黄河泥沙含量大的主要原因是？",
+        "answer": "C. 中游流经水土流失严重的黄土高原",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄河。",
+          "stepByStep": "黄土高原土质疏松、植被破坏后水土流失严重。",
+          "dailyExample": "治理黄河需要在中游保持水土。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 上游冰川广布",
+          "B. 河口三角洲人口少",
+          "C. 中游流经水土流失严重的黄土高原",
+          "D. 下游结冰期长"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国气候的主要特征是？",
+        "answer": "B. 气候复杂多样，季风气候显著",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国气候。",
+          "stepByStep": "我国跨多个温度带和干湿地区，东部季风显著。",
+          "dailyExample": "我国南方热带、北方温带，东西部干湿差异也大。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 只有一个温度带",
+          "B. 气候复杂多样，季风气候显著",
+          "C. 全年高温",
+          "D. 全年干燥"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国年降水量空间分布的总趋势是？",
+        "answer": "A. 从东南沿海向西北内陆递减",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国降水。",
+          "stepByStep": "夏季风和海陆位置使东南沿海水汽充足，内陆递减。",
+          "dailyExample": "东南沿海茶园广布，西北干旱区以草原荒漠为主。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 从东南沿海向西北内陆递减",
+          "B. 从西北向东南递减",
+          "C. 各地完全相等",
+          "D. 从北向南递减"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "秦岭—淮河一线大致与哪条年等降水量线吻合？",
+        "answer": "D. 800毫米年等降水量线",
+        "explanation": {
+          "keyPointHint": "本题重点考查秦岭—淮河。",
+          "stepByStep": "秦岭—淮河一线大致与1月0℃等温线和800毫米年等降水量线吻合。",
+          "dailyExample": "它也是我国南北方重要地理分界。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 200毫米",
+          "B. 50毫米",
+          "C. 1600毫米",
+          "D. 800毫米年等降水量线"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国地势西____东低，呈三级阶梯状分布。",
+        "answer": "高",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地势。",
+          "stepByStep": "我国地势总体西高东低。",
+          "dailyExample": "大河东流与这一地势特征有关。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "高",
+          "西高东低"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国地势第一级阶梯的主体是____高原。",
+        "answer": "青藏",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地形。",
+          "stepByStep": "青藏高原平均海拔高，是许多大河发源地。",
+          "dailyExample": "去青藏高原旅游要注意高原反应。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "青藏",
+          "青藏高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国面积最大的盆地是____盆地。",
+        "answer": "塔里木",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地形。",
+          "stepByStep": "塔里木盆地位于新疆南部，是我国最大盆地。",
+          "dailyExample": "塔里木河是我国最长的内流河。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "塔里木",
+          "塔里木盆地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国最长的河流是长江。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国河流。",
+          "stepByStep": "长江全长约6300千米，是我国第一长河。",
+          "dailyExample": "长江沿岸港口和城市众多。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "秦岭—淮河一线大致与1月____℃等温线吻合。",
+        "answer": "0",
+        "explanation": {
+          "keyPointHint": "本题重点考查秦岭—淮河。",
+          "stepByStep": "该线是我国1月0℃等温线经过的重要地区。",
+          "dailyExample": "秦岭—淮河以北河流冬季一般结冰。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "0",
+          "零"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "秦岭—淮河一线大致与____毫米年等降水量线吻合。",
+        "answer": "800",
+        "explanation": {
+          "keyPointHint": "本题重点考查秦岭—淮河。",
+          "stepByStep": "该线以南年降水量一般多于800毫米。",
+          "dailyExample": "水田农业与这一降水条件密切相关。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "800",
+          "八百"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国降水空间分布大致从____沿海向西北内陆递减。",
+        "answer": "东南",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国降水。",
+          "stepByStep": "距海远近和夏季风影响使降水东南多、西北少。",
+          "dailyExample": "东部湿润，西部干旱，植被类型随之变化。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "东南",
+          "东南沿海"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "黄河中游流经____高原，水土流失严重。",
+        "answer": "黄土",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄河。",
+          "stepByStep": "黄土高原土质疏松，夏季多暴雨，侵蚀强烈。",
+          "dailyExample": "植树种草、修梯田可减少黄河泥沙。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "黄土",
+          "黄土高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国地势西高东低，呈阶梯状分布。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国地势。",
+          "stepByStep": "我国地势可分三级阶梯，总体向西升高。",
+          "dailyExample": "长江、黄河等大河多自西向东流。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "长江是我国第一长河，航运价值高。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查长江。",
+          "stepByStep": "长江水量大、河道条件好，沿岸经济发达。",
+          "dailyExample": "“黄金水道”体现了长江的航运价值。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "黄河泥沙含量大，与中游流经黄土高原有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄河。",
+          "stepByStep": "黄土高原水土流失严重，大量泥沙进入黄河。",
+          "dailyExample": "治理黄河关键是中游水土保持。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国年降水量从东南沿海向西北内陆递减。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国降水。",
+          "stepByStep": "海陆位置和夏季风影响使降水东南多、西北少。",
+          "dailyExample": "我国东部以森林为主，西北多草原荒漠。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u2-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "秦岭—淮河一线是我国东部重要地理分界线。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查秦岭—淮河。",
+          "stepByStep": "它在气温、降水、植被和农业等方面差异明显。",
+          "dailyExample": "该线以北以旱地为主，以南以水田为主。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=22-49",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-geography-u3": [
@@ -182,6 +1142,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国土地资源的基本国情是？",
+        "answer": "A. 总量丰富，人均占有量少",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国土地资源。",
+          "stepByStep": "我国土地总面积大，但人口多，人均耕地较少。",
+          "dailyExample": "节约用地、保护耕地十分重要。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 总量丰富，人均占有量少",
+          "B. 人均占有量最多",
+          "C. 各种土地都稀缺",
+          "D. 土地资源无限"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国耕地主要分布在？",
+        "answer": "D. 东部季风区的平原和丘陵",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国耕地。",
+          "stepByStep": "东部水热条件较好，地形较平坦，适合耕作。",
+          "dailyExample": "东北平原、华北平原、长江中下游平原是重要耕地区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 西部高山高原",
+          "B. 西北荒漠",
+          "C. 南极洲",
+          "D. 东部季风区的平原和丘陵"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国水资源空间分布特点是？",
+        "answer": "C. 南多北少，东多西少",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国水资源。",
+          "stepByStep": "受降水和河流分布影响，我国水资源东南多、西北少。",
+          "dailyExample": "华北地区缺水，与降水较少、用水需求大有关。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 各地均匀",
+          "B. 西多东少",
+          "C. 南多北少，东多西少",
+          "D. 北多南少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "解决我国水资源空间分布不均的主要措施是？",
+        "answer": "B. 跨流域调水",
+        "explanation": {
+          "keyPointHint": "本题重点考查水资源调配。",
+          "stepByStep": "跨流域调水可把水资源较丰富地区的水调往缺水地区。",
+          "dailyExample": "南水北调工程是跨流域调水的代表。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 开采地下水",
+          "B. 跨流域调水",
+          "C. 海水养殖",
+          "D. 围湖造田"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国水能资源主要分布在？",
+        "answer": "A. 河流上游，落差较大的地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国水能。",
+          "stepByStep": "上游河段落差大、水流急，水能资源丰富。",
+          "dailyExample": "长江上游、黄河上游建有大型水电站。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 河流上游，落差较大的地区",
+          "B. 下游平原",
+          "C. 河口三角洲",
+          "D. 沙漠地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国煤炭资源分布较广，其中煤炭工业基础较好的地区是？",
+        "answer": "D. 山西和内蒙古等地",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国矿产。",
+          "stepByStep": "山西、内蒙古、陕西等地煤炭资源丰富。",
+          "dailyExample": "煤炭可用于发电、钢铁和化工，但也会造成污染。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 台湾岛",
+          "B. 海南岛",
+          "C. 青藏高原腹地",
+          "D. 山西和内蒙古等地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q007",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国石油资源主要分布在？",
+        "answer": "C. 东北、华北、西北及海域",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国矿产。",
+          "stepByStep": "大庆、胜利等油田及塔里木盆地、海上油田较重要。",
+          "dailyExample": "石油是交通运输和化工的重要原料。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 只在东北平原",
+          "B. 只在青藏高原",
+          "C. 东北、华北、西北及海域",
+          "D. 只在西南山区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国海洋资源中，属于海洋生物资源的是？",
+        "answer": "B. 鱼类、虾蟹和藻类",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国海洋资源。",
+          "stepByStep": "海洋生物、矿产、化学和能源等共同构成海洋资源。",
+          "dailyExample": "海水养殖是沿海地区重要产业。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 海盐",
+          "B. 鱼类、虾蟹和藻类",
+          "C. 石油",
+          "D. 天然气"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列属于可再生资源的是？",
+        "answer": "A. 太阳能",
+        "explanation": {
+          "keyPointHint": "本题重点考查资源分类。",
+          "stepByStep": "太阳能可以在较短时间内在自然界不断更新。",
+          "dailyExample": "屋顶光伏板可利用太阳能发电。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 太阳能",
+          "B. 煤炭",
+          "C. 石油",
+          "D. 天然气"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "保护耕地最合理的做法是？",
+        "answer": "D. 节约集约用地，严格控制乱占耕地",
+        "explanation": {
+          "keyPointHint": "本题重点考查耕地保护。",
+          "stepByStep": "我国人多地少，必须守住耕地保护红线。",
+          "dailyExample": "家庭和学校节约粮食也能间接减少耕地压力。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 大量围湖造田",
+          "B. 在陡坡开荒",
+          "C. 随意建设工业园区",
+          "D. 节约集约用地，严格控制乱占耕地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国土地资源的基本国情是总量丰富、人均占有量____。",
+        "answer": "少",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国土地资源。",
+          "stepByStep": "我国人口多，人均土地资源较少。",
+          "dailyExample": "吃饭问题使耕地保护尤为重要。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "少",
+          "不足"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q012",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国水资源空间分布具有南____北少的特点。",
+        "answer": "多",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国水资源。",
+          "stepByStep": "我国水资源南多北少、东多西少。",
+          "dailyExample": "北方一些城市需要调水缓解缺水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "多",
+          "南多北少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q013",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "解决水资源空间分布不均的主要措施是____调水。",
+        "answer": "跨流域",
+        "explanation": {
+          "keyPointHint": "本题重点考查水资源调配。",
+          "stepByStep": "跨流域调水可协调地区间水资源分布。",
+          "dailyExample": "南水北调工程就是典型跨流域调水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "跨流域",
+          "跨流域"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q014",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国水能资源主要集中在河流____、落差较大的地区。",
+        "answer": "上游",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国水能。",
+          "stepByStep": "上游河段落差大，水流急，水能丰富。",
+          "dailyExample": "三峡电站位于长江上游河段。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "上游",
+          "中上游"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q015",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国西部一些河流水能资源丰富，主要因为____大。",
+        "answer": "落差",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国水能。",
+          "stepByStep": "地势起伏大、河段落差大，水能资源丰富。",
+          "dailyExample": "建设水电站要综合考虑生态和移民问题。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "落差",
+          "河流落差"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "海洋生物资源包括鱼类、虾蟹和____等。",
+        "answer": "藻类",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国海洋资源。",
+          "stepByStep": "海洋生物是可再生资源，但需合理捕捞和养殖。",
+          "dailyExample": "休渔期有利于渔业资源恢复。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "藻类",
+          "海藻"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q017",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "太阳能、风能和水能属于可再生资源。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查资源分类。",
+          "stepByStep": "这些能源可以在自然界不断更新或循环。",
+          "dailyExample": "使用清洁能源可以减少污染。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q018",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "煤炭、石油、天然气等形成周期很长，属于____资源。",
+        "answer": "非可再生",
+        "explanation": {
+          "keyPointHint": "本题重点考查资源分类。",
+          "stepByStep": "非可再生资源用一点少一点，应节约利用。",
+          "dailyExample": "随手关灯可以间接减少能源消耗。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "非可再生",
+          "不可再生"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国土地资源总量丰富，但人均占有量少。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国土地资源。",
+          "stepByStep": "我国人口多，人均耕地不足世界平均水平。",
+          "dailyExample": "节约粮食和节约用地都能保护土地资源。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q020",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "跨流域调水是解决我国水资源空间分布不均的重要措施。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查水资源调配。",
+          "stepByStep": "调水工程可协调地区间水资源供需。",
+          "dailyExample": "南水北调缓解了北方部分地区缺水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "过度放牧和滥垦草地容易导致土地荒漠化。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查土地退化。",
+          "stepByStep": "不合理土地利用会破坏植被和土壤。",
+          "dailyExample": "草原地区需要控制载畜量、轮牧休牧。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "海洋资源可以无限开发，不需要保护。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查海洋资源保护。",
+          "stepByStep": "过度捕捞和污染会破坏海洋生态。",
+          "dailyExample": "伏季休渔有助于渔业资源恢复。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u3-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "煤炭、石油和天然气属于可再生资源。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查资源分类。",
+          "stepByStep": "它们形成周期极长，属于非可再生资源。",
+          "dailyExample": "节约能源可以减少非可再生资源消耗。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=50-71",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-geography-u4": [
@@ -242,6 +1682,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国农业发展的基本特点是？",
+        "answer": "A. 东部种植业发达，西部畜牧业发达",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "自然条件和农业历史使我国农业地域差异明显。",
+          "dailyExample": "东部平原多粮棉，西部草原多畜牧。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 东部种植业发达，西部畜牧业发达",
+          "B. 全国都以渔业为主",
+          "C. 农业只分布在城市",
+          "D. 各地种植相同作物"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国南方地区最主要的粮食作物是？",
+        "answer": "D. 水稻",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "南方水热充足，适合水稻种植。",
+          "dailyExample": "长江中下游平原是重要水稻产区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 小麦",
+          "B. 青稞",
+          "C. 甜菜",
+          "D. 水稻"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国北方地区最主要的粮食作物是？",
+        "answer": "C. 小麦",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "北方降水较少、冬季较冷，适合小麦等旱作作物。",
+          "dailyExample": "华北平原是我国重要小麦产区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 甘蔗",
+          "B. 橡胶",
+          "C. 小麦",
+          "D. 水稻"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国工业布局的总体特点是？",
+        "answer": "B. 沿海、沿江、沿铁路线分布较集中",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国工业。",
+          "stepByStep": "交通、资源、市场和工业基础影响工业布局。",
+          "dailyExample": "长江沿岸和东部沿海工业城市密集。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 只分布在农村",
+          "B. 沿海、沿江、沿铁路线分布较集中",
+          "C. 只分布在高原",
+          "D. 均匀分布在全国每个角落"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "高新技术产业布局主要依赖于？",
+        "answer": "A. 科技、人才和交通信息条件",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国高新技术。",
+          "stepByStep": "高新技术产业对知识、技术和信息要求高。",
+          "dailyExample": "中关村、深圳等是重要高新技术产业中心。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 科技、人才和交通信息条件",
+          "B. 只依赖煤炭储量",
+          "C. 只依赖土地面积",
+          "D. 只依赖降水量"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国最重要的运输方式之一是？",
+        "answer": "D. 铁路运输",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国交通运输。",
+          "stepByStep": "铁路运量大、距离长，适合大宗货物和旅客运输。",
+          "dailyExample": "京广、京沪等铁路干线连接重要城市。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 骆驼运输",
+          "B. 人力车运输",
+          "C. 航空运输唯一",
+          "D. 铁路运输"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国高速公路运输的主要优点是？",
+        "answer": "C. 速度快、机动灵活",
+        "explanation": {
+          "keyPointHint": "本题重点考查现代交通运输。",
+          "stepByStep": "公路运输门到门、灵活，适合中短途运输。",
+          "dailyExample": "快递和鲜活农产品常利用高速公路快速运输。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 只适合运输天然气",
+          "B. 完全不占土地",
+          "C. 速度快、机动灵活",
+          "D. 运量最大且价格最低"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国长江沿岸重要的钢铁工业中心是？",
+        "answer": "B. 上海",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国工业。",
+          "stepByStep": "上海市场、交通和技术条件优越，钢铁工业发达。",
+          "dailyExample": "宝钢利用进口铁矿石和便利港口发展钢铁工业。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 西宁",
+          "B. 上海",
+          "C. 乌鲁木齐",
+          "D. 拉萨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "管道运输最适合运送？",
+        "answer": "A. 石油和天然气",
+        "explanation": {
+          "keyPointHint": "本题重点考查交通运输选择。",
+          "stepByStep": "管道连续性强，适合运输气体和液体。",
+          "dailyExample": "西气东输工程通过管道输送天然气。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 石油和天然气",
+          "B. 旅客",
+          "C. 鲜奶",
+          "D. 家具"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "发展旅游业对区域经济的积极影响是？",
+        "answer": "D. 带动相关产业和就业",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国服务业。",
+          "stepByStep": "旅游业可带动餐饮、住宿、交通和手工业。",
+          "dailyExample": "乡村旅游能增加当地居民收入。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 必然破坏所有环境",
+          "B. 完全没有经济收益",
+          "C. 使交通不再重要",
+          "D. 带动相关产业和就业"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "农业是国民经济的____。",
+        "answer": "基础",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "农业为工业和生活提供原料、粮食等。",
+          "dailyExample": "稳定农业生产关系粮食安全。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "基础",
+          "基础产业"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q012",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国南方地区主要粮食作物是____。",
+        "answer": "水稻",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "南方水热条件适合水稻生长。",
+          "dailyExample": "东北也有一些地区利用水源和夏季热量种水稻。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "水稻",
+          "稻谷"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q013",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "我国北方地区主要粮食作物是小麦。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "北方旱地农业以小麦等为主。",
+          "dailyExample": "面粉和面食加工与小麦生产密切相关。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国工业分布较集中于____、沿江和沿铁路线地区。",
+        "answer": "沿海",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国工业。",
+          "stepByStep": "沿海港口和交通条件有利于工业发展。",
+          "dailyExample": "长江沿岸有上海、武汉、重庆等工业城市。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "沿海",
+          "沿海地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q015",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "高新技术产业发展主要依靠科技、____和交通信息条件。",
+        "answer": "人才",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国高新技术。",
+          "stepByStep": "人才是技术创新的重要支撑。",
+          "dailyExample": "高校和科研机构附近常形成高新产业园区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "人才",
+          "科技人才"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "京沪高速铁路连接北京和____。",
+        "answer": "上海",
+        "explanation": {
+          "keyPointHint": "本题重点考查高速铁路。",
+          "stepByStep": "京沪高铁连接京津冀和长三角。",
+          "dailyExample": "高铁促进商务、旅游和通勤往来。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "上海",
+          "上海市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "管道运输适合运输石油、天然气等____和气体物质。",
+        "answer": "液体",
+        "explanation": {
+          "keyPointHint": "本题重点考查交通运输选择。",
+          "stepByStep": "管道运输连续性强，适合流体物质。",
+          "dailyExample": "天然气管道把西部能源输送到东部。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "液体",
+          "液态物质"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "现代交通运输方式包括铁路、公路、水运、航空和____。",
+        "answer": "管道",
+        "explanation": {
+          "keyPointHint": "本题重点考查交通运输方式。",
+          "stepByStep": "不同运输方式各有优缺点，应合理组合。",
+          "dailyExample": "电商物流常综合使用公路和航空运输。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "管道",
+          "管道运输"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "农业是国民经济的基础。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "农业提供粮食和工业原料，是发展的基础。",
+          "dailyExample": "高标准农田建设有助于稳定粮食生产。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国南方以水田为主，北方以旱地为主。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国农业。",
+          "stepByStep": "降水和热量差异形成不同耕作方式。",
+          "dailyExample": "南方稻田与北方麦田是典型景观差异。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "高新技术产业主要依靠科技、人才和信息条件。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国高新技术。",
+          "stepByStep": "创新和人才是高新技术产业的核心。",
+          "dailyExample": "科技园区通常靠近高校和科研机构。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "交通运输方式越先进，越应该完全放弃其他运输方式。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查交通运输选择。",
+          "stepByStep": "不同运输方式各有适用场景，应合理组合。",
+          "dailyExample": "高铁适合客运，水运仍适合大宗货物。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u4-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "发展旅游业可以带动就业和相关产业发展。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国服务业。",
+          "stepByStep": "旅游消费能促进餐饮、住宿、交通等行业。",
+          "dailyExample": "景区周边民宿和土特产销售常受益于旅游。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=72-95",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-geography-u5": [
@@ -302,6 +2222,488 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国常见的自然灾害中，属于气象灾害的是？",
+        "answer": "A. 台风",
+        "explanation": {
+          "keyPointHint": "本题重点考查气象与地质灾害。",
+          "stepByStep": "气象灾害包括台风、暴雨、洪涝、干旱等，地震属于地质灾害。",
+          "dailyExample": "台风来临前要关注气象预警并固定阳台物品。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 台风",
+          "B. 地震",
+          "C. 火山喷发",
+          "D. 泥石流"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地震发生时，在教室中较安全的做法是？",
+        "answer": "D. 迅速躲在坚固课桌下，保护头部",
+        "explanation": {
+          "keyPointHint": "本题重点考查地震避险。",
+          "stepByStep": "应就近躲避，震动减弱后按疏散路线有序撤离。",
+          "dailyExample": "学校地震演练就是为培养正确避险习惯。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 乘坐电梯下楼",
+          "B. 站在窗边观看",
+          "C. 慌乱冲向楼梯",
+          "D. 迅速躲在坚固课桌下，保护头部"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "洪涝灾害发生后，下列做法正确的是？",
+        "answer": "C. 迅速转移到安全高处并呼救",
+        "explanation": {
+          "keyPointHint": "本题重点考查洪涝避险。",
+          "stepByStep": "洪水中应远离低洼地带和带电设施，及时转移。",
+          "dailyExample": "暴雨期间不要冒险穿越积水路段。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 触碰漏电设备",
+          "B. 在河道边围观",
+          "C. 迅速转移到安全高处并呼救",
+          "D. 涉水进入地下车库"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "台风对我国影响最大的地区是？",
+        "answer": "B. 东南沿海",
+        "explanation": {
+          "keyPointHint": "本题重点考查台风灾害。",
+          "stepByStep": "台风从低纬海洋登陆，东南沿海首当其冲。",
+          "dailyExample": "沿海城市会加固门窗、船只回港避风。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 东北深山",
+          "B. 东南沿海",
+          "C. 西北内陆",
+          "D. 青藏高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "沙尘暴天气对日常生活的影响是？",
+        "answer": "A. 能见度降低，需防护呼吸道",
+        "explanation": {
+          "keyPointHint": "本题重点考查沙尘天气。",
+          "stepByStep": "沙尘悬浮空中降低能见度，并影响空气质量。",
+          "dailyExample": "沙尘天外出可佩戴口罩、护目镜。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 能见度降低，需防护呼吸道",
+          "B. 空气湿度必然升高",
+          "C. 昼夜消失",
+          "D. 河流全部结冰"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列行为有利于防治土地荒漠化的是？",
+        "answer": "D. 退耕还林还草，合理放牧",
+        "explanation": {
+          "keyPointHint": "本题重点考查生态保护。",
+          "stepByStep": "恢复植被、控制载畜量可固定土壤、减缓荒漠化。",
+          "dailyExample": "草原轮牧能让草场有时间恢复。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 过度樵采",
+          "B. 扩大载畜量",
+          "C. 开垦固定沙地",
+          "D. 退耕还林还草，合理放牧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "建设美丽中国强调的发展方式是？",
+        "answer": "C. 绿色发展、人与自然和谐共生",
+        "explanation": {
+          "keyPointHint": "本题重点考查绿色发展。",
+          "stepByStep": "要把生态保护融入发展全过程，实现协调可持续。",
+          "dailyExample": "垃圾分类、绿色出行都是绿色生活实践。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 无限开发资源",
+          "B. 只追求经济总量",
+          "C. 绿色发展、人与自然和谐共生",
+          "D. 先污染后治理"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q008",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "在区域生态建设中，保护生物多样性最有效的措施之一是？",
+        "answer": "B. 建立自然保护区",
+        "explanation": {
+          "keyPointHint": "本题重点考查生物多样性保护。",
+          "stepByStep": "自然保护区可保护典型生态系统和珍稀物种栖息地。",
+          "dailyExample": "国家公园和自然保护区为野生动植物提供庇护。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 非法捕猎",
+          "B. 建立自然保护区",
+          "C. 引入外来物种",
+          "D. 砍伐森林"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列属于节约用水做法的是？",
+        "answer": "A. 用淘米水浇花",
+        "explanation": {
+          "keyPointHint": "本题重点考查节水行动。",
+          "stepByStep": "一水多用、及时修漏都能减少水资源浪费。",
+          "dailyExample": "家庭节水既省钱又缓解供水压力。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 用淘米水浇花",
+          "B. 开着水龙头刷牙",
+          "C. 用自来水冲马路",
+          "D. 漏水不修"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "发生泥石流时，正确的逃生方向是？",
+        "answer": "D. 迅速向垂直于泥石流流动方向的山坡高处转移",
+        "explanation": {
+          "keyPointHint": "本题重点考查地质灾害避险。",
+          "stepByStep": "应尽快离开沟道，向两侧高处转移。",
+          "dailyExample": "山区暴雨后要警惕泥石流和滑坡。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "A. 顺沟向下跑",
+          "B. 在沟口停留",
+          "C. 躲进低矮房屋",
+          "D. 迅速向垂直于泥石流流动方向的山坡高处转移"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q011",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国常见的自然灾害主要包括气象灾害和____灾害。",
+        "answer": "地质",
+        "explanation": {
+          "keyPointHint": "本题重点考查自然灾害分类。",
+          "stepByStep": "地震、滑坡、泥石流等属于地质灾害。",
+          "dailyExample": "山区暴雨后要同时防范洪涝和地质灾害。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "地质",
+          "地质灾害"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地震发生时，应就近躲避并保护好____。",
+        "answer": "头部",
+        "explanation": {
+          "keyPointHint": "本题重点考查地震避险。",
+          "stepByStep": "保护头颈可减少坠落物伤害。",
+          "dailyExample": "地震演练中要听从老师指挥有序疏散。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "头部",
+          "头颈"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "发生洪涝时，应迅速转移到____处。",
+        "answer": "安全高地",
+        "explanation": {
+          "keyPointHint": "本题重点考查洪涝避险。",
+          "stepByStep": "洪水中低洼地带危险，应及时向安全高处转移。",
+          "dailyExample": "不要冒险涉水穿过积水路段。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "安全高地",
+          "高处",
+          "安全高处"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "台风来临前，海上船只应及时____。",
+        "answer": "回港避风",
+        "explanation": {
+          "keyPointHint": "本题重点考查台风防御。",
+          "stepByStep": "回港避风可减少船只和人员风险。",
+          "dailyExample": "沿海居民还要关好门窗、加固棚架。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "回港避风",
+          "进港避风"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "垃圾分类中，废旧电池应投入对应____收集容器。",
+        "answer": "有害垃圾",
+        "explanation": {
+          "keyPointHint": "本题重点考查垃圾分类。",
+          "stepByStep": "有害垃圾需专门收集处理，避免污染。",
+          "dailyExample": "社区常设有害垃圾回收点。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "有害垃圾",
+          "有害废弃物"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "防治土地荒漠化可采取退耕还____、合理放牧等措施。",
+        "answer": "林草",
+        "explanation": {
+          "keyPointHint": "本题重点考查荒漠化防治。",
+          "stepByStep": "恢复林草植被可固定沙土、改善生态。",
+          "dailyExample": "沙地边缘的防护林带能降低风沙危害。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "林草",
+          "草",
+          "林"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "节约用水的一水多用例子是把淘米水用于____。",
+        "answer": "浇花",
+        "explanation": {
+          "keyPointHint": "本题重点考查节约用水。",
+          "stepByStep": "淘米水可再利用，减少自来水消耗。",
+          "dailyExample": "家庭用水记录有助于发现漏水点。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "浇花",
+          "浇灌花草"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "保护生物多样性可建立自然____区。",
+        "answer": "保护",
+        "explanation": {
+          "keyPointHint": "本题重点考查生物多样性保护。",
+          "stepByStep": "自然保护区保护典型生态系统和物种栖息地。",
+          "dailyExample": "进入保护区要遵守不投喂、不采集的规定。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "acceptedAnswers": [
+          "保护",
+          "保护区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "地震发生时，在高层建筑内应立即乘坐电梯逃生。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查地震避险。",
+          "stepByStep": "地震时电梯可能断电或故障，应就近躲避后有序疏散。",
+          "dailyExample": "地震演练不能乘电梯是重要安全规则。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q020",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "台风对我国东南沿海影响较大。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查台风灾害。",
+          "stepByStep": "台风多在西北太平洋生成后向我国沿海登陆。",
+          "dailyExample": "沿海地区要关注台风路径和预警。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "垃圾分类和绿色出行有利于减少环境污染。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查绿色生活。",
+          "stepByStep": "分类回收减少污染，绿色出行减少排放。",
+          "dailyExample": "短途出行可选择步行、骑行或公交。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "建立自然保护区有利于保护生物多样性。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查生物多样性保护。",
+          "stepByStep": "保护区能保护物种及其栖息环境。",
+          "dailyExample": "保护区内不要随意采摘和投喂动物。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-upper-geography-u5-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "只要经济增长，就可以不考虑资源环境承载力。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查绿色发展。",
+          "stepByStep": "发展必须尊重自然规律，不能突破生态底线。",
+          "dailyExample": "绿色产业可以提高竞争力并减少污染。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书地理八年级上册.pdf#page=96-110",
+        "freePepBookId": "1338001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-geography-u1": [
@@ -362,6 +2764,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国四大地理区域划分的主要依据是？",
+        "answer": "A. 地理位置、自然地理和人文地理特点",
+        "explanation": {
+          "keyPointHint": "本题重点考查四大地理区域。",
+          "stepByStep": "划分区域要综合自然和人文差异。",
+          "dailyExample": "同一区域内部也有差异，但总体特征较一致。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 地理位置、自然地理和人文地理特点",
+          "B. 只按人口数量",
+          "C. 只按省名",
+          "D. 只按气候类型"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国南方地区与北方地区的分界线是？",
+        "answer": "D. 秦岭—淮河一线",
+        "explanation": {
+          "keyPointHint": "本题重点考查南北方分界。",
+          "stepByStep": "秦岭—淮河一线是东部重要地理分界。",
+          "dailyExample": "该线南北在气温、降水、农业等方面差异明显。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 大兴安岭—太行山",
+          "B. 昆仑山—祁连山",
+          "C. 黑河—腾冲",
+          "D. 秦岭—淮河一线"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "划分西北地区与北方地区的重要地理界线是？",
+        "answer": "C. 400毫米年等降水量线",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区边界。",
+          "stepByStep": "400毫米年等降水量线大致区分半湿润与半干旱区。",
+          "dailyExample": "该线以东以种植业为主，以西草原畜牧业更典型。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 1月0℃等温线",
+          "B. 秦岭—淮河线",
+          "C. 400毫米年等降水量线",
+          "D. 800毫米年等降水量线"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "青藏地区与其他区域划分的主导因素是？",
+        "answer": "B. 地形地势",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区边界。",
+          "stepByStep": "青藏高原海拔高，形成独特高寒环境。",
+          "dailyExample": "青藏地区太阳能丰富与海拔高、空气稀薄有关。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 语言",
+          "B. 地形地势",
+          "C. 人口密度",
+          "D. 交通线路"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国四大地理区域中，太阳能资源最丰富的是？",
+        "answer": "A. 青藏地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查区域能源。",
+          "stepByStep": "青藏地区海拔高、空气稀薄、晴天多，太阳辐射强。",
+          "dailyExample": "西藏一些地区利用太阳能路灯和热水器。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 青藏地区",
+          "B. 南方地区",
+          "C. 北方地区",
+          "D. 西北地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列景观最可能出现在南方地区的是？",
+        "answer": "D. 稻田、茶园和常绿阔叶林",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区特征。",
+          "stepByStep": "南方水热充足，常绿阔叶林和水田广布。",
+          "dailyExample": "江南水乡的桥、水和稻田构成典型景观。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 沙漠、骆驼和绿洲",
+          "B. 青稞田和牦牛",
+          "C. 落叶松林和冰屋",
+          "D. 稻田、茶园和常绿阔叶林"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "北方地区耕地以旱地为主，主要原因是？",
+        "answer": "C. 降水较少，热量和水分条件不适于普遍水田",
+        "explanation": {
+          "keyPointHint": "本题重点考查北方农业。",
+          "stepByStep": "北方降水集中在夏季且总量较少，以旱作农业为主。",
+          "dailyExample": "华北平原冬小麦种植与旱地条件相适应。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 地形全部为高山",
+          "B. 人口太少",
+          "C. 降水较少，热量和水分条件不适于普遍水田",
+          "D. 全年高温"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "西北地区自然环境最显著的特征是？",
+        "answer": "B. 干旱",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区特征。",
+          "stepByStep": "深居内陆、距海远，降水少、蒸发强。",
+          "dailyExample": "西北民居常注重防晒、防风沙。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 寒冷干燥",
+          "B. 干旱",
+          "C. 湿热",
+          "D. 高寒"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国四大地理区域中，以高寒为显著自然特征的是？",
+        "answer": "A. 青藏地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区特征。",
+          "stepByStep": "青藏高原海拔高、气温低，形成高寒环境。",
+          "dailyExample": "青藏高原上青稞、牦牛适应寒冷环境。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 青藏地区",
+          "B. 南方地区",
+          "C. 北方地区",
+          "D. 西北地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国区域发展应遵循的基本原则是？",
+        "answer": "D. 因地制宜，发挥优势，协调发展",
+        "explanation": {
+          "keyPointHint": "本题重点考查区域协调发展。",
+          "stepByStep": "不同区域自然和人文条件不同，应因地制宜。",
+          "dailyExample": "山区可发展生态旅游和特色林果业。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 各地发展同一模式",
+          "B. 只开发东部",
+          "C. 破坏环境换取增长",
+          "D. 因地制宜，发挥优势，协调发展"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国四大地理区域是北方地区、南方地区、西北地区和____地区。",
+        "answer": "青藏",
+        "explanation": {
+          "keyPointHint": "本题重点考查四大地理区域。",
+          "stepByStep": "四大区域是北方、南方、西北和青藏地区。",
+          "dailyExample": "看中国地理分区图可建立空间概念。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "青藏",
+          "青藏地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "南方地区与北方地区的分界线是____—淮河一线。",
+        "answer": "秦岭",
+        "explanation": {
+          "keyPointHint": "本题重点考查南北方分界。",
+          "stepByStep": "秦岭—淮河一线是我国东部重要分界。",
+          "dailyExample": "该线以北冬季河流一般结冰。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "秦岭",
+          "秦岭"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国南方与北方分界附近，与秦岭—淮河一线大致吻合的年等降水量线是____毫米。",
+        "answer": "800",
+        "explanation": {
+          "keyPointHint": "本题重点考查南北方分界。",
+          "stepByStep": "秦岭—淮河一线大致与800毫米年等降水量线吻合。",
+          "dailyExample": "水田与旱地分布受这一界线影响。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "800",
+          "八百"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "西北地区与北方地区分界大致与____毫米年等降水量线一致。",
+        "answer": "400",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区边界。",
+          "stepByStep": "400毫米年等降水量线大致区分种植业与畜牧业分布。",
+          "dailyExample": "该线附近草原和农田交错。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "400",
+          "四百"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "青藏地区划分的主导因素是____地势。",
+        "answer": "地形",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区边界。",
+          "stepByStep": "青藏高原高海拔形成独特自然环境。",
+          "dailyExample": "高原地区要注意紫外线强和缺氧。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "地形",
+          "地形地势"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "我国西北地区自然环境以____为主要特征。",
+        "answer": "干旱",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区特征。",
+          "stepByStep": "距海远、降水少、蒸发强，形成干旱特征。",
+          "dailyExample": "绿洲多分布在有水源的地方。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "干旱",
+          "干旱少雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "青藏地区以____为主要自然特征。",
+        "answer": "高寒",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区特征。",
+          "stepByStep": "海拔高、气温低，形成高寒景观。",
+          "dailyExample": "青藏地区农业发展受热量限制。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "高寒",
+          "高寒"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "区域发展要遵循____制宜的原则。",
+        "answer": "地",
+        "explanation": {
+          "keyPointHint": "本题重点考查区域发展原则。",
+          "stepByStep": "不同地区应根据自然和社会条件选择发展路径。",
+          "dailyExample": "平原适合机械化农业，山区可发展林业旅游。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "地",
+          "地方"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "秦岭—淮河一线是我国南方地区与北方地区的重要分界线。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南北方分界。",
+          "stepByStep": "该线在气温、降水、植被和农业方面差异明显。",
+          "dailyExample": "线南北的屋顶坡度、耕地类型都有差异。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q020",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "西北地区自然环境以高寒为主要特征。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区特征。",
+          "stepByStep": "西北地区以干旱为主，高寒是青藏地区特征。",
+          "dailyExample": "两地民居和农业差异很明显。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "青藏地区太阳能资源丰富，主要与海拔高、空气稀薄有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区能源。",
+          "stepByStep": "空气稀薄、晴天多，太阳辐射强。",
+          "dailyExample": "拉萨有“日光城”之称。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "四大地理区域之间没有任何自然和人文联系。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查区域联系。",
+          "stepByStep": "区域之间在资源、交通、贸易等方面联系紧密。",
+          "dailyExample": "西气东输和南水北调都体现区域联系。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u1-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "区域发展应因地制宜，实现优势互补和协调发展。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查区域发展原则。",
+          "stepByStep": "各地区条件不同，不能照搬同一模式。",
+          "dailyExample": "东西部协作可以发挥各自优势。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=2-13",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-geography-u2": [
@@ -422,6 +3304,487 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "北方地区发展农业的有利条件是？",
+        "answer": "A. 平原广阔，土壤肥沃，雨热同期",
+        "explanation": {
+          "keyPointHint": "本题重点考查北方地区农业。",
+          "stepByStep": "东北平原、华北平原自然条件较好，适合种植业。",
+          "dailyExample": "东北黑土肥沃，是重要商品粮基地。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 平原广阔，土壤肥沃，雨热同期",
+          "B. 全年高温",
+          "C. 降水稀少",
+          "D. 全部位于热带"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "东北三省发展重工业的有利条件是？",
+        "answer": "D. 煤、铁、石油等矿产资源丰富",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北三省工业。",
+          "stepByStep": "丰富矿产、交通和工业基础促进重工业发展。",
+          "dailyExample": "沈阳、哈尔滨、长春是重要工业城市。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 全年高温",
+          "B. 热带雨林广布",
+          "C. 水能资源为零",
+          "D. 煤、铁、石油等矿产资源丰富"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "东北地区黑土分布较广，主要位于？",
+        "answer": "C. 东北平原",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北三省自然环境。",
+          "stepByStep": "东北平原黑土有机质含量较高，土壤肥沃。",
+          "dailyExample": "保护黑土对维持粮食生产很重要。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 华北平原全部",
+          "B. 东南丘陵",
+          "C. 东北平原",
+          "D. 黄土高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "黄土高原最突出的生态环境问题是？",
+        "answer": "B. 水土流失严重",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄土高原。",
+          "stepByStep": "土质疏松、降水集中、植被破坏导致水土流失。",
+          "dailyExample": "梯田、植树种草可减少泥沙进入黄河。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 火山喷发",
+          "B. 水土流失严重",
+          "C. 海水倒灌",
+          "D. 冰川消融"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "治理黄土高原水土流失的生物措施是？",
+        "answer": "A. 植树种草",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄土高原治理。",
+          "stepByStep": "植被可减缓径流、固定土壤。",
+          "dailyExample": "退耕还林还草能逐步恢复生态。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 植树种草",
+          "B. 陡坡开荒",
+          "C. 过度放牧",
+          "D. 毁林开荒"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "北京作为全国政治中心，下列建筑最能体现这一职能的是？",
+        "answer": "D. 人民大会堂",
+        "explanation": {
+          "keyPointHint": "本题重点考查北京城市职能。",
+          "stepByStep": "人民大会堂是全国人民代表大会开会场所。",
+          "dailyExample": "北京还是文化中心和国际交往中心。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 国家体育场",
+          "B. 首都博物馆",
+          "C. 北京动物园",
+          "D. 人民大会堂"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q007",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "北京中轴线、故宫等文化遗产保护的意义是？",
+        "answer": "C. 传承历史文化，增强文化自信",
+        "explanation": {
+          "keyPointHint": "本题重点考查北京文化保护。",
+          "stepByStep": "保护文化遗产有利于传承中华文明。",
+          "dailyExample": "参观故宫时遵守规定、不刻画文物。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 禁止游客参观",
+          "B. 改变历史原貌",
+          "C. 传承历史文化，增强文化自信",
+          "D. 全部拆除重建"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q008",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "华北平原水资源紧张，下列措施合理的是？",
+        "answer": "B. 节约用水，发展节水农业",
+        "explanation": {
+          "keyPointHint": "本题重点考查华北地区水资源。",
+          "stepByStep": "华北人口城市密集、用水需求大，需节水护水。",
+          "dailyExample": "滴灌技术可以提高水资源利用效率。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 围湖造田",
+          "B. 节约用水，发展节水农业",
+          "C. 大水漫灌",
+          "D. 污染地下水"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "北方地区交通运输以什么为主？",
+        "answer": "A. 铁路和公路",
+        "explanation": {
+          "keyPointHint": "本题重点考查北方地区交通。",
+          "stepByStep": "铁路、公路网络密集，连接主要城市和工矿区。",
+          "dailyExample": "京哈、京沪等铁路是重要干线。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 铁路和公路",
+          "B. 骆驼队",
+          "C. 独木舟",
+          "D. 航空唯一"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "东北三省传统民居墙体较厚、屋顶较陡，主要适应？",
+        "answer": "D. 冬季寒冷、降雪较多",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北民居。",
+          "stepByStep": "厚墙保温，陡屋顶便于排雪。",
+          "dailyExample": "东北冬季供暖期较长。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 全年炎热",
+          "B. 终年干旱",
+          "C. 全年无雪",
+          "D. 冬季寒冷、降雪较多"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "东北三省包括黑龙江省、吉林省和____省。",
+        "answer": "辽宁",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北三省。",
+          "stepByStep": "东北三省位于我国东北部。",
+          "dailyExample": "沈阳是辽宁省省会。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "辽宁",
+          "辽宁省"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "东北三省的省会是哈尔滨、长春和____。",
+        "answer": "沈阳",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北三省城市。",
+          "stepByStep": "哈尔滨是黑龙江省会，长春是吉林省会，沈阳是辽宁省会。",
+          "dailyExample": "三城市都是重要工业和交通中心。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "沈阳",
+          "沈阳市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "黄土高原最突出的生态环境问题是____流失。",
+        "answer": "水土",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄土高原。",
+          "stepByStep": "黄土高原土质疏松，水土流失严重。",
+          "dailyExample": "小流域综合治理可改善生态。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "水土",
+          "水土流失"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q014",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "治理黄土高原水土流失可采取植树____、修梯田等措施。",
+        "answer": "种草",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄土高原治理。",
+          "stepByStep": "生物和工程措施结合可保持水土。",
+          "dailyExample": "陡坡退耕还林还草效果明显。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "种草",
+          "种草"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "北京是我国的____中心、文化中心和国际交往中心。",
+        "answer": "政治",
+        "explanation": {
+          "keyPointHint": "本题重点考查北京城市职能。",
+          "stepByStep": "北京作为首都，承担政治中心职能。",
+          "dailyExample": "许多国家使馆设在北京。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "政治"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "北京的世界文化遗产包括故宫、天坛和____等。",
+        "answer": "长城",
+        "explanation": {
+          "keyPointHint": "本题重点考查北京文化。",
+          "stepByStep": "北京有多处世界文化遗产。",
+          "dailyExample": "游览文化遗产要爱护文物、遵守秩序。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "长城",
+          "颐和园",
+          "明十三陵"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "华北平原发展农业应推广____灌溉，提高用水效率。",
+        "answer": "节水",
+        "explanation": {
+          "keyPointHint": "本题重点考查华北地区农业。",
+          "stepByStep": "华北缺水，节水农业十分重要。",
+          "dailyExample": "喷灌比大水漫灌更节约用水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "节水",
+          "滴灌",
+          "喷灌"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "北方地区耕地以____地为主。",
+        "answer": "旱",
+        "explanation": {
+          "keyPointHint": "本题重点考查北方地区农业。",
+          "stepByStep": "北方降水较少，以旱作农业为主。",
+          "dailyExample": "华北平原广泛种植冬小麦。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "旱",
+          "旱地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q019",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "东北三省煤、铁、石油等矿产资源丰富，有利于发展重工业。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北三省工业。",
+          "stepByStep": "资源、交通和工业基础共同支撑重工业发展。",
+          "dailyExample": "鞍钢、大庆油田都是重要工业基地。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q020",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "黄土高原水土流失严重与土质疏松、植被破坏等有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查黄土高原。",
+          "stepByStep": "自然和人为因素共同加剧水土流失。",
+          "dailyExample": "植树种草和梯田可减轻侵蚀。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "北京的城市职能包括政治中心、文化中心和国际交往中心。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查北京城市职能。",
+          "stepByStep": "北京作为首都承担多项首都功能。",
+          "dailyExample": "非首都功能疏解有助于优化城市布局。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "华北平原水资源丰富，可以无限制发展高耗水农业。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查华北地区水资源。",
+          "stepByStep": "华北缺水，应发展节水农业。",
+          "dailyExample": "滴灌和耐旱作物能减少用水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u2-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "东北地区冬季寒冷，传统民居通常墙体较厚。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查东北民居。",
+          "stepByStep": "厚墙有利于保温御寒。",
+          "dailyExample": "东北冬季供暖时间较长。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=14-39",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-geography-u3": [
@@ -482,6 +3845,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "南方地区最突出的自然特征是？",
+        "answer": "A. 湿热",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区自然环境。",
+          "stepByStep": "南方纬度较低、降水丰富，热量充足。",
+          "dailyExample": "南方稻田、茶园和常绿阔叶林广布。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 湿热",
+          "B. 干旱",
+          "C. 高寒",
+          "D. 寒冷干燥"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "南方地区主要耕地类型是？",
+        "answer": "D. 水田",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区农业。",
+          "stepByStep": "水热充足，适合水稻种植。",
+          "dailyExample": "长江中下游平原是重要商品粮基地。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 旱地",
+          "B. 草地",
+          "C. 林地全部",
+          "D. 水田"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "南方地区低山丘陵最适合发展的农业是？",
+        "answer": "C. 经济林木和茶园",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区农业。",
+          "stepByStep": "丘陵排水好、酸性红壤适合茶树等经济林木。",
+          "dailyExample": "东南丘陵茶园是典型景观。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 水稻全部不种",
+          "B. 甜菜种植",
+          "C. 经济林木和茶园",
+          "D. 大规模放牧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "长江三角洲地区发展农业的有利条件是？",
+        "answer": "B. 地势低平、水网密布、气候湿润",
+        "explanation": {
+          "keyPointHint": "本题重点考查长江三角洲。",
+          "stepByStep": "长江三角洲水热充足、地形平坦。",
+          "dailyExample": "这里是我国重要水稻和淡水鱼产区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 海拔过高",
+          "B. 地势低平、水网密布、气候湿润",
+          "C. 沙漠广布",
+          "D. 全年严寒"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "长江三角洲发展经济的主要优势是？",
+        "answer": "A. 交通便利、市场广阔、产业基础好",
+        "explanation": {
+          "keyPointHint": "本题重点考查长江三角洲经济。",
+          "stepByStep": "江海交汇位置和城市群支撑经济发展。",
+          "dailyExample": "上海是重要的经济、金融和贸易中心。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 交通便利、市场广阔、产业基础好",
+          "B. 矿产资源为零",
+          "C. 人口稀少",
+          "D. 气候寒冷"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "香港特别行政区位于珠江口？",
+        "answer": "D. 东侧",
+        "explanation": {
+          "keyPointHint": "本题重点考查港澳位置。",
+          "stepByStep": "香港位于珠江口东侧，与深圳相邻。",
+          "dailyExample": "香港是国际贸易和金融中心。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 西侧",
+          "B. 北侧内陆",
+          "C. 南冰洋",
+          "D. 东侧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "澳门特别行政区位于珠江口？",
+        "answer": "C. 西侧",
+        "explanation": {
+          "keyPointHint": "本题重点考查港澳位置。",
+          "stepByStep": "澳门位于珠江口西侧，与珠海相邻。",
+          "dailyExample": "澳门旅游业发达。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 北冰洋",
+          "B. 黑龙江口",
+          "C. 西侧",
+          "D. 东侧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "台湾岛地形的主要特征是？",
+        "answer": "B. 东高西低，山脉主要分布在东部",
+        "explanation": {
+          "keyPointHint": "本题重点考查台湾省地形。",
+          "stepByStep": "台湾山脉纵贯东部，西部有平原。",
+          "dailyExample": "台湾城市和农业主要集中在西部平原。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 全岛都是平原",
+          "B. 东高西低，山脉主要分布在东部",
+          "C. 西高东低",
+          "D. 中部是海洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "台湾岛属于亚热带、热带季风气候，其降水主要来自？",
+        "answer": "A. 东南季风和台风",
+        "explanation": {
+          "keyPointHint": "本题重点考查台湾省气候。",
+          "stepByStep": "台湾四面环海，季风和台风带来降水。",
+          "dailyExample": "台湾东部迎风坡降水丰富。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 东南季风和台风",
+          "B. 东北信风唯一",
+          "C. 极地东风",
+          "D. 冰川融雪"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "南方地区民居屋顶坡度较大，主要有利于？",
+        "answer": "D. 排水",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区民居。",
+          "stepByStep": "南方降水多，陡屋顶便于排水。",
+          "dailyExample": "江南水乡白墙黑瓦与湿润环境相适应。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 保温",
+          "B. 防沙",
+          "C. 采光",
+          "D. 排水"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q011",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "南方地区自然环境的主要特点可概括为____。",
+        "answer": "湿热",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区自然环境。",
+          "stepByStep": "南方纬度低、降水多，水热充足。",
+          "dailyExample": "南方常见常绿阔叶林和水田。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "湿热",
+          "高温多雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q012",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "南方地区主要粮食作物是____。",
+        "answer": "水稻",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区农业。",
+          "stepByStep": "水热条件适合水稻生长。",
+          "dailyExample": "南方低山丘陵也有茶园和果园。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "水稻",
+          "稻谷"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "长江三角洲地区地势低平、河网密布，农业以水田为主，盛产____和淡水鱼。",
+        "answer": "水稻",
+        "explanation": {
+          "keyPointHint": "本题重点考查长江三角洲。",
+          "stepByStep": "这里水热充足，是我国重要稻作区。",
+          "dailyExample": "桑蚕和淡水养殖也较发达。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "水稻",
+          "稻米"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "长江三角洲的核心城市____是我国最大的城市。",
+        "answer": "上海",
+        "explanation": {
+          "keyPointHint": "本题重点考查长江三角洲城市。",
+          "stepByStep": "上海是区域核心城市和重要经济中心。",
+          "dailyExample": "上海港货物吞吐量居世界前列。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "上海",
+          "上海市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "香港位于珠江口____侧。",
+        "answer": "东",
+        "explanation": {
+          "keyPointHint": "本题重点考查港澳位置。",
+          "stepByStep": "香港与深圳市相邻。",
+          "dailyExample": "香港是著名自由贸易港。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "东",
+          "东侧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "澳门位于珠江口____侧。",
+        "answer": "西",
+        "explanation": {
+          "keyPointHint": "本题重点考查港澳位置。",
+          "stepByStep": "澳门与珠海市相邻。",
+          "dailyExample": "澳门历史城区是世界文化遗产。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "西",
+          "西侧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "台湾岛西部主要地形是____。",
+        "answer": "平原",
+        "explanation": {
+          "keyPointHint": "本题重点考查台湾省地形。",
+          "stepByStep": "台湾山脉在东部，西部有平原。",
+          "dailyExample": "西部人口和城市较密集。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "平原",
+          "台西平原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q018",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "台湾省主要少数民族之一是____族。",
+        "answer": "高山",
+        "explanation": {
+          "keyPointHint": "本题重点考查台湾省民族。",
+          "stepByStep": "台湾省居民以汉族为主，也有高山族等少数民族。",
+          "dailyExample": "台湾文化多元，两岸同胞血脉相连。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "高山",
+          "高山族"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "南方地区水热充足，以水田农业为主。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区农业。",
+          "stepByStep": "南方降水多、热量足，适合水稻生长。",
+          "dailyExample": "南方低山丘陵多种茶树、果树。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "长江三角洲交通便利、市场广阔，经济发达。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查长江三角洲经济。",
+          "stepByStep": "江海交汇和城市群优势促进经济发展。",
+          "dailyExample": "上海辐射带动周边地区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "香港位于珠江口东侧，澳门位于珠江口西侧。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查港澳位置。",
+          "stepByStep": "香港邻深圳，澳门邻珠海。",
+          "dailyExample": "两地都是我国特别行政区。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "台湾岛山脉主要分布在西部，东部以平原为主。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查台湾省地形。",
+          "stepByStep": "台湾山脉纵贯东部，西部以平原为主。",
+          "dailyExample": "台湾城市多分布在西部平原。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u3-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "南方地区传统民居屋顶坡度较大，主要与降水多有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南方地区民居。",
+          "stepByStep": "陡屋顶便于排水。",
+          "dailyExample": "白墙黑瓦是江南水乡常见景观。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=40-67",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-geography-u4": [
@@ -542,6 +4385,489 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "西北地区自然环境最典型的特点是什么？",
+        "answer": "A. 干旱",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区自然环境。",
+          "stepByStep": "深居内陆、距海远，降水少、蒸发强。",
+          "dailyExample": "西北地区植被以草原、荒漠为主。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 干旱",
+          "B. 湿热",
+          "C. 高寒",
+          "D. 寒冷"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "西北地区降水量空间分布的大致规律是？",
+        "answer": "D. 从东向西逐渐减少",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区降水。",
+          "stepByStep": "距海越来越远，夏季风影响减弱，降水递减。",
+          "dailyExample": "东部呼伦贝尔草原比西部荒漠降水多。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 从西向东减少",
+          "B. 各地相同",
+          "C. 从南向北增加",
+          "D. 从东向西逐渐减少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "西北地区河流多为内流河，主要因为？",
+        "answer": "C. 降水稀少，河水无法注入海洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区河流。",
+          "stepByStep": "气候干旱、水量小，许多河流消失于荒漠或注入内陆湖。",
+          "dailyExample": "塔里木河是我国最长的内流河。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 地形完全平坦",
+          "B. 冰川面积为零",
+          "C. 降水稀少，河水无法注入海洋",
+          "D. 全年高温"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "西北地区绿洲农业主要分布在？",
+        "answer": "B. 水源较充足的河流沿岸和山麓地带",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区农业。",
+          "stepByStep": "绿洲依靠高山冰雪融水、河流或地下水灌溉。",
+          "dailyExample": "新疆绿洲多种植棉花、瓜果。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 盐湖中心",
+          "B. 水源较充足的河流沿岸和山麓地带",
+          "C. 沙漠中心",
+          "D. 高山冰川顶部"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "塔里木盆地是我国最大的盆地，其南部山脉是？",
+        "answer": "A. 昆仑山脉",
+        "explanation": {
+          "keyPointHint": "本题重点考查塔里木盆地。",
+          "stepByStep": "塔里木盆地位于天山和昆仑山之间。",
+          "dailyExample": "盆地边缘绿洲依靠高山冰雪融水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 昆仑山脉",
+          "B. 大兴安岭",
+          "C. 长白山",
+          "D. 武夷山"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q006",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "河西走廊发展农业的主要水源是？",
+        "answer": "D. 高山冰雪融水",
+        "explanation": {
+          "keyPointHint": "本题重点考查河西走廊。",
+          "stepByStep": "祁连山冰雪融水滋养绿洲农业。",
+          "dailyExample": "河西走廊也是重要交通通道。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 台风降水",
+          "B. 海洋直接降雨",
+          "C. 地下水无限",
+          "D. 高山冰雪融水"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "新疆瓜果特别甜，主要原因是？",
+        "answer": "C. 光照充足、昼夜温差大",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区农业。",
+          "stepByStep": "白天光合作用强，夜间呼吸弱，有利于糖分积累。",
+          "dailyExample": "吐鲁番葡萄、哈密瓜都很有名。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 土壤盐碱化",
+          "B. 冬季漫长",
+          "C. 光照充足、昼夜温差大",
+          "D. 全年多雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "西北地区荒漠化的人为原因主要是？",
+        "answer": "B. 过度放牧、过度樵采和不合理开垦",
+        "explanation": {
+          "keyPointHint": "本题重点考查荒漠化成因。",
+          "stepByStep": "不合理土地利用破坏植被，加剧风蚀。",
+          "dailyExample": "草原轮牧和设置沙障可保护生态。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 保护湿地",
+          "B. 过度放牧、过度樵采和不合理开垦",
+          "C. 植树种草",
+          "D. 退耕还林"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "西北地区太阳能、风能资源丰富，主要因为？",
+        "answer": "A. 降水少、晴天多，风能场地广阔",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区能源。",
+          "stepByStep": "干旱少雨、光照强，部分地区风能也丰富。",
+          "dailyExample": "戈壁滩上常见大型风机和光伏板。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 降水少、晴天多，风能场地广阔",
+          "B. 全年阴雨",
+          "C. 森林茂密",
+          "D. 河流稀少所以没有能源"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "西北地区交通线路多沿绿洲和山麓分布，主要因为？",
+        "answer": "D. 人口、城镇和水源多分布在那里",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区交通。",
+          "stepByStep": "水源和聚落分布影响交通线路。",
+          "dailyExample": "兰新铁路连接沿线绿洲城市。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 沙漠中心交通最方便",
+          "B. 高山之巅水源最多",
+          "C. 绿洲没有资源",
+          "D. 人口、城镇和水源多分布在那里"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q011",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "西北地区主要包括内蒙古自治区和____自治区等地。",
+        "answer": "新疆",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区范围。",
+          "stepByStep": "西北地区包括内蒙古和新疆大部、宁夏及甘肃北部。",
+          "dailyExample": "西北地区面积广大，人口相对稀疏。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "新疆",
+          "新疆维吾尔",
+          "新疆维吾尔自治区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q012",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "西北地区以____为主要自然环境特征。",
+        "answer": "干旱",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区自然环境。",
+          "stepByStep": "距海远、降水少、蒸发强。",
+          "dailyExample": "绿洲农业需要有稳定水源。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "干旱",
+          "干旱少雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "塔里木河是我国最长的____河。",
+        "answer": "内流",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区河流。",
+          "stepByStep": "塔里木河河水不注入海洋，属于内流河。",
+          "dailyExample": "塔里木河水源主要来自高山冰雪融水。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "内流",
+          "内流河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q014",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "西北地区绿洲农业主要分布在河流沿岸和____地带。",
+        "answer": "山麓",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区农业。",
+          "stepByStep": "山麓冲积扇水源较充足、地形较平坦。",
+          "dailyExample": "新疆绿洲多种植棉花和瓜果。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "山麓",
+          "山前",
+          "山麓冲积扇"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "塔里木盆地北侧山脉是____山。",
+        "answer": "天山",
+        "explanation": {
+          "keyPointHint": "本题重点考查塔里木盆地。",
+          "stepByStep": "塔里木盆地位于天山与昆仑山之间。",
+          "dailyExample": "盆地边缘有大型沙漠分布。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "天山",
+          "天山山脉"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "河西走廊的主要灌溉水源来自____山冰雪融水。",
+        "answer": "祁连",
+        "explanation": {
+          "keyPointHint": "本题重点考查河西走廊。",
+          "stepByStep": "祁连山冰雪融水滋养绿洲。",
+          "dailyExample": "河西走廊是古代丝绸之路的重要通道。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "祁连",
+          "祁连山"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "新疆瓜果特别甜，主要与光照充足、____温差大有关。",
+        "answer": "昼夜",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区农业。",
+          "stepByStep": "昼夜温差大有利于糖分积累。",
+          "dailyExample": "吐鲁番葡萄干加工历史悠久。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "昼夜",
+          "昼夜温差"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q018",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "防治荒漠化应合理放牧、保护植被并采用____措施。",
+        "answer": "工程",
+        "explanation": {
+          "keyPointHint": "本题重点考查荒漠化防治。",
+          "stepByStep": "草方格、沙障等工程措施可固定流沙。",
+          "dailyExample": "铁路沿线常设置草方格沙障。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "工程",
+          "固沙",
+          "工程固沙"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "西北地区降水量大致从东向西逐渐减少。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区降水。",
+          "stepByStep": "距海渐远，夏季风影响减弱。",
+          "dailyExample": "东部草原向西逐渐过渡为荒漠。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "塔里木河是我国最长的内流河。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区河流。",
+          "stepByStep": "塔里木河不注入海洋，水源靠高山冰雪融水。",
+          "dailyExample": "塔里木河沿岸有胡杨林分布。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "西北地区绿洲农业主要依靠河流水和高山冰雪融水。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区农业。",
+          "stepByStep": "干旱区农业需要灌溉水源。",
+          "dailyExample": "绿洲多分布在山麓和河流沿岸。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "过度放牧和滥垦草地会加剧土地荒漠化。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查荒漠化成因。",
+          "stepByStep": "植被破坏后风蚀加剧。",
+          "dailyExample": "轮牧休牧和退耕还草可恢复草场。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u4-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "西北地区太阳能资源丰富，主要因为全年阴雨连绵。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查西北地区能源。",
+          "stepByStep": "西北降水少、晴天多、光照强，太阳能丰富。",
+          "dailyExample": "戈壁滩适合建设大型光伏电站。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=68-83",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-geography-u5": [
@@ -602,6 +4928,486 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "青藏地区的自然环境中，最显著的特征是什么？",
+        "answer": "A. 高寒",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区自然环境。",
+          "stepByStep": "海拔高导致气温低，形成高寒环境。",
+          "dailyExample": "青藏地区雪山、草甸广布。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 高寒",
+          "B. 湿热",
+          "C. 干旱",
+          "D. 温和"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "青藏高原空气稀薄，主要因为？",
+        "answer": "D. 海拔高，大气层较薄",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区大气。",
+          "stepByStep": "海拔升高，空气密度降低。",
+          "dailyExample": "初到高原的人可能出现高原反应。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 纬度低",
+          "B. 距海近",
+          "C. 森林多",
+          "D. 海拔高，大气层较薄"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "青藏地区太阳辐射强，主要因为？",
+        "answer": "C. 海拔高、空气稀薄、晴天多",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区太阳能。",
+          "stepByStep": "大气对太阳辐射削弱作用弱。",
+          "dailyExample": "拉萨有“日光城”之称。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 冰川反射为零",
+          "B. 纬度最低",
+          "C. 海拔高、空气稀薄、晴天多",
+          "D. 全年阴雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "青藏地区发展农业的不利条件是？",
+        "answer": "B. 气温低、热量不足",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区农业。",
+          "stepByStep": "高寒气候限制作物生长，无霜期短。",
+          "dailyExample": "青稞较耐寒，适合在部分河谷种植。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 太阳辐射弱",
+          "B. 气温低、热量不足",
+          "C. 水源不足全部",
+          "D. 地形完全平坦"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "青藏地区主要粮食作物是？",
+        "answer": "A. 青稞",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区农业。",
+          "stepByStep": "青稞耐寒，适应高原环境。",
+          "dailyExample": "糌粑是青稞加工的传统食品。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 青稞",
+          "B. 水稻",
+          "C. 甘蔗",
+          "D. 甜菜"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "青藏地区主要牲畜是？",
+        "answer": "D. 牦牛",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区牧业。",
+          "stepByStep": "牦牛适应高寒、缺氧环境。",
+          "dailyExample": "牦牛被称为“高原之舟”。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 骆驼",
+          "B. 绵羊全部",
+          "C. 驯鹿",
+          "D. 牦牛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "三江源地区是哪些大河的发源地？",
+        "answer": "C. 长江、黄河和澜沧江",
+        "explanation": {
+          "keyPointHint": "本题重点考查三江源。",
+          "stepByStep": "三江源位于青藏高原，是我国重要水源涵养地。",
+          "dailyExample": "保护三江源关系下游生态和供水安全。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 海河、辽河、松花江",
+          "B. 塔里木河、弱水、疏勒河",
+          "C. 长江、黄河和澜沧江",
+          "D. 珠江、黑龙江、淮河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "三江源地区面临的主要生态问题是？",
+        "answer": "B. 冰川退缩、草场退化和湿地减少",
+        "explanation": {
+          "keyPointHint": "本题重点考查三江源生态。",
+          "stepByStep": "气候变化和不合理活动影响高寒生态。",
+          "dailyExample": "限制过度放牧有助于恢复草场。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 红树林破坏",
+          "B. 冰川退缩、草场退化和湿地减少",
+          "C. 海水污染",
+          "D. 台风频繁"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "青藏地区交通建设面临的主要困难是？",
+        "answer": "A. 高寒缺氧、冻土广布、地形起伏大",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区交通。",
+          "stepByStep": "高寒和冻土增加工程建设与维护难度。",
+          "dailyExample": "青藏铁路采用多种技术应对冻土。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 高寒缺氧、冻土广布、地形起伏大",
+          "B. 台风频繁",
+          "C. 全年高温",
+          "D. 沙漠面积最大"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "保护青藏地区生态环境的合理做法是？",
+        "answer": "D. 建立自然保护区，合理控制放牧",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区生态保护。",
+          "stepByStep": "高寒生态脆弱，恢复缓慢，需严格保护。",
+          "dailyExample": "旅游时要带走垃圾、不破坏植被。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 大规模开矿",
+          "B. 捕杀珍稀动物",
+          "C. 大量开采地下水",
+          "D. 建立自然保护区，合理控制放牧"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q011",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "青藏地区主要包括____省、西藏自治区和四川省西部等地。",
+        "answer": "青海",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区范围。",
+          "stepByStep": "青藏地区以青海、西藏为主。",
+          "dailyExample": "青藏高原平均海拔在4000米以上。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "青海",
+          "青海省"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q012",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "青藏地区自然环境最典型的特征是____。",
+        "answer": "高寒",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区自然环境。",
+          "stepByStep": "海拔高、气温低，形成高寒景观。",
+          "dailyExample": "雪山和草甸是典型景观。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "高寒",
+          "高寒"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q013",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "青藏高原太阳辐射强，主要因为海拔高、空气____。",
+        "answer": "稀薄",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区太阳能。",
+          "stepByStep": "空气稀薄，大气削弱作用弱。",
+          "dailyExample": "高原地区紫外线较强，要注意防晒。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "稀薄",
+          "稀薄"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "青藏地区最具代表性的粮食作物是____。",
+        "answer": "青稞",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区农业。",
+          "stepByStep": "青稞耐寒，适应高原短生长季。",
+          "dailyExample": "青稞可制作糌粑和青稞酒。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "青稞",
+          "青稞麦"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "青藏地区代表性牲畜是____牛。",
+        "answer": "牦",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区牧业。",
+          "stepByStep": "牦牛适应高寒缺氧环境。",
+          "dailyExample": "牦牛毛、奶和肉都有较高利用价值。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "牦",
+          "牦牛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "三江源是长江、黄河和____江的发源地。",
+        "answer": "澜沧",
+        "explanation": {
+          "keyPointHint": "本题重点考查三江源。",
+          "stepByStep": "三江源位于青藏高原，是我国重要生态屏障。",
+          "dailyExample": "下游许多地区依赖三江源涵养水源。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "澜沧",
+          "澜沧江"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "西藏自治区首府是____。",
+        "answer": "拉萨",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区城市。",
+          "stepByStep": "拉萨位于雅鲁藏布江支流拉萨河谷。",
+          "dailyExample": "布达拉宫是拉萨著名文化遗产。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "拉萨",
+          "拉萨市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "青藏铁路建设中需要重点应对____土问题。",
+        "answer": "冻",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区交通。",
+          "stepByStep": "冻土随温度变化冻融，影响路基稳定。",
+          "dailyExample": "铁路采用通风管、片石通风等技术保护冻土。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "冻",
+          "冻土"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "青藏地区最显著的自然特征是高寒。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区自然环境。",
+          "stepByStep": "海拔高、气温低，形成高寒环境。",
+          "dailyExample": "青藏地区农作物生长期较短。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "青藏高原空气稀薄，太阳辐射较强。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区太阳能。",
+          "stepByStep": "空气稀薄，大气对太阳辐射削弱作用弱。",
+          "dailyExample": "拉萨有“日光城”之称。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "青稞和牦牛是青藏地区典型的农业和牧业代表。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区农业牧业。",
+          "stepByStep": "它们适应高寒、短生长季环境。",
+          "dailyExample": "牦牛被称为“高原之舟”。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "三江源地区生态环境脆弱，应严格控制过度放牧。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查三江源生态。",
+          "stepByStep": "高寒生态恢复缓慢，过度放牧会破坏草场。",
+          "dailyExample": "建立自然保护区有助于涵养水源。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u5-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "青藏地区交通建设不需要考虑冻土和高寒环境。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查青藏地区交通。",
+          "stepByStep": "冻土、缺氧和低温都影响交通建设维护。",
+          "dailyExample": "青藏铁路采用专门技术应对冻土。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=84-97",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-geography-u6": [
@@ -662,6 +5468,485 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-CHINA-REGION"
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国是世界上最大的哪一类国家？",
+        "answer": "A. 发展中国家",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国国际地位。",
+          "stepByStep": "我国是世界最大的发展中国家，坚持改革开放。",
+          "dailyExample": "我国与世界各国开展广泛经贸合作。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 发展中国家",
+          "B. 发达国家",
+          "C. 内陆国",
+          "D. 岛国"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国加入世界贸易组织的时间是？",
+        "answer": "D. 2001年",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国对外开放。",
+          "stepByStep": "2001年我国加入世贸组织，对外开放进入新阶段。",
+          "dailyExample": "入世后我国与世界经济联系更加紧密。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 1949年",
+          "B. 1978年",
+          "C. 2012年",
+          "D. 2001年"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“一带一路”倡议中的“一带”是指？",
+        "answer": "C. 丝绸之路经济带",
+        "explanation": {
+          "keyPointHint": "本题重点考查一带一路。",
+          "stepByStep": "“一带”指丝绸之路经济带，“一路”指21世纪海上丝绸之路。",
+          "dailyExample": "中欧班列是丝绸之路经济带上的重要物流方式。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 长江经济带",
+          "B. 京津冀城市群",
+          "C. 丝绸之路经济带",
+          "D. 21世纪海上丝绸之路"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国在国际事务中主张建立什么样的国际关系？",
+        "answer": "B. 相互尊重、公平正义、合作共赢",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国特色大国外交。",
+          "stepByStep": "我国主张合作共赢，推动构建新型国际关系。",
+          "dailyExample": "国际合作应尊重各国发展道路和核心利益。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 封闭排他",
+          "B. 相互尊重、公平正义、合作共赢",
+          "C. 强权政治",
+          "D. 零和博弈"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国参与全球气候治理的主要态度是？",
+        "answer": "A. 积极承担与自身发展阶段相符的责任",
+        "explanation": {
+          "keyPointHint": "本题重点考查全球气候治理。",
+          "stepByStep": "我国积极推动绿色低碳发展，参与国际气候合作。",
+          "dailyExample": "发展风电、光伏有助于减少碳排放。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 积极承担与自身发展阶段相符的责任",
+          "B. 完全置身事外",
+          "C. 只享受权利不履行义务",
+          "D. 停止所有发展"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q006",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国发展进口博览会的主要意义是？",
+        "answer": "D. 扩大开放，让世界共享中国市场机遇",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国开放。",
+          "stepByStep": "进博会促进国际贸易和开放合作。",
+          "dailyExample": "消费者可在进博会看到来自各国的商品。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 关闭国内市场",
+          "B. 禁止出口",
+          "C. 割裂全球经济",
+          "D. 扩大开放，让世界共享中国市场机遇"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q007",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "我国与东盟国家加强合作的基础是？",
+        "answer": "C. 地理相邻、经济互补、人文相亲",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国与周边合作。",
+          "stepByStep": "邻近区位和互补优势为合作提供基础。",
+          "dailyExample": "中国—东盟博览会是重要合作平台。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 没有贸易往来",
+          "B. 资源完全一样",
+          "C. 地理相邻、经济互补、人文相亲",
+          "D. 制度完全相同"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国提出的全球发展倡议强调？",
+        "answer": "B. 坚持发展优先，促进共同发展",
+        "explanation": {
+          "keyPointHint": "本题重点考查全球发展倡议。",
+          "stepByStep": "全球发展倡议关注发展合作和民生改善。",
+          "dailyExample": "农业技术合作可帮助发展中国家提高产量。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 单边制裁",
+          "B. 坚持发展优先，促进共同发展",
+          "C. 零和发展",
+          "D. 封闭自守"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我国参与联合国事务的主要方式是？",
+        "answer": "A. 参与维和、人道援助和多边合作",
+        "explanation": {
+          "keyPointHint": "本题重点考查联合国与中国。",
+          "stepByStep": "我国是联合国重要成员，支持多边主义。",
+          "dailyExample": "中国维和部队参与联合国维和行动。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 参与维和、人道援助和多边合作",
+          "B. 取代联合国",
+          "C. 退出国际组织",
+          "D. 拒绝合作"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "推动构建人类命运共同体的核心是？",
+        "answer": "D. 合作共赢、共同发展、共建共享",
+        "explanation": {
+          "keyPointHint": "本题重点考查人类命运共同体。",
+          "stepByStep": "人类命运共同体强调各国相互依存、命运与共。",
+          "dailyExample": "全球公共卫生合作就是共同应对风险的例子。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "A. 强国必霸",
+          "B. 文明冲突",
+          "C. 贸易保护",
+          "D. 合作共赢、共同发展、共建共享"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国是世界最大的____国家。",
+        "answer": "发展中",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国国际地位。",
+          "stepByStep": "我国是世界最大的发展中国家。",
+          "dailyExample": "我国仍处于社会主义初级阶段，但经济总量居世界前列。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "发展中",
+          "发展中国家"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国于____年加入世界贸易组织。",
+        "answer": "2001",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国对外开放。",
+          "stepByStep": "2001年我国加入WTO。",
+          "dailyExample": "入世推动我国更深融入世界经济。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "2001",
+          "二〇〇一"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "“一带一路”包括丝绸之路经济带和21世纪海上____之路。",
+        "answer": "丝绸",
+        "explanation": {
+          "keyPointHint": "本题重点考查一带一路。",
+          "stepByStep": "“一路”指21世纪海上丝绸之路。",
+          "dailyExample": "海上丝绸之路连接众多沿海国家。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "丝绸",
+          "海上丝绸之路"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "中欧班列是丝绸之路经济带上的重要____方式。",
+        "answer": "运输",
+        "explanation": {
+          "keyPointHint": "本题重点考查一带一路物流。",
+          "stepByStep": "中欧班列提供铁路国际物流通道。",
+          "dailyExample": "班列运输的家电、汽车零部件等进入欧洲市场。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "运输",
+          "物流"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国坚持____开放，推动建设开放型世界经济。",
+        "answer": "高水平",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国开放。",
+          "stepByStep": "高水平开放促进贸易和投资自由化便利化。",
+          "dailyExample": "自贸试验区和进博会都是开放平台。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "高水平"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国积极参与____气候治理，推动绿色低碳发展。",
+        "answer": "全球",
+        "explanation": {
+          "keyPointHint": "本题重点考查全球气候治理。",
+          "stepByStep": "全球气候问题需要各国共同应对。",
+          "dailyExample": "清洁能源合作是气候治理的重要内容。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "全球",
+          "全球气候"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我国主张推动构建新型国际关系，核心是相互尊重、公平正义和____共赢。",
+        "answer": "合作",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国特色大国外交。",
+          "stepByStep": "合作共赢强调各国共同发展。",
+          "dailyExample": "国际贸易应在规则基础上实现互利共赢。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "合作",
+          "合作共赢"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "推动构建人类命运共同体，需要各国共同____、共享发展成果。",
+        "answer": "建设",
+        "explanation": {
+          "keyPointHint": "本题重点考查人类命运共同体。",
+          "stepByStep": "人类命运共同体强调共建共享。",
+          "dailyExample": "国际减贫和卫生合作体现共同发展。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "acceptedAnswers": [
+          "建设",
+          "共建"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q019",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "我国是世界最大的发展中国家。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国国际地位。",
+          "stepByStep": "我国经济总量大，但人均发展水平仍需提高。",
+          "dailyExample": "我国坚持改革开放，走符合国情的发展道路。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我国于2001年加入世界贸易组织。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中国对外开放。",
+          "stepByStep": "入世是我国对外开放的重要里程碑。",
+          "dailyExample": "我国与世界经济联系因此更加紧密。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“一带一路”包括丝绸之路经济带和21世纪海上丝绸之路。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查一带一路。",
+          "stepByStep": "“一带”和“一路”共同构成合作倡议。",
+          "dailyExample": "中欧班列和港口合作都是具体实践。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "全球气候治理与我国无关，我国可以完全置身事外。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查全球气候治理。",
+          "stepByStep": "气候变化影响全球，我国积极参与治理。",
+          "dailyExample": "发展清洁能源是我国承担国际责任的表现。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g8-lower-geography-u6-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "我国坚持和平发展、合作共赢，推动构建人类命运共同体。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查人类命运共同体。",
+          "stepByStep": "我国主张各国相互尊重、共同发展。",
+          "dailyExample": "国际合作应避免零和博弈和强权政治。"
+        },
+        "knowledgeTag": "GE-CHINA-REGION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 地理 八年级下册.pdf#page=98-108",
+        "freePepBookId": "1338001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

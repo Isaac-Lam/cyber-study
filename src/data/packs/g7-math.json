@@ -6,122 +6,582 @@
   "units": {
     "g7-upper-math-u1": [
       {
-        "id": "g7-upper-math-u1-q1",
+        "id": "original-g7-upper-math-u1-q01",
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第1章 有理数）：围绕“有理数概念”，下列解题思路最严谨的是？",
+        "stem": "某市白天最高气温比 0℃ 高 8℃，记作 +8℃。当晚最低气温比 0℃ 低 5℃，应记作多少℃？",
         "options": [
-          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
-          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
-          "C. 解方程或不等式时随意忽略符号变化",
-          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+          "+5℃",
+          "-5℃",
+          "+8℃",
+          "-8℃"
         ],
-        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "answer": "-5℃",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学“有理数概念”讲究逻辑严谨与隐含条件检验，故选 A。",
-          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+          "keyPointHint": "用正负数表示一对具有相反意义的量，关键是先规定哪一方为正。",
+          "stepByStep": "规定比 0℃ 高为正，则比 0℃ 低 5℃ 应记为 -5℃。",
+          "dailyExample": "天气预报里的零下温度，就是用负数表示比零度更低的气温。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
-        "id": "g7-upper-math-u1-q2",
+        "id": "original-g7-upper-math-u1-q02",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列各数中，属于负分数的是哪一个？",
+        "options": [
+          "-3",
+          "0.6",
+          "-2/5",
+          "+4"
+        ],
+        "answer": "-2/5",
+        "explanation": {
+          "keyPointHint": "负分数既是负数，又是分数，需要同时满足两个条件。",
+          "stepByStep": "-2/5 小于 0，且能写成两个整数之比，所以是负分数；-3 是负整数，0.6 是正分数。",
+          "dailyExample": "记录气温变化时，-2.5℃ 就是常见的负小数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q03",
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（7年级·第1章 有理数）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "stem": "判断：0 既不是正数，也不是负数，但 0 属于有理数。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值定义与非负性表述完全准确。",
-          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+          "keyPointHint": "0 是正数和负数的分界，同时是整数和有理数。",
+          "stepByStep": "0 不大于 0 也不小于 0；又可以写成 0/1，因此属于有理数。",
+          "dailyExample": "水位刚好与警戒线相平时，变化量记作 0，表示没有上升也没有下降。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
-        "id": "g7-upper-math-u1-q3",
+        "id": "original-g7-upper-math-u1-q04",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "以海平面为 0 m，一艘潜水艇位于海平面下 25 m，它的位置应记为____m。",
+        "answer": "-25",
+        "acceptedAnswers": [
+          "−25"
+        ],
+        "explanation": {
+          "keyPointHint": "低于规定基准的量用负数表示。",
+          "stepByStep": "海平面记为 0，海平面下 25 m 比基准低 25 m，因此记为 -25 m。",
+          "dailyExample": "电梯下降到地下二层，也可以用负数表示所在楼层。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q05",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "-3.5 的相反数是多少？",
+        "options": [
+          "-3.5",
+          "3.5",
+          "-1/3.5",
+          "1/3.5"
+        ],
+        "answer": "3.5",
+        "explanation": {
+          "keyPointHint": "只有符号不同的两个数互为相反数，0 的相反数是 0。",
+          "stepByStep": "-3.5 的符号为负，相反数保持绝对值不变、符号变为正，因此是 3.5。",
+          "dailyExample": "账户先支出 3.5 元，再收入 3.5 元，两笔金额可分别记为 -3.5 和 +3.5。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q06",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数轴上点 A 表示 -2，点 B 表示 5，A、B 两点间的距离是多少？",
+        "options": [
+          "3",
+          "7",
+          "-7",
+          "10"
+        ],
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "数轴上两点间的距离等于它们所表示数之差的绝对值。",
+          "stepByStep": "距离为 |5-(-2)|=|7|=7。",
+          "dailyExample": "两个温度分别为 -2℃ 和 5℃ 时，温差是 7℃。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q07",
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "代数填空（第1章 有理数）：解方程 2x - 6 = 8，得 x = ____。",
-        "answer": "7",
+        "stem": "比较大小：-3/4____-2/3。（填“>”或“<”）",
+        "answer": "<",
+        "acceptedAnswers": [
+          "＜"
+        ],
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数概念）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "2x = 14，解得 x = 7。",
-          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+          "keyPointHint": "两个负数比较大小，绝对值较大的反而较小。",
+          "stepByStep": "3/4=9/12，2/3=8/12，所以 |-3/4|>|-2/3|，因此 -3/4<-2/3。",
+          "dailyExample": "气温 -3℃ 比 -2℃ 更低，因为 -3 的绝对值更大。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q08",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：一个数的绝对值越大，这个数本身一定越大。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "绝对值反映离 0 的距离，不能直接表示数轴上的左右顺序。",
+          "stepByStep": "-10 的绝对值是 10，大于 2 的绝对值 2，但 -10<2，所以原说法错误。",
+          "dailyExample": "离学校更远不代表方向更正，还要看位于学校的哪一边。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q09",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "已知 a<0，b>0，且 |a|>|b|，那么 a+b 的符号是什么？",
+        "options": [
+          "正数",
+          "负数",
+          "0",
+          "无法确定"
+        ],
+        "answer": "负数",
+        "explanation": {
+          "keyPointHint": "异号两数相加，结果的符号与绝对值较大的加数相同。",
+          "stepByStep": "因为 a<0、b>0，且 |a|>|b|，所以负数的绝对值更大，a+b<0。",
+          "dailyExample": "先支出 10 元，再收入 6 元，净变化仍为支出 4 元。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u1-q10",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "若 |m|=4，则 m 的值为____。",
+        "answer": "4 或 -4",
+        "acceptedAnswers": [
+          "±4",
+          "正负4",
+          "-4 或 4"
+        ],
+        "explanation": {
+          "keyPointHint": "到 0 的距离等于 4 的数有两个，分别位于 0 的两侧。",
+          "stepByStep": "绝对值等于 4 的数是 4 和 -4，因此 m=4 或 m=-4。",
+          "dailyExample": "在某位置东、西各 4 千米处，到原点的距离都是 4 千米。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 -3、1.5、0、-1/2 按从小到大排列，正确的是哪一组？",
+        "answer": "-3 < -1/2 < 0 < 1.5",
+        "explanation": {
+          "keyPointHint": "有理数包括整数、有限小数和无限循环小数，数轴上右边的数更大。",
+          "stepByStep": "负数小于 0 和正数；两个负数比较，-3 在 -1/2 左侧，所以 -3 < -1/2。",
+          "dailyExample": "记录电梯楼层、地下停车场位置时，可以用正负数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "1.5 < 0 < -1/2 < -3",
+          "-3 < -1/2 < 0 < 1.5",
+          "-1/2 < -3 < 0 < 1.5",
+          "-3 < 0 < -1/2 < 1.5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "-2/3 的相反数与绝对值分别是多少？请按“相反数，绝对值”回答。____。",
+        "answer": "2/3，2/3",
+        "explanation": {
+          "keyPointHint": "有理数包括整数、有限小数和无限循环小数，数轴上右边的数更大。",
+          "stepByStep": "-2/3 的相反数是 2/3；绝对值是它到 0 的距离，为 2/3。",
+          "dailyExample": "记录电梯楼层、地下停车场位置时，可以用正负数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "2/3，2/3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "数轴上点 M 表示 -4，将它向右移动 6 个单位，点 N 表示什么数？",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "有理数包括整数、有限小数和无限循环小数，数轴上右边的数更大。",
+          "stepByStep": "-4 + 6 = 2，所以 N 表示 2。",
+          "dailyExample": "记录电梯楼层、地下停车场位置时，可以用正负数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "-10",
+          "-2",
+          "10",
+          "2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：0 既不是正数也不是负数，但 0 是有理数。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "有理数包括整数、有限小数和无限循环小数，数轴上右边的数更大。",
+          "stepByStep": "0 是整数，整数属于有理数。",
+          "dailyExample": "记录电梯楼层、地下停车场位置时，可以用正负数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=2-21",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-math-u2": [
       {
-        "id": "g7-upper-math-u2-q1",
+        "id": "original-g7-upper-math-u2-q01",
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "single",
         "difficulty": "basic",
-        "stem": "初中数学（7年级·第2章 有理数的运算）：围绕“有理数运算”，下列解题思路最严谨的是？",
+        "stem": "计算 (-5)+3，结果是多少？",
         "options": [
-          "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
-          "B. 几何证明题只靠肉眼观察或直尺测量下结论",
-          "C. 解方程或不等式时随意忽略符号变化",
-          "D. 忽视分母不为零或二次根式被开方数非负的条件"
+          "-8",
+          "-2",
+          "2",
+          "8"
         ],
-        "answer": "A. 审清已知条件与定理适用范围，按步骤严谨推导演算",
+        "answer": "-2",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "初中数学“有理数运算”讲究逻辑严谨与隐含条件检验，故选 A。",
-          "dailyExample": "做题时多检查符号、单位和隐含条件（如分母不为0），能减少大量失误。"
+          "keyPointHint": "异号两数相加，取绝对值较大的加数的符号，再用较大的绝对值减去较小的绝对值。",
+          "stepByStep": "|-5|=5>|3|=3，5-3=2，负数的绝对值更大，所以结果为 -2。",
+          "dailyExample": "先花掉 5 元，又找回 3 元，相当于净花掉 2 元。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
-        "id": "g7-upper-math-u2-q2",
+        "id": "original-g7-upper-math-u2-q02",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "计算：(-8)-(-3)=____。",
+        "answer": "-5",
+        "acceptedAnswers": [
+          "−5"
+        ],
+        "explanation": {
+          "keyPointHint": "减去一个数，等于加上这个数的相反数。",
+          "stepByStep": "(-8)-(-3)=(-8)+3=-5。",
+          "dailyExample": "账上欠 8 元，减少 3 元欠款后仍欠 5 元。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q03",
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "type": "boolean",
         "difficulty": "basic",
-        "stem": "代数判断（7年级·第2章 有理数的运算）：一个正数的绝对值是它本身，0 的绝对值是 0，负数的绝对值是它的相反数。",
+        "stem": "判断：两个负数相乘，积一定是负数。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "同号两数相乘得正，异号两数相乘得负。",
+          "stepByStep": "例如 (-2)×(-3)=6，积是正数，所以原说法错误。",
+          "dailyExample": "连续两次向相反方向移动，最终方向会与原来相同。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q04",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "计算：(-6)×(-2)=____。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "同号两数相乘，积为正，再把绝对值相乘。",
+          "stepByStep": "6×2=12，负负得正，因此结果是 12。",
+          "dailyExample": "两笔同时取消的负向变化，合并后表现为正向增加。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q05",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 (-24)÷6，结果是多少？",
+        "options": [
+          "4",
+          "-4",
+          "18",
+          "-18"
+        ],
+        "answer": "-4",
+        "explanation": {
+          "keyPointHint": "异号两数相除得负，绝对值相除。",
+          "stepByStep": "24÷6=4，符号为负，所以 (-24)÷6=-4。",
+          "dailyExample": "把 24 元欠款平均分成 6 份，每份仍记为欠 4 元。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q06",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算：(-2)^3=____。",
+        "answer": "-8",
+        "acceptedAnswers": [
+          "−8"
+        ],
+        "explanation": {
+          "keyPointHint": "乘方表示相同因数的连乘积，括号决定了底数是 -2。",
+          "stepByStep": "(-2)^3=(-2)×(-2)×(-2)=4×(-2)=-8。",
+          "dailyExample": "连续三次改变方向，最终方向与最初相反。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q07",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算：-3^2=____。",
+        "answer": "-9",
+        "acceptedAnswers": [
+          "−9"
+        ],
+        "explanation": {
+          "keyPointHint": "没有括号时，先算乘方，再取相反数；(-3)^2 与 -3^2 不同。",
+          "stepByStep": "3^2=9，前面的负号表示取 9 的相反数，因此 -3^2=-9。",
+          "dailyExample": "“先完成再反转”和“先反转再完成”是两个不同步骤。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q08",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 0.00072 用科学记数法表示，正确的是哪一个？",
+        "options": [
+          "7.2×10^-4",
+          "7.2×10^-3",
+          "72×10^-5",
+          "0.72×10^-3"
+        ],
+        "answer": "7.2×10^-4",
+        "explanation": {
+          "keyPointHint": "科学记数法写成 a×10^n，其中 1≤|a|<10。",
+          "stepByStep": "0.00072 的小数点向右移动 4 位得到 7.2，所以指数为 -4。",
+          "dailyExample": "细小颗粒的直径常用科学记数法记录，方便看出数量级。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-g7-upper-math-u2-q09",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：近似数 0.360 精确到千分位。",
         "options": [
           "正确",
           "错误"
         ],
         "answer": "正确",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "绝对值定义与非负性表述完全准确。",
-          "dailyExample": "打牢基本概念和定理，综合压轴题才能顺利拆解！"
+          "keyPointHint": "近似数精确到最后一位数字所在的数位。",
+          "stepByStep": "0.360 的最后一位 0 在千分位上，因此精确到千分位。",
+          "dailyExample": "电子秤显示 0.360 kg，说明它记录到了克一级。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
       },
       {
-        "id": "g7-upper-math-u2-q3",
+        "id": "original-g7-upper-math-u2-q10",
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
-        "type": "fill",
-        "difficulty": "standard",
-        "stem": "代数填空（第2章 有理数的运算）：解方程 2x - 6 = 8，得 x = ____。",
-        "answer": "7",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "方程 |x-2|=5 的解是什么？",
+        "options": [
+          "x=7",
+          "x=-3",
+          "x=7 或 x=-3",
+          "x=3 或 x=-7"
+        ],
+        "answer": "x=7 或 x=-3",
         "explanation": {
-          "keyPointHint": "本题重点考查【有理数、方程不等式与函数】（有理数运算）。先定符号再算绝对值；一次函数看 k 和 b，二次函数先找对称轴与顶点。",
-          "stepByStep": "2x = 14，解得 x = 7。",
-          "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
+          "keyPointHint": "绝对值等于 5 的数有两个，分别是 5 和 -5。",
+          "stepByStep": "x-2=5 或 x-2=-5，解得 x=7 或 x=-3。",
+          "dailyExample": "某位置与中心点的距离为 5 米时，可能位于中心点两侧各 5 米处。"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "计算 (-3) × 4 + (-12) ÷ (-3)，结果是多少？",
+        "answer": "-8",
+        "explanation": {
+          "keyPointHint": "有理数运算要先定符号，再算绝对值，乘除同号得正、异号得负。",
+          "stepByStep": "(-3) × 4 = -12，(-12) ÷ (-3) = 4，所以 -12 + 4 = -8。",
+          "dailyExample": "计算账户收支、温度变化时，要特别注意符号。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "-8",
+          "-16",
+          "8",
+          "-4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算 -2³ + (-3)²，结果是多少，填“____”。",
+        "answer": "1",
+        "explanation": {
+          "keyPointHint": "有理数运算要先定符号，再算绝对值，乘除同号得正、异号得负。",
+          "stepByStep": "-2³ = -(2³) = -8，(-3)² = 9，所以 -8 + 9 = 1。",
+          "dailyExample": "计算账户收支、温度变化时，要特别注意符号。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "1"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "计算 (-6) ÷ (2 - 5)，结果是多少？",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "有理数运算要先定符号，再算绝对值，乘除同号得正、异号得负。",
+          "stepByStep": "2 - 5 = -3，(-6) ÷ (-3) = 2。",
+          "dailyExample": "计算账户收支、温度变化时，要特别注意符号。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "3",
+          "-3",
+          "2",
+          "-2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：(-2)³ = -8，而 -2² = -4。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "有理数运算要先定符号，再算绝对值，乘除同号得正、异号得负。",
+          "stepByStep": "(-2)³ 表示三个 -2 相乘，得 -8；-2² 表示 2² 的相反数，得 -4。",
+          "dailyExample": "计算账户收支、温度变化时，要特别注意符号。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=22-49",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-math-u3": [
@@ -182,6 +642,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "某停车场第一小时收 a 元，之后每小时收 b 元。停车 4 小时应付多少元？",
+        "answer": "a+3b",
+        "explanation": {
+          "keyPointHint": "列代数式要先找数量关系，代入求值时按运算顺序计算。",
+          "stepByStep": "第一小时费用 a 元，后三小时费用 3b 元，共 a + 3b 元。",
+          "dailyExample": "用手机套餐费用、车费建立代数式，能帮助理解字母表示数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "4(a+b)",
+          "4a+b",
+          "a+4b",
+          "a+3b"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "当 x = -2 时，代数式 3x² - x 的值是多少，填“____”。",
+        "answer": "14",
+        "explanation": {
+          "keyPointHint": "列代数式要先找数量关系，代入求值时按运算顺序计算。",
+          "stepByStep": "3 × (-2)² - (-2) = 3 × 4 + 2 = 14。",
+          "dailyExample": "用手机套餐费用、车费建立代数式，能帮助理解字母表示数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "14"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个两位数十位数字为 a、个位数字为 b，这个两位数怎样表示？",
+        "answer": "10a+b",
+        "explanation": {
+          "keyPointHint": "列代数式要先找数量关系，代入求值时按运算顺序计算。",
+          "stepByStep": "十位上的 a 表示 a 个十，即 10a，再加个位 b。",
+          "dailyExample": "用手机套餐费用、车费建立代数式，能帮助理解字母表示数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "10b+a",
+          "10a+b",
+          "a+b",
+          "ab"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：把 x = 3 代入 2x + 1，所得值是 7。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "列代数式要先找数量关系，代入求值时按运算顺序计算。",
+          "stepByStep": "2 × 3 + 1 = 7。",
+          "dailyExample": "用手机套餐费用、车费建立代数式，能帮助理解字母表示数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=50-65",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-math-u4": [
@@ -242,6 +785,105 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "化简 3a + 2b - 5a + 4b，结果是多少？",
+        "answer": "-2a+6b",
+        "explanation": {
+          "keyPointHint": "合并同类项要系数相加、字母部分不变，去括号要注意符号。",
+          "stepByStep": "a 项：3a - 5a = -2a；b 项：2b + 4b = 6b。",
+          "dailyExample": "统计多类物品总价时，可以把含相同字母的项合并。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "-2a-6b",
+          "2a+6b",
+          "-2a+6b",
+          "8a-2b"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "化简 2(3x - 1) - (x + 4)，结果是多少，填“____”。",
+        "answer": "5x-6",
+        "explanation": {
+          "keyPointHint": "合并同类项要系数相加、字母部分不变，去括号要注意符号。",
+          "stepByStep": "2(3x - 1) = 6x - 2，减去 (x + 4) 得 -x - 4，合并为 5x - 6。",
+          "dailyExample": "统计多类物品总价时，可以把含相同字母的项合并。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "5x-6",
+          "5x−6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u4-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "如果 A = 2x + 3，B = x - 1，那么 A - 2B 是多少，填“____”。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "合并同类项要系数相加、字母部分不变，去括号要注意符号。",
+          "stepByStep": "A - 2B = 2x + 3 - 2x + 2 = 5。",
+          "dailyExample": "统计多类物品总价时，可以把含相同字母的项合并。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u4-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "当 a = 2、b = -1 时，3a - 2b + a 的值是多少，填“____”。",
+        "answer": "10",
+        "explanation": {
+          "keyPointHint": "合并同类项要系数相加、字母部分不变，去括号要注意符号。",
+          "stepByStep": "原式 = 4a - 2b = 4 × 2 - 2 × (-1) = 10。",
+          "dailyExample": "统计多类物品总价时，可以把含相同字母的项合并。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "10"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u4-q005",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "当 x = -1 时，2x² - 3x + 1 的值是多少，填“____”。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "合并同类项要系数相加、字母部分不变，去括号要注意符号。",
+          "stepByStep": "2 × 1 - 3 × (-1) + 1 = 2 + 3 + 1 = 6。",
+          "dailyExample": "统计多类物品总价时，可以把含相同字母的项合并。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=66-85",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "6"
+        ]
       }
     ],
     "g7-upper-math-u5": [
@@ -302,6 +944,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "解方程 3(x - 2) = x + 8，x 等于多少？",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "解一元一次方程要通过等式性质，把未知数系数化为 1。",
+          "stepByStep": "3x - 6 = x + 8，2x = 14，所以 x = 7。",
+          "dailyExample": "列方程解决购物、行程问题，要先找出等量关系。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "8",
+          "7",
+          "5",
+          "6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "解方程 (2x - 1)/3 = 5，x 等于多少，填“____”。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "解一元一次方程要通过等式性质，把未知数系数化为 1。",
+          "stepByStep": "2x - 1 = 15，2x = 16，所以 x = 8。",
+          "dailyExample": "列方程解决购物、行程问题，要先找出等量关系。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "某数的 2 倍加 5 等于该数的 4 倍减 1，这个数是多少？",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "解一元一次方程要通过等式性质，把未知数系数化为 1。",
+          "stepByStep": "设这个数为 x，2x + 5 = 4x - 1，得 2x = 6，x = 3。",
+          "dailyExample": "列方程解决购物、行程问题，要先找出等量关系。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：方程两边同时除以同一个不为 0 的数，解不变。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "解一元一次方程要通过等式性质，把未知数系数化为 1。",
+          "stepByStep": "这是等式的基本性质，但除数不能为 0。",
+          "dailyExample": "列方程解决购物、行程问题，要先找出等量关系。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=86-111",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-math-u6": [
@@ -362,6 +1087,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "线段 AB 长 12 厘米，M 是 AB 的中点，AM 长多少厘米？",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "线段中点把线段分成相等两部分，两点确定一条直线，角由具有公共端点的两条射线组成。",
+          "stepByStep": "中点把线段平分，AM = 12 ÷ 2 = 6（厘米）。",
+          "dailyExample": "用直尺画线、用两把尺子形成角，都能帮助理解几何元素。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "6",
+          "3",
+          "8",
+          "12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "经过 A、B 两个不同点，可以画几条直线，填“____”。",
+        "answer": "1条",
+        "explanation": {
+          "keyPointHint": "线段中点把线段分成相等两部分，两点确定一条直线，角由具有公共端点的两条射线组成。",
+          "stepByStep": "两点确定一条直线，所以只能画 1 条。",
+          "dailyExample": "用直尺画线、用两把尺子形成角，都能帮助理解几何元素。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "acceptedAnswers": [
+          "1条"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个角为 65°，它的余角是多少度？",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "线段中点把线段分成相等两部分，两点确定一条直线，角由具有公共端点的两条射线组成。",
+          "stepByStep": "余角与它相加为 90°，90° - 65° = 25°。",
+          "dailyExample": "用直尺画线、用两把尺子形成角，都能帮助理解几何元素。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "115",
+          "155",
+          "25",
+          "35"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-upper-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：两点之间，线段最短。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "线段中点把线段分成相等两部分，两点确定一条直线，角由具有公共端点的两条射线组成。",
+          "stepByStep": "连接两点的所有线中，线段的长度最短。",
+          "dailyExample": "用直尺画线、用两把尺子形成角，都能帮助理解几何元素。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书数学七年级上册.pdf#page=112-138",
+        "freePepBookId": "1321001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-math-u1": [
@@ -422,6 +1230,88 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两条直线相交，一个角为 48°，它的对顶角是多少度？",
+        "answer": "48",
+        "explanation": {
+          "keyPointHint": "对顶角相等，邻补角互补；平行线判定与性质要注意条件与结论互换。",
+          "stepByStep": "对顶角相等，所以对顶角为 48°。",
+          "dailyExample": "观察道路交叉、伸缩门，可以感受相交与平行。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "42",
+          "132",
+          "48"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "两直线平行，同旁内角互补，其中一个角 70°，另一个是多少度，填“____”。",
+        "answer": "110",
+        "explanation": {
+          "keyPointHint": "对顶角相等，邻补角互补；平行线判定与性质要注意条件与结论互换。",
+          "stepByStep": "同旁内角和为 180°，180° - 70° = 110°。",
+          "dailyExample": "观察道路交叉、伸缩门，可以感受相交与平行。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "110"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "直线 a∥b，被直线 c 所截，∠1 = 115°，与它互补的邻补角是多少度？",
+        "answer": "65",
+        "explanation": {
+          "keyPointHint": "对顶角相等，邻补角互补；平行线判定与性质要注意条件与结论互换。",
+          "stepByStep": "邻补角之和为 180°，180° - 115° = 65°。",
+          "dailyExample": "观察道路交叉、伸缩门，可以感受相交与平行。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "115",
+          "65",
+          "55",
+          "75"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：两直线平行，内错角相等。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "对顶角相等，邻补角互补；平行线判定与性质要注意条件与结论互换。",
+          "stepByStep": "这是平行线的性质，常用于证明角相等。",
+          "dailyExample": "观察道路交叉、伸缩门，可以感受相交与平行。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=2-29",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-math-u2": [
@@ -482,6 +1372,90 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "√81 的值是多少？",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "算术平方根是非负数，立方根保留原数符号，实数与数轴上的点一一对应。",
+          "stepByStep": "9² = 81，算术平方根取非负值，所以 √81 = 9。",
+          "dailyExample": "测量正方形对角线、估算立方体棱长时，会用到根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "-9",
+          "18",
+          "9",
+          "±9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "∛(-27) 的值是多少，填“____”。",
+        "answer": "-3",
+        "explanation": {
+          "keyPointHint": "算术平方根是非负数，立方根保留原数符号，实数与数轴上的点一一对应。",
+          "stepByStep": "(-3)³ = -27，所以 ∛(-27) = -3。",
+          "dailyExample": "测量正方形对角线、估算立方体棱长时，会用到根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "-3",
+          "−3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "计算 √12 + √27，结果是多少？",
+        "answer": "5√3",
+        "explanation": {
+          "keyPointHint": "算术平方根是非负数，立方根保留原数符号，实数与数轴上的点一一对应。",
+          "stepByStep": "√12 = 2√3，√27 = 3√3，合并得 5√3。",
+          "dailyExample": "测量正方形对角线、估算立方体棱长时，会用到根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "5√3",
+          "√39",
+          "6√3",
+          "3√5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：√16 = 4，而不是 ±4。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "算术平方根是非负数，立方根保留原数符号，实数与数轴上的点一一对应。",
+          "stepByStep": "根号 √ 表示算术平方根，结果取非负数。",
+          "dailyExample": "测量正方形对角线、估算立方体棱长时，会用到根式。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=30-49",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-math-u3": [
@@ -542,6 +1516,90 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "点 P(-3，2) 在哪一个象限？",
+        "answer": "第二象限",
+        "explanation": {
+          "keyPointHint": "平面直角坐标系先横坐标后纵坐标，点在不同象限坐标符号不同。",
+          "stepByStep": "横坐标为负、纵坐标为正，符合第二象限。",
+          "dailyExample": "用地图坐标、棋盘位置定位时，要按横纵顺序。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "第四象限",
+          "第二象限",
+          "第一象限",
+          "第三象限"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "点 A(2，-3) 关于 y 轴对称的点坐标是多少，填“____”。",
+        "answer": "(-2，-3)",
+        "explanation": {
+          "keyPointHint": "平面直角坐标系先横坐标后纵坐标，点在不同象限坐标符号不同。",
+          "stepByStep": "关于 y 轴对称，横坐标变号，纵坐标不变。",
+          "dailyExample": "用地图坐标、棋盘位置定位时，要按横纵顺序。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "(-2，-3)",
+          "(−2，−3)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "点 M(4，1) 向下平移 3 个单位，再向左平移 2 个单位，新坐标是多少？",
+        "answer": "(2，-2)",
+        "explanation": {
+          "keyPointHint": "平面直角坐标系先横坐标后纵坐标，点在不同象限坐标符号不同。",
+          "stepByStep": "横坐标 4 - 2 = 2，纵坐标 1 - 3 = -2。",
+          "dailyExample": "用地图坐标、棋盘位置定位时，要按横纵顺序。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "(6，-2)",
+          "(2，4)",
+          "(-2，-2)",
+          "(2，-2)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：点 (-2，-5) 关于 x 轴对称的点是 (-2，5)。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "平面直角坐标系先横坐标后纵坐标，点在不同象限坐标符号不同。",
+          "stepByStep": "关于 x 轴对称时纵坐标变号，横坐标不变。",
+          "dailyExample": "用地图坐标、棋盘位置定位时，要按横纵顺序。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=50-69",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-math-u4": [
@@ -602,6 +1660,104 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "方程组 x + y = 9，x - y = 3 的解是多少？请按“x，y”回答。",
+        "answer": "6，3",
+        "explanation": {
+          "keyPointHint": "二元一次方程组用代入或加减消元，消去一个未知数后求另一个。",
+          "stepByStep": "两式相加得 2x = 12，x = 6；代入得 y = 3。",
+          "dailyExample": "两种商品总价、两段路程的问题常需要列方程组。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "6，3",
+          "3，6",
+          "4，5",
+          "7，2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "3 支铅笔和 2 块橡皮共 13 元，1 支铅笔和 1 块橡皮共 5 元，铅笔和橡皮单价分别是多少，填“____”。",
+        "answer": "3元，2元",
+        "explanation": {
+          "keyPointHint": "二元一次方程组用代入或加减消元，消去一个未知数后求另一个。",
+          "stepByStep": "设铅笔 x 元、橡皮 y 元，3x + 2y = 13，x + y = 5，解得 x = 3，y = 2。",
+          "dailyExample": "两种商品总价、两段路程的问题常需要列方程组。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "3元，2元"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "甲乙两数和为 20，甲是乙的 3 倍，乙是多少，填“____”。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "二元一次方程组用代入或加减消元，消去一个未知数后求另一个。",
+          "stepByStep": "设乙 x，则甲 3x，4x = 20，x = 5。",
+          "dailyExample": "两种商品总价、两段路程的问题常需要列方程组。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个两位数十位数字为 x、个位数字为 y，交换数字后比原数大 27，且 x + y = 9，x、y 分别是多少，填“____”。",
+        "answer": "3，6",
+        "explanation": {
+          "keyPointHint": "二元一次方程组用代入或加减消元，消去一个未知数后求另一个。",
+          "stepByStep": "交换后：10y + x - (10x + y) = 27，即 9(y - x) = 27，y - x = 3；结合 x + y = 9，得 x = 3，y = 6。",
+          "dailyExample": "两种商品总价、两段路程的问题常需要列方程组。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "3，6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u4-q005",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "方程组 2x + y = 7，x - y = 2 的解是多少，填“____”。",
+        "answer": "3，1",
+        "explanation": {
+          "keyPointHint": "二元一次方程组用代入或加减消元，消去一个未知数后求另一个。",
+          "stepByStep": "两式相加得 3x = 9，x = 3；代入得 y = 1。",
+          "dailyExample": "两种商品总价、两段路程的问题常需要列方程组。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=70-95",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "3，1"
+        ]
       }
     ],
     "g7-lower-math-u5": [
@@ -662,6 +1818,90 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "解不等式 2x - 5 > 3，解集是什么？",
+        "answer": "x > 4",
+        "explanation": {
+          "keyPointHint": "不等式两边乘除负数要变号，解集在数轴上表示时注意空心和实心点。",
+          "stepByStep": "2x > 8，所以 x > 4。",
+          "dailyExample": "预算限制、年龄范围问题都可以用不等式表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "x < 4",
+          "x > -1",
+          "x ≥ 4",
+          "x > 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "解不等式 -3x ≤ 12，解集是什么，填“____”。",
+        "answer": "x ≥ -4",
+        "explanation": {
+          "keyPointHint": "不等式两边乘除负数要变号，解集在数轴上表示时注意空心和实心点。",
+          "stepByStep": "两边除以 -3，不等号变向，得 x ≥ -4。",
+          "dailyExample": "预算限制、年龄范围问题都可以用不等式表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "x ≥ -4",
+          "x≥−4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "不等式组 x - 1 > 0 且 x < 5 的整数解有哪些？",
+        "answer": "2、3、4",
+        "explanation": {
+          "keyPointHint": "不等式两边乘除负数要变号，解集在数轴上表示时注意空心和实心点。",
+          "stepByStep": "由 x > 1 且 x < 5，整数解为 2、3、4。",
+          "dailyExample": "预算限制、年龄范围问题都可以用不等式表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "2、3、4、5",
+          "2、3、4",
+          "1、2、3、4",
+          "0、1、2、3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：不等式两边同乘一个负数，不等号方向必须改变。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "不等式两边乘除负数要变号，解集在数轴上表示时注意空心和实心点。",
+          "stepByStep": "例如 -2x < 6，除以 -2 得 x > -3。",
+          "dailyExample": "预算限制、年龄范围问题都可以用不等式表示。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=96-117",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-math-u6": [
@@ -722,6 +1962,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要了解全校学生最喜欢的运动，下列抽样方式最合理的是哪一个？",
+        "answer": "从各年级随机抽取部分学生",
+        "explanation": {
+          "keyPointHint": "调查方式要合理，统计图选择要符合数据特点，样本要有代表性。",
+          "stepByStep": "各年级随机抽样覆盖面广、随机性好，更能代表全校学生。",
+          "dailyExample": "调查同学的兴趣、记录天气时，都要规范收集数据。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "只调查六年级男生",
+          "只调查校门口遇到的10人",
+          "从各年级随机抽取部分学生",
+          "只调查篮球队"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一组数据 5、7、7、9、12 的众数是多少，填“____”。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "调查方式要合理，统计图选择要符合数据特点，样本要有代表性。",
+          "stepByStep": "7 出现 2 次，次数最多，所以众数是 7。",
+          "dailyExample": "调查同学的兴趣、记录天气时，都要规范收集数据。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "acceptedAnswers": [
+          "7"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一组数据 2、4、6、8 的中位数是多少？",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "调查方式要合理，统计图选择要符合数据特点，样本要有代表性。",
+          "stepByStep": "中间两个数为 4 和 6，中位数为 (4 + 6) ÷ 2 = 5。",
+          "dailyExample": "调查同学的兴趣、记录天气时，都要规范收集数据。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "20"
+        ]
+      },
+      {
+        "id": "original-batch-math-g7-lower-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：为了解全市中学生的视力情况，只在某一所学校调查，所得结果不一定具有代表性。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "调查方式要合理，统计图选择要符合数据特点，样本要有代表性。",
+          "stepByStep": "样本范围过窄，可能不能反映全市学生的真实情况。",
+          "dailyExample": "调查同学的兴趣、记录天气时，都要规范收集数据。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 数学 七年级下册.pdf#page=118-136",
+        "freePepBookId": "1321001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

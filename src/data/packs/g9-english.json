@@ -63,6 +63,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "这本书我已经买了三年，应填 “I have ____ this book for three years.”",
+        "answer": "B. had",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在完成时要区分 since、for 与一般过去时的时间背景。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“had”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "对比过去与现在的技术，用英语描述变化。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-9",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. bought",
+          "B. had",
+          "C. buy",
+          "D. buying"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u1-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "描述从过去持续到现在的变化时，哪句正确？",
+        "answer": "C. Life has changed a lot since 2010.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在完成时要区分 since、for 与一般过去时的时间背景。",
+          "stepByStep": "Life 是单数，用 has；现在完成时用 has changed，since 后接时间点。",
+          "dailyExample": "对比过去与现在的技术，用英语描述变化。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-9",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. Life has change a lot since 2010.",
+          "B. Life changed a lot since 2010.",
+          "C. Life has changed a lot since 2010.",
+          "D. Life have changed a lot since 2010."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u1-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：They ____ (know) each other since primary school.",
+        "answer": "have known",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在完成时要区分 since、for 与一般过去时的时间背景。",
+          "stepByStep": "since 提示现在完成时，They 用 have；know 的过去分词是 known。",
+          "dailyExample": "对比过去与现在的技术，用英语描述变化。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-9",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "have known"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“I saw him yesterday.” 用一般过去时，不能用现在完成时替代。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在完成时要区分 since、for 与一般过去时的时间背景。",
+          "stepByStep": "yesterday 是明确的过去时间，必须与一般过去时连用；现在完成时不能与这样的时间状语同用。",
+          "dailyExample": "对比过去与现在的技术，用英语描述变化。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-9",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u1-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：过去十年通信发生了什么变化？",
+        "answer": "B. People have started using video calls.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在完成时要区分 since、for 与一般过去时的时间背景。",
+          "stepByStep": "录音中 Guest 说 started using video calls instead of letters。",
+          "dailyExample": "对比过去与现在的技术，用英语描述变化。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=2-9",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "listeningText": "Reporter: How has communication changed in the last ten years?\nGuest: People have started using video calls instead of letters.\nReporter: Did your family send letters before?\nGuest: Yes, we wrote to my grandparents every week.",
+        "options": [
+          "A. People have stopped talking.",
+          "B. People have started using video calls.",
+          "C. People write more letters.",
+          "D. Nobody uses phones."
+        ]
       }
     ],
     "g9-upper-english-u2": [
@@ -119,6 +225,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“那位帮助我的老师”可表达 “the teacher ____ helped me”。",
+        "answer": "A. who",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 who、which、that 和关系副词。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“who”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "介绍你敬佩的人，用定语从句补充信息。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=10-17",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. who",
+          "B. what",
+          "C. which",
+          "D. where"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "介绍榜样人物时，哪句正确？",
+        "answer": "A. She is a scientist who has made important discoveries.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 who、which、that 和关系副词。",
+          "stepByStep": "先行词 scientist 指人，关系代词用 who；a scientist 是单数，从句用 has。",
+          "dailyExample": "介绍你敬佩的人，用定语从句补充信息。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=10-17",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. She is a scientist who has made important discoveries.",
+          "B. She is a scientist which has made important discoveries.",
+          "C. She is a scientist who made important discoveries yesterday?",
+          "D. She is a scientist who have made important discoveries."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全关系词：The book ____ I bought yesterday is interesting.",
+        "answer": "that",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 who、which、that 和关系副词。",
+          "stepByStep": "先行词 book 是物，在从句中作 bought 的宾语，可用 that 或 which。",
+          "dailyExample": "介绍你敬佩的人，用定语从句补充信息。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=10-17",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "that"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“The woman who lives next door is a doctor.” 中 who 指代 doctor。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 who、which、that 和关系副词。",
+          "stepByStep": "who 指代先行词 woman，并在从句中作主语，不指代 doctor。",
+          "dailyExample": "介绍你敬佩的人，用定语从句补充信息。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=10-17",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u2-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Tom 最敬佩谁？",
+        "answer": "D. His coach.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 who、which、that 和关系副词。",
+          "stepByStep": "录音中 Tom 直接回答 My coach。",
+          "dailyExample": "介绍你敬佩的人，用定语从句补充信息。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=10-17",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "listeningText": "May: Who is the person who inspired you most?\nTom: My coach. She is someone who never gives up.\nMay: What has she taught you?\nTom: She has taught me to keep trying.",
+        "options": [
+          "A. His doctor.",
+          "B. His teacher.",
+          "C. His classmate.",
+          "D. His coach."
+        ]
       }
     ],
     "g9-upper-english-u3": [
@@ -179,6 +391,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“他好像知道答案”可写 “He talks ____ he knows the answer.”",
+        "answer": "D. as if",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。方式状语从句要用 as if、as though 和 according to 等表达。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“as if”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "讨论学习方法，用英语描述行为方式。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=18-25",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. because",
+          "B. as if is",
+          "C. such as",
+          "D. as if"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u3-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "描述学习方式时，哪句正确？",
+        "answer": "B. We learn better when we connect new ideas with what we already know.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。方式状语从句要用 as if、as though 和 according to 等表达。",
+          "stepByStep": "when 从句用一般现在时；主谓按 We 搭配 learn，宾语从句用陈述语序。",
+          "dailyExample": "讨论学习方法，用英语描述行为方式。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=18-25",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. We learn better when we connects new ideas with what we already know.",
+          "B. We learn better when we connect new ideas with what we already know.",
+          "C. We learn better when we connecting new ideas with what we already know.",
+          "D. We learn better when do we connect new ideas with what we already know."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：____ to the report, more students use online resources now.",
+        "answer": "According",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。方式状语从句要用 as if、as though 和 according to 等表达。",
+          "stepByStep": "according to 是固定短语，表示“根据”，句首用 According。",
+          "dailyExample": "讨论学习方法，用英语描述行为方式。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=18-25",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "According"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“He spoke as if he knew everything.” 表示他说话的样子好像什么都知道。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。方式状语从句要用 as if、as though 和 according to 等表达。",
+          "stepByStep": "as if 引导方式状语从句，可用虚拟语气表示不真实的假设，knew 用法正确。",
+          "dailyExample": "讨论学习方法，用英语描述行为方式。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=18-25",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u3-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：学生用什么方法记单词？",
+        "answer": "C. Explaining them to an imaginary friend.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。方式状语从句要用 as if、as though 和 according to 等表达。",
+          "stepByStep": "录音中学生说 as if I were explaining them to a friend。",
+          "dailyExample": "讨论学习方法，用英语描述行为方式。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=18-25",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "listeningText": "Teacher: How do you remember new words?\nStudent: I review them as if I were explaining them to a friend.\nTeacher: That helps you understand the meaning, not just the spelling.",
+        "options": [
+          "A. Ignoring their meanings.",
+          "B. Repeating them once.",
+          "C. Explaining them to an imaginary friend.",
+          "D. Writing them without thinking."
+        ]
       }
     ],
     "g9-upper-english-u4": [
@@ -240,6 +558,134 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "学习后分散时间复习，应填 “We should use ____ practice.”",
+        "answer": "A. spaced",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。记忆科学话题要理解间隔复习、提取练习和睡眠的作用。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“spaced”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "设计复习计划，用英语解释记忆方法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=26-33",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. spaced",
+          "B. spacing to",
+          "C. spaces",
+          "D. space"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "解释记忆现象时，哪句表达正确？",
+        "answer": "A. Sleep helps us remember what we have learned.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。记忆科学话题要理解间隔复习、提取练习和睡眠的作用。",
+          "stepByStep": "Sleep 是单数，用 helps；宾语从句用陈述语序，learn 的过去分词是 learned。",
+          "dailyExample": "设计复习计划，用英语解释记忆方法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=26-33",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. Sleep helps us remember what we have learned.",
+          "B. Sleep helps us remember what have we learned.",
+          "C. Sleep helps us remember what we have learn.",
+          "D. Sleep help us remember what we have learned."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Testing yourself on a topic is called ____ (retrieve) practice.",
+        "answer": "retrieval",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。记忆科学话题要理解间隔复习、提取练习和睡眠的作用。",
+          "stepByStep": "retrieval 是名词，作定语修饰 practice，表示提取练习。",
+          "dailyExample": "设计复习计划，用英语解释记忆方法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=26-33",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "retrieval"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Cramming before an exam is usually less effective than spaced review.” 表示突击学习通常更有效。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。记忆科学话题要理解间隔复习、提取练习和睡眠的作用。",
+          "stepByStep": "less effective than 表示效果较差，突击学习通常不如分散复习有效。",
+          "dailyExample": "设计复习计划，用英语解释记忆方法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=26-33",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u4-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：学生认为间隔练习为什么有用？",
+        "answer": "C. It gives the brain time between reviews.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。记忆科学话题要理解间隔复习、提取练习和睡眠的作用。",
+          "stepByStep": "录音中解释 gives our brains time to strengthen memories between reviews。",
+          "dailyExample": "设计复习计划，用英语解释记忆方法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=26-33",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "listeningText": "Lecturer: Why is spaced practice useful?\nStudent: Because it gives our brains time to strengthen memories between reviews.\nLecturer: Does sleep also help?\nStudent: Yes. It helps us consolidate what we learned.",
+        "options": [
+          "A. It removes the need to sleep.",
+          "B. It replaces all practice.",
+          "C. It gives the brain time between reviews.",
+          "D. It makes memories weaker."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u4-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于熬夜准备考试，哪项说法最符合记忆科学？",
+        "answer": "A. A good sleep can help consolidate new memories.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。记忆科学话题要理解间隔复习、提取练习和睡眠的作用。",
+          "stepByStep": "睡眠有助于巩固新记忆，间隔复习通常比考前突击更有效。",
+          "dailyExample": "设计复习计划，用英语解释记忆方法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=26-33",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. A good sleep can help consolidate new memories.",
+          "B. A good sleep deletes new memories.",
+          "C. Cramming once is always better than spaced review.",
+          "D. Staying up all night always improves recall."
+        ]
       }
     ],
     "g9-upper-english-u5": [
@@ -296,6 +742,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“这座桥建于十年前”可写 “The bridge ____ ten years ago.”",
+        "answer": "C. was built",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。被动语态要正确使用 be + 过去分词并说明动作执行者。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“was built”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "介绍发明和创意实现过程，练习被动表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=34-41",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. built",
+          "B. was building",
+          "C. was built",
+          "D. is build"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述创意实现时，哪句正确？",
+        "answer": "B. The idea was turned into a useful product by the team.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。被动语态要正确使用 be + 过去分词并说明动作执行者。",
+          "stepByStep": "被动语态用 was + 过去分词 turned；by 引出动作执行者。",
+          "dailyExample": "介绍发明和创意实现过程，练习被动表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=34-41",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. The idea was turn into a useful product by the team.",
+          "B. The idea was turned into a useful product by the team.",
+          "C. The idea turned into a useful product by the team.",
+          "D. The idea was turning into a useful product by the team."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全被动语态：These books ____ (write) by a young author last year.",
+        "answer": "were written",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。被动语态要正确使用 be + 过去分词并说明动作执行者。",
+          "stepByStep": "last year 提示过去时；books 是复数，write 的过去分词是 written，所以用 were written。",
+          "dailyExample": "介绍发明和创意实现过程，练习被动表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=34-41",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "were written"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“The windows are cleaned every Friday.” 是被动语态。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。被动语态要正确使用 be + 过去分词并说明动作执行者。",
+          "stepByStep": "are cleaned 结构为 be + 过去分词，窗户是动作 clean 的承受者。",
+          "dailyExample": "介绍发明和创意实现过程，练习被动表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=34-41",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u5-q005",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：车站是谁设计的？",
+        "answer": "D. A local architect.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。被动语态要正确使用 be + 过去分词并说明动作执行者。",
+          "stepByStep": "录音首句明确说 designed by a local architect。",
+          "dailyExample": "介绍发明和创意实现过程，练习被动表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=34-41",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "listeningText": "Guide: This old station was designed by a local architect.\nVisitor: When was it built?\nGuide: It was completed in 1925 and is still used today.",
+        "options": [
+          "A. A young author.",
+          "B. The visitors.",
+          "C. A local doctor.",
+          "D. A local architect."
+        ]
       }
     ],
     "g9-upper-english-u6": [
@@ -356,6 +908,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“火星上可能有水”可写 “There ____ be water on Mars.”",
+        "answer": "C. may",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。太空探索要区分 must、may、might 和 can 表示的可能性。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“may”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "讨论火星探索，用英语表达推测与限制。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=42-49",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. should to",
+          "B. can to",
+          "C. may",
+          "D. must to"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达科学推测时，哪句正确？",
+        "answer": "C. There might be life on other planets.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。太空探索要区分 must、may、might 和 can 表示的可能性。",
+          "stepByStep": "might 是情态动词，后接动词原形 be，表示不太确定的推测。",
+          "dailyExample": "讨论火星探索，用英语表达推测与限制。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=42-49",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. There might to be life on other planets.",
+          "B. There might life on other planets.",
+          "C. There might be life on other planets.",
+          "D. There might is life on other planets."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u6-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Astronauts ____ (must) wear special suits in space.",
+        "answer": "must",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。太空探索要区分 must、may、might 和 can 表示的可能性。",
+          "stepByStep": "must 表示必须，是情态动词，后接动词原形 wear。",
+          "dailyExample": "讨论火星探索，用英语表达推测与限制。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=42-49",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "must"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“The rock may contain water.” 表示岩石中一定没有水。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。太空探索要区分 must、may、might 和 can 表示的可能性。",
+          "stepByStep": "may 表示可能，句子说岩石中可能含有水，并非一定没有。",
+          "dailyExample": "讨论火星探索，用英语表达推测与限制。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=42-49",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语表达两项太空探索的困难和一种可能性。",
+        "answer": "Astronauts must protect themselves from radiation. They may also face problems with water and oxygen. There might be life on other planets.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。太空探索要区分 must、may、might 和 can 表示的可能性。",
+          "stepByStep": "must 表示必须，may 和 might 表示可能性，注意后接动词原形。",
+          "dailyExample": "讨论火星探索，用英语表达推测与限制。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=42-49",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "speakingTarget": "Astronauts must protect themselves from radiation. They may also face problems with water and oxygen. There might be life on other planets."
       }
     ],
     "g9-upper-english-u7": [
@@ -417,6 +1069,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u7-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "节奏快、让人想跳舞的音乐可描述为 ____。",
+        "answer": "A. energetic",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。音乐话题要使用感官词描述节奏和情绪。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“energetic”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "听不同风格的音乐，用英语表达感受。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=50-57",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. energetic",
+          "B. quiet",
+          "C. peaceful",
+          "D. soft"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u7-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述音乐感受时，哪句正确？",
+        "answer": "C. The slow music makes me feel relaxed.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。音乐话题要使用感官词描述节奏和情绪。",
+          "stepByStep": "The music 是单数，make 加-s；relaxed 描述人的感受，relaxing 描述事物。",
+          "dailyExample": "听不同风格的音乐，用英语表达感受。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=50-57",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. The slow music makes me feel relaxing.",
+          "B. The slow music makes me to feel relaxed.",
+          "C. The slow music makes me feel relaxed.",
+          "D. The slow music make me feel relaxed."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u7-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：The song has a strong ____ (rhythm).",
+        "answer": "beat",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。音乐话题要使用感官词描述节奏和情绪。",
+          "stepByStep": "a strong beat 表示强烈的节拍，beat 是名词，单数前用 a。",
+          "dailyExample": "听不同风格的音乐，用英语表达感受。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=50-57",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "beat"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u7-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“I can hear the rhythm clearly.” 表示我能清楚地听到节奏。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。音乐话题要使用感官词描述节奏和情绪。",
+          "stepByStep": "hear 表示听到，rhythm 是节奏，clearly 是副词修饰 hear。",
+          "dailyExample": "听不同风格的音乐，用英语表达感受。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=50-57",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u7-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：用英语描述两种音乐风格及它们带给你的不同感受。",
+        "answer": "Fast music makes me feel energetic, while slow piano music helps me relax.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。音乐话题要使用感官词描述节奏和情绪。",
+          "stepByStep": "make + 宾语 + 形容词，while 表示两种风格的对比。",
+          "dailyExample": "听不同风格的音乐，用英语表达感受。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=50-57",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "speakingTarget": "Fast music makes me feel energetic, while slow piano music helps me relax."
       }
     ],
     "g9-upper-english-u8": [
@@ -473,6 +1225,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u8-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“我们上周赢得了比赛”应写 “We ____ the match last week.”",
+        "answer": "D. won",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。体育精神话题要综合使用过去时、完成时和将来时。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“won”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "报道一场比赛，用英语说明过程和精神。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=58-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. wins",
+          "B. winning",
+          "C. win",
+          "D. won"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u8-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述比赛结果时，哪句正确？",
+        "answer": "A. Our team won the match because we worked together.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。体育精神话题要综合使用过去时、完成时和将来时。",
+          "stepByStep": "won 是 win 的过去式；because 从句也应用过去时 worked，保持叙述一致。",
+          "dailyExample": "报道一场比赛，用英语说明过程和精神。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=58-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "A. Our team won the match because we worked together.",
+          "B. Our team win the match because we worked together.",
+          "C. Our team won the match because we work together.",
+          "D. Our team was win the match."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u8-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：By the end of the match, we ____ (score) three goals.",
+        "answer": "had scored",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。体育精神话题要综合使用过去时、完成时和将来时。",
+          "stepByStep": "by the end of 过去某时表示“截至过去某时”，主句常用过去完成时 had scored。",
+          "dailyExample": "报道一场比赛，用英语说明过程和精神。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=58-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "acceptedAnswers": [
+          "had scored"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u8-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“Winning is important, but sportsmanship matters more.” 表示输赢比体育精神更重要。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。体育精神话题要综合使用过去时、完成时和将来时。",
+          "stepByStep": "matters more 表示更重要，句子强调体育精神比输赢更重要。",
+          "dailyExample": "报道一场比赛，用英语说明过程和精神。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=58-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-upper-english-u8-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语报道一次比赛，包含结果、队员感受和下一步计划。",
+        "answer": "Our team lost the final last Saturday. We were sad, but we learned to support each other. We will practise harder next term.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。体育精神话题要综合使用过去时、完成时和将来时。",
+          "stepByStep": "lost、were、learned 用过去时，will practise 表达下一步计划。",
+          "dailyExample": "报道一场比赛，用英语说明过程和精神。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=58-65",
+        "freePepBookId": "1312001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
+        "speakingTarget": "Our team lost the final last Saturday. We were sad, but we learned to support each other. We will practise harder next term."
       }
     ],
     "g9-lower-english-u1": [
@@ -534,6 +1386,123 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“我喜欢能跟着跳舞的音乐”可写 “I like music ____ I can dance to.”",
+        "answer": "C. that",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 that、who、which 和关系词省略。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“that”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "介绍音乐偏好，用定语从句表达具体选择。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-11",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. where",
+          "B. who",
+          "C. that",
+          "D. what"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "表达偏好时，哪句正确？",
+        "answer": "B. I prefer singers who write their own songs.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 that、who、which 和关系词省略。",
+          "stepByStep": "先行词 singers 指人，在从句中作主语，用 who；复数主语后 write 不变。",
+          "dailyExample": "介绍音乐偏好，用定语从句表达具体选择。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-11",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. I prefer singers whom write their own songs.",
+          "B. I prefer singers who write their own songs.",
+          "C. I prefer singers who writes their own songs.",
+          "D. I prefer singers which write their own songs."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全关系词：The film ____ we saw yesterday was exciting.",
+        "answer": "that",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 that、who、which 和关系词省略。",
+          "stepByStep": "先行词 film 是物，在从句中作 saw 的宾语，可用 that 或 which。",
+          "dailyExample": "介绍音乐偏好，用定语从句表达具体选择。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-11",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "that"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“The musician who played the violin is my uncle.” 中 who 指代 musician。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 that、who、which 和关系词省略。",
+          "stepByStep": "who 在定语从句中作主语，先行词 musician 是人。",
+          "dailyExample": "介绍音乐偏好，用定语从句表达具体选择。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-11",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u1-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：介绍你喜欢的书、电影或音乐，使用一个定语从句。",
+        "answer": "I like films that make me think. They usually have surprising endings.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 that、who、which 和关系词省略。",
+          "stepByStep": "that 引导定语从句修饰 films，第二句补充个人感受。",
+          "dailyExample": "介绍音乐偏好，用定语从句表达具体选择。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-11",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "I like films that make me think. They usually have surprising endings."
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u1-q006",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语迁移任务：用英语介绍你最喜欢的一本书或一部电影，并使用 that/who 定语从句。",
+        "answer": "My favourite film is one that tells a story about friendship. It has characters who never give up.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【宾语/状语/定语从句与被动语态】。定语从句要区分 that、who、which 和关系词省略。",
+          "stepByStep": "that 引导定语从句修饰 one（指代 film），who 引导定语从句修饰 characters。",
+          "dailyExample": "介绍音乐偏好，用定语从句表达具体选择。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-CLAUSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=2-11",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "My favourite film is one that tells a story about friendship. It has characters who never give up."
       }
     ],
     "g9-lower-english-u2": [
@@ -590,6 +1559,125 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“在法国，人们应该用法文问候”可写 “People ____ greet in French.”",
+        "answer": "A. are supposed to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。be supposed to 要能表达习俗、期望和规则。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“are supposed to”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参加国际文化交流，练习不同场合的礼仪。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=12-21",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. are supposed to",
+          "B. is supposed",
+          "C. suppose to",
+          "D. are suppose"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达文化习俗时，哪句正确？",
+        "answer": "B. You are supposed to shake hands when you meet someone in many cultures.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。be supposed to 要能表达习俗、期望和规则。",
+          "stepByStep": "be supposed to 后接动词原形；主语 You 后用 are。",
+          "dailyExample": "参加国际文化交流，练习不同场合的礼仪。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=12-21",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. You supposed to shake hands when you meet someone in many cultures.",
+          "B. You are supposed to shake hands when you meet someone in many cultures.",
+          "C. You are supposed to shakes hands when you meet someone in many cultures.",
+          "D. You are supposed shaking hands when you meet someone in many cultures."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u2-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：We are supposed ____ (arrive) on time for the meeting.",
+        "answer": "to arrive",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。be supposed to 要能表达习俗、期望和规则。",
+          "stepByStep": "be supposed to do 是固定结构，to 后接动词原形 arrive。",
+          "dailyExample": "参加国际文化交流，练习不同场合的礼仪。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=12-21",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "to arrive"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“You are not supposed to talk loudly in the library.” 是礼貌地表达规则。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。be supposed to 要能表达习俗、期望和规则。",
+          "stepByStep": "be not supposed to do 表示不应该做某事，比直接命令更委婉。",
+          "dailyExample": "参加国际文化交流，练习不同场合的礼仪。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=12-21",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u2-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：用英语说明两个国家的不同礼仪，并使用 be supposed to。",
+        "answer": "In Japan, you are supposed to take off your shoes in some homes. In many Western countries, you are supposed to bring a small gift to a dinner party.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。be supposed to 要能表达习俗、期望和规则。",
+          "stepByStep": "两句都用 are supposed to 表达习俗，并限定 some/many 避免绝对化。",
+          "dailyExample": "参加国际文化交流，练习不同场合的礼仪。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=12-21",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "In Japan, you are supposed to take off your shoes in some homes. In many Western countries, you are supposed to bring a small gift to a dinner party."
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u2-q006",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "用括号内词的正确形式填空：Visitors ____ (suppose) to follow local customs.",
+        "answer": "are supposed",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。be supposed to 要能表达习俗、期望和规则。",
+          "stepByStep": "be supposed to 结构需要 be 动词和 supposed；Visitors 是复数，所以填 are supposed，完整结构为 are supposed to。",
+          "dailyExample": "参加国际文化交流，练习不同场合的礼仪。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=12-21",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "are supposed"
+        ]
       }
     ],
     "g9-lower-english-u3": [
@@ -650,6 +1738,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“这部电影让我哭”可写 “This film makes me ____.”",
+        "answer": "C. cry",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。使役动词 make 要区分 make sb. do 和 be made to do。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“cry”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "讨论情绪和影视作品的影响，练习使役结构。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=22-31",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. cries",
+          "B. crying",
+          "C. cry",
+          "D. to cry"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述情绪影响时，哪句正确？",
+        "answer": "A. Sad movies make me want to cry.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。使役动词 make 要区分 make sb. do 和 be made to do。",
+          "stepByStep": "make sb. do 中 make 后接不带 to 的动词不定式；movies 是复数，用 make。",
+          "dailyExample": "讨论情绪和影视作品的影响，练习使役结构。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=22-31",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. Sad movies make me want to cry.",
+          "B. Sad movies make me to want to cry.",
+          "C. Sad movies make me wanting to cry.",
+          "D. Sad movies makes me want to cry."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u3-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：The teacher made us ____ (finish) the work before five.",
+        "answer": "finish",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。使役动词 make 要区分 make sb. do 和 be made to do。",
+          "stepByStep": "主动语态 make sb. do 中 do 用原形，所以填 finish。",
+          "dailyExample": "讨论情绪和影视作品的影响，练习使役结构。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=22-31",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "finish"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u3-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Tom 为什么看悲伤电影会哭？",
+        "answer": "C. They remind him of moving stories.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。使役动词 make 要区分 make sb. do 和 be made to do。",
+          "stepByStep": "录音中 Tom 明确说 they remind me of moving stories。",
+          "dailyExample": "讨论情绪和影视作品的影响，练习使役结构。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=22-31",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "listeningText": "May: Why do sad movies make you cry?\nTom: Because they remind me of moving stories.\nMay: What kind of films make you laugh?\nTom: Comedies with funny dialogues.",
+        "options": [
+          "A. They are too boring.",
+          "B. They make him angry.",
+          "C. They remind him of moving stories.",
+          "D. They remind him to sleep."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u3-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语说明两种情绪触发因素，并使用 make 结构。",
+        "answer": "Beautiful music makes me feel peaceful. Funny stories make me laugh.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。使役动词 make 要区分 make sb. do 和 be made to do。",
+          "stepByStep": "make + 宾语 + 形容词/动词原形，分别描述感受和动作。",
+          "dailyExample": "讨论情绪和影视作品的影响，练习使役结构。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=22-31",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "Beautiful music makes me feel peaceful. Funny stories make me laugh."
       }
     ],
     "g9-lower-english-u4": [
@@ -711,6 +1902,132 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“我到达时，电影已经开始了”可写 “The film ____ when I arrived.”",
+        "answer": "C. had started",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去完成时要表达在过去某个时间之前已经完成的动作。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“had started”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "讲述意外事件，理清动作先后顺序。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=32-41",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. starts",
+          "B. has started",
+          "C. had started",
+          "D. had start"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述过去先后顺序时，哪句正确？",
+        "answer": "B. I had finished my homework before my friends arrived.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去完成时要表达在过去某个时间之前已经完成的动作。",
+          "stepByStep": "arrived 是过去时间点，之前完成的动作用过去完成时 had finished。",
+          "dailyExample": "讲述意外事件，理清动作先后顺序。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=32-41",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. I have finished my homework before my friends arrived.",
+          "B. I had finished my homework before my friends arrived.",
+          "C. I finished my homework before my friends arrived? yes.",
+          "D. I had finish my homework before my friends arrived."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：By the time I got to the station, the train ____ (leave).",
+        "answer": "had left",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去完成时要表达在过去某个时间之前已经完成的动作。",
+          "stepByStep": "got to the station 是过去时间，之前火车已离开，用过去完成时 had left。",
+          "dailyExample": "讲述意外事件，理清动作先后顺序。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=32-41",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "had left"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u4-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 为什么迟到？",
+        "answer": "C. Her bus had already left.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去完成时要表达在过去某个时间之前已经完成的动作。",
+          "stepByStep": "录音中 May 说 the bus had already left，说明她到站时车已开走。",
+          "dailyExample": "讲述意外事件，理清动作先后顺序。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=32-41",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "listeningText": "Tom: Why were you late yesterday?\nMay: When I reached the bus stop, the bus had already left.\nTom: How did you get to school then?\nMay: I ran all the way.",
+        "options": [
+          "A. She got up early.",
+          "B. She went to the wrong park.",
+          "C. Her bus had already left.",
+          "D. She missed her keys."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语讲述一次意外，明确两个动作的先后。",
+        "answer": "I had just sat down when the phone rang. I was surprised because I had turned it off earlier.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去完成时要表达在过去某个时间之前已经完成的动作。",
+          "stepByStep": "had just sat down 和 had turned off 都表示在过去事件之前已经完成。",
+          "dailyExample": "讲述意外事件，理清动作先后顺序。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=32-41",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "I had just sat down when the phone rang. I was surprised because I had turned it off earlier."
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u4-q006",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听新录音选择答案：证人到达车站时发生了什么？",
+        "answer": "C. The last train had left.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去完成时要表达在过去某个时间之前已经完成的动作。",
+          "stepByStep": "录音首句明确说 the last train had already left。",
+          "dailyExample": "讲述意外事件，理清动作先后顺序。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=32-41",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "listeningText": "Reporter: What happened at the station?\nWitness: When we arrived, the last train had already left.\nReporter: Had you bought tickets?\nWitness: Yes, but the tickets were for the next morning.",
+        "options": [
+          "A. The station had closed forever.",
+          "B. The tickets had disappeared.",
+          "C. The last train had left.",
+          "D. The next morning train had arrived early."
+        ]
       }
     ],
     "g9-lower-english-u5": [
@@ -767,6 +2084,132 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“我们应该回收纸张”可写 “We should ____ paper.”",
+        "answer": "D. recycle",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“recycle”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. recycling",
+          "B. to recycle",
+          "C. recycles",
+          "D. recycle"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u5-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "表达环保措施时，哪句正确？",
+        "answer": "B. More trees should be planted to reduce air pollution.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "stepByStep": "should be + 过去分词表示被动，plant 的过去分词是 planted。",
+          "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. More trees should plant to reduce air pollution.",
+          "B. More trees should be planted to reduce air pollution.",
+          "C. More trees should be plant to reduce air pollution.",
+          "D. More trees should are planted to reduce air pollution."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u5-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：If we use less plastic, we will ____ (reduce) waste.",
+        "answer": "reduce",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "stepByStep": "if 从句用一般现在时，主句 will 后接动词原形 reduce。",
+          "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "reduce"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u5-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：班级已经做了什么？",
+        "answer": "A. Collected batteries and planted trees.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "stepByStep": "录音中学生明确说 collected used batteries and planted ten trees。",
+          "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "listeningText": "Leader: What has our class done to protect the earth?\nStudent: We have collected used batteries and planted ten trees.\nLeader: What will you do next?\nStudent: We will start a recycling project.",
+        "options": [
+          "A. Collected batteries and planted trees.",
+          "B. Built a factory.",
+          "C. Collected bottles and cleaned a river.",
+          "D. Placed more rubbish bins outside."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：提出三项环保措施，分别使用不同时态或语态。",
+        "answer": "We have reduced plastic use this term. Old papers are collected every week. We will plant more trees next month.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "stepByStep": "现在完成时说明成果，一般现在时被动说明常规做法，一般将来时说明计划。",
+          "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "We have reduced plastic use this term. Old papers are collected every week. We will plant more trees next month."
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u5-q006",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听新录音选择答案：河流清理项目进行了多久？",
+        "answer": "A. Three months.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "stepByStep": "录音中明确回答 for three months，即三个月。",
+          "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "listeningText": "Guide: How long has the river clean-up project been running?\nVolunteer: It has been running for three months.\nGuide: Have you noticed a change?\nVolunteer: Yes. There has been less rubbish on the bank.",
+        "options": [
+          "A. Three months.",
+          "B. Thirty days.",
+          "C. Three weeks.",
+          "D. Three years."
+        ]
       }
     ],
     "g9-lower-english-u6": [
@@ -827,6 +2270,126 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“我记得七年级初次见到大家”可写 “I remember ____ all of you in Grade 7.”",
+        "answer": "A. meeting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。毕业回忆要综合使用现在完成时、一般过去时和宾语从句。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“meeting”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "写毕业感言，回忆成长并表达感谢。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=52-63",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. meeting",
+          "B. to meeting",
+          "C. meet",
+          "D. met"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u6-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "表达毕业回忆时，哪句正确？",
+        "answer": "A. I will never forget the days when we studied together.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。毕业回忆要综合使用现在完成时、一般过去时和宾语从句。",
+          "stepByStep": "when 引导定语从句修饰 days；回忆过去用 studied。",
+          "dailyExample": "写毕业感言，回忆成长并表达感谢。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=52-63",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "options": [
+          "A. I will never forget the days when we studied together.",
+          "B. I will never forget the days when we studied together?",
+          "C. I will never forget the days which we studied together.",
+          "D. I will never forget the days when we study together."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u6-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：I remember ____ (take) this photo on our first school day.",
+        "answer": "taking",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。毕业回忆要综合使用现在完成时、一般过去时和宾语从句。",
+          "stepByStep": "remember doing 表示记得做过某事，take 的-ing 形式为 taking。",
+          "dailyExample": "写毕业感言，回忆成长并表达感谢。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=52-63",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "acceptedAnswers": [
+          "taking"
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u6-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Tom 最难忘的初中经历是什么？",
+        "answer": "B. Sports day and the friends he made.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。毕业回忆要综合使用现在完成时、一般过去时和宾语从句。",
+          "stepByStep": "录音中 Tom 直接说 Our sports day and the friends I have made here。",
+          "dailyExample": "写毕业感言，回忆成长并表达感谢。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=52-63",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "listeningText": "May: What will you remember most about junior high school?\nTom: Our sports day and the friends I have made here.\nMay: Do you have any regrets?\nTom: I wish I had joined the drama club earlier.",
+        "options": [
+          "A. The drama club only.",
+          "B. Sports day and the friends he made.",
+          "C. His first exam.",
+          "D. The school library."
+        ]
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：写两句毕业感言，分别回忆一次经历和表达感谢。",
+        "answer": "I will always remember the projects we completed together. I am grateful that my teachers have helped me grow.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。毕业回忆要综合使用现在完成时、一般过去时和宾语从句。",
+          "stepByStep": "第一句用一般将来时表达持续的心情，第二句用现在完成时和宾语从句表达感谢。",
+          "dailyExample": "写毕业感言，回忆成长并表达感谢。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=52-63",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "I will always remember the projects we completed together. I am grateful that my teachers have helped me grow."
+      },
+      {
+        "id": "original-batch-english-g9-lower-english-u6-q006",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语迁移任务：用英语作一段毕业感言，回忆一件具体的事，并感谢老师或同学。",
+        "answer": "I will always remember our science project in Grade 8. We worked hard together and learned from our mistakes. I am grateful that my teachers supported me all the way.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。毕业回忆要综合使用现在完成时、一般过去时和宾语从句。",
+          "stepByStep": "用 will always remember 表达难忘，用现在完成时表达感谢，内容具体而非空泛。",
+          "dailyExample": "写毕业感言，回忆成长并表达感谢。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=52-63",
+        "freePepBookId": "1312001303141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
+        "speakingTarget": "I will always remember our science project in Grade 8. We worked hard together and learned from our mistakes. I am grateful that my teachers supported me all the way."
       }
     ]
   }

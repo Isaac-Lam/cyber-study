@@ -62,6 +62,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列动物中，属于哺乳动物的是？",
+        "options": [
+          "A. 青蛙",
+          "B. 蝙蝠",
+          "C. 企鹅",
+          "D. 鲨鱼"
+        ],
+        "answer": "B. 蝙蝠",
+        "explanation": {
+          "keyPointHint": "哺乳动物通常有毛并用肺呼吸，胎生哺乳。",
+          "stepByStep": "蝙蝠虽会飞，但具有哺乳动物特征。",
+          "dailyExample": "鲸生活在水中，也属于哺乳动物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "鸟类身体被羽毛覆盖，羽毛不能起到的作用是？",
+        "options": [
+          "A. 像鱼鳃一样直接从水中获取氧",
+          "B. 保温",
+          "C. 保护身体",
+          "D. 帮助飞行"
+        ],
+        "answer": "A. 像鱼鳃一样直接从水中获取氧",
+        "explanation": {
+          "keyPointHint": "羽毛有保温、保护和飞行等功能。",
+          "stepByStep": "鸟类用肺呼吸，不用羽毛呼吸。",
+          "dailyExample": "羽绒服的保暖思路就来自羽毛保温。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把动物按身体表面特征分类，蝙蝠和鲸可放一起，因为？",
+        "options": [
+          "A. 都会飞",
+          "B. 都生活在水里",
+          "C. 都产卵于水中",
+          "D. 体表有毛，属于哺乳动物"
+        ],
+        "answer": "D. 体表有毛，属于哺乳动物",
+        "explanation": {
+          "keyPointHint": "分类应依据稳定的主要特征。",
+          "stepByStep": "体表毛和哺乳是共同特征。",
+          "dailyExample": "企鹅不会飞，蝙蝠会飞，但蝙蝠不是鸟类。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "哺乳动物母体用____喂养幼崽。",
+        "answer": "乳汁",
+        "acceptedAnswers": [
+          "乳汁"
+        ],
+        "explanation": {
+          "keyPointHint": "哺乳是哺乳动物的重要特征。",
+          "stepByStep": "乳汁为幼崽提供营养。",
+          "dailyExample": "小猫出生后依靠母猫乳汁成长。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "企鹅虽不会飞，但身体被____覆盖，具有鸟类特征。",
+        "answer": "羽毛",
+        "acceptedAnswers": [
+          "羽毛"
+        ],
+        "explanation": {
+          "keyPointHint": "鸟类通常体表被羽。",
+          "stepByStep": "羽毛帮助企鹅保温和防水。",
+          "dailyExample": "企鹅的羽毛密集，能适应寒冷环境。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蝙蝠会飞，但具有____和胎生哺乳特征，属于哺乳动物。",
+        "answer": "体表有毛",
+        "acceptedAnswers": [
+          "体表有毛"
+        ],
+        "explanation": {
+          "keyPointHint": "分类要依据主要特征。",
+          "stepByStep": "蝙蝠不是鸟类。",
+          "dailyExample": "鲸也不是鱼，而是哺乳动物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "大熊猫和猫名字中都有“猫”，所以一定属于同一科。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "名称相似不能代替分类依据。",
+          "stepByStep": "需比较牙齿、骨骼、遗传等多方面特征。",
+          "dailyExample": "海豹不是鱼，鲸也不是鱼。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "保护珍稀动物，只需把它们从野外抓到家里喂养。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "保护栖息地和生态系统同样重要。",
+          "stepByStep": "随意捕捉可能伤害动物并破坏生态。",
+          "dailyExample": "保护鸟类留巢区比把鸟关进笼子更有效。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "给一种不认识的动物分类，最可靠的是？",
+        "options": [
+          "A. 只看名字好不好听",
+          "B. 只看颜色是否鲜艳",
+          "C. 综合观察体表、呼吸、生殖和运动等特征",
+          "D. 只看它会不会游泳"
+        ],
+        "answer": "C. 综合观察体表、呼吸、生殖和运动等特征",
+        "explanation": {
+          "keyPointHint": "分类需要多项稳定特征。",
+          "stepByStep": "多项证据相互印证可减少误判。",
+          "dailyExample": "鲸会游泳但用肺呼吸、胎生哺乳，所以不是鱼。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
       }
     ],
     "g4-upper-science-u2": [
@@ -122,6 +307,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列植物通常用种子繁殖的是？",
+        "options": [
+          "A. 秋海棠叶",
+          "B. 豌豆",
+          "C. 马铃薯块茎",
+          "D. 甘蔗茎"
+        ],
+        "answer": "B. 豌豆",
+        "explanation": {
+          "keyPointHint": "种子植物可通过种子繁殖。",
+          "stepByStep": "豌豆豆荚中有种子。",
+          "dailyExample": "发芽的绿豆就是由种子长成新植株。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把马铃薯块茎切成带芽的小块种入土中，属于？",
+        "options": [
+          "A. 无性繁殖",
+          "B. 种子繁殖",
+          "C. 动物繁殖",
+          "D. 水繁殖"
+        ],
+        "answer": "A. 无性繁殖",
+        "explanation": {
+          "keyPointHint": "马铃薯可利用块茎上的芽形成新植株。",
+          "stepByStep": "不经过种子也能繁殖。",
+          "dailyExample": "切开的土豆放久后芽眼会发芽。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "动物繁殖方式中，胎生哺乳的是？",
+        "options": [
+          "A. 鸡",
+          "B. 青蛙",
+          "C. 鲤鱼",
+          "D. 猫"
+        ],
+        "answer": "D. 猫",
+        "explanation": {
+          "keyPointHint": "猫是哺乳动物，通常胎生哺乳。",
+          "stepByStep": "胚胎在母体内发育，出生后吃奶。",
+          "dailyExample": "小狗出生后靠母乳获得营养。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "种子萌发后，胚芽通常发育成茎和____。",
+        "answer": "叶",
+        "acceptedAnswers": [
+          "叶"
+        ],
+        "explanation": {
+          "keyPointHint": "胚芽发育为地上部分。",
+          "stepByStep": "胚根发育成根，胚芽发育成茎叶。",
+          "dailyExample": "豆芽顶端展开的小叶来自胚芽。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "扦插月季时，把带芽的枝条插入湿润土壤，可长出____。",
+        "answer": "根",
+        "acceptedAnswers": [
+          "根"
+        ],
+        "explanation": {
+          "keyPointHint": "枝条能形成不定根。",
+          "stepByStep": "芽和叶提供生长点，适宜条件下生根。",
+          "dailyExample": "绿萝剪一段插水也能生根。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "扦插属于____繁殖，后代通常保留母株的性状。",
+        "answer": "无性",
+        "acceptedAnswers": [
+          "无性"
+        ],
+        "explanation": {
+          "keyPointHint": "扦插不经过两性生殖细胞结合。",
+          "stepByStep": "新植株遗传信息主要来自母株。",
+          "dailyExample": "绿萝剪段插水也能长成新株。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "所有植物都只能通过种子繁殖。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "许多植物还能用根、茎、叶繁殖。",
+          "stepByStep": "分株、扦插、压条都是无性繁殖。",
+          "dailyExample": "吊兰会长出走茎小植株。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "青蛙和鱼一般都产卵，但不一定照顾后代。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "不同动物繁殖策略不同。",
+          "stepByStep": "产卵多、后代存活率低的动物较常见。",
+          "dailyExample": "鲤鱼产卵量很大，但不是所有卵都能存活。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较种子繁殖和扦插繁殖，下列说法正确的是？",
+        "options": [
+          "A. 扦插后代一定更耐旱",
+          "B. 种子繁殖不需要水",
+          "C. 种子繁殖会产生遗传组合差异，扦插通常更保留母株特征",
+          "D. 两者完全没有区别"
+        ],
+        "answer": "C. 种子繁殖会产生遗传组合差异，扦插通常更保留母株特征",
+        "explanation": {
+          "keyPointHint": "有性生殖增加遗传变异，无性繁殖较保守。",
+          "stepByStep": "根据繁殖目的可选择不同方法。",
+          "dailyExample": "保存优良月季品种常用扦插。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
       }
     ],
     "g4-upper-science-u3": [
@@ -182,6 +552,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "夏天架设电线时，通常要让线保持稍松，主要因为？",
+        "options": [
+          "A. 电线没有热胀冷缩",
+          "B. 电线遇冷会收缩",
+          "C. 电线遇冷会伸长",
+          "D. 电线遇冷会失去弹性"
+        ],
+        "answer": "B. 电线遇冷会收缩",
+        "explanation": {
+          "keyPointHint": "多数固体热胀冷缩。",
+          "stepByStep": "留松弛量可避免冷缩拉断。",
+          "dailyExample": "铁轨接缝留缝也是为热胀冷缩。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "温度计内液柱受热上升，利用了什么？",
+        "options": [
+          "A. 液体热胀冷缩",
+          "B. 液体燃烧",
+          "C. 液体变成气体",
+          "D. 重力消失"
+        ],
+        "answer": "A. 液体热胀冷缩",
+        "explanation": {
+          "keyPointHint": "温度计液体体积随温度变化。",
+          "stepByStep": "液柱长度变化对应温度。",
+          "dailyExample": "摸体温计水银端会感觉凉，但读数来自热胀冷缩。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把空气装在气球中，热水浴会使气球略微膨胀，说明？",
+        "options": [
+          "A. 空气变成了液体",
+          "B. 气球内没有空气",
+          "C. 空气受热后质量消失",
+          "D. 空气受热体积增大"
+        ],
+        "answer": "D. 空气受热体积增大",
+        "explanation": {
+          "keyPointHint": "气体也有热胀冷缩。",
+          "stepByStep": "受热后空气膨胀。",
+          "dailyExample": "篮球在太阳下暴晒会变硬。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "大多数固体、液体和气体受热时体积会____。",
+        "answer": "膨胀",
+        "acceptedAnswers": [
+          "膨胀"
+        ],
+        "explanation": {
+          "keyPointHint": "热胀冷缩是常见热现象。",
+          "stepByStep": "温度升高通常使粒子运动加剧、间距增大。",
+          "dailyExample": "温度计正是利用液体的这种性质。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "把热水瓶塞紧后冷却，瓶内气压降低，开盖可能变困难，这与瓶内空气____有关。",
+        "answer": "收缩",
+        "acceptedAnswers": [
+          "收缩"
+        ],
+        "explanation": {
+          "keyPointHint": "气体冷却体积减小、压强变化。",
+          "stepByStep": "瓶内气压低于外界时可形成吸附。",
+          "dailyExample": "果酱罐热装后冷却，盖子也常更难打开。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "水银温度计摔碎后，应由____妥善处理，不能徒手捡拾。",
+        "answer": "成人",
+        "acceptedAnswers": [
+          "成人"
+        ],
+        "explanation": {
+          "keyPointHint": "水银有毒，需谨慎处理。",
+          "stepByStep": "徒手接触和随意丢弃都有风险。",
+          "dailyExample": "实验室泄漏应由老师按规程处理。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "在相同条件下，不同材料的热胀冷缩程度可能不同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "不同材料热膨胀系数不同。",
+          "stepByStep": "双金属片正是利用这一差异。",
+          "dailyExample": "恒温器里的双金属片受热会弯曲。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "把装满水的瓶子冻冰，瓶可能裂开，是因为水结冰体积增大。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "水结冰时异常膨胀。",
+          "stepByStep": "膨胀受到瓶壁限制可产生裂开。",
+          "dailyExample": "冰格里的冰常比水面略高。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "设计温度计时，最应关注？",
+        "options": [
+          "A. 管子越粗越好",
+          "B. 使用未知有毒液体",
+          "C. 液体热胀冷缩明显、量程合适且安全",
+          "D. 颜色越鲜艳越好"
+        ],
+        "answer": "C. 液体热胀冷缩明显、量程合适且安全",
+        "explanation": {
+          "keyPointHint": "测温材料需稳定、灵敏且安全。",
+          "stepByStep": "量程和分度值决定使用范围。",
+          "dailyExample": "体温计与气温计虽原理相近，量程却不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
       }
     ],
     "g4-upper-science-u4": [
@@ -242,6 +797,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地球上的水主要分布在？",
+        "options": [
+          "A. 大气",
+          "B. 海洋",
+          "C. 冰川",
+          "D. 河流"
+        ],
+        "answer": "B. 海洋",
+        "explanation": {
+          "keyPointHint": "海洋储存了地球绝大部分水。",
+          "stepByStep": "陆地淡水中冰川占比也很大。",
+          "dailyExample": "海水虽多，却不能直接饮用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "水结冰过程中，温度通常怎样变化？",
+        "options": [
+          "A. 持续放热但温度保持在凝固点附近",
+          "B. 不断升高",
+          "C. 完全不受热影响",
+          "D. 立即变成水蒸气"
+        ],
+        "answer": "A. 持续放热但温度保持在凝固点附近",
+        "explanation": {
+          "keyPointHint": "晶体凝固时温度保持恒定。",
+          "stepByStep": "水持续放热，逐渐由液态变固态。",
+          "dailyExample": "冰块融化时也会在0℃附近停留一段时间。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "烧水时，水沸腾后继续加热，温度通常？",
+        "options": [
+          "A. 持续无限升高",
+          "B. 立即降到零下",
+          "C. 变成冰",
+          "D. 基本保持不变"
+        ],
+        "answer": "D. 基本保持不变",
+        "explanation": {
+          "keyPointHint": "液体沸腾时吸热但温度不变。",
+          "stepByStep": "热量用于完成状态变化。",
+          "dailyExample": "高压锅因气压高，水的沸点更高。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "标准大气压下，水的凝固点是____℃。",
+        "answer": "0",
+        "acceptedAnswers": [
+          "0"
+        ],
+        "explanation": {
+          "keyPointHint": "纯水在标准大气压下0℃结冰。",
+          "stepByStep": "凝固点是液态变固态的温度。",
+          "dailyExample": "冰箱冷冻室通常低于0℃。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "水沸腾时产生的大量气泡，主要是水变成水____形成的。",
+        "answer": "蒸气",
+        "acceptedAnswers": [
+          "蒸气"
+        ],
+        "explanation": {
+          "keyPointHint": "沸腾是液体内部和表面同时汽化。",
+          "stepByStep": "水由液态变为气态。",
+          "dailyExample": "壶嘴白雾是水蒸气遇冷形成的小水滴。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地球上的淡水有限，因此生活中应____用水。",
+        "answer": "节约",
+        "acceptedAnswers": [
+          "节约"
+        ],
+        "explanation": {
+          "keyPointHint": "可利用淡水资源有限。",
+          "stepByStep": "节水可减少浪费。",
+          "dailyExample": "淘米水浇花是一种节水做法。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "水蒸气是看不见的，壶嘴看到的白雾是液态小水滴。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "水蒸气为气态，白雾为小液滴。",
+          "stepByStep": "遇冷凝结使白雾可见。",
+          "dailyExample": "冬天呼气白雾也是类似现象。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "水结冰后体积通常变小。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "水结冰体积通常增大。",
+          "stepByStep": "冰的密度比水小，所以浮在水面。",
+          "dailyExample": "冰块会浮在水杯里就是证据。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "在高原上煮食物较慢，主要因为？",
+        "options": [
+          "A. 高原没有火",
+          "B. 食物不需要热量",
+          "C. 气压低使水的沸点降低",
+          "D. 水变成了油"
+        ],
+        "answer": "C. 气压低使水的沸点降低",
+        "explanation": {
+          "keyPointHint": "沸点与气压有关。",
+          "stepByStep": "低气压下水在较低温度就沸腾。",
+          "dailyExample": "高压锅则通过提高气压提高沸点。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
       }
     ],
     "g4-upper-science-u5": [
@@ -302,6 +1042,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "拨动橡皮筋后，橡皮筋振动并发出声音，说明声音由？",
+        "options": [
+          "A. 光照射产生",
+          "B. 物体振动产生",
+          "C. 物体质量增大产生",
+          "D. 物体静止不动产生"
+        ],
+        "answer": "B. 物体振动产生",
+        "explanation": {
+          "keyPointHint": "声音来自物体振动。",
+          "stepByStep": "振动传给周围介质形成声波。",
+          "dailyExample": "敲响音叉后接触水面，会溅起水花。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把耳朵贴在桌面一端，另一端轻敲，能听到声音，说明？",
+        "options": [
+          "A. 固体可以传播声音",
+          "B. 声音不能在固体中传播",
+          "C. 桌子会发电",
+          "D. 声音不需要振动"
+        ],
+        "answer": "A. 固体可以传播声音",
+        "explanation": {
+          "keyPointHint": "声音可在固体、液体、气体中传播。",
+          "stepByStep": "桌面传递振动到耳朵。",
+          "dailyExample": "铁路旁把耳朵贴铁轨可较早听到远处火车声。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "弹吉他时，按在不同位置会改变音调，主要因为？",
+        "options": [
+          "A. 吉他颜色不同",
+          "B. 琴弦材料变成空气",
+          "C. 按弦位置不改变振动",
+          "D. 振动弦的有效长度不同"
+        ],
+        "answer": "D. 振动弦的有效长度不同",
+        "explanation": {
+          "keyPointHint": "弦长影响振动频率。",
+          "stepByStep": "有效振动部分越短，音调通常越高。",
+          "dailyExample": "笛子按住不同孔也改变空气柱长度。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "声音不能在____中传播。",
+        "answer": "真空",
+        "acceptedAnswers": [
+          "真空"
+        ],
+        "explanation": {
+          "keyPointHint": "声音传播需要介质。",
+          "stepByStep": "没有介质就无法传递振动。",
+          "dailyExample": "太空电影中的爆炸声是艺术表现，真空中听不到。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "弹奏琴弦时，琴弦振动越____，声音通常越响。",
+        "answer": "明显",
+        "acceptedAnswers": [
+          "明显"
+        ],
+        "explanation": {
+          "keyPointHint": "振幅影响响度。",
+          "stepByStep": "振动幅度越大，声音能量通常越大。",
+          "dailyExample": "敲鼓用力越大，鼓面振幅越大，声音越响。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "声音能否被人耳听到，与频率、____和传播条件有关。",
+        "answer": "响度",
+        "acceptedAnswers": [
+          "响度"
+        ],
+        "explanation": {
+          "keyPointHint": "听到声音需要多个条件。",
+          "stepByStep": "频率过高或响度太低都可能听不到。",
+          "dailyExample": "狗能听到一些人耳听不到的高频声。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "在房间里说话听到回声，是声音反射造成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "声波遇障碍物可反射。",
+          "stepByStep": "回声是反射声到达人耳。",
+          "dailyExample": "在山谷喊话常会听到回声。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "声音在真空中也能像在空气中一样传播。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "声音需要介质。",
+          "stepByStep": "真空中没有可传递振动的物质。",
+          "dailyExample": "太空舱外宇航员需用无线电交流。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
+      },
+      {
+        "id": "original-batch-science-g4-upper-science-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "设计一个减少噪声的安静角，最合理的是？",
+        "options": [
+          "A. 把墙改成光滑金属",
+          "B. 把声源放在角落",
+          "C. 使用吸音材料并阻断声音传播路径",
+          "D. 在室内播放更大音乐"
+        ],
+        "answer": "C. 使用吸音材料并阻断声音传播路径",
+        "explanation": {
+          "keyPointHint": "吸声和隔声可降低噪声。",
+          "stepByStep": "多孔材料能减弱反射声。",
+          "dailyExample": "软窗帘和地毯可减少房间回声。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书科学四年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001401261/"
       }
     ],
     "g4-lower-science-u1": [
@@ -362,6 +1287,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "测量气温的温度计应放在？",
+        "options": [
+          "A. 水里",
+          "B. 通风、避免阳光直射的百叶箱内",
+          "C. 阳光直射的墙面上",
+          "D. 火炉旁"
+        ],
+        "answer": "B. 通风、避免阳光直射的百叶箱内",
+        "explanation": {
+          "keyPointHint": "气温测量需避免非大气因素干扰。",
+          "stepByStep": "百叶箱通风且遮阳。",
+          "dailyExample": "在太阳下测地面温度不等于气温。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "风向标箭头指向东边，通常说明风从？",
+        "options": [
+          "A. 西边吹来",
+          "B. 东边吹来",
+          "C. 北边吹来",
+          "D. 南边吹来"
+        ],
+        "answer": "A. 西边吹来",
+        "explanation": {
+          "keyPointHint": "风向按风的来向命名。",
+          "stepByStep": "箭头指风吹去的方向。",
+          "dailyExample": "海边旗帜向东飘，是西风。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "云层加厚、风力增大，通常预示？",
+        "options": [
+          "A. 一定永远晴天",
+          "B. 月亮马上消失",
+          "C. 气温必定不变",
+          "D. 天气可能转坏"
+        ],
+        "answer": "D. 天气可能转坏",
+        "explanation": {
+          "keyPointHint": "云和风是天气变化线索。",
+          "stepByStep": "多种现象综合判断更可靠。",
+          "dailyExample": "出门前看天空和预报比只看一个现象准确。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "气象观测中，降水量常用____来测量。",
+        "answer": "雨量器",
+        "acceptedAnswers": [
+          "雨量器"
+        ],
+        "explanation": {
+          "keyPointHint": "雨量器收集并测量降水深度。",
+          "stepByStep": "统一口径和读数时间很重要。",
+          "dailyExample": "雨量筒就像专门接雨的带刻度容器。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个地方多年天气的平均状况叫做____。",
+        "answer": "气候",
+        "acceptedAnswers": [
+          "气候"
+        ],
+        "explanation": {
+          "keyPointHint": "气候强调长期平均特征。",
+          "stepByStep": "天气是短期状况，气候更稳定。",
+          "dailyExample": "昆明气候四季如春，但某天仍可能下雨。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "气候是一个地方多年天气的____状况。",
+        "answer": "平均",
+        "acceptedAnswers": [
+          "平均"
+        ],
+        "explanation": {
+          "keyPointHint": "气候基于长期统计。",
+          "stepByStep": "多年平均可减少偶然天气影响。",
+          "dailyExample": "选择旅游时间可参考历史气候。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "某地下了一场雨，就说明它的气候永远多雨。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "一次天气不能代表长期气候。",
+          "stepByStep": "气候需多年资料统计。",
+          "dailyExample": "沙漠也可能偶发降雨。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "暴雨来临时，应远离低洼地带和河道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "暴雨可能引发积水和洪涝。",
+          "stepByStep": "及时转移到安全地点。",
+          "dailyExample": "城市内涝时不要冒险涉水开车。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较两地气候，最需要？",
+        "options": [
+          "A. 只比较建筑高度",
+          "B. 只听一人印象",
+          "C. 收集多年的平均气温和降水资料",
+          "D. 只比较今天云量"
+        ],
+        "answer": "C. 收集多年的平均气温和降水资料",
+        "explanation": {
+          "keyPointHint": "气候描述依赖长期统计。",
+          "stepByStep": "多年平均减少偶然天气影响。",
+          "dailyExample": "选择旅游时间可参考历史气候而非单日天气。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
       }
     ],
     "g4-lower-science-u2": [
@@ -422,6 +1532,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "蚕的一生经历幼虫、蛹和成虫，这种发育方式叫？",
+        "options": [
+          "A. 种子萌发",
+          "B. 完全变态发育",
+          "C. 不完全变态发育",
+          "D. 无性繁殖"
+        ],
+        "answer": "B. 完全变态发育",
+        "explanation": {
+          "keyPointHint": "蚕经历四个明显不同阶段。",
+          "stepByStep": "幼虫和成虫形态差异很大。",
+          "dailyExample": "蝴蝶的发育也属于完全变态。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "养蚕时，桑叶应保持？",
+        "options": [
+          "A. 清洁且适当干燥",
+          "B. 发霉潮湿",
+          "C. 沾满农药",
+          "D. 冻结成冰"
+        ],
+        "answer": "A. 清洁且适当干燥",
+        "explanation": {
+          "keyPointHint": "蚕需要安全适宜的食物。",
+          "stepByStep": "霉变桑叶可能导致蚕生病。",
+          "dailyExample": "采摘前要确认桑树没有近期喷药。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "蚕吐丝结茧的主要时期是？",
+        "options": [
+          "A. 刚孵化时",
+          "B. 成虫羽化后",
+          "C. 卵期",
+          "D. 幼虫后期"
+        ],
+        "answer": "D. 幼虫后期",
+        "explanation": {
+          "keyPointHint": "蚕幼虫成熟后吐丝结茧。",
+          "stepByStep": "丝来自幼虫体内的丝腺。",
+          "dailyExample": "茧内的蚕随后化蛹。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蚕蛾交配后产____，新的生命周期开始。",
+        "answer": "卵",
+        "acceptedAnswers": [
+          "卵"
+        ],
+        "explanation": {
+          "keyPointHint": "卵是蚕发育的起点。",
+          "stepByStep": "适宜条件下卵孵化成蚁蚕。",
+          "dailyExample": "蚕卵像细小黑芝麻，孵化后变成小蚕。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蚕用____叶作为主要食物。",
+        "answer": "桑",
+        "acceptedAnswers": [
+          "桑"
+        ],
+        "explanation": {
+          "keyPointHint": "家蚕主要以桑叶为食。",
+          "stepByStep": "食物影响蚕的生长和健康。",
+          "dailyExample": "采叶时要选干净、无农药残留的叶片。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蚕的一生经历卵、幼虫、____和成虫四个阶段。",
+        "answer": "蛹",
+        "acceptedAnswers": [
+          "蛹"
+        ],
+        "explanation": {
+          "keyPointHint": "蚕属于完全变态发育。",
+          "stepByStep": "蛹期发生显著形态变化。",
+          "dailyExample": "蝴蝶发育也有蛹期。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "蚕在吐丝结茧后不久就变成蚕蛾飞出。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "蚕通常在茧内化蛹，再羽化为蛾。",
+          "stepByStep": "蛹期体内发生显著变化。",
+          "dailyExample": "破茧而出的蚕蛾与幼虫形态完全不同。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "养蚕过程中及时清理蚕粪和残叶，有助于保持环境卫生。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "清洁环境可减少病害。",
+          "stepByStep": "残叶腐烂会滋生细菌和霉菌。",
+          "dailyExample": "养宠物也需要定期清理排泄物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要记录蚕的一生，最完整的做法是？",
+        "options": [
+          "A. 把蚕茧直接剪开",
+          "B. 只凭照片猜",
+          "C. 定期观察并记录体长、蜕皮、结茧和羽化",
+          "D. 只看最后有没有蚕蛾"
+        ],
+        "answer": "C. 定期观察并记录体长、蜕皮、结茧和羽化",
+        "explanation": {
+          "keyPointHint": "连续记录能呈现发育顺序。",
+          "stepByStep": "时间和形态变化都很关键。",
+          "dailyExample": "记录孩子换牙也需注意时间和顺序。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
       }
     ],
     "g4-lower-science-u3": [
@@ -482,6 +1777,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列属于生物的是？",
+        "options": [
+          "A. 钟表",
+          "B. 蘑菇",
+          "C. 机器人",
+          "D. 石头"
+        ],
+        "answer": "B. 蘑菇",
+        "explanation": {
+          "keyPointHint": "生物具有生命特征。",
+          "stepByStep": "蘑菇能生长、繁殖并需要营养。",
+          "dailyExample": "枯树上的菌类虽不绿，也是生物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "仙人掌的叶变成刺，主要有利于？",
+        "options": [
+          "A. 减少水分散失",
+          "B. 增加蒸腾失水",
+          "C. 吸引更多食草动物",
+          "D. 进行光合作用制造种子"
+        ],
+        "answer": "A. 减少水分散失",
+        "explanation": {
+          "keyPointHint": "生物结构适应环境。",
+          "stepByStep": "刺可减少叶面积和动物啃食。",
+          "dailyExample": "干旱地区植物常有保水结构。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "北极熊毛色较白，主要与什么相适应？",
+        "options": [
+          "A. 沙漠高温",
+          "B. 深海高压",
+          "C. 完全没有光",
+          "D. 冰雪环境中的隐蔽和保温"
+        ],
+        "answer": "D. 冰雪环境中的隐蔽和保温",
+        "explanation": {
+          "keyPointHint": "保护色和保温结构适应栖息环境。",
+          "stepByStep": "白色有助隐蔽，厚毛保温。",
+          "dailyExample": "雪兔冬天毛色变白也是适应环境。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物能生长、繁殖、呼吸并对刺激作出____。",
+        "answer": "反应",
+        "acceptedAnswers": [
+          "反应"
+        ],
+        "explanation": {
+          "keyPointHint": "生命具有多项基本特征。",
+          "stepByStep": "含羞草受触碰合拢叶片就是反应。",
+          "dailyExample": "人碰到烫东西会缩手。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "企鹅身体流线型、鳍状肢适合在水中____。",
+        "answer": "游动",
+        "acceptedAnswers": [
+          "游动"
+        ],
+        "explanation": {
+          "keyPointHint": "动物结构适应运动方式。",
+          "stepByStep": "流线型可减小水的阻力。",
+          "dailyExample": "鱼的身体也呈流线型。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "机器人能模仿部分行为，但不能像生物一样生长和____。",
+        "answer": "繁殖",
+        "acceptedAnswers": [
+          "繁殖"
+        ],
+        "explanation": {
+          "keyPointHint": "生命具有生长繁殖等特征。",
+          "stepByStep": "模仿行为不等于具有生命。",
+          "dailyExample": "计算器会显示数字却不是生物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "生物的结构特点通常与其生活环境相适应。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "适应是长期演化结果。",
+          "stepByStep": "不同环境塑造不同形态和习性。",
+          "dailyExample": "骆驼的驼峰主要储存脂肪，其耐旱能力适应沙漠环境。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "保护一种动物只要把它迁移到任意环境即可。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "迁移需考虑食物、气候和生态关系。",
+          "stepByStep": "不合适环境可能导致存活困难。",
+          "dailyExample": "引进外来物种前要评估生态风险。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "把仙人掌种在潮湿环境并大量浇水，可能死亡，说明？",
+        "options": [
+          "A. 水越多对任何植物越好",
+          "B. 仙人掌没有生命",
+          "C. 生物的适应具有特定条件",
+          "D. 植物不需要环境"
+        ],
+        "answer": "C. 生物的适应具有特定条件",
+        "explanation": {
+          "keyPointHint": "适应不是无限度的。",
+          "stepByStep": "超出适宜范围会影响生存。",
+          "dailyExample": "多肉植物在闷湿环境中容易烂根。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
       }
     ],
     "g4-lower-science-u4": [
@@ -542,6 +2022,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在海边看远方驶来的船，常先见桅杆后见船身，说明？",
+        "options": [
+          "A. 海水把船托得无限高",
+          "B. 地球表面是曲面",
+          "C. 地球是平的",
+          "D. 船会逐渐变矮"
+        ],
+        "answer": "B. 地球表面是曲面",
+        "explanation": {
+          "keyPointHint": "远处视线被曲面遮挡。",
+          "stepByStep": "地球是球体。",
+          "dailyExample": "月食时地球影子边缘呈弧形也是证据。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "太阳、地球、月球中，自行发光的是？",
+        "options": [
+          "A. 太阳",
+          "B. 地球",
+          "C. 月球",
+          "D. 三者都自行发光"
+        ],
+        "answer": "A. 太阳",
+        "explanation": {
+          "keyPointHint": "太阳是恒星，能通过核聚变发光。",
+          "stepByStep": "地球和月球主要反射太阳光。",
+          "dailyExample": "夜空中行星明亮也是反射太阳光。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "月相变化的主要原因是？",
+        "options": [
+          "A. 月球颜色每天改变",
+          "B. 地球每天遮住全部月光",
+          "C. 月球自己发光强弱每天变化",
+          "D. 日、地、月相对位置变化"
+        ],
+        "answer": "D. 日、地、月相对位置变化",
+        "explanation": {
+          "keyPointHint": "可见亮面随相对位置改变。",
+          "stepByStep": "月球始终约有半面被太阳照亮。",
+          "dailyExample": "用手电照球并从不同方向看可模拟月相。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地球是____体，表面有陆地和海洋。",
+        "answer": "球",
+        "acceptedAnswers": [
+          "球"
+        ],
+        "explanation": {
+          "keyPointHint": "地球形状接近球体。",
+          "stepByStep": "远航船只和太空照片提供证据。",
+          "dailyExample": "地球仪是地球的模型。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "月球本身不发光，我们看到的月光主要是月球反射的____光。",
+        "answer": "太阳",
+        "acceptedAnswers": [
+          "太阳"
+        ],
+        "explanation": {
+          "keyPointHint": "月球是地球的天然卫星。",
+          "stepByStep": "被照亮半球反射太阳光。",
+          "dailyExample": "没有太阳照射，月面会暗。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "月球是地球唯一的天然____。",
+        "answer": "卫星",
+        "acceptedAnswers": [
+          "卫星"
+        ],
+        "explanation": {
+          "keyPointHint": "月球是地球的天然卫星。",
+          "stepByStep": "月球绕地球运行。",
+          "dailyExample": "地球仪旁常放月球模型演示关系。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "月球是地球唯一的天然卫星。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "月球是地球唯一的天然卫星。",
+          "stepByStep": "月球绕地球运行，是地球的天然伴侣。",
+          "dailyExample": "地球仪旁常放月球模型演示两者关系。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "地球比太阳大得多。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "太阳远大于地球。",
+          "stepByStep": "太阳体积约可容纳许多地球。",
+          "dailyExample": "太阳看起来和月亮相近是距离造成的视现象。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用球和手电模拟月相时，手电代表？",
+        "options": [
+          "A. 月球",
+          "B. 月球卫星",
+          "C. 太阳",
+          "D. 地球"
+        ],
+        "answer": "C. 太阳",
+        "explanation": {
+          "keyPointHint": "模型需要光源代表太阳。",
+          "stepByStep": "小球代表月球，观察者代表地球方向。",
+          "dailyExample": "台灯照地球仪也可演示昼夜。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
       }
     ],
     "g4-lower-science-u5": [
@@ -602,6 +2267,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早晨太阳在东方时，物体的影子通常指向？",
+        "options": [
+          "A. 影子消失",
+          "B. 西方",
+          "C. 东方",
+          "D. 北方"
+        ],
+        "answer": "B. 西方",
+        "explanation": {
+          "keyPointHint": "影子的方向与光源方向相反。",
+          "stepByStep": "光从东来，影投向西。",
+          "dailyExample": "早晨拍照面向太阳时，影子会在身后。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "正午前后太阳较高，影子通常比早晨？",
+        "options": [
+          "A. 短",
+          "B. 长",
+          "C. 完全没有",
+          "D. 变成两个"
+        ],
+        "answer": "A. 短",
+        "explanation": {
+          "keyPointHint": "太阳高度角越大，影子越短。",
+          "stepByStep": "光线更接近垂直照射。",
+          "dailyExample": "夏天正午树荫较浓，冬天常拉得很长。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "日晷利用什么来计时？",
+        "options": [
+          "A. 声音传播速度",
+          "B. 磁铁磁力",
+          "C. 水的味道",
+          "D. 阳光下影子位置和长度的变化"
+        ],
+        "answer": "D. 阳光下影子位置和长度的变化",
+        "explanation": {
+          "keyPointHint": "日晷是古代的测时工具。",
+          "stepByStep": "晷针影子随太阳位置变化。",
+          "dailyExample": "在固定位置立一根杆，观察影子刻度也能测时。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "影子的形成说明光在均匀介质中通常沿____传播。",
+        "answer": "直线",
+        "acceptedAnswers": [
+          "直线"
+        ],
+        "explanation": {
+          "keyPointHint": "光沿直线传播形成清晰影子。",
+          "stepByStep": "不透明物体挡住光路。",
+          "dailyExample": "激光笔在夜间可见一条近似直线光束。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一天中，日晷晷针影子的____会随太阳位置变化。",
+        "answer": "方向和长短",
+        "acceptedAnswers": [
+          "方向和长短"
+        ],
+        "explanation": {
+          "keyPointHint": "太阳视运动影响影子。",
+          "stepByStep": "早晨影长，正午短，傍晚又变长。",
+          "dailyExample": "固定立杆可作简易日晷观察。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "透明玻璃会透过大部分光，因此形成的影子比较____。",
+        "answer": "淡",
+        "acceptedAnswers": [
+          "淡"
+        ],
+        "explanation": {
+          "keyPointHint": "影子深浅与透光程度有关。",
+          "stepByStep": "不透明物体形成更清晰影子。",
+          "dailyExample": "玻璃杯的影子比木盒淡。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "日晷在没有阳光的夜间仍能准确计时。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "日晷依赖太阳光。",
+          "stepByStep": "阴天和夜晚影子不明显。",
+          "dailyExample": "夜间可用漏刻、钟表等计时。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "同一地点一天中影子的变化与地球自转有关。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "地球自转使太阳视位置变化。",
+          "stepByStep": "光源方向改变导致影子改变。",
+          "dailyExample": "太阳东升西落，影子也随之变化。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
+      },
+      {
+        "id": "original-batch-science-g4-lower-science-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较早晚影子长度，最规范的是？",
+        "options": [
+          "A. 随意换地点测一次",
+          "B. 只看影子颜色",
+          "C. 在同一地点用同一根杆，定时测量并记录",
+          "D. 早晨用长杆晚上用短杆"
+        ],
+        "answer": "C. 在同一地点用同一根杆，定时测量并记录",
+        "explanation": {
+          "keyPointHint": "统一杆长和地点才能比较。",
+          "stepByStep": "定时记录能看出变化规律。",
+          "dailyExample": "量体温也要固定工具和测量条件。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 科学 四年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001402201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001402201/"
       }
     ]
   }

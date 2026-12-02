@@ -105,6 +105,112 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
         "freePepBookId": "1212001601265",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/"
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "中国的著名陵墓，有大量兵马俑，位于西安，它是 ____。",
+        "answer": "C. the Terracotta Army",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。名胜话题要能提取地点特征并理解旅行信息。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“the Terracotta Army”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和家人规划旅行，用英语介绍一个想去的地方。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. the Potala Palace",
+          "B. the West Lake",
+          "C. the Terracotta Army",
+          "D. the Great Wall"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问名胜位置时，哪句表达正确？",
+        "answer": "D. Where is the museum located?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。名胜话题要能提取地点特征并理解旅行信息。",
+          "stepByStep": "be located 表示位于，疑问句将 is 提前；located 是过去分词。",
+          "dailyExample": "和家人规划旅行，用英语介绍一个想去的地方。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. Where the museum is located?",
+          "B. Where is located the museum?",
+          "C. Where is the museum locate?",
+          "D. Where is the museum located?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u1-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：The Great Wall is a famous ____（名胜）in China.",
+        "answer": "place",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。名胜话题要能提取地点特征并理解旅行信息。",
+          "stepByStep": "“名胜”可用 place，a famous place 是单数，不能加-s。",
+          "dailyExample": "和家人规划旅行，用英语介绍一个想去的地方。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "acceptedAnswers": [
+          "place"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“The West Lake is in Hangzhou.” 表示西湖位于杭州。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。名胜话题要能提取地点特征并理解旅行信息。",
+          "stepByStep": "West Lake 是杭州著名景点，in Hangzhou 说明所在城市。",
+          "dailyExample": "和家人规划旅行，用英语介绍一个想去的地方。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u1-q005",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：旅行第一站是哪里？",
+        "answer": "C. The Terracotta Army in Xi’an.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。名胜话题要能提取地点特征并理解旅行信息。",
+          "stepByStep": "录音首句直接给出 Terracotta Army in Xi’an。",
+          "dailyExample": "和家人规划旅行，用英语介绍一个想去的地方。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "listeningText": "Guide: Our first stop is the Terracotta Army in Xi’an.\nTourist: Great! How long will we stay there?\nGuide: For about two hours.",
+        "options": [
+          "A. The West Lake in Hangzhou.",
+          "B. The Great Wall in Beijing.",
+          "C. The Terracotta Army in Xi’an.",
+          "D. The Potala Palace in Tibet."
+        ]
       }
     ],
     "g6-upper-english-u2": [
@@ -161,6 +267,134 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "聚会定在周六，应填 “The party is ____ Saturday.”",
+        "answer": "B. on",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。聚会计划要区分现在、将来和已确定的安排。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“on”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "筹备班级聚会，用英语说明安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. of",
+          "B. on",
+          "C. in",
+          "D. at"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达聚会计划时，哪句正确？",
+        "answer": "C. We are going to have a party this weekend.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。聚会计划要区分现在、将来和已确定的安排。",
+          "stepByStep": "be going to 后接动词原形；主语 We 后用 are going to。",
+          "dailyExample": "筹备班级聚会，用英语说明安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. We are going to having a party this weekend.",
+          "B. We going to have a party this weekend.",
+          "C. We are going to have a party this weekend.",
+          "D. We are going have a party this weekend."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：We ____ (meet) at the school gate at six tomorrow.",
+        "answer": "will meet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。聚会计划要区分现在、将来和已确定的安排。",
+          "stepByStep": "tomorrow 提示一般将来时，will 后接动词原形 meet。",
+          "dailyExample": "筹备班级聚会，用英语说明安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "acceptedAnswers": [
+          "will meet"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“I am going to bring some snacks.” 表示说话人过去已经带了零食。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。聚会计划要区分现在、将来和已确定的安排。",
+          "stepByStep": "be going to 表示计划或打算，句子说的是打算带零食，不是过去已经带了。",
+          "dailyExample": "筹备班级聚会，用英语说明安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u2-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：聚会上计划做什么？",
+        "answer": "B. Play games and eat cake.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。聚会计划要区分现在、将来和已确定的安排。",
+          "stepByStep": "录音中 Ben 明确说 play games and eat cake。",
+          "dailyExample": "筹备班级聚会，用英语说明安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "listeningText": "Anna: What are we going to do at the party?\nBen: We are going to play games and eat cake.\nAnna: Should I bring some juice?\nBen: Yes, please.",
+        "options": [
+          "A. Visit a museum and draw.",
+          "B. Play games and eat cake.",
+          "C. Have a picnic and swim.",
+          "D. Watch a film and sing."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u2-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "朋友问聚会何时开始，你回答“下周六下午三点”，哪句正确？",
+        "answer": "C. It starts at three next Saturday afternoon.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。聚会计划要区分现在、将来和已确定的安排。",
+          "stepByStep": "一般现在时可表示已确定的日程，It 后用 starts；具体钟点前用 at，next Saturday 前不加 in。",
+          "dailyExample": "筹备班级聚会，用英语说明安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. It starts at three in next Saturday.",
+          "B. It start at three next Saturday afternoon.",
+          "C. It starts at three next Saturday afternoon.",
+          "D. It starting at three next Saturday afternoon."
+        ]
       }
     ],
     "g6-upper-english-u3": [
@@ -221,6 +455,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "为了健康应该多运动，应填 “We should ____ more.”",
+        "answer": "A. exercise",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。健康生活话题要正确使用 should、must 和频率表达。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“exercise”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制定健康生活计划，用英语提出建议。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. exercise",
+          "B. to exercise",
+          "C. exercising",
+          "D. exercises"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "提出健康建议时，哪句正确？",
+        "answer": "A. You should get enough sleep.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。健康生活话题要正确使用 should、must 和频率表达。",
+          "stepByStep": "should 后接动词原形 get；enough 修饰名词 sleep。",
+          "dailyExample": "制定健康生活计划，用英语提出建议。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. You should get enough sleep.",
+          "B. You should gets enough sleep.",
+          "C. You should getting enough sleep.",
+          "D. You should to get enough sleep."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u3-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：We must ____ our hands before eating.",
+        "answer": "wash",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。健康生活话题要正确使用 should、must 和频率表达。",
+          "stepByStep": "must 是情态动词，后面接动词原形 wash。",
+          "dailyExample": "制定健康生活计划，用英语提出建议。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "acceptedAnswers": [
+          "wash"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u3-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Eating too much sugar is bad for your teeth.” 意思是吃太多糖对牙齿不好。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。健康生活话题要正确使用 should、must 和频率表达。",
+          "stepByStep": "be bad for 表示对……有害，too much 修饰不可数名词 sugar。",
+          "dailyExample": "制定健康生活计划，用英语提出建议。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u3-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：医生给病人的建议是什么？",
+        "answer": "A. Sleep earlier and eat more vegetables.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。健康生活话题要正确使用 should、must 和频率表达。",
+          "stepByStep": "录音最后一句直接给出 should sleep earlier and eat more vegetables。",
+          "dailyExample": "制定健康生活计划，用英语提出建议。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "listeningText": "Doctor: How often do you exercise?\nPatient: Twice a week. But I often go to bed late.\nDoctor: You should sleep earlier and eat more vegetables.",
+        "options": [
+          "A. Sleep earlier and eat more vegetables.",
+          "B. Stay up late and skip breakfast.",
+          "C. Sleep later and eat more meat.",
+          "D. Exercise less and drink cola."
+        ]
       }
     ],
     "g6-upper-english-u4": [
@@ -282,6 +622,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "这件商品 80 元，那件 50 元，应说 “This one is ____ than that one.”",
+        "answer": "C. more expensive",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。理财话题要能进行简单价格比较并说明消费选择。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“more expensive”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "管理零花钱，用英语比较商品并作决定。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. expensiver",
+          "B. expensive",
+          "C. more expensive",
+          "D. most expensive"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "说明省钱选择时，哪句正确？",
+        "answer": "C. I will buy the cheaper one.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。理财话题要能进行简单价格比较并说明消费选择。",
+          "stepByStep": "will 后接动词原形 buy；the cheaper one 表示较便宜的那一个。",
+          "dailyExample": "管理零花钱，用英语比较商品并作决定。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. I will buys the cheapest one.",
+          "B. I will buying the cheap one.",
+          "C. I will buy the cheaper one.",
+          "D. I will buy the cheaper one than this."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u4-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：This book is 20 yuan. That book is 15 yuan. The ____（更便宜的）one is 15 yuan.",
+        "answer": "cheaper",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。理财话题要能进行简单价格比较并说明消费选择。",
+          "stepByStep": "两者比较用 cheap 的比较级 cheaper，不需要 most。",
+          "dailyExample": "管理零花钱，用英语比较商品并作决定。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "acceptedAnswers": [
+          "cheaper"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u4-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“We should think before we buy.” 强调买完之后才思考。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。理财话题要能进行简单价格比较并说明消费选择。",
+          "stepByStep": "before we buy 表示购买之前，句子强调消费前要思考。",
+          "dailyExample": "管理零花钱，用英语比较商品并作决定。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：比较两件学习用品并说明你的购买决定。",
+        "answer": "This pencil case is cheaper than that one, so I will buy this one.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。理财话题要能进行简单价格比较并说明消费选择。",
+          "stepByStep": "比较级 cheaper than 后接比较对象，so 引出购买结果。",
+          "dailyExample": "管理零花钱，用英语比较商品并作决定。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "speakingTarget": "This pencil case is cheaper than that one, so I will buy this one."
       }
     ],
     "g6-upper-english-u5": [
@@ -338,6 +778,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "地球围绕太阳运行，太阳是一颗 ____。",
+        "answer": "A. star",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。太空探索话题要理解事实并表达合理观点。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“star”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观看科普视频，用英语介绍太空知识。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. star",
+          "B. moon",
+          "C. satellite",
+          "D. planet"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "表达太空事实时，哪句正确？",
+        "answer": "C. The Moon goes around the Earth.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。太空探索话题要理解事实并表达合理观点。",
+          "stepByStep": "The Moon 是单数，动词 go 加-s；月球围绕地球运行。",
+          "dailyExample": "观看科普视频，用英语介绍太空知识。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. The Earth goes around the Moon.",
+          "B. The Moon goes around the Earth?",
+          "C. The Moon goes around the Earth.",
+          "D. The Moon go around the Earth."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Astronauts can learn about ____（太空）on a space station.",
+        "answer": "space",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。太空探索话题要理解事实并表达合理观点。",
+          "stepByStep": "“太空”是不可数名词 space，不能加-s；spacecraft 是航天器。",
+          "dailyExample": "观看科普视频，用英语介绍太空知识。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "acceptedAnswers": [
+          "space"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“The Sun is much hotter than the Earth.” 表示太阳比地球热得多。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。太空探索话题要理解事实并表达合理观点。",
+          "stepByStep": "much 可修饰比较级，hotter 是 hot 的比较级，句意正确。",
+          "dailyExample": "观看科普视频，用英语介绍太空知识。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语说出两条太空知识和一个你想探索的问题。",
+        "answer": "The Moon has no air. Astronauts wear special suits in space. I want to know whether there is life on Mars.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。太空探索话题要理解事实并表达合理观点。",
+          "stepByStep": "前两句陈述事实，最后用宾语从句表达探索问题，注意疑问语序改为陈述语序。",
+          "dailyExample": "观看科普视频，用英语介绍太空知识。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "speakingTarget": "The Moon has no air. Astronauts wear special suits in space. I want to know whether there is life on Mars."
       }
     ],
     "g6-upper-english-u6": [
@@ -398,6 +938,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "可再利用的环保购物袋应由 ____ 制成。",
+        "answer": "B. reusable material",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。能源与自然话题要理解环保行为并说明理由。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“reusable material”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察家庭能源使用，提出环保改进办法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. single-use plastic only",
+          "B. reusable material",
+          "C. more rubbish",
+          "D. toxic waste"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达环保观点时，哪句正确？",
+        "answer": "D. We should save energy at home.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。能源与自然话题要理解环保行为并说明理由。",
+          "stepByStep": "should 后接动词原形 save；save energy 是节约能源。",
+          "dailyExample": "观察家庭能源使用，提出环保改进办法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "A. We should saves energy at home.",
+          "B. We should saving energy at home.",
+          "C. We should to save energy at home.",
+          "D. We should save energy at home."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u6-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：We can save water by ____ (turn) off the tap.",
+        "answer": "turning",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。能源与自然话题要理解环保行为并说明理由。",
+          "stepByStep": "介词 by 后接动词-ing，表示通过做某事来节约水。",
+          "dailyExample": "观察家庭能源使用，提出环保改进办法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "acceptedAnswers": [
+          "turning"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“Recycling paper helps reduce waste.” 表示回收纸张会增加垃圾。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。能源与自然话题要理解环保行为并说明理由。",
+          "stepByStep": "reduce waste 是减少垃圾，回收纸张有助于减少垃圾，而不是增加。",
+          "dailyExample": "观察家庭能源使用，提出环保改进办法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-upper-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：提出两条校园环保建议，并说明每条的好处。",
+        "answer": "We should recycle paper because it saves trees. We should turn off taps to save water.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【跨文化交际与话题阅读】。能源与自然话题要理解环保行为并说明理由。",
+          "stepByStep": "because 和 to 分别说明环保行为的好处，should 后用动词原形。",
+          "dailyExample": "观察家庭能源使用，提出环保改进办法。"
+        },
+        "knowledgeTag": "EN-CULTURE-GZ",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书英语（PEP）（三年级起点）六年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001601265",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001601265/",
+        "speakingTarget": "We should recycle paper because it saves trees. We should turn off taps to save water."
       }
     ],
     "g6-lower-english-u1": [
@@ -543,6 +1183,128 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
         "freePepBookId": "1212001602145",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "Tom 比 Sam 高，应填 “Tom is ____ than Sam.”",
+        "answer": "A. taller",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。形容词比较级要掌握规则变化和 than 结构。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“taller”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "测量身高体重，用英语比较同学或物品。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. taller",
+          "B. tall",
+          "C. tallest",
+          "D. more tall"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述比较关系时，哪句正确？",
+        "answer": "D. This ruler is longer than that one.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。形容词比较级要掌握规则变化和 than 结构。",
+          "stepByStep": "两者比较用比较级 + than；long 的比较级是 longer，不能再用 more。",
+          "dailyExample": "测量身高体重，用英语比较同学或物品。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. This ruler is more long than that one.",
+          "B. This ruler is longer that one.",
+          "C. This ruler is longest than that one.",
+          "D. This ruler is longer than that one."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：My bag is ____ (heavy) than yours.",
+        "answer": "heavier",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。形容词比较级要掌握规则变化和 than 结构。",
+          "stepByStep": "heavy 的比较级把 y 变 i 加 -er，即 heavier。",
+          "dailyExample": "测量身高体重，用英语比较同学或物品。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "acceptedAnswers": [
+          "heavier"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u1-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Ben 比 May 高多少？",
+        "answer": "D. Five centimetres.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。形容词比较级要掌握规则变化和 than 结构。",
+          "stepByStep": "150 减 145 等于 5，所以高 5 厘米。",
+          "dailyExample": "测量身高体重，用英语比较同学或物品。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "listeningText": "May: How tall are you, Ben?\nBen: I am 150 cm. What about you?\nMay: I am 145 cm. You are taller than me.",
+        "options": [
+          "A. Fifteen centimetres.",
+          "B. Two centimetres.",
+          "C. Ten centimetres.",
+          "D. Five centimetres."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u1-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：比较你和朋友的一项身体特征或学习用品。",
+        "answer": "My pencil case is bigger than yours, but yours is lighter.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。形容词比较级要掌握规则变化和 than 结构。",
+          "stepByStep": "bigger than 和 lighter than 分别构成比较结构，but 表示转折。",
+          "dailyExample": "测量身高体重，用英语比较同学或物品。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "speakingTarget": "My pencil case is bigger than yours, but yours is lighter."
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用括号内形容词的正确形式填空：This book is ____ (interesting) than that one.",
+        "answer": "more interesting",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。形容词比较级要掌握规则变化和 than 结构。",
+          "stepByStep": "interesting 是多音节形容词，比较级用 more interesting，than 表示比较。",
+          "dailyExample": "测量身高体重，用英语比较同学或物品。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "acceptedAnswers": [
+          "more interesting"
+        ]
       }
     ],
     "g6-lower-english-u2": [
@@ -851,6 +1613,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
         "freePepBookId": "1212001602145",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "上周末去公园，应填 “I ____ to the park last weekend.”",
+        "answer": "A. went",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要关注规则与不规则动词的变化。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“went”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "回忆上周末活动，用英语讲述经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. went",
+          "B. going",
+          "C. goes",
+          "D. go"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "描述过去活动时，哪句正确？",
+        "answer": "A. We visited our grandparents yesterday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要关注规则与不规则动词的变化。",
+          "stepByStep": "yesterday 提示一般过去时，visit 的过去式是 visited。",
+          "dailyExample": "回忆上周末活动，用英语讲述经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. We visited our grandparents yesterday.",
+          "B. We visited our grandparents tomorrow.",
+          "C. We visit our grandparents yesterday.",
+          "D. We were visit our grandparents yesterday."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u2-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：Last Sunday, I ____ (read) a story at home.",
+        "answer": "read",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要关注规则与不规则动词的变化。",
+          "stepByStep": "read 的过去式拼写仍是 read，但读音不同，不能写 readed。",
+          "dailyExample": "回忆上周末活动，用英语讲述经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "acceptedAnswers": [
+          "read"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u2-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 上周末做了什么？",
+        "answer": "C. Went camping and took photos.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要关注规则与不规则动词的变化。",
+          "stepByStep": "录音中 May 直接说 went camping and took many photos。",
+          "dailyExample": "回忆上周末活动，用英语讲述经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "listeningText": "Tom: How was your weekend?\nMay: Great. I went camping and took many photos.\nTom: Did you cook outdoors?\nMay: Yes, my dad made a fire.",
+        "options": [
+          "A. Went shopping and cooked.",
+          "B. Visited a museum and drew.",
+          "C. Went camping and took photos.",
+          "D. Stayed home and read."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u2-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语讲述你上周末的两项活动。",
+        "answer": "Last weekend, I visited the science museum and played badminton with my friends.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要关注规则与不规则动词的变化。",
+          "stepByStep": "Last weekend 提示一般过去时，visited 和 played 都使用过去式。",
+          "dailyExample": "回忆上周末活动，用英语讲述经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "speakingTarget": "Last weekend, I visited the science museum and played badminton with my friends."
       }
     ],
     "g6-lower-english-u3": [
@@ -953,6 +1818,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
         "freePepBookId": "1212001602145",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "问对方昨天去了哪里，应说 “Where ____ you go yesterday?”",
+        "answer": "C. did",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去时问答要能回答地点、交通方式和活动感受。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“did”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "回忆一次旅行，用英语分享经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. does",
+          "B. are",
+          "C. did",
+          "D. do"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问过去经历时，哪句正确？",
+        "answer": "C. Where did you go last Sunday?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去时问答要能回答地点、交通方式和活动感受。",
+          "stepByStep": "Did 后接动词原形 go；last Sunday 提示过去时。",
+          "dailyExample": "回忆一次旅行，用英语分享经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. Where you went last Sunday?",
+          "B. Where did you went last Sunday?",
+          "C. Where did you go last Sunday?",
+          "D. Where do you went last Sunday?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u3-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：We ____ (go) to the beach by bus yesterday.",
+        "answer": "went",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去时问答要能回答地点、交通方式和活动感受。",
+          "stepByStep": "yesterday 提示过去时，go 的过去式是 went。",
+          "dailyExample": "回忆一次旅行，用英语分享经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "acceptedAnswers": [
+          "went"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u3-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Jack 怎么去的三亚？",
+        "answer": "C. By plane.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去时问答要能回答地点、交通方式和活动感受。",
+          "stepByStep": "录音中 Jack 回答 We flew there，fly 表示乘飞机。",
+          "dailyExample": "回忆一次旅行，用英语分享经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "listeningText": "Amy: Where did you go during the holiday?\nJack: I went to Sanya with my family.\nAmy: How did you get there?\nJack: We flew there.",
+        "options": [
+          "A. By bus.",
+          "B. By car.",
+          "C. By plane.",
+          "D. By train."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u3-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语说明你上次旅行的地点、交通方式和感受。",
+        "answer": "I went to Qingdao by train last summer. I had a wonderful time there.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。过去时问答要能回答地点、交通方式和活动感受。",
+          "stepByStep": "went 和 had 使用过去式；by train 说明交通方式。",
+          "dailyExample": "回忆一次旅行，用英语分享经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=22-33",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "speakingTarget": "I went to Qingdao by train last summer. I had a wonderful time there."
       }
     ],
     "g6-lower-english-u4": [
@@ -1056,6 +2024,132 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
         "freePepBookId": "1212001602145",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/"
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "过去没有手机，应填 “There ____ no mobile phones before.”",
+        "answer": "C. were",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。今昔对比要准确使用 used to 和一般过去时。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“were”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "采访家人，用英语比较过去和现在的生活。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. are",
+          "B. was",
+          "C. were",
+          "D. is"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u4-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "描述过去状态时，哪句正确？",
+        "answer": "D. There was only one school in my town many years ago.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。今昔对比要准确使用 used to 和一般过去时。",
+          "stepByStep": "one school 是单数，过去时 There be 用 was；many years ago 提示过去。",
+          "dailyExample": "采访家人，用英语比较过去和现在的生活。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "options": [
+          "A. There only one school many years ago.",
+          "B. There was only one school many years ago?",
+          "C. There were only one school many years ago.",
+          "D. There was only one school in my town many years ago."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u4-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：People ____ (write) letters before. Now they send emails.",
+        "answer": "wrote",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。今昔对比要准确使用 used to 和一般过去时。",
+          "stepByStep": "before 与 Now 形成今昔对比，前半句用一般过去时 wrote。",
+          "dailyExample": "采访家人，用英语比较过去和现在的生活。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "acceptedAnswers": [
+          "wrote"
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u4-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：祖父小时候怎样上学？",
+        "answer": "D. He walked to school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。今昔对比要准确使用 used to 和一般过去时。",
+          "stepByStep": "录音中祖父回答 I walked，且提到没有公交车。",
+          "dailyExample": "采访家人，用英语比较过去和现在的生活。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "listeningText": "Grandpa: When I was young, there were no buses in our village.\nMay: How did you go to school?\nGrandpa: I walked. It took about forty minutes.",
+        "options": [
+          "A. He rode a bike.",
+          "B. He drove a car.",
+          "C. He took a bus.",
+          "D. He walked to school."
+        ]
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语比较你家人过去和现在的一种生活方式。",
+        "answer": "My mother used to write letters, but now she sends messages on her phone.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。今昔对比要准确使用 used to 和一般过去时。",
+          "stepByStep": "used to 后接动词原形表示过去习惯，but now 引出现在的变化。",
+          "dailyExample": "采访家人，用英语比较过去和现在的生活。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "speakingTarget": "My mother used to write letters, but now she sends messages on her phone."
+      },
+      {
+        "id": "original-batch-english-g6-lower-english-u4-q006",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听新录音选择答案：以前小店的位置现在有什么？",
+        "answer": "B. A modern supermarket.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。今昔对比要准确使用 used to 和一般过去时。",
+          "stepByStep": "录音最后一句说 A modern supermarket has taken its place，说明超市取代了小店。",
+          "dailyExample": "采访家人，用英语比较过去和现在的生活。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 英语 （PEP）（三年级起点）六年级下册.pdf#page=34-47",
+        "freePepBookId": "1212001602145",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001602145/",
+        "listeningText": "Dad: There was a small shop near our home years ago.\nMay: Is it still there?\nDad: No. A modern supermarket has taken its place.",
+        "options": [
+          "A. A new school.",
+          "B. A modern supermarket.",
+          "C. A park.",
+          "D. A bus station."
+        ]
       }
     ]
   }

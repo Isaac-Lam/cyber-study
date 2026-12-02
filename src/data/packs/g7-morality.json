@@ -62,6 +62,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q001",
+        "type": "single",
+        "stem": "进入初中后，课程和活动都增加了，最合理的规划是？",
+        "options": [
+          "完全照搬小学方法",
+          "分析任务轻重，制定弹性计划",
+          "想到什么做什么",
+          "把所有活动都推掉"
+        ],
+        "answer": "分析任务轻重，制定弹性计划",
+        "explanation": {
+          "keyPointHint": "中学学习需要更主动的规划。",
+          "stepByStep": "根据目标、时间和难度安排任务，并留出调整空间。",
+          "dailyExample": "用周计划表安排作业、运动和社团活动。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q002",
+        "type": "single",
+        "stem": "小杰发现自己在演讲方面有特长，但也看到表达逻辑不足，正确的自我认识是？",
+        "options": [
+          "只相信自己无所不能",
+          "既看到优势，也承认需要改进的方面",
+          "因为一个缺点就否定自己",
+          "完全依赖别人评价"
+        ],
+        "answer": "既看到优势，也承认需要改进的方面",
+        "explanation": {
+          "keyPointHint": "认识自己要坚持全面和发展的观点。",
+          "stepByStep": "接纳优势与不足，才能明确成长方向。",
+          "dailyExample": "在成长档案中同时记录一次成功和一次待改进经历。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q003",
+        "type": "fill",
+        "stem": "梦想不应只是空想，它与个人的人生目标紧密相连，需要落实到每个阶段的____。",
+        "answer": "行动",
+        "acceptedAnswers": [
+          "行动",
+          "努力"
+        ],
+        "explanation": {
+          "keyPointHint": "少年有梦更要付诸行动。",
+          "stepByStep": "把远期目标分解为日常行动，才能逐步接近。",
+          "dailyExample": "想成为建筑师，就从学习几何和观察建筑开始。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q004",
+        "type": "boolean",
+        "stem": "中学阶段只要成绩好，就不需要学会生活和交往。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "中学成长是知识、能力和品格共同发展的过程。",
+          "stepByStep": "学会合作、自理和情绪调节，同样重要。",
+          "dailyExample": "参加班级值日，培养责任感和协作能力。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q005",
+        "type": "single",
+        "stem": "你给自己定的目标总是无法完成，最应调整的是？",
+        "options": [
+          "把目标定得更模糊",
+          "分析任务量，把目标拆小并检查执行",
+          "立刻放弃所有目标",
+          "只抄别人的目标"
+        ],
+        "answer": "分析任务量，把目标拆小并检查执行",
+        "explanation": {
+          "keyPointHint": "可行目标需要具体、适度并可检查。",
+          "stepByStep": "目标过高或缺少步骤会影响执行，应科学分解。",
+          "dailyExample": "把“提高英语”改为“每天复习十个单词”。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q006",
+        "type": "single",
+        "stem": "看到同学参加科技社团收获很大，你也想参加，但担心影响学习。你应该？",
+        "options": [
+          "不考虑时间直接报名",
+          "了解社团安排，与老师家长商量后选择",
+          "因为害怕就否定自己",
+          "嘲笑参加社团的同学"
+        ],
+        "answer": "了解社团安排，与老师家长商量后选择",
+        "explanation": {
+          "keyPointHint": "发展兴趣需要权衡与沟通。",
+          "stepByStep": "了解实际负担并寻求建议，能作出适合自己的选择。",
+          "dailyExample": "想学乐器时，先了解练习时间再和家人商量。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u1-q007",
+        "type": "boolean",
+        "stem": "正确认识自己，需要接纳自己的不完美，并愿意不断完善。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "自我接纳不是自我放弃。",
+          "stepByStep": "接纳当下同时积极改变，才能健康成长。",
+          "dailyExample": "知道自己唱歌跑调，仍可以享受音乐并练习。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=2-25",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "advanced"
       }
     ],
     "g7-upper-morality-u2": [
@@ -122,6 +270,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q001",
+        "type": "single",
+        "stem": "老师批评你作业敷衍，你心里不舒服。更好的处理是？",
+        "options": [
+          "当堂顶撞老师",
+          "先听完，再沟通具体问题并改正",
+          "以后不交作业",
+          "在群里辱骂老师"
+        ],
+        "answer": "先听完，再沟通具体问题并改正",
+        "explanation": {
+          "keyPointHint": "尊师重教不意味着不能沟通。",
+          "stepByStep": "理解批评中的合理要求，用恰当方式表达看法。",
+          "dailyExample": "对同学的建议有不同意见时，可以说“我理解你的担心，但我的理由是……”。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q002",
+        "type": "single",
+        "stem": "朋友希望你帮他隐瞒一次严重违纪，你应该？",
+        "options": [
+          "为了友情一口答应",
+          "劝他主动说明，不包庇也不传播",
+          "把秘密卖给全班",
+          "让他承担所有后果而不帮忙"
+        ],
+        "answer": "劝他主动说明，不包庇也不传播",
+        "explanation": {
+          "keyPointHint": "友谊不能凌驾于规则和法律之上。",
+          "stepByStep": "真正的帮助是引导其承担责任。",
+          "dailyExample": "朋友打碎玻璃后，陪他一起向老师说明。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q003",
+        "type": "fill",
+        "stem": "与父母发生分歧时，先理解他们的____，再表达自己的想法。",
+        "answer": "关心",
+        "acceptedAnswers": [
+          "关心",
+          "担忧"
+        ],
+        "explanation": {
+          "keyPointHint": "亲子沟通需要双向理解。",
+          "stepByStep": "看见行为背后的爱和担忧，有助于理性交流。",
+          "dailyExample": "妈妈催你回家，可以理解她是担心安全。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q004",
+        "type": "boolean",
+        "stem": "孝敬父母就是无论父母说什么都无条件服从。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "孝亲敬长不等于盲从。",
+          "stepByStep": "尊重父母同时坚持原则，遇到严重问题可寻求帮助。",
+          "dailyExample": "父母让你参与危险行为时，应拒绝并告诉其他可信成年人。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q005",
+        "type": "single",
+        "stem": "你和朋友对一部电影看法不同，最好的做法是？",
+        "options": [
+          "认为友谊结束",
+          "交换理由，允许彼此保留观点",
+          "强迫朋友同意",
+          "在背后嘲笑朋友"
+        ],
+        "answer": "交换理由，允许彼此保留观点",
+        "explanation": {
+          "keyPointHint": "友谊可以包容差异。",
+          "stepByStep": "观点不同不影响人格尊重和正常交往。",
+          "dailyExample": "喜欢不同球队的人也能一起看比赛。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q006",
+        "type": "single",
+        "stem": "新同学性格内向，不喜欢参加集体活动，你应该？",
+        "options": [
+          "强迫他表演",
+          "尊重节奏，发出友好邀请但不强迫",
+          "认为他傲慢",
+          "号召同学孤立他"
+        ],
+        "answer": "尊重节奏，发出友好邀请但不强迫",
+        "explanation": {
+          "keyPointHint": "尊重个体差异是建立关系的前提。",
+          "stepByStep": "给同伴选择空间，同时表达接纳。",
+          "dailyExample": "邀请安静的同学一起散步，不追问不愿谈的话题。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u2-q007",
+        "type": "boolean",
+        "stem": "良好的人际关系需要真诚、尊重、理解和包容。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "交往品质决定关系质量。",
+          "stepByStep": "这些品质能减少冲突、增进信任。",
+          "dailyExample": "借朋友笔记时征得同意并按时归还。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=26-53",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
       }
     ],
     "g7-upper-morality-u3": [
@@ -182,6 +478,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q001",
+        "type": "single",
+        "stem": "同学说“遇到危险时，保护自己比什么都重要”，最恰当的理解是？",
+        "options": [
+          "可以不管他人死活",
+          "在有能力且安全时自救并求助，不盲目逞强",
+          "任何时候都自己冲上去",
+          "见死不救才是成熟"
+        ],
+        "answer": "在有能力且安全时自救并求助，不盲目逞强",
+        "explanation": {
+          "keyPointHint": "敬畏生命要珍爱自己并科学救助。",
+          "stepByStep": "先评估风险、寻求专业帮助，再在能力范围内行动。",
+          "dailyExample": "发现有人落水，大声呼救并寻找救生设备，不盲目下水。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q002",
+        "type": "single",
+        "stem": "考试失利后连续失眠、拒绝交流，最合适的做法是？",
+        "options": [
+          "认为正常不用管",
+          "向可信任的人倾诉，必要时寻求心理帮助",
+          "用酒精麻醉自己",
+          "把自己锁起来不吃饭"
+        ],
+        "answer": "向可信任的人倾诉，必要时寻求心理帮助",
+        "explanation": {
+          "keyPointHint": "持续的心理困扰需要主动求助。",
+          "stepByStep": "及早表达和获得支持，有助于恢复心理韧性。",
+          "dailyExample": "情绪低落时告诉家长自己的睡眠和食欲变化。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q003",
+        "type": "fill",
+        "stem": "生命是宝贵的，也是____的，每个人的生命都值得尊重。",
+        "answer": "独特",
+        "acceptedAnswers": [
+          "独特",
+          "唯一"
+        ],
+        "explanation": {
+          "keyPointHint": "生命既有价值也有独特性。",
+          "stepByStep": "珍视自己的生命，也不轻视他人的生命。",
+          "dailyExample": "不嘲笑有身体障碍的同学，尊重其生活方式。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q004",
+        "type": "boolean",
+        "stem": "增强生命韧性，就是任何时候都不能有脆弱情绪。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "韧性不等于压抑情绪。",
+          "stepByStep": "允许情绪出现，并学习调节和求助，才是韧性。",
+          "dailyExample": "难过时可以哭，再通过运动和沟通调整。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q005",
+        "type": "single",
+        "stem": "发现同学在社交平台发布轻生暗示，你应该？",
+        "options": [
+          "当作玩笑转发",
+          "立即告诉可信任成年人并陪伴求助",
+          "独自承诺替对方保密",
+          "与其争吵"
+        ],
+        "answer": "立即告诉可信任成年人并陪伴求助",
+        "explanation": {
+          "keyPointHint": "涉及生命安全的信息必须及时干预。",
+          "stepByStep": "让专业和可信任的成年人介入，比自行处理更安全。",
+          "dailyExample": "看到朋友说“不想活了”，马上联系家长和老师。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q006",
+        "type": "single",
+        "stem": "参加防灾演练时，哪种态度最正确？",
+        "options": [
+          "演练是浪费时间",
+          "认真学习逃生路线和自救动作",
+          "在楼梯口推搡取乐",
+          "随意触碰警报设备"
+        ],
+        "answer": "认真学习逃生路线和自救动作",
+        "explanation": {
+          "keyPointHint": "防灾意识要在平时准备。",
+          "stepByStep": "熟悉流程和技能，紧急时才能冷静行动。",
+          "dailyExample": "和家人检查灭火器位置及逃生通道。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u3-q007",
+        "type": "boolean",
+        "stem": "每个人的生命只有一次，我们要珍爱生命、敬畏生命。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生命价值是道德与法治教育的基础。",
+          "stepByStep": "珍爱生命包括健康生活和尊重他人生命。",
+          "dailyExample": "遵守交通规则，不拿生命冒险。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=54-79",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
       }
     ],
     "g7-upper-morality-u4": [
@@ -242,6 +686,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q001",
+        "type": "single",
+        "stem": "关于劳动，下列理解最恰当的是？",
+        "options": [
+          "劳动只有辛苦没有价值",
+          "劳动创造财富，也促进人的成长",
+          "体力劳动比脑力劳动高贵",
+          "学生不需要劳动"
+        ],
+        "answer": "劳动创造财富，也促进人的成长",
+        "explanation": {
+          "keyPointHint": "劳动是财富和幸福的源泉。",
+          "stepByStep": "劳动既有物质成果，也能锻炼能力、实现价值。",
+          "dailyExample": "参加校园种植，既收获蔬菜也学会坚持。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q002",
+        "type": "single",
+        "stem": "志愿者在社区整理共享书架，没有报酬，但他说“看到别人方便阅读就很值得”。这说明？",
+        "options": [
+          "奉献能让人体验价值",
+          "劳动必须换取金钱",
+          "志愿服务没有意义",
+          "帮助别人只是为了表扬"
+        ],
+        "answer": "奉献能让人体验价值",
+        "explanation": {
+          "keyPointHint": "服务和奉献能实现人生价值。",
+          "stepByStep": "个人价值可以体现在对他人和社会的贡献中。",
+          "dailyExample": "为同学讲解一道题，自己也会对知识理解更深。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q003",
+        "type": "fill",
+        "stem": "追求美好人生，需要把个人理想与国家发展、人民利益____起来。",
+        "answer": "结合",
+        "acceptedAnswers": [
+          "结合",
+          "联系"
+        ],
+        "explanation": {
+          "keyPointHint": "个人成长与社会需要相互联系。",
+          "stepByStep": "在服务社会中锻炼本领，能拓展人生格局。",
+          "dailyExample": "参加环保社团，把爱护植物的兴趣变成公益行动。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q004",
+        "type": "single",
+        "stem": "面对未来职业选择，最应关注的是？",
+        "options": [
+          "只选择最轻松的工作",
+          "结合兴趣、能力和社会需要",
+          "完全由别人决定",
+          "只看收入不看责任"
+        ],
+        "answer": "结合兴趣、能力和社会需要",
+        "explanation": {
+          "keyPointHint": "合理职业规划需要综合判断。",
+          "stepByStep": "兴趣提供动力，能力提供基础，社会需要体现价值。",
+          "dailyExample": "调查不同职业的工作内容，再思考自己的发展方向。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q005",
+        "type": "fill",
+        "stem": "人生价值不在于索取多少，而在于承担责任、____他人。",
+        "answer": "服务",
+        "acceptedAnswers": [
+          "服务",
+          "奉献"
+        ],
+        "explanation": {
+          "keyPointHint": "奉献精神是美好人生的重要内涵。",
+          "stepByStep": "通过劳动和帮助他人，个人价值得到实现。",
+          "dailyExample": "在班级主动承担一份服务工作。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q006",
+        "type": "boolean",
+        "stem": "平凡的人只要认真劳动、关爱他人，也能创造不平凡的价值。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "价值大小不以名气衡量。",
+          "stepByStep": "普通岗位上的坚守同样推动社会进步。",
+          "dailyExample": "环卫工人的辛勤付出让城市保持整洁。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-upper-morality-u4-q007",
+        "type": "single",
+        "stem": "班级劳动分工时，有同学认为“整理图书角不算正事”，你应该？",
+        "options": [
+          "赞同，只有学习委员的工作重要",
+          "说明每项集体劳动都有价值，尊重不同分工",
+          "以后不再参加劳动",
+          "嘲笑负责整理的同学"
+        ],
+        "answer": "说明每项集体劳动都有价值，尊重不同分工",
+        "explanation": {
+          "keyPointHint": "劳动没有高低贵贱，集体需要不同分工。",
+          "stepByStep": "尊重每项任务的贡献，才能形成合作氛围。",
+          "dailyExample": "家庭大扫除中，拖地和洗碗同样重要。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书道德与法治七年级上册.pdf#page=80-105",
+        "freePepBookId": "1384001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001101241/",
+        "difficulty": "basic"
       }
     ],
     "g7-lower-morality-u1": [
@@ -302,6 +894,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q001",
+        "type": "single",
+        "stem": "演讲比赛前你心跳加速、手心出汗，比较合理的认识是？",
+        "options": [
+          "紧张说明我不行",
+          "适度紧张正常，可通过准备和呼吸调节",
+          "必须立刻放弃",
+          "紧张时可以喝酒"
+        ],
+        "answer": "适度紧张正常，可通过准备和呼吸调节",
+        "explanation": {
+          "keyPointHint": "情绪没有绝对好坏，关键是调节方式。",
+          "stepByStep": "把注意力放在准备和过程上，能缓解过度紧张。",
+          "dailyExample": "上台前做几次缓慢呼吸，并熟悉讲稿。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q002",
+        "type": "single",
+        "stem": "与朋友发生争执后，你连续烦躁，怎样做更有助于调节？",
+        "options": [
+          "故意旷课发泄",
+          "先冷静，再运动或写日记梳理",
+          "在群里辱骂对方",
+          "摔坏自己的东西"
+        ],
+        "answer": "先冷静，再运动或写日记梳理",
+        "explanation": {
+          "keyPointHint": "情绪调节要选择安全健康的方式。",
+          "stepByStep": "延迟反应、合理宣泄和换位思考，能减少冲动行为。",
+          "dailyExample": "生气时先离开冲突现场，等平静后再沟通。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q003",
+        "type": "fill",
+        "stem": "青春期身体和心理都会发生明显变化，我们要学会接纳自己，并保持____向上的心态。",
+        "answer": "积极",
+        "acceptedAnswers": [
+          "积极",
+          "乐观"
+        ],
+        "explanation": {
+          "keyPointHint": "青春期需要自我接纳和主动调适。",
+          "stepByStep": "正视变化、寻求支持，有助于顺利度过青春期。",
+          "dailyExample": "脸上长痘时注意清洁，不因此否定自己。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q004",
+        "type": "boolean",
+        "stem": "青春期的心理变化都是不正常的，必须隐藏起来。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "青春期心理变化是成长的一部分。",
+          "stepByStep": "出现困惑时可以向家长、老师或心理专业人员求助。",
+          "dailyExample": "和父母意见不合时，尝试说明自己的感受。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q005",
+        "type": "single",
+        "stem": "一次考试进步很大后，最值得警惕的是？",
+        "options": [
+          "总结有效方法",
+          "认为自己天生聪明不用努力",
+          "帮助同学分析学习方法",
+          "继续保持规律学习"
+        ],
+        "answer": "认为自己天生聪明不用努力",
+        "explanation": {
+          "keyPointHint": "自信不等于骄傲自满。",
+          "stepByStep": "把进步归因于方法和努力，才能持续提升。",
+          "dailyExample": "成绩提高后，记录复习计划并继续执行。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q006",
+        "type": "single",
+        "stem": "同学因为体型被嘲笑，你应该？",
+        "options": [
+          "跟着笑才合群",
+          "制止嘲笑，尊重每个人的身体差异",
+          "给他取更难听的绰号",
+          "把照片发到网上"
+        ],
+        "answer": "制止嘲笑，尊重每个人的身体差异",
+        "explanation": {
+          "keyPointHint": "身体差异不应成为被嘲笑的理由。",
+          "stepByStep": "嘲笑体型会伤害他人，尊重身体差异是人际交往的底线。",
+          "dailyExample": "不评价同学身高，多关注其能力和品质。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u1-q007",
+        "type": "boolean",
+        "stem": "遇到自己无法解决的心理困扰时，主动求助是负责任的表现。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "求助不是软弱，而是保护自己。",
+          "stepByStep": "专业人员可以提供科学支持。",
+          "dailyExample": "持续两周情绪低落时，告诉家长并预约心理辅导。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=2-27",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
       }
     ],
     "g7-lower-morality-u2": [
@@ -362,6 +1102,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q001",
+        "type": "single",
+        "stem": "“行己有耻”要求我们？",
+        "options": [
+          "为达目的不择手段",
+          "有辨别是非和拒绝不良诱惑的能力",
+          "只要不违法就什么都做",
+          "只看结果不看过程"
+        ],
+        "answer": "有辨别是非和拒绝不良诱惑的能力",
+        "explanation": {
+          "keyPointHint": "行己有耻强调道德底线和自制。",
+          "stepByStep": "知道何为耻并主动不做，是自律的表现。",
+          "dailyExample": "看到同学作弊取得高分，仍坚持独立完成。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q002",
+        "type": "single",
+        "stem": "同学邀请你在考试中传答案，你应该？",
+        "options": [
+          "碍于情面答应",
+          "拒绝并说明作弊的危害",
+          "先收钱再传",
+          "考试后嘲笑他"
+        ],
+        "answer": "拒绝并说明作弊的危害",
+        "explanation": {
+          "keyPointHint": "友情不能突破诚信和规则。",
+          "stepByStep": "拒绝不正当请求，是对朋友和考试公平负责。",
+          "dailyExample": "朋友想插队时，劝他按顺序排队。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q003",
+        "type": "fill",
+        "stem": "真正的自信不是盲目自大，而是既看到自己的____，也相信可以通过努力提升。",
+        "answer": "优势",
+        "acceptedAnswers": [
+          "优势",
+          "长处"
+        ],
+        "explanation": {
+          "keyPointHint": "自信建立在客观认识上。",
+          "stepByStep": "肯定优势同时保持开放，才能稳健成长。",
+          "dailyExample": "知道自己擅长表达，也继续练习写作。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q004",
+        "type": "boolean",
+        "stem": "只要不违反法律，就可以随意做违背道德的事。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "法律是底线，道德提出更高要求。",
+          "stepByStep": "遵纪守法还要涵养品德、遵守公序良俗。",
+          "dailyExample": "插队可能不违法，但违背社会公德。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q005",
+        "type": "single",
+        "stem": "网络上有人用“你敢不敢”激你参加危险挑战，最好的回应是？",
+        "options": [
+          "为了面子参加",
+          "识别激将法，明确拒绝",
+          "转发给更多人试试",
+          "偷偷参加但不承认"
+        ],
+        "answer": "识别激将法，明确拒绝",
+        "explanation": {
+          "keyPointHint": "拒绝不良诱惑需要独立判断。",
+          "stepByStep": "不必用冒险证明勇气，安全比面子重要。",
+          "dailyExample": "有人怂恿翻越护栏时，直接拒绝并离开。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q006",
+        "type": "single",
+        "stem": "你发现自己有时会嫉妒好友的成绩，应该？",
+        "options": [
+          "故意破坏好友的复习资料",
+          "承认情绪，学习其方法并专注自身成长",
+          "到处说他作弊",
+          "放弃所有努力"
+        ],
+        "answer": "承认情绪，学习其方法并专注自身成长",
+        "explanation": {
+          "keyPointHint": "嫉妒情绪可以出现，但行为要守住边界。",
+          "stepByStep": "把比较转化为学习动力，比伤害他人更健康。",
+          "dailyExample": "朋友比赛获胜时，先祝贺再请教训练方法。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u2-q007",
+        "type": "boolean",
+        "stem": "自尊自强的人，也会欣赏他人的优点并坦然承认自己的不足。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "自尊与尊重他人相互促进。",
+          "stepByStep": "不通过贬低别人来抬高自己。",
+          "dailyExample": "在团队中推荐更适合的同伴担任负责人。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=28-55",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
       }
     ],
     "g7-lower-morality-u3": [
@@ -422,6 +1310,153 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q001",
+        "type": "single",
+        "stem": "学习书法时，只追求写得快而忽略笔画，会有什么问题？",
+        "options": [
+          "真正理解传统",
+          "难以体会技法和审美内涵",
+          "说明传统文化过时",
+          "提高学习效率"
+        ],
+        "answer": "难以体会技法和审美内涵",
+        "explanation": {
+          "keyPointHint": "文化传承需要理解内涵，不只是形式模仿。",
+          "stepByStep": "了解笔画、结构和用笔，才能体会艺术价值。",
+          "dailyExample": "学剪纸时先理解吉祥纹样的寓意。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q002",
+        "type": "single",
+        "stem": "面对“传统习俗都是落后的”说法，你会？",
+        "options": [
+          "完全赞同",
+          "分析其时代背景，取其精华去其糟粕",
+          "把所有习俗原封不动保留",
+          "拒绝了解"
+        ],
+        "answer": "分析其时代背景，取其精华去其糟粕",
+        "explanation": {
+          "keyPointHint": "中华优秀传统文化需要创造性转化、创新性发展。",
+          "stepByStep": "批判继承不是全盘否定或全盘照搬。",
+          "dailyExample": "保留春节团圆内涵，也可用电子贺卡表达祝福。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q003",
+        "type": "fill",
+        "stem": "中华文化的特点是源远流长、____。",
+        "answer": "博大精深",
+        "acceptedAnswers": [
+          "博大精深"
+        ],
+        "explanation": {
+          "keyPointHint": "中华文化具有深厚历史底蕴。",
+          "stepByStep": "丰富文化遗产和思想智慧共同构成文化自信基础。",
+          "dailyExample": "参观博物馆时了解青铜器背后的礼制。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q004",
+        "type": "boolean",
+        "stem": "传承传统文化只需要背诵古诗文，不需要实践和创新。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "文化传承需要知行合一。",
+          "stepByStep": "实践和创新能让传统融入当代生活。",
+          "dailyExample": "用短视频介绍家乡非遗制作过程。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q005",
+        "type": "single",
+        "stem": "学校开设非遗体验课，最有收获的学习方式是？",
+        "options": [
+          "只拍照片发朋友圈",
+          "了解文化内涵并动手体验",
+          "认为手工课没有用",
+          "随意改变传统含义"
+        ],
+        "answer": "了解文化内涵并动手体验",
+        "explanation": {
+          "keyPointHint": "文化自信来自深入了解和真实体验。",
+          "stepByStep": "动手实践能加深对技艺和价值的理解。",
+          "dailyExample": "学习包粽子时，也了解端午节纪念屈原的习俗。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q006",
+        "type": "fill",
+        "stem": "文化自信是一个国家、民族发展更基本、更深沉、更持久的____。",
+        "answer": "力量",
+        "acceptedAnswers": [
+          "力量",
+          "精神力量"
+        ],
+        "explanation": {
+          "keyPointHint": "文化自信是民族发展的精神支撑。",
+          "stepByStep": "对自身文化价值的充分肯定，能凝聚前行动力。",
+          "dailyExample": "向外国朋友介绍中国书法时，既展示技艺也讲文化。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u3-q007",
+        "type": "single",
+        "stem": "有同学把传统节日简单看成“放假和吃美食”，你可以怎样引导？",
+        "options": [
+          "告诉他了解节日起源和习俗，能体会文化内涵",
+          "赞同，传统没有意义",
+          "强迫他背诵所有诗词",
+          "嘲笑他不懂美食"
+        ],
+        "answer": "告诉他了解节日起源和习俗，能体会文化内涵",
+        "explanation": {
+          "keyPointHint": "文化传承需要理解精神内涵。",
+          "stepByStep": "从起源、习俗和价值多角度了解，认识会更深入。",
+          "dailyExample": "中秋节除了吃月饼，也可以讲团圆和思亲的文化意义。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=56-81",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
       }
     ],
     "g7-lower-morality-u4": [
@@ -482,6 +1517,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q001",
+        "type": "single",
+        "stem": "小明明知某网站提供盗版小说阅读，仍然付费观看，正确评价是？",
+        "options": [
+          "方便自己即可",
+          "应尊重知识产权，选择合法渠道",
+          "只要不传播就合法",
+          "付费后行为都合法"
+        ],
+        "answer": "应尊重知识产权，选择合法渠道",
+        "explanation": {
+          "keyPointHint": "知识产权受法律保护。",
+          "stepByStep": "盗版内容可能侵权，消费者也应避免主动购买。",
+          "dailyExample": "使用软件时购买正版授权。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q002",
+        "type": "single",
+        "stem": "未成年人盗窃他人财物，下列认识正确的是？",
+        "options": [
+          "年龄小就不用负责",
+          "违法行为要承担相应法律责任",
+          "只要归还就完全没责任",
+          "家长可以替孩子顶罪"
+        ],
+        "answer": "违法行为要承担相应法律责任",
+        "explanation": {
+          "keyPointHint": "法律责任依法确定。",
+          "stepByStep": "根据年龄和情节，可能受到专门矫治或刑事等处理。",
+          "dailyExample": "监护人也要承担相应民事赔偿责任。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q003",
+        "type": "fill",
+        "stem": "一般违法行为和犯罪之间没有不可逾越的鸿沟，所以要防微杜渐，远离____。",
+        "answer": "违法",
+        "acceptedAnswers": [
+          "违法",
+          "违法犯罪"
+        ],
+        "explanation": {
+          "keyPointHint": "不良行为可能逐步滑向犯罪。",
+          "stepByStep": "及时纠正小错，才能守住法律底线。",
+          "dailyExample": "发现同学小偷小摸，应劝阻并告诉老师。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q004",
+        "type": "boolean",
+        "stem": "只要没有造成严重后果，小偷小摸就不属于违法行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "违法与否则看行为性质和法律规定。",
+          "stepByStep": "盗窃即使金额较小也可能违反治安管理处罚法。",
+          "dailyExample": "未经同意拿走他人物品，应及时归还并道歉。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q005",
+        "type": "single",
+        "stem": "在网络上看到有人出售公民个人信息，你应该？",
+        "options": [
+          "购买试试",
+          "不参与并及时举报",
+          "转发给朋友",
+          "帮对方招揽生意"
+        ],
+        "answer": "不参与并及时举报",
+        "explanation": {
+          "keyPointHint": "个人信息受法律保护。",
+          "stepByStep": "非法买卖信息侵犯公民权益，应依法处理。",
+          "dailyExample": "不点击陌生人的“查开房记录”广告。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q006",
+        "type": "single",
+        "stem": "同学被诱导参与诈骗“跑分”，最有效的劝说是？",
+        "options": [
+          "报酬高就试试",
+          "这可能构成犯罪，应立即停止并求助",
+          "只要不骗熟人就行",
+          "出事再退钱即可"
+        ],
+        "answer": "这可能构成犯罪，应立即停止并求助",
+        "explanation": {
+          "keyPointHint": "防范犯罪需要识别法律风险。",
+          "stepByStep": "提供账户转移非法资金可能承担法律责任。",
+          "dailyExample": "有人借银行卡承诺租金时，拒绝并告诉家长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g7-lower-morality-u4-q007",
+        "type": "boolean",
+        "stem": "法律通过规范和保护作用，为未成年人成长提供保障。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "法治意识要求尊法学法守法用法。",
+          "stepByStep": "学法才能辨明边界，守法才能保护自己和他人。",
+          "dailyExample": "遇到纠纷时，先查法律规定或咨询专业人员。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 道德与法治 七年级下册.pdf#page=82-109",
+        "freePepBookId": "1384001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001102241/",
+        "difficulty": "advanced"
       }
     ]
   }

@@ -62,6 +62,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "铁钉在潮湿空气中生锈，属于？",
+        "options": [
+          "A. 机械运动",
+          "B. 化学变化",
+          "C. 物理变化",
+          "D. 状态变化"
+        ],
+        "answer": "B. 化学变化",
+        "explanation": {
+          "keyPointHint": "生锈产生了新物质铁锈。",
+          "stepByStep": "铁与氧、水等反应生成新物质。",
+          "dailyExample": "切苹果变色和铁生锈都涉及化学变化。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "蜡烛燃烧时，蜡先熔化再燃烧，其中熔化是？",
+        "options": [
+          "A. 物理变化",
+          "B. 化学变化",
+          "C. 一定生成新物质",
+          "D. 燃烧反应"
+        ],
+        "answer": "A. 物理变化",
+        "explanation": {
+          "keyPointHint": "蜡由固态变液态，没有新物质。",
+          "stepByStep": "状态改变属于物理变化。",
+          "dailyExample": "冰融化也是物理变化。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小苏打与白醋混合产生气泡，说明？",
+        "options": [
+          "A. 只是水变多了",
+          "B. 没有任何变化",
+          "C. 气泡一定是铁锈",
+          "D. 发生了产生新物质的化学变化"
+        ],
+        "answer": "D. 发生了产生新物质的化学变化",
+        "explanation": {
+          "keyPointHint": "气泡显示有新物质生成。",
+          "stepByStep": "反应可产生二氧化碳。",
+          "dailyExample": "蒸馒头时小苏打受热也会产生气体。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "判断化学变化的关键是是否产生了____物质。",
+        "answer": "新",
+        "acceptedAnswers": [
+          "新"
+        ],
+        "explanation": {
+          "keyPointHint": "新物质生成是本质特征。",
+          "stepByStep": "发光、变色、气泡等只是可能线索。",
+          "dailyExample": "灯泡发光但没有生成新物质，属于物理变化。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "防止铁制品生锈，可以涂油、刷漆或保持____。",
+        "answer": "干燥",
+        "acceptedAnswers": [
+          "干燥"
+        ],
+        "explanation": {
+          "keyPointHint": "隔绝氧气和水可减缓生锈。",
+          "stepByStep": "防护层阻断反应条件。",
+          "dailyExample": "自行车链条涂油可防锈并润滑。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "蜡烛燃烧发光放热，所以一定发生了化学变化。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "发光放热不能单独作为化学变化依据。",
+          "stepByStep": "应看是否有新物质生成。",
+          "dailyExample": "电灯发光却没有生成新物质。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "铁生锈后质量可能增加，因为铁锈中包含参与反应的氧等物质。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "化学变化中物质质量可重新分配。",
+          "stepByStep": "铁锈不只是原来的铁。",
+          "dailyExample": "反应前后总质量守恒。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "把白糖研成粉末没有产生新物质，属于物理变化。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "颗粒大小改变不改变物质种类。",
+          "stepByStep": "状态或形状变化可为物理变化。",
+          "dailyExample": "方糖溶解于水也是物理变化。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "设计防锈实验时，最合理的是？",
+        "options": [
+          "A. 用不同金属随意比较",
+          "B. 把所有铁钉都泡油",
+          "C. 把相同铁钉分别放在干燥、潮湿和盐水中观察",
+          "D. 只改变铁钉颜色"
+        ],
+        "answer": "C. 把相同铁钉分别放在干燥、潮湿和盐水中观察",
+        "explanation": {
+          "keyPointHint": "对照实验可分析水和盐对生锈的影响。",
+          "stepByStep": "相同铁钉排除材料差异。",
+          "dailyExample": "比较食物保存也需控制温度和时间。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
       }
     ],
     "g6-upper-science-u2": [
@@ -122,6 +308,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "绿色植物进行光合作用，主要吸收？",
+        "options": [
+          "A. 声音",
+          "B. 二氧化碳和水",
+          "C. 氧气和氮气",
+          "D. 尘土和石头"
+        ],
+        "answer": "B. 二氧化碳和水",
+        "explanation": {
+          "keyPointHint": "光合作用利用二氧化碳和水。",
+          "stepByStep": "在光下合成养料并释放氧。",
+          "dailyExample": "水培植物也需要光照和二氧化碳。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "食物链“草→兔→鹰”中，生产者是？",
+        "options": [
+          "A. 草",
+          "B. 兔",
+          "C. 鹰",
+          "D. 三者都是生产者"
+        ],
+        "answer": "A. 草",
+        "explanation": {
+          "keyPointHint": "绿色植物能制造养料。",
+          "stepByStep": "生产者在食物链起点。",
+          "dailyExample": "水域中的藻类也常是生产者。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "大量捕杀鹰后，兔数量可能短期增加，随后可能因？",
+        "options": [
+          "A. 草自动变成肉",
+          "B. 兔不再需要食物",
+          "C. 鹰变成生产者",
+          "D. 草被过度消耗而下降"
+        ],
+        "answer": "D. 草被过度消耗而下降",
+        "explanation": {
+          "keyPointHint": "食物网中生物相互制约。",
+          "stepByStep": "捕食关系变化会连锁影响。",
+          "dailyExample": "移除一种天敌可能使猎物先增后减。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "光合作用需要光、二氧化碳和水，并会释放____。",
+        "answer": "氧气",
+        "acceptedAnswers": [
+          "氧气"
+        ],
+        "explanation": {
+          "keyPointHint": "光合作用维持碳氧平衡。",
+          "stepByStep": "氧气是产物之一。",
+          "dailyExample": "鱼缸中水草在光下可帮助增氧。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "将植物按茎、叶、花等特征分类，是在寻找它们的____特征。",
+        "answer": "形态",
+        "acceptedAnswers": [
+          "形态"
+        ],
+        "explanation": {
+          "keyPointHint": "形态特征是植物分类依据之一。",
+          "stepByStep": "多种特征共同提高分类准确性。",
+          "dailyExample": "检索表常通过逐项特征区分植物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "食物链中的能量最终主要来自太阳。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生产者通过光合作用固定能量。",
+          "stepByStep": "能量沿食物链传递。",
+          "dailyExample": "生态系统运转依赖太阳能输入。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "如果一种生物从食物网中消失，其他生物一定完全不受影响。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "食物网关系复杂，影响可能连锁。",
+          "stepByStep": "捕食和竞争关系都会改变。",
+          "dailyExample": "某种昆虫减少可能影响以其为食的鸟。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "植物进行光合作用只能在白天有光时进行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "光是光合作用的能量来源。",
+          "stepByStep": "黑暗中光合作用基本停止。",
+          "dailyExample": "夜间植物仍进行呼吸作用。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要验证水草在光下产生气体，最合理的对照是？",
+        "options": [
+          "A. 用不同水草并改变温度",
+          "B. 把水草煮死再观察",
+          "C. 相同水草分别在光照和黑暗条件下观察并收集气体",
+          "D. 只比较两只杯子颜色"
+        ],
+        "answer": "C. 相同水草分别在光照和黑暗条件下观察并收集气体",
+        "explanation": {
+          "keyPointHint": "光照是实验唯一主要变量。",
+          "stepByStep": "气泡产生差异可提供证据，收集气体还能进一步检验。",
+          "dailyExample": "鱼缸增氧实验也常用光照与黑暗对照。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
       }
     ],
     "g6-upper-science-u3": [
@@ -182,6 +554,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "湿衣服晾久了会变干，水主要去了哪里？",
+        "options": [
+          "A. 在空气中液化",
+          "B. 变成水蒸气进入空气",
+          "C. 全部沉入地下",
+          "D. 变成衣服纤维"
+        ],
+        "answer": "B. 变成水蒸气进入空气",
+        "explanation": {
+          "keyPointHint": "蒸发使液态水变为气态。",
+          "stepByStep": "水分子进入空气。",
+          "dailyExample": "拖过的地板变干也是蒸发。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "高空中水蒸气遇冷凝结成小水滴，形成？",
+        "options": [
+          "A. 云",
+          "B. 岩石",
+          "C. 土壤",
+          "D. 煤炭"
+        ],
+        "answer": "A. 云",
+        "explanation": {
+          "keyPointHint": "云由小水滴或冰晶组成。",
+          "stepByStep": "凝结是液态水形成过程。",
+          "dailyExample": "冰箱取出的冷饮表面也会凝结水珠。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "水循环的主要动力是？",
+        "options": [
+          "A. 地球磁场",
+          "B. 月球引力",
+          "C. 植物根系",
+          "D. 太阳辐射和重力"
+        ],
+        "answer": "D. 太阳辐射和重力",
+        "explanation": {
+          "keyPointHint": "太阳驱动蒸发，重力驱动降水汇流。",
+          "stepByStep": "多种过程共同循环。",
+          "dailyExample": "河流依靠重力流向低处。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "水从江河湖海进入大气的主要过程是____。",
+        "answer": "蒸发",
+        "acceptedAnswers": [
+          "蒸发"
+        ],
+        "explanation": {
+          "keyPointHint": "蒸发是液态水变气态。",
+          "stepByStep": "植物蒸腾也向大气释放水汽。",
+          "dailyExample": "晾衣服时水从表面蒸发。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "降水落到地面后，一部分沿地表流动，形成____。",
+        "answer": "径流",
+        "acceptedAnswers": [
+          "径流"
+        ],
+        "explanation": {
+          "keyPointHint": "径流是水循环重要环节。",
+          "stepByStep": "水汇入河流最终回到海洋。",
+          "dailyExample": "雨水沿路边水沟流动就是径流。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "水循环只发生在海洋和天空，与陆地和植物无关。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "陆地、河流、植物都参与水循环。",
+          "stepByStep": "蒸腾、下渗、径流等连接各环节。",
+          "dailyExample": "森林通过蒸腾影响区域水循环。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "凝结和蒸发是相反的物态变化方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "蒸发液态到气态，凝结气态到液态。",
+          "stepByStep": "两者都是水循环常见过程。",
+          "dailyExample": "冷杯外壁水珠是凝结，水洼变干是蒸发。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "植物通过蒸腾作用向大气释放水汽，参与水循环。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "蒸腾是水汽进入大气的途径之一。",
+          "stepByStep": "植物根系吸水后可通过叶片散失。",
+          "dailyExample": "森林能影响局部空气湿度。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "设计减少城市内涝的方案，最合理的是？",
+        "options": [
+          "A. 把河道填平",
+          "B. 让雨水直接排入低洼区",
+          "C. 增加透水地面、绿地和雨水调蓄设施",
+          "D. 全部水泥封住土壤"
+        ],
+        "answer": "C. 增加透水地面、绿地和雨水调蓄设施",
+        "explanation": {
+          "keyPointHint": "水循环各环节需协调管理。",
+          "stepByStep": "透水和调蓄可减少地表径流峰值。",
+          "dailyExample": "雨水花园可暂时储存并下渗雨水。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
       }
     ],
     "g6-upper-science-u4": [
@@ -242,6 +800,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "梁桥的桥面承受重量时，主要发生？",
+        "options": [
+          "A. 只发生声音",
+          "B. 弯曲",
+          "C. 桥面只发生颜色变化",
+          "D. 形状完全不变"
+        ],
+        "answer": "B. 弯曲",
+        "explanation": {
+          "keyPointHint": "梁把载荷传递到桥墩。",
+          "stepByStep": "桥面受力产生形变。",
+          "dailyExample": "木板架在两垛砖上，中间会向下弯。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "拱桥能把部分压力沿拱传向两端，主要利用？",
+        "options": [
+          "A. 拱形结构",
+          "B. 磁性",
+          "C. 浮力",
+          "D. 声音"
+        ],
+        "answer": "A. 拱形结构",
+        "explanation": {
+          "keyPointHint": "拱形可有效分散载荷。",
+          "stepByStep": "压力沿拱圈传至支撑。",
+          "dailyExample": "鸡蛋壳也利用拱形分散压力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "悬索桥的吊索主要把桥面重量传给？",
+        "options": [
+          "A. 河床",
+          "B. 桥墩基础",
+          "C. 周围空气",
+          "D. 主缆和桥塔"
+        ],
+        "answer": "D. 主缆和桥塔",
+        "explanation": {
+          "keyPointHint": "悬索桥由多部分协同承重。",
+          "stepByStep": "桥面荷载经吊索传到主缆。",
+          "dailyExample": "斜拉桥则通过斜拉索直接连接桥塔。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "比较不同桥面材料时，最应关注？",
+        "options": [
+          "A. 气味是否最大",
+          "B. 名字是否最长",
+          "C. 强度、重量、成本和连接方式",
+          "D. 颜色是否最多"
+        ],
+        "answer": "C. 强度、重量、成本和连接方式",
+        "explanation": {
+          "keyPointHint": "材料选择要满足工程性能。",
+          "stepByStep": "多指标评价更全面。",
+          "dailyExample": "选自行车车架也需考虑强度与重量。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "桥梁设计中，三角形结构常用于提高____。",
+        "answer": "稳定性",
+        "acceptedAnswers": [
+          "稳定性"
+        ],
+        "explanation": {
+          "keyPointHint": "三角形不易变形。",
+          "stepByStep": "桁架利用三角形分散载荷。",
+          "dailyExample": "相机三脚架和桥梁桁架都利用三角形。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "建桥前进行模型测试，目的是提前发现问题并____方案。",
+        "answer": "改进",
+        "acceptedAnswers": [
+          "改进"
+        ],
+        "explanation": {
+          "keyPointHint": "测试是设计迭代环节。",
+          "stepByStep": "模型结果可指导结构调整。",
+          "dailyExample": "汽车风洞模型也用于改进外形。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q007",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "桥梁跨度增大时，通常需要重新评估结构强度和____。",
+        "answer": "承载能力",
+        "acceptedAnswers": [
+          "承载能力"
+        ],
+        "explanation": {
+          "keyPointHint": "跨度变化影响受力。",
+          "stepByStep": "不能简单按比例复制小桥。",
+          "dailyExample": "搭纸桥时增加跨度，纸梁更容易弯曲。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "桥面越厚越好，完全不需要考虑自重和成本。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "桥梁设计需综合强度、自重和成本。",
+          "stepByStep": "过度厚重可能增加负担。",
+          "dailyExample": "悬索桥需轻质高强材料。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u4-q009",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "桥梁建成后就不需要维护和检测。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "风化和载荷会造成损伤。",
+          "stepByStep": "定期检测可及时发现隐患。",
+          "dailyExample": "大桥需监测振动、裂缝和锈蚀。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
       }
     ],
     "g6-upper-science-u5": [
@@ -302,6 +1045,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "植物工厂中，人工光源的主要作用是？",
+        "options": [
+          "A. 产生二氧化碳",
+          "B. 为光合作用提供光能",
+          "C. 给植物提供土壤",
+          "D. 替代所有水分"
+        ],
+        "answer": "B. 为光合作用提供光能",
+        "explanation": {
+          "keyPointHint": "光合作用需要光。",
+          "stepByStep": "人工光可调控光谱和时长。",
+          "dailyExample": "温室补光灯帮助冬季幼苗生长。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "植物工厂通常不依赖土壤，而用营养液，主要为了？",
+        "options": [
+          "A. 直接控制水分和矿质元素供应",
+          "B. 让植物不再需要光",
+          "C. 消除所有病虫害",
+          "D. 使植物变成动物"
+        ],
+        "answer": "A. 直接控制水分和矿质元素供应",
+        "explanation": {
+          "keyPointHint": "无土栽培可精确供给养分。",
+          "stepByStep": "营养液含水和无机盐。",
+          "dailyExample": "水培生菜生长快且便于管理。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "植物工厂内二氧化碳浓度常被适当提高，主要因为？",
+        "options": [
+          "A. 抑制呼吸",
+          "B. 让叶片变成石头",
+          "C. 增加植物重力",
+          "D. 促进光合作用"
+        ],
+        "answer": "D. 促进光合作用",
+        "explanation": {
+          "keyPointHint": "二氧化碳是光合作用原料。",
+          "stepByStep": "适量增加可提高光合速率。",
+          "dailyExample": "温室也会通风补充二氧化碳。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "植物工厂通过自动调节光照、温度和____，创造适宜生长环境。",
+        "answer": "营养液",
+        "acceptedAnswers": [
+          "营养液"
+        ],
+        "explanation": {
+          "keyPointHint": "环境控制是无土栽培特点。",
+          "stepByStep": "传感器可监测并反馈调节。",
+          "dailyExample": "智能温室也使用自动遮阳和通风。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "无土栽培中，营养液主要提供水和____。",
+        "answer": "无机盐",
+        "acceptedAnswers": [
+          "无机盐"
+        ],
+        "explanation": {
+          "keyPointHint": "植物需要水和矿质营养。",
+          "stepByStep": "有机质不是营养液主要成分。",
+          "dailyExample": "配制营养液要控制浓度避免烧根。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "植物工厂完全不需要任何能源。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "照明、环境控制等需要能源。",
+          "stepByStep": "节能设计可降低运行成本。",
+          "dailyExample": "太阳能和LED可提高能效。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "营养液浓度越高，植物一定长得越好。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "浓度过高可能造成渗透胁迫和盐害。",
+          "stepByStep": "应保持适宜浓度。",
+          "dailyExample": "肥料过多也会“烧苗”。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "植物工厂可以减少病虫害传播，但仍需卫生管理。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "封闭环境便于控制，但不是绝对无菌。",
+          "stepByStep": "清洁和监测仍不可少。",
+          "dailyExample": "水培系统也要防止病菌进入。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
+      },
+      {
+        "id": "original-batch-science-g6-upper-science-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较两种LED光谱对生菜生长的影响，最合理的是？",
+        "options": [
+          "A. 只比较灯的颜色",
+          "B. 用不同品种并随机浇水",
+          "C. 保持温度、营养液和光强相同，只改变光谱",
+          "D. 同时改变光谱和温度"
+        ],
+        "answer": "C. 保持温度、营养液和光强相同，只改变光谱",
+        "explanation": {
+          "keyPointHint": "实验只改变光谱变量。",
+          "stepByStep": "统一其他条件才能判断光谱作用。",
+          "dailyExample": "比较手机护眼模式也需控制亮度和环境。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书科学六年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001601261/"
       }
     ],
     "g6-lower-science-u1": [
@@ -362,6 +1291,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一种生物生活、觅食和繁殖的地方称为？",
+        "options": [
+          "A. 气候带",
+          "B. 栖息地",
+          "C. 食物链",
+          "D. 生态系统"
+        ],
+        "answer": "B. 栖息地",
+        "explanation": {
+          "keyPointHint": "栖息地提供生存条件。",
+          "stepByStep": "不同生物有不同栖息地需求。",
+          "dailyExample": "湿地是许多水鸟的栖息地。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "保护生物多样性最有效的措施之一是？",
+        "options": [
+          "A. 保护栖息地",
+          "B. 把所有动物关进笼子",
+          "C. 引入任意外来物种",
+          "D. 清除所有植物"
+        ],
+        "answer": "A. 保护栖息地",
+        "explanation": {
+          "keyPointHint": "栖息地保护维持生态系统。",
+          "stepByStep": "就地保护优于简单迁移。",
+          "dailyExample": "建立自然保护区可保护物种及其环境。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列行为最有利于生态保护的是？",
+        "options": [
+          "A. 随意放生外来宠物",
+          "B. 在保护区砍伐建屋",
+          "C. 捕捉珍稀鸟类出售",
+          "D. 参与当地物种监测并保护湿地"
+        ],
+        "answer": "D. 参与当地物种监测并保护湿地",
+        "explanation": {
+          "keyPointHint": "科学保护需尊重生态规律。",
+          "stepByStep": "监测和栖息地保护有长期价值。",
+          "dailyExample": "观鸟时不播放鸟鸣诱拍也是保护。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生物对环境的适应包括形态、结构和____等方面。",
+        "answer": "行为",
+        "acceptedAnswers": [
+          "行为"
+        ],
+        "explanation": {
+          "keyPointHint": "适应是多方面的。",
+          "stepByStep": "迁徙、冬眠等属于行为适应。",
+          "dailyExample": "大雁南飞是行为适应。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "保护生物栖息地，可以减少物种因环境破坏而____。",
+        "answer": "消失",
+        "acceptedAnswers": [
+          "消失"
+        ],
+        "explanation": {
+          "keyPointHint": "栖息地丧失是生物多样性威胁。",
+          "stepByStep": "保护环境可降低风险。",
+          "dailyExample": "保留河流缓冲带有助维护生态。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "保护动物只需保护动物本身，不需要保护植物和非生物环境。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "生物与环境相互依存。",
+          "stepByStep": "食物、水和栖息空间都不可少。",
+          "dailyExample": "保护森林也保护了林中动物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "外来物种随意放生一定有益于本地生态。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "外来物种可能入侵并破坏平衡。",
+          "stepByStep": "放生需评估生态风险。",
+          "dailyExample": "有些外来鱼会捕食本地物种。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "生态系统中的生物因素和非生物因素相互作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生物依赖环境并影响环境。",
+          "stepByStep": "植物可改变土壤和湿度。",
+          "dailyExample": "森林能影响当地水循环。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "调查校园生物种类时，最规范的是？",
+        "options": [
+          "A. 把所有植物拔走",
+          "B. 凭印象编数量",
+          "C. 划分区域、定时观察并记录不干扰生物",
+          "D. 只抓最稀有的动物"
+        ],
+        "answer": "C. 划分区域、定时观察并记录不干扰生物",
+        "explanation": {
+          "keyPointHint": "样方和定时记录提高调查可靠性。",
+          "stepByStep": "不干扰生物可获得真实数据。",
+          "dailyExample": "公园生物调查也应避免踩踏巢区。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
       }
     ],
     "g6-lower-science-u2": [
@@ -422,6 +1537,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "河流上游流速快，长期作用容易形成？",
+        "options": [
+          "A. 溶洞",
+          "B. 峡谷和沟壑",
+          "C. 平坦三角洲",
+          "D. 珊瑚礁"
+        ],
+        "answer": "B. 峡谷和沟壑",
+        "explanation": {
+          "keyPointHint": "流水侵蚀塑造地表。",
+          "stepByStep": "流速快时侵蚀搬运能力强。",
+          "dailyExample": "山洪可冲走大量泥沙。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "河流入海口流速减慢，泥沙沉积常形成？",
+        "options": [
+          "A. 三角洲",
+          "B. 高山",
+          "C. 火山口",
+          "D. 峡谷"
+        ],
+        "answer": "A. 三角洲",
+        "explanation": {
+          "keyPointHint": "流速降低使泥沙沉积。",
+          "stepByStep": "长期堆积可形成平原。",
+          "dailyExample": "黄河三角洲就是泥沙沉积形成。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "地震发生时，在室内较安全的做法是？",
+        "options": [
+          "A. 乘电梯下楼",
+          "B. 站在窗边看",
+          "C. 点燃蜡烛查看",
+          "D. 躲到结实桌下并保护头部"
+        ],
+        "answer": "D. 躲到结实桌下并保护头部",
+        "explanation": {
+          "keyPointHint": "地震避险要防坠落和倒塌。",
+          "stepByStep": "远离玻璃和高柜。",
+          "dailyExample": "平时准备应急包并演练避险。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地球内部由地壳、地幔和____组成。",
+        "answer": "地核",
+        "acceptedAnswers": [
+          "地核"
+        ],
+        "explanation": {
+          "keyPointHint": "地球内部有圈层结构。",
+          "stepByStep": "不同圈层物质状态不同。",
+          "dailyExample": "地球仪模型常分层展示内部结构。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "火山喷发出的岩浆来自地球内部，冷却后可形成____。",
+        "answer": "岩石",
+        "acceptedAnswers": [
+          "岩石"
+        ],
+        "explanation": {
+          "keyPointHint": "岩浆冷却凝固成岩浆岩。",
+          "stepByStep": "玄武岩常由岩浆冷却形成。",
+          "dailyExample": "火山岩质地多孔，与冷却气体有关。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "地震是地壳快速释放能量造成的震动。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "地震与板块运动和断层活动有关。",
+          "stepByStep": "能量以地震波形式传播。",
+          "dailyExample": "并非所有地震都能被人感觉到。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "火山喷发只会带来灾害，不会形成新的岩石或陆地。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "火山活动也参与塑造地表。",
+          "stepByStep": "喷发可形成火山锥和岛屿。",
+          "dailyExample": "夏威夷群岛与火山活动有关。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "流水、风、冰川等都能参与地表形态变化。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多种外力都能侵蚀、搬运和沉积。",
+          "stepByStep": "不同环境主导作用不同。",
+          "dailyExample": "海岸波浪也能塑造海蚀崖。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较流水和风的侵蚀作用，最合理的是？",
+        "options": [
+          "A. 同时改变水量和风速",
+          "B. 只观察植物",
+          "C. 用相同土壤分别施加相同强度的水流和风",
+          "D. 只用不同颜色土壤随意吹"
+        ],
+        "answer": "C. 用相同土壤分别施加相同强度的水流和风",
+        "explanation": {
+          "keyPointHint": "控制土壤和强度可比较作用。",
+          "stepByStep": "记录冲刷量等指标。",
+          "dailyExample": "做水土保持模型也需控制坡度。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=22-41",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
       }
     ],
     "g6-lower-science-u3": [
@@ -482,6 +1783,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "按离太阳由近到远排列，地球附近正确的顺序是？",
+        "options": [
+          "A. 地球、金星、水星",
+          "B. 金星、地球、火星",
+          "C. 水星、地球、木星",
+          "D. 火星、地球、金星"
+        ],
+        "answer": "B. 金星、地球、火星",
+        "explanation": {
+          "keyPointHint": "地内邻金星，地外邻火星。",
+          "stepByStep": "记忆行星顺序可用口诀辅助。",
+          "dailyExample": "太阳系行星按距日远近排列，地球位于第三位。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "太阳系中体积最大的行星通常是？",
+        "options": [
+          "A. 木星",
+          "B. 地球",
+          "C. 火星",
+          "D. 水星"
+        ],
+        "answer": "A. 木星",
+        "explanation": {
+          "keyPointHint": "木星是太阳系最大行星。",
+          "stepByStep": "木星主要由氢和氦组成。",
+          "dailyExample": "木星的大红斑是巨大风暴。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "夜晚能看到月亮，主要因为？",
+        "options": [
+          "A. 月球燃烧发光",
+          "B. 地球发出光照亮月球",
+          "C. 月球是恒星",
+          "D. 月球反射太阳光"
+        ],
+        "answer": "D. 月球反射太阳光",
+        "explanation": {
+          "keyPointHint": "月球不是光源。",
+          "stepByStep": "被照亮半球反射太阳光。",
+          "dailyExample": "行星明亮也主要靠反射太阳光。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "太阳系中，地球是一颗____。",
+        "answer": "行星",
+        "acceptedAnswers": [
+          "行星"
+        ],
+        "explanation": {
+          "keyPointHint": "地球绕太阳运行，是行星。",
+          "stepByStep": "太阳是太阳系中心恒星。",
+          "dailyExample": "地球有适宜生命存在的环境。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "观察星空时，星座是人们把较亮恒星按想象图案划分的____。",
+        "answer": "区域",
+        "acceptedAnswers": [
+          "区域"
+        ],
+        "explanation": {
+          "keyPointHint": "星座是天空区域划分。",
+          "stepByStep": "星座中恒星实际距离差异很大。",
+          "dailyExample": "猎户座中的恒星并不在同一平面。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "太阳是一颗恒星，能自行发光发热。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "太阳通过核聚变释放能量。",
+          "stepByStep": "太阳是太阳系主要能量来源。",
+          "dailyExample": "太阳光到达地球需要时间。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "地球是太阳系中唯一已知存在生命的行星。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "目前科学认知中地球有已知生命。",
+          "stepByStep": "其他行星仍需继续探索。",
+          "dailyExample": "寻找地外生命是科学研究方向。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "宇宙中所有天体都围绕地球转。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "地心说不符合现代天文证据。",
+          "stepByStep": "地球绕太阳运行并自转。",
+          "dailyExample": "天文观测支持日心模型。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较一年中同一星座在天空中的位置，主要与什么有关？",
+        "options": [
+          "A. 月球形状",
+          "B. 太阳颜色",
+          "C. 地球公转",
+          "D. 地球每天自转"
+        ],
+        "answer": "C. 地球公转",
+        "explanation": {
+          "keyPointHint": "地球公转改变夜间观测方向。",
+          "stepByStep": "不同季节可见星空不同。",
+          "dailyExample": "夏季和冬季银河位置不同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=42-63",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
       }
     ],
     "g6-lower-science-u4": [
@@ -542,6 +2029,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "火箭升空时，向下喷出高温气体，主要利用？",
+        "options": [
+          "A. 声音",
+          "B. 反冲力",
+          "C. 浮力",
+          "D. 磁力"
+        ],
+        "answer": "B. 反冲力",
+        "explanation": {
+          "keyPointHint": "喷气产生反向作用力。",
+          "stepByStep": "力的作用是相互的。",
+          "dailyExample": "气球放开口乱飞也是反冲。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "模拟火星着陆时，探测器常使用降落伞，主要为了？",
+        "options": [
+          "A. 增加空气阻力，减慢下降",
+          "B. 增加重力",
+          "C. 使探测器质量增加",
+          "D. 改变探测器化学组成"
+        ],
+        "answer": "A. 增加空气阻力，减慢下降",
+        "explanation": {
+          "keyPointHint": "降落伞利用阻力减速。",
+          "stepByStep": "大面积增加空气作用。",
+          "dailyExample": "跳伞运动员也靠降落伞减速。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "设计模型火箭时，尾翼的主要作用是？",
+        "options": [
+          "A. 增加燃料",
+          "B. 产生氧气",
+          "C. 让火箭变软",
+          "D. 提高飞行稳定性"
+        ],
+        "answer": "D. 提高飞行稳定性",
+        "explanation": {
+          "keyPointHint": "尾翼帮助保持方向。",
+          "stepByStep": "气动力稳定姿态。",
+          "dailyExample": "飞机尾翼也有稳定和操纵作用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "模拟“到火星”任务时，最重要的环境问题是？",
+        "options": [
+          "A. 高温高压",
+          "B. 重力无限大",
+          "C. 低气压、低温和缺水等",
+          "D. 氧气过多"
+        ],
+        "answer": "C. 低气压、低温和缺水等",
+        "explanation": {
+          "keyPointHint": "火星环境与地球差异大。",
+          "stepByStep": "生命保障系统需应对多重要素。",
+          "dailyExample": "宇航服就是小型生命保障环境。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "模型火箭制作时，应使用轻质材料并保证结构____。",
+        "answer": "牢固",
+        "acceptedAnswers": [
+          "牢固"
+        ],
+        "explanation": {
+          "keyPointHint": "火箭既要轻又要能承受发射。",
+          "stepByStep": "结构强度影响安全。",
+          "dailyExample": "航模也要兼顾重量和强度。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "探测器在火星上通常不能直接燃烧汽油获取动力，因为需要携带____。",
+        "answer": "氧化剂",
+        "acceptedAnswers": [
+          "氧化剂"
+        ],
+        "explanation": {
+          "keyPointHint": "许多燃烧反应需要氧气。",
+          "stepByStep": "火星大气稀薄且氧气少。",
+          "dailyExample": "火箭常同时携带燃料和氧化剂。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "模型火箭发射测试时，应保持安全距离并遵守场地规定。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "发射可能有飞散和火灾风险。",
+          "stepByStep": "安全区能减少伤害。",
+          "dailyExample": "观看烟花也应站在指定区域。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "探测器到达火星后，可以用地球上的普通风扇直接吹风获取动力。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "普通风扇依赖地球空气和电源。",
+          "stepByStep": "探测器需适应火星环境。",
+          "dailyExample": "太阳能和核电源可提供电能。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
+      },
+      {
+        "id": "original-batch-science-g6-lower-science-u4-q009",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "航天器中的废物可以随意排放到太空，不会产生任何影响。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "太空垃圾会影响其他航天器和环境。",
+          "stepByStep": "需分类处理和轨道管理。",
+          "dailyExample": "失效卫星碎片可能造成碰撞风险。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 科学 六年级下册.pdf#page=64-85",
+        "freePepBookId": "1244001602201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001602201/"
       }
     ]
   }

@@ -62,6 +62,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的“土地”和“河流”唤起我对祖国深情的理解。这段生活体验让我把现代诗歌和“意象”联系起来，对“寄托情意的具体形象”有了更清楚的认识。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对现代诗歌的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写具体见闻，再引出对“现代诗歌”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "看天气预报时，我把“可能下雨”和“已经下雨”分清，表达更准确。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "记录生活见闻，引出对现代诗歌的理解",
+          "批评身边的人不爱观察，语气十分严厉",
+          "罗列许多互不相关的知识，没有中心话题",
+          "讲述一次争吵的完整过程，突出人物冲突"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的“土地”和“河流”唤起我对祖国深情的理解。这段生活体验让我把现代诗歌和“意象”联系起来，对“寄托情意的具体形象”有了更清楚的认识。\n在“现代诗歌”的短文中，“意象”的意思是“____”。",
+        "answer": "寄托情意的具体形象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "结合“诗中的“土地”和“河流”唤起我对祖国深情的理解。”可知，“意象”在这里表示“寄托情意的具体形象”，不能只按字面猜意思。",
+          "dailyExample": "家里聚餐时，我听长辈讲过去的做法，发现传统就藏在生活细节里。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "寄托情意的具体形象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的“土地”和“河流”唤起我对祖国深情的理解。这段生活体验让我把现代诗歌和“意象”联系起来，对“寄托情意的具体形象”有了更清楚的认识。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述“诗中的“土地”和“河流”唤起我对祖国深情的理解。”，接着说这段经历让“我”理解了“意象”，顺序与判断一致。",
+          "dailyExample": "读说明书时，我按“先—再—最后”的顺序找步骤，不容易弄错。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的“土地”和“河流”唤起我对祖国深情的理解。这段生活体验让我把现代诗歌和“意象”联系起来，对“寄托情意的具体形象”有了更清楚的认识。\n请联系“校园诗会排练厅”的语境，写出“意象”的意思：____。",
+        "answer": "寄托情意的具体形象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "结合“诗中的“土地”和“河流”唤起我对祖国深情的理解。”可知，“意象”在这里表示“寄托情意的具体形象”，不能只按字面猜意思。",
+          "dailyExample": "散步看到影子变化，我会联想光和物体位置之间的关系。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "acceptedAnswers": [
+          "寄托情意的具体形象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-upper-chinese-u2": [
@@ -122,6 +202,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我先找作者明确主张的句子，再看他怎样证明。这是“班级辩论记录旁”中的一幕。我由此想到议论文阅读中的“论点”——作者对所论问题的主张。\n“论点”在文中的意思是（ ）。",
+        "answer": "作者对所论问题的主张",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“论点”的意思是“作者对所论问题的主张”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "看完一部电影后，我抓住人物的一次重要选择来分析性格。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者对所论问题的主张",
+          "用具体形象表现抽象意义",
+          "用理由和事实说明观点",
+          "寄托情意的具体形象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我先找作者明确主张的句子，再看他怎样证明。这是“班级辩论记录旁”中的一幕。我由此想到议论文阅读中的“论点”——作者对所论问题的主张。\n“我先找作者明确主张的句子，再看他怎样证明。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对议论文阅读的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写“班级辩论记录旁”的具体见闻，再引出对“议论文阅读”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "在家庭会议上，我认真听完不同意见，再说出自己的理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "只介绍一种物品的外形，不涉及作者感受",
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对议论文阅读的理解",
+          "讲述一次争吵的完整过程，突出人物冲突"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我先找作者明确主张的句子，再看他怎样证明。这是“班级辩论记录旁”中的一幕。我由此想到议论文阅读中的“论点”——作者对所论问题的主张。\n文章只罗列议论文阅读的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文不仅有“作者对所论问题的主张”的解释，还写了“班级辩论记录旁”的见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "看到新闻里的数字，我会想想这个数字想说明什么，而不只记住数字。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：作者对所论问题的主张。",
+        "answer": "论点",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“作者对所论问题的主张”，对应的词语是“论点”，书写时注意词语的固定写法。",
+          "dailyExample": "写旅行小记时，我按脚步移动的顺序写，读者就像和我一起走。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "论点"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-upper-chinese-u3": [
@@ -182,6 +345,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。由眼前的小事，我联想到名楼名亭文言。“骈散结合”一词也因此变得具体：骈句与散句交替使用。\n由“晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。”可以推知，作者更看重什么？",
+        "answer": "作者善于从生活现象中体会名楼名亭文言",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者没有停留在事情表面，而是由“晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。”进一步理解“骈散结合”，体现了从生活中体会名楼名亭文言的思路。",
+          "dailyExample": "在植物园观察树叶，我会比较正面、背面和边缘的不同。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者主要回忆童年趣事，与名楼名亭文言没有关系",
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者善于从生活现象中体会名楼名亭文言",
+          "作者认为学习名楼名亭文言只需背诵定义，不必联系生活"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：骈句与散句交替使用。",
+        "answer": "骈散结合",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "提示的意思正是“骈句与散句交替使用”，对应的词语是“骈散结合”，书写时注意词语的固定写法。",
+          "dailyExample": "讨论周末安排时，我先说自己的观点，再举一个例子说明。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "acceptedAnswers": [
+          "骈散结合"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。由眼前的小事，我联想到名楼名亭文言。“骈散结合”一词也因此变得具体：骈句与散句交替使用。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文先叙述“晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。”，接着说这段经历让“我”理解了“骈散结合”，顺序与判断一致。",
+          "dailyExample": "整理照片时，我给每张照片写一句 图片说明，而不是只写“开心”。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。由眼前的小事，我联想到名楼名亭文言。“骈散结合”一词也因此变得具体：骈句与散句交替使用。\n请联系“古文摘抄本旁”的语境，写出“骈散结合”的意思：____。",
+        "answer": "骈句与散句交替使用",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "结合“晨读时，我读到句式整齐而又富于变化的文言段落，朗读起来很有节奏。”可知，“骈散结合”在这里表示“骈句与散句交替使用”，不能只按字面猜意思。",
+          "dailyExample": "读到不认识的词，我会联系前后句猜意思，再查字典验证。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "acceptedAnswers": [
+          "骈句与散句交替使用"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-upper-chinese-u4": [
@@ -242,6 +485,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我从人物的动作和语言中，看出他境遇和性格的变化。这段经历让我对小说人物中的“人物描写”有了具体理解：用外貌、语言、动作、心理等表现人物。\n“人物描写”在文中的意思是（ ）。",
+        "answer": "用外貌、语言、动作、心理等表现人物",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“人物描写”的意思是“用外貌、语言、动作、心理等表现人物”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "秋天捡树叶时，我用颜色和形状给它们分类，再写几句观察。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "用外貌、语言、动作、心理等表现人物",
+          "用具体形象表现抽象意义",
+          "寄托情意的具体形象",
+          "骈句与散句交替使用"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我从人物的动作和语言中，看出他境遇和性格的变化。这段经历让我对小说人物中的“人物描写”有了具体理解：用外貌、语言、动作、心理等表现人物。\n文章只罗列小说人物的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文不仅有“用外貌、语言、动作、心理等表现人物”的解释，还联系了具体见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "在车站等车时，我听到广播里的长句，会试着抓住时间、地点和事件。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我从人物的动作和语言中，看出他境遇和性格的变化。这段经历让我对小说人物中的“人物描写”有了具体理解：用外貌、语言、动作、心理等表现人物。\n结合语境，对“人物描写”理解正确的一项是（ ）。",
+        "answer": "用外貌、语言、动作、心理等表现人物",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“人物描写”的意思是“用外貌、语言、动作、心理等表现人物”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "做手工失败后，我把每一步记下来，第二次就能找到失败原因。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者对问题的看法",
+          "用外貌、语言、动作、心理等表现人物",
+          "作者对所论问题的主张",
+          "前后内容相互呼应"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我从人物的动作和语言中，看出他境遇和性格的变化。这段经历让我对小说人物中的“人物描写”有了具体理解：用外貌、语言、动作、心理等表现人物。\n在“小说人物”的短文中，“人物描写”的意思是“____”。",
+        "answer": "用外貌、语言、动作、心理等表现人物",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“我从人物的动作和语言中，看出他境遇和性格的变化。”可知，“人物描写”在这里表示“用外貌、语言、动作、心理等表现人物”，不能只按字面猜意思。",
+          "dailyExample": "看天气预报时，我把“可能下雨”和“已经下雨”分清，表达更准确。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "用外貌、语言、动作、心理等表现人物"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-upper-chinese-u5": [
@@ -302,6 +628,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q001",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“议论文批注本旁”的经历，用“举例论证”写一句表达体会的话。",
+        "answer": "议论文批注本旁，作者用守株待兔的故事证明观点，这是举例论证。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“议论文批注本旁，作者用守株待兔的故事证明观点，这是举例论证。”把“举例论证”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "路过老街招牌时，我把偏旁相同的字放在一起比较，识字更有趣。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "议论文批注本旁，作者用守株待兔的故事证明观点，这是举例论证。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q002",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者摆出具体事例，让抽象道理有了事实支撑。后来，我把这段见闻写进观察笔记，并用“举例论证”概括自己的认识：用事例证明论点。\n这段话主要写“举例论证”的字形笔画，没有写生活经历。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文写的是“作者摆出具体事例，让抽象道理有了事实支撑。”，并明确解释“举例论证”为“用事例证明论点”，所以该说法与原文不符。",
+          "dailyExample": "记录一次小实验时，我分清“看到的现象”和“自己的猜想”。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者摆出具体事例，让抽象道理有了事实支撑。后来，我把这段见闻写进观察笔记，并用“举例论证”概括自己的认识：用事例证明论点。\n文中“____”的意思是“用事例证明论点”。请写出这个词语。",
+        "answer": "举例论证",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“用事例证明论点”，对应的词语是“举例论证”，书写时注意词语的固定写法。",
+          "dailyExample": "向低年级同学介绍校园时，我按道路和建筑的位置来说明。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "举例论证"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者摆出具体事例，让抽象道理有了事实支撑。后来，我把这段见闻写进观察笔记，并用“举例论证”概括自己的认识：用事例证明论点。\n“举例论证”在文中的意思是（ ）。",
+        "answer": "用事例证明论点",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“举例论证”的意思是“用事例证明论点”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "看完一部电影后，我抓住人物的一次重要选择来分析性格。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "用事例证明论点",
+          "用外貌、语言、动作、心理等表现人物",
+          "用夸张、对比等揭示荒唐",
+          "用理由和事实说明观点"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-upper-chinese-u6": [
@@ -362,6 +768,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n前面写人物受到信任，后面写他的担当，前后形成照应。回想这次经历，我更能理解史传与词曲中的“照应”了，它的意思就是前后内容相互呼应。\n由“前面写人物受到信任，后面写他的担当，前后形成照应。”可以推知，作者更看重什么？",
+        "answer": "作者善于从生活现象中体会史传与词曲",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者没有停留在事情表面，而是由“前面写人物受到信任，后面写他的担当，前后形成照应。”进一步理解“照应”，体现了从生活中体会史传与词曲的思路。",
+          "dailyExample": "散步看到影子变化，我会联想光和物体位置之间的关系。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者善于从生活现象中体会史传与词曲",
+          "作者认为学习史传与词曲只需背诵定义，不必联系生活",
+          "作者主要回忆童年趣事，与史传与词曲没有关系"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n前面写人物受到信任，后面写他的担当，前后形成照应。回想这次经历，我更能理解史传与词曲中的“照应”了，它的意思就是前后内容相互呼应。\n结合语境，对“照应”理解正确的一项是（ ）。",
+        "answer": "前后内容相互呼应",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文明确写道，“照应”的意思是“前后内容相互呼应”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "填写请假条时，我把原因写具体，收条的人一看就明白。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "用夸张、对比等揭示荒唐",
+          "用外貌、语言、动作、心理等表现人物",
+          "前后内容相互呼应",
+          "作者对问题的看法"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n前面写人物受到信任，后面写他的担当，前后形成照应。回想这次经历，我更能理解史传与词曲中的“照应”了，它的意思就是前后内容相互呼应。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "看完动画片后，我用自己的话讲给家人听，情节顺序更清楚。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：前后内容相互呼应。",
+        "answer": "照应",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“前后内容相互呼应”，对应的词语是“照应”，书写时注意词语的固定写法。",
+          "dailyExample": "在植物园观察树叶，我会比较正面、背面和边缘的不同。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "照应"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-lower-chinese-u1": [
@@ -422,6 +911,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n“海燕”不只是海鸟，也象征无畏的斗争者。这次体验让我明白，“象征”不只是象征手法中的一个词，它还意味着用具体形象表现抽象意义。\n“象征”在文中的意思是（ ）。",
+        "answer": "用具体形象表现抽象意义",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文明确写道，“象征”的意思是“用具体形象表现抽象意义”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "记录一次小实验时，我分清“看到的现象”和“自己的猜想”。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "作者对问题的看法",
+          "寄托情意的具体形象",
+          "用具体形象表现抽象意义",
+          "用夸张、对比等揭示荒唐"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q002",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n“海燕”不只是海鸟，也象征无畏的斗争者。这次体验让我明白，“象征”不只是象征手法中的一个词，它还意味着用具体形象表现抽象意义。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "向低年级同学介绍校园时，我按道路和建筑的位置来说明。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n“海燕”不只是海鸟，也象征无畏的斗争者。这次体验让我明白，“象征”不只是象征手法中的一个词，它还意味着用具体形象表现抽象意义。\n在“象征手法”的短文中，“象征”的意思是“____”。",
+        "answer": "用具体形象表现抽象意义",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合““海燕”不只是海鸟，也象征无畏的斗争者。”可知，“象征”在这里表示“用具体形象表现抽象意义”，不能只按字面猜意思。",
+          "dailyExample": "看完一部电影后，我抓住人物的一次重要选择来分析性格。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "用具体形象表现抽象意义"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n“海燕”不只是海鸟，也象征无畏的斗争者。这次体验让我明白，“象征”不只是象征手法中的一个词，它还意味着用具体形象表现抽象意义。\n文章把生活经历与“象征手法”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会象征手法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者没有停留在事情表面，而是由““海燕”不只是海鸟，也象征无畏的斗争者。”进一步理解“象征”，体现了从生活中体会象征手法的思路。",
+          "dailyExample": "在家庭会议上，我认真听完不同意见，再说出自己的理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者主要回忆童年趣事，与象征手法没有关系",
+          "作者善于从生活现象中体会象征手法",
+          "作者认为学习象征手法只需背诵定义，不必联系生活",
+          "作者想证明所有生活现象都能用同一种方法解释"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u2": [
@@ -482,6 +1054,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q001",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者让主人公在众人面前自相矛盾，产生强烈讽刺效果。由眼前的小事，我联想到讽刺小说。“讽刺”一词也因此变得具体：用夸张、对比等揭示荒唐。\n在“讽刺小说”的短文中，“讽刺”的意思是“____”。",
+        "answer": "用夸张、对比等揭示荒唐",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“作者让主人公在众人面前自相矛盾，产生强烈讽刺效果。”可知，“讽刺”在这里表示“用夸张、对比等揭示荒唐”，不能只按字面猜意思。",
+          "dailyExample": "读说明书时，我按“先—再—最后”的顺序找步骤，不容易弄错。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "用夸张、对比等揭示荒唐"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者让主人公在众人面前自相矛盾，产生强烈讽刺效果。由眼前的小事，我联想到讽刺小说。“讽刺”一词也因此变得具体：用夸张、对比等揭示荒唐。\n“讽刺”在文中的意思是（ ）。",
+        "answer": "用夸张、对比等揭示荒唐",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文明确写道，“讽刺”的意思是“用夸张、对比等揭示荒唐”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "散步看到影子变化，我会联想光和物体位置之间的关系。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "古今词义或用法不同",
+          "用夸张、对比等揭示荒唐",
+          "作者对所论问题的主张",
+          "作者对问题的看法"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者让主人公在众人面前自相矛盾，产生强烈讽刺效果。由眼前的小事，我联想到讽刺小说。“讽刺”一词也因此变得具体：用夸张、对比等揭示荒唐。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述“作者让主人公在众人面前自相矛盾，产生强烈讽刺效果。”，接着说这段经历让“我”理解了“讽刺”，顺序与判断一致。",
+          "dailyExample": "填写请假条时，我把原因写具体，收条的人一看就明白。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者让主人公在众人面前自相矛盾，产生强烈讽刺效果。由眼前的小事，我联想到讽刺小说。“讽刺”一词也因此变得具体：用夸张、对比等揭示荒唐。\n文中“____”的意思是“用夸张、对比等揭示荒唐”。请写出这个词语。",
+        "answer": "讽刺",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "提示的意思正是“用夸张、对比等揭示荒唐”，对应的词语是“讽刺”，书写时注意词语的固定写法。",
+          "dailyExample": "看完动画片后，我用自己的话讲给家人听，情节顺序更清楚。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "讽刺"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u3": [
@@ -542,6 +1194,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q001",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“文言比较阅读表旁”的经历，用“论证”写一句表达体会的话。",
+        "answer": "文言比较阅读表旁，我找出“人人都有求生之心”和“舍生取义”的理由，分析作者的论证。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“文言比较阅读表旁，我找出“人人都有求生之心”和“舍生取义”的理由，分析作者的论证。”把“论证”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "整理毕业照片时，我用一件小事表现一个人，比堆形容词更生动。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "文言比较阅读表旁，我找出“人人都有求生之心”和“舍生取义”的理由，分析作者的论证。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者先从人人都有求生之心，再推出舍生取义的选择。这是“文言比较阅读表旁”中的一幕。我由此想到诸子散文中的“论证”——用理由和事实说明观点。\n“论证”在文中的意思是（ ）。",
+        "answer": "用理由和事实说明观点",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "短文明确写道，“论证”的意思是“用理由和事实说明观点”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "遇到难懂的文言句子，我先找出熟悉词，再根据上下文补足意思。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "骈句与散句交替使用",
+          "寄托情意的具体形象",
+          "作者对所论问题的主张",
+          "用理由和事实说明观点"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者先从人人都有求生之心，再推出舍生取义的选择。这是“文言比较阅读表旁”中的一幕。我由此想到诸子散文中的“论证”——用理由和事实说明观点。\n文章只罗列诸子散文的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文不仅有“用理由和事实说明观点”的解释，还写了“文言比较阅读表旁”的见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "在早餐店看价目表时，我会留意量词是否用对，比如“一碗粥”和“一杯豆浆”。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者先从人人都有求生之心，再推出舍生取义的选择。这是“文言比较阅读表旁”中的一幕。我由此想到诸子散文中的“论证”——用理由和事实说明观点。\n请联系“文言比较阅读表旁”的语境，写出“论证”的意思：____。",
+        "answer": "用理由和事实说明观点",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "结合“作者先从人人都有求生之心，再推出舍生取义的选择。”可知，“论证”在这里表示“用理由和事实说明观点”，不能只按字面猜意思。",
+          "dailyExample": "整理书桌时，我把同一类文具放在一起，就像按部首给汉字归类一样。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "acceptedAnswers": [
+          "用理由和事实说明观点"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u4": [
@@ -602,6 +1334,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q001",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n我先把作者的主张画出，再找出支撑观点的理由。后来，我把这段见闻写进观察笔记，并用“观点”概括自己的认识：作者对问题的看法。\n作者想说明学习文艺随笔不需要观察和思考。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者正是通过观察“我先把作者的主张画出，再找出支撑观点的理由。”并思考其与“观点”的联系，才得出新的理解，所以说不需要观察和思考是错误的。",
+          "dailyExample": "看体育比赛时，我既看全场形势，也看一个关键动作，概括更全面。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我先把作者的主张画出，再找出支撑观点的理由。后来，我把这段见闻写进观察笔记，并用“观点”概括自己的认识：作者对问题的看法。\n在“文艺随笔”的短文中，“观点”的意思是“____”。",
+        "answer": "作者对问题的看法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "结合“我先把作者的主张画出，再找出支撑观点的理由。”可知，“观点”在这里表示“作者对问题的看法”，不能只按字面猜意思。",
+          "dailyExample": "给远方的亲人打电话时，我先把最想说的事情说清楚，再补充细节。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "作者对问题的看法"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我先把作者的主张画出，再找出支撑观点的理由。后来，我把这段见闻写进观察笔记，并用“观点”概括自己的认识：作者对问题的看法。\n“观点”在文中的意思是（ ）。",
+        "answer": "作者对问题的看法",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文明确写道，“观点”的意思是“作者对问题的看法”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "在厨房看家人包饺子，我把步骤顺序记下来，练习时就不慌不乱。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "用夸张、对比等揭示荒唐",
+          "作者对问题的看法",
+          "用外貌、语言、动作、心理等表现人物",
+          "人物或力量之间的矛盾斗争"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n我先把作者的主张画出，再找出支撑观点的理由。后来，我把这段见闻写进观察笔记，并用“观点”概括自己的认识：作者对问题的看法。\n文章把生活经历与“文艺随笔”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会文艺随笔",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者没有停留在事情表面，而是由“我先把作者的主张画出，再找出支撑观点的理由。”进一步理解“观点”，体现了从生活中体会文艺随笔的思路。",
+          "dailyExample": "读古诗时，我先在脑中画出画面，诗句的意思就更容易记住。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者认为学习文艺随笔只需背诵定义，不必联系生活",
+          "作者善于从生活现象中体会文艺随笔",
+          "作者主要回忆童年趣事，与文艺随笔没有关系"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u5": [
@@ -662,6 +1477,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q001",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n掌柜与顾客在利益上的矛盾，推动戏剧情节发展。这段经历让我对戏剧中的“冲突”有了具体理解：人物或力量之间的矛盾斗争。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "家里聚餐时，我听长辈讲过去的做法，发现传统就藏在生活细节里。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n掌柜与顾客在利益上的矛盾，推动戏剧情节发展。这段经历让我对戏剧中的“冲突”有了具体理解：人物或力量之间的矛盾斗争。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对戏剧的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“戏剧”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "读说明书时，我按“先—再—最后”的顺序找步骤，不容易弄错。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉",
+          "记录生活见闻，引出对戏剧的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n掌柜与顾客在利益上的矛盾，推动戏剧情节发展。这段经历让我对戏剧中的“冲突”有了具体理解：人物或力量之间的矛盾斗争。\n文章把生活经历与“戏剧”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会戏剧",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "作者没有停留在事情表面，而是由“掌柜与顾客在利益上的矛盾，推动戏剧情节发展。”进一步理解“冲突”，体现了从生活中体会戏剧的思路。",
+          "dailyExample": "散步看到影子变化，我会联想光和物体位置之间的关系。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "作者认为学习戏剧只需背诵定义，不必联系生活",
+          "作者主要回忆童年趣事，与戏剧没有关系",
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者善于从生活现象中体会戏剧"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“校园剧排练厅”的经历，用“冲突”写一句表达体会的话。",
+        "answer": "校园剧排练厅里，掌柜与顾客在利益上的冲突推动着剧情发展。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“校园剧排练厅里，掌柜与顾客在利益上的冲突推动着剧情发展。”把“冲突”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "填写请假条时，我把原因写具体，收条的人一看就明白。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "校园剧排练厅里，掌柜与顾客在利益上的冲突推动着剧情发展。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u6": [
@@ -722,6 +1620,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n“妻子”在古文中常指妻子和儿女，不能直接按今义理解。这是“我”在“文言积累本旁”的见闻。由这件小事，我对古文综合中的“古今异义”有了具体理解：古今词义或用法不同。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对古文综合的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写“文言积累本旁”的具体见闻，再引出对“古文综合”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "向低年级同学介绍校园时，我按道路和建筑的位置来说明。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "批评身边的人不爱观察，语气十分严厉",
+          "记录生活见闻，引出对古文综合的理解",
+          "罗列许多互不相关的知识，没有中心话题",
+          "只介绍一种物品的外形，不涉及作者感受"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：古今词义或用法不同。",
+        "answer": "古今异义",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "提示的意思正是“古今词义或用法不同”，对应的词语是“古今异义”，书写时注意词语的固定写法。",
+          "dailyExample": "看完一部电影后，我抓住人物的一次重要选择来分析性格。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "acceptedAnswers": [
+          "古今异义"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n“妻子”在古文中常指妻子和儿女，不能直接按今义理解。这是“我”在“文言积累本旁”的见闻。由这件小事，我对古文综合中的“古今异义”有了具体理解：古今词义或用法不同。\n这段话主要写“古今异义”的字形笔画，没有写生活经历。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文写的是““妻子”在古文中常指妻子和儿女，不能直接按今义理解。”，并明确解释“古今异义”为“古今词义或用法不同”，所以该说法与原文不符。",
+          "dailyExample": "在家庭会议上，我认真听完不同意见，再说出自己的理由。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n“妻子”在古文中常指妻子和儿女，不能直接按今义理解。这是“我”在“文言积累本旁”的见闻。由这件小事，我对古文综合中的“古今异义”有了具体理解：古今词义或用法不同。\n““妻子”在古文中常指妻子和儿女，不能直接按今义理解。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对古文综合的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写“文言积累本旁”的具体见闻，再引出对“古文综合”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "看到新闻里的数字，我会想想这个数字想说明什么，而不只记住数字。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "记录生活见闻，引出对古文综合的理解",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "批评身边的人不爱观察，语气十分严厉",
+          "只介绍一种物品的外形，不涉及作者感受"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ]
   }

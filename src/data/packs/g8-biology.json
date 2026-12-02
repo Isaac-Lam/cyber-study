@@ -62,6 +62,446 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q001",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "神经系统的结构和功能的基本单位是____。",
+        "answer": "神经元",
+        "explanation": {
+          "keyPointHint": "神经元能接受和传导兴奋。",
+          "stepByStep": "神经元由细胞体和突起构成，许多神经元组成神经系统。",
+          "dailyExample": "电话网络由许多终端和线路共同组成。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "神经元"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "反射的结构基础是？",
+        "answer": "A. 反射弧",
+        "explanation": {
+          "keyPointHint": "完成反射需要完整反射弧。",
+          "stepByStep": "反射弧包括感受器、传入神经、神经中枢、传出神经和效应器。",
+          "dailyExample": "控制回路任一环节断开都难以完成动作。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 反射弧",
+          "B. 神经元",
+          "C. 大脑",
+          "D. 感受器"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "完成反射的结构基础是____。",
+        "answer": "反射弧",
+        "explanation": {
+          "keyPointHint": "反射是神经调节的基本方式。",
+          "stepByStep": "缩手反射、膝跳反射等都是反射。",
+          "dailyExample": "手碰到烫物会迅速缩回，无需先思考。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "反射弧"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "反射弧由感受器、传入神经、神经中枢、传出神经和____组成。",
+        "answer": "效应器",
+        "explanation": {
+          "keyPointHint": "反射弧完整性是反射发生的必要条件。",
+          "stepByStep": "任一环节受损，兴奋无法按正常路径传导。",
+          "dailyExample": "电线一处断开，用电器不能正常工作。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "效应器"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "反射弧任何环节受损，反射都不能正常完成，说明完成反射需要反射弧____。",
+        "answer": "完整",
+        "explanation": {
+          "keyPointHint": "反射弧完整性是反射发生的必要条件。",
+          "stepByStep": "任一环节受损，兴奋无法按正常路径传导。",
+          "dailyExample": "电线一处断开，用电器不能正常工作。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "完整"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "吃酸梅分泌唾液中，酸梅的酸味属于____。",
+        "answer": "刺激",
+        "explanation": {
+          "keyPointHint": "条件反射在生活过程中逐渐建立。",
+          "stepByStep": "铃声原本无特殊意义，与上课情境反复结合后引起行为反应。",
+          "dailyExample": "听到特定提示音就准备打卡。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "刺激"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q007",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "听到上课铃声进教室属于后天形成的____反射。",
+        "answer": "条件",
+        "explanation": {
+          "keyPointHint": "条件反射在生活过程中逐渐建立。",
+          "stepByStep": "铃声原本无特殊意义，与上课情境反复结合后引起行为反应。",
+          "dailyExample": "听到特定提示音就准备打卡。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "条件"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q008",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "缩手反射中，手部皮肤中的感觉神经末梢属于____。",
+        "answer": "感受器",
+        "explanation": {
+          "keyPointHint": "效应器由传出神经末梢及肌肉等组成。",
+          "stepByStep": "神经中枢发出的指令经传出神经到达肌肉。",
+          "dailyExample": "控制器发出指令，执行器完成动作。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "感受器"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q009",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "缩手反射中，接受传出神经支配并完成动作的肌肉属于____。",
+        "answer": "效应器",
+        "explanation": {
+          "keyPointHint": "效应器由传出神经末梢及肌肉等组成。",
+          "stepByStep": "神经中枢发出的指令经传出神经到达肌肉。",
+          "dailyExample": "控制器发出指令，执行器完成动作。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "效应器"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q010",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "眼球壁中层富含血管和色素，称为____膜。",
+        "answer": "血管",
+        "explanation": {
+          "keyPointHint": "角膜是光线进入眼内的通道。",
+          "stepByStep": "角膜透明并保护眼球，受伤时疼痛明显。",
+          "dailyExample": "相机镜头透明，眼睛角膜也有透光作用。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "血管"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "眼球壁最外层白色坚韧的结构是____。",
+        "answer": "巩膜",
+        "explanation": {
+          "keyPointHint": "眼球壁最外层白色坚韧的结构是巩膜。",
+          "stepByStep": "巩膜属于眼球壁外膜，白色坚韧，具有保护眼球的作用。",
+          "dailyExample": "建筑外墙提供支撑和保护，巩膜也承担类似功能。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "巩膜"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "光线进入眼球前首先通过无色透明的____。",
+        "answer": "角膜",
+        "explanation": {
+          "keyPointHint": "晶状体曲折光线并参与成像。",
+          "stepByStep": "通过改变曲度使物像准确落在视网膜上。",
+          "dailyExample": "相机镜头需调焦，眼睛通过晶状体调节。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "角膜"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "虹膜中央的小孔叫____，可调节进光量。",
+        "answer": "瞳孔",
+        "explanation": {
+          "keyPointHint": "虹膜中央的小孔叫瞳孔，可调节进光量。",
+          "stepByStep": "强光下瞳孔缩小，弱光下瞳孔扩大，以控制进入眼球的光量。",
+          "dailyExample": "相机光圈通过改变大小控制进光量。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "瞳孔"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q014",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "眼内容物中透明有弹性、相当于双凸透镜的是____。",
+        "answer": "晶状体",
+        "explanation": {
+          "keyPointHint": "近视需用凹透镜矫正。",
+          "stepByStep": "配戴适宜凹透镜可使物像后移到视网膜。",
+          "dailyExample": "镜头聚焦位置偏移，需要相应光学矫正。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "晶状体"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物像最终形成于大脑皮层的____中枢。",
+        "answer": "视觉",
+        "explanation": {
+          "keyPointHint": "物像最终形成于大脑皮层的视觉中枢。",
+          "stepByStep": "视网膜将光信号转化为神经冲动，经视神经传到大脑皮层视觉中枢形成视觉。",
+          "dailyExample": "摄像头采集图像，显示和识别则由处理设备完成。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "视觉"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "近视可配戴适宜的____透镜矫正。",
+        "answer": "凹",
+        "explanation": {
+          "keyPointHint": "耳是听觉器官。",
+          "stepByStep": "声波经外耳道、鼓膜和听小骨传到内耳。",
+          "dailyExample": "麦克风把声音转换成电信号。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "凹"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "耳内含有听觉感受器、可将声波转化为神经冲动的结构是____。",
+        "answer": "耳蜗",
+        "explanation": {
+          "keyPointHint": "耳内含有听觉感受器、可将声波转化为神经冲动的结构是耳蜗。",
+          "stepByStep": "声波经外耳道、鼓膜和听小骨传到内耳，耳蜗内的听觉感受器产生神经冲动。",
+          "dailyExample": "麦克风把声音转换成电信号，耳蜗则完成向神经冲动的转换。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "耳蜗"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "声波经过外耳道后引起____振动，再经听小骨传递。",
+        "answer": "鼓膜",
+        "explanation": {
+          "keyPointHint": "听觉最终在大脑皮层形成。",
+          "stepByStep": "耳蜗转换信号，听觉神经传导，中枢形成听觉。",
+          "dailyExample": "声音先被采集，再传输到处理中心。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "鼓膜"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q019",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "听觉最终形成于大脑皮层的____中枢。",
+        "answer": "听觉",
+        "explanation": {
+          "keyPointHint": "听觉最终在大脑皮层形成。",
+          "stepByStep": "耳蜗转换信号，听觉神经传导，中枢形成听觉。",
+          "dailyExample": "声音先被采集，再传输到处理中心。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "听觉"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q020",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "内耳中与维持身体平衡有关的结构是____和半规管。",
+        "answer": "前庭",
+        "explanation": {
+          "keyPointHint": "过强声音可损伤听觉结构。",
+          "stepByStep": "应控制音量并安排休息，出现耳鸣及时就医。",
+          "dailyExample": "机器长期超负荷运转也容易损坏。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "前庭"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q021",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "长时间高音量使用耳机可能损伤____。",
+        "answer": "听力",
+        "explanation": {
+          "keyPointHint": "过强声音可损伤听觉结构。",
+          "stepByStep": "应控制音量并安排休息，出现耳鸣及时就医。",
+          "dailyExample": "机器长期超负荷运转也容易损坏。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "听力"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q022",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "甲状腺激素由____分泌，能促进新陈代谢和生长发育。",
+        "answer": "甲状腺",
+        "explanation": {
+          "keyPointHint": "胰岛素由胰岛分泌。",
+          "stepByStep": "促进血糖合成糖原并加速分解利用。",
+          "dailyExample": "血糖如仓库库存，需要合理调度。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "甲状腺"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u1-q023",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "调节血糖浓度、降低血糖的激素是____。",
+        "answer": "胰岛素",
+        "explanation": {
+          "keyPointHint": "胰岛素由胰岛分泌。",
+          "stepByStep": "促进血糖合成糖原并加速分解利用。",
+          "dailyExample": "血糖如仓库库存，需要合理调度。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "胰岛素"
+        ]
       }
     ],
     "g8-upper-biology-u2": [
@@ -122,6 +562,445 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q001",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "传染病流行的三个基本环节是传染源、传播途径和____。",
+        "answer": "易感人群",
+        "explanation": {
+          "keyPointHint": "传染病在人群中传播需环节闭合。",
+          "stepByStep": "切断任一环节可阻止或减少流行。",
+          "dailyExample": "控制火势需隔离燃料、切断路径或保护可燃物。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "易感人群"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“传染源是能够散播病原体的人或动物。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "传染源是传染病流行的起点之一。",
+          "stepByStep": "患者、病原体携带者等可能散播病原体。",
+          "dailyExample": "带病员工可能是疾病传播源头。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“传播途径是病原体离开传染源到达健康人所经过的途径。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "传播途径包括空气、接触、媒介等。",
+          "stepByStep": "不同传染病传播途径不同，预防措施应有针对性。",
+          "dailyExample": "流感可经飞沫传播，肠道传染病可经饮食传播。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "对某些传染病缺乏免疫力、容易感染的人群称为____。",
+        "answer": "易感人群",
+        "explanation": {
+          "keyPointHint": "人群易感性影响流行强度。",
+          "stepByStep": "儿童、老人及免疫力低下者常需重点保护。",
+          "dailyExample": "防护不足的群体更易受到感染。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "易感人群"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "流感病毒可通过____和密切接触在人群中传播。",
+        "answer": "飞沫",
+        "explanation": {
+          "keyPointHint": "呼吸道传染病需重视飞沫传播。",
+          "stepByStep": "遮掩口鼻、通风可减少病原体扩散。",
+          "dailyExample": "纸巾遮挡可减少飞沫喷向周围。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "飞沫"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q006",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "饭前便后洗手可预防多种____传染病。",
+        "answer": "消化道",
+        "explanation": {
+          "keyPointHint": "饮食传播是常见传播途径。",
+          "stepByStep": "饭前便后洗手、注意饮食卫生可降低风险。",
+          "dailyExample": "生熟食材分开处理可减少交叉污染。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "消化道"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q007",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蚊子在人和动物之间传播疾病时，蚊子是传播____。",
+        "answer": "媒介",
+        "explanation": {
+          "keyPointHint": "蚊等动物是某些疾病的传播媒介。",
+          "stepByStep": "媒介生物把病原体从一个宿主传给另一个宿主。",
+          "dailyExample": "灭蚊可降低疟疾等疾病传播风险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "媒介"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q008",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "艾滋病毒可通过性接触、血液和____传播。",
+        "answer": "母婴",
+        "explanation": {
+          "keyPointHint": "HIV传播途径有限。",
+          "stepByStep": "应消除歧视，避免共用针头并采取安全性行为。",
+          "dailyExample": "与艾滋病感染者正常交流无需恐慌。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "母婴"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q009",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "接种疫苗后，人体可产生相应____和免疫记忆。",
+        "answer": "抗体",
+        "explanation": {
+          "keyPointHint": "疫苗是预防传染病的有效手段。",
+          "stepByStep": "抗原刺激免疫系统，再次遇到时可更快应答。",
+          "dailyExample": "演练能让应急系统更熟悉处置流程。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "抗体"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q010",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "能与抗体特异性结合、引起免疫反应的物质称为____。",
+        "answer": "抗原",
+        "explanation": {
+          "keyPointHint": "能与抗体特异性结合、引起免疫反应的物质称为抗原。",
+          "stepByStep": "抗原可来自病原体等，能刺激免疫系统并可与相应抗体特异性结合。",
+          "dailyExample": "疫苗中的抗原可训练免疫系统识别特定病原体。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "抗原"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q011",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "机体受抗原刺激后产生的、能与该抗原特异性结合的蛋白质是____。",
+        "answer": "抗体",
+        "explanation": {
+          "keyPointHint": "机体受抗原刺激后产生的、能与该抗原特异性结合的蛋白质是抗体。",
+          "stepByStep": "抗体由浆细胞分泌，一种抗体通常只能识别相应抗原。",
+          "dailyExample": "专用钥匙与对应锁的匹配关系可作类比。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "抗体"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "免疫系统能够识别和清除体内异常细胞，这属于免疫____功能。",
+        "answer": "监视",
+        "explanation": {
+          "keyPointHint": "免疫系统维持机体正常状态。",
+          "stepByStep": "防御感染、监视异常细胞并清除衰老损伤细胞。",
+          "dailyExample": "安保、监控和清理队伍各司其职。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "监视"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "免疫系统攻击自身组织引起的疾病称为____。",
+        "answer": "自身免疫病",
+        "explanation": {
+          "keyPointHint": "免疫系统攻击自身组织引起的疾病称为自身免疫病。",
+          "stepByStep": "免疫系统失去对自身成分的适当识别，错误攻击自身组织并造成损伤。",
+          "dailyExample": "安保系统误把员工当入侵者会损害正常秩序。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "自身免疫病"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q014",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "通过接种疫苗获得针对特定病原体的保护属于____免疫。",
+        "answer": "特异性",
+        "explanation": {
+          "keyPointHint": "特异性免疫针对特定抗原。",
+          "stepByStep": "接种相应疫苗获得针对特定病原体的保护。",
+          "dailyExample": "针对特定漏洞安装补丁，比笼统防护更有效。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "特异性"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "疫苗保护效果并非百分之百，因此接种后仍需保持良好____习惯。",
+        "answer": "卫生",
+        "explanation": {
+          "keyPointHint": "疫苗保护效果并非百分之百。",
+          "stepByStep": "保护效果受疫苗类型、个体状态等影响。",
+          "dailyExample": "安全带能降低风险，但不能保证零事故。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "卫生"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "胸腺、脾和____都属于免疫器官。",
+        "answer": "淋巴结",
+        "explanation": {
+          "keyPointHint": "免疫系统包括器官、细胞和分子。",
+          "stepByStep": "胸腺、淋巴结、脾等参与免疫活动。",
+          "dailyExample": "城市安防需要多个站点和巡逻人员协同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "淋巴结"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "免疫系统由免疫器官、免疫细胞和____组成。",
+        "answer": "免疫分子",
+        "explanation": {
+          "keyPointHint": "免疫系统由免疫器官、免疫细胞和免疫分子组成。",
+          "stepByStep": "免疫器官包括胸腺、脾和淋巴结等，免疫细胞与抗体等免疫分子共同参与免疫反应。",
+          "dailyExample": "城市安防既需要站点和人员，也需要传递信息的各种分子信号。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "免疫分子"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q018",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "B淋巴细胞可分化为分泌____的浆细胞。",
+        "answer": "抗体",
+        "explanation": {
+          "keyPointHint": "B淋巴细胞可分化为产生抗体的浆细胞。",
+          "stepByStep": "抗体与相应抗原结合，帮助清除病原体。",
+          "dailyExample": "识别后生成专用工具对付特定目标。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "抗体"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q019",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "免疫反应过强、对无害物质产生过度反应的现象称为____。",
+        "answer": "过敏",
+        "explanation": {
+          "keyPointHint": "免疫反应过强、对无害物质产生过度反应的现象称为过敏。",
+          "stepByStep": "过敏原是能引起过敏反应的物质，严重过敏可能危及生命，应及时就医。",
+          "dailyExample": "报警器对无害烟雾过度鸣响，可类比免疫系统对无害物质反应过度。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "过敏"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q020",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "不合理使用____会增加细菌耐药风险。",
+        "answer": "抗生素",
+        "explanation": {
+          "keyPointHint": "不合理使用抗生素会增加耐药风险。",
+          "stepByStep": "抗生素需针对适应证并规范剂量疗程。",
+          "dailyExample": "用药像维修，应针对问题并遵循说明。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "抗生素"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q021",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "非处方药包装上的英文标识是____。",
+        "answer": "OTC",
+        "explanation": {
+          "keyPointHint": "非处方药包装上的英文标识是OTC。",
+          "stepByStep": "OTC是非处方药标识，购买和使用时仍应仔细阅读说明书并遵医嘱或按说明使用。",
+          "dailyExample": "药品是否处方药不能只看广告，应查看包装标识和说明书。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "OTC"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q022",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "发现有人心跳呼吸骤停，应立即拨打急救电话____。",
+        "answer": "120",
+        "explanation": {
+          "keyPointHint": "发现有人心跳呼吸骤停，应立即拨打急救电话120。",
+          "stepByStep": "确认环境安全后及时呼救，并按急救调度指导实施心肺复苏。",
+          "dailyExample": "发现火情先报警并采取正确措施，不能盲目冒险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "120"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u2-q023",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "胸腺和淋巴结在免疫系统中属于____器官。",
+        "answer": "免疫",
+        "explanation": {
+          "keyPointHint": "胸腺和淋巴结在免疫系统中属于免疫器官。",
+          "stepByStep": "免疫细胞可在这些器官中生成、成熟或集中分布，参与免疫反应。",
+          "dailyExample": "训练基地和集结点本身不是士兵，但能为免疫细胞活动提供场所。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=30-55",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "免疫"
+        ]
       }
     ],
     "g8-upper-biology-u3": [
@@ -182,6 +1061,435 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q001",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "生态系统中的生产者、消费者和____相互依存。",
+        "answer": "分解者",
+        "explanation": {
+          "keyPointHint": "生物成分通过物质循环和能量流动联系。",
+          "stepByStep": "生产者为消费者提供食物，分解者归还无机物。",
+          "dailyExample": "城市生产、消费和回收部门相互衔接。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "分解者"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生态系统包括生物部分和____环境。",
+        "answer": "非生物",
+        "explanation": {
+          "keyPointHint": "生态系统包括生物部分和非生物环境。",
+          "stepByStep": "阳光、空气、水、温度等属于非生物成分。",
+          "dailyExample": "舞台剧既需要演员也需要场地和灯光。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "非生物"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "食物链的起点通常是绿色____。",
+        "answer": "植物",
+        "explanation": {
+          "keyPointHint": "食物链表示捕食关系中的能量流动。",
+          "stepByStep": "箭头由被食者指向取食者。",
+          "dailyExample": "“草→兔→鹰”表示草被兔吃、兔被鹰吃。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "植物"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "食物链中的箭头由____指向捕食者。",
+        "answer": "被食者",
+        "explanation": {
+          "keyPointHint": "食物网中生物关系复杂，但并非每种都处于多条链。",
+          "stepByStep": "有些生物只占据一个营养级或一条链，需具体分析。",
+          "dailyExample": "同一路口并非所有道路都通向每个方向。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "被食者"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "“草→鼠→蛇→鹰”中，鼠属于____消费者。",
+        "answer": "初级",
+        "explanation": {
+          "keyPointHint": "初级消费者直接以生产者为食。",
+          "stepByStep": "鼠取食草，属于第二营养级。",
+          "dailyExample": "直接购买原材料的是初级加工者。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "初级"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "绝大多数生态系统中的能量最终主要来自____能。",
+        "answer": "太阳",
+        "explanation": {
+          "keyPointHint": "绝大多数生态系统依赖光合作用固定能量。",
+          "stepByStep": "少数特殊生态系统能量来自化能合成等。",
+          "dailyExample": "绝大多数工厂生产依赖外部能源输入。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "太阳"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q007",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "能量沿食物链流动时逐级____。",
+        "answer": "递减",
+        "explanation": {
+          "keyPointHint": "能量流动具有单向流动、逐级递减特点。",
+          "stepByStep": "呼吸消耗和未被利用使能量传递效率受限。",
+          "dailyExample": "运输过程不断损耗，末端获得量减少。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "递减"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q008",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "生态系统中的能量流动是单向的，不能像____一样循环。",
+        "answer": "物质",
+        "explanation": {
+          "keyPointHint": "物质循环，能量单向流动。",
+          "stepByStep": "能量最终以热能散失，不能像物质一样循环。",
+          "dailyExample": "水可循环使用，但消耗的电能不会自动回流。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "物质"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q009",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生态系统中的分解者主要包括细菌和____。",
+        "answer": "真菌",
+        "explanation": {
+          "keyPointHint": "细菌和真菌等是重要分解者。",
+          "stepByStep": "分解作用促进物质循环。",
+          "dailyExample": "回收处理将复杂材料分解为基础成分。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "真菌"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q010",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "生态系统具有一定的____能力，但这种能力有限度。",
+        "answer": "自动调节",
+        "explanation": {
+          "keyPointHint": "负反馈调节有助于维持相对稳定。",
+          "stepByStep": "外界干扰超过限度，生态系统可能遭到破坏。",
+          "dailyExample": "身体有体温调节，但极端环境也会超出适应范围。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "自动调节"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q011",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "“草→兔→鹰”中，初级消费者是____。",
+        "answer": "兔",
+        "explanation": {
+          "keyPointHint": "“草→兔→鹰”中，初级消费者是兔。",
+          "stepByStep": "兔直接以生产者为食，属于初级消费者和第二营养级。",
+          "dailyExample": "直接购买原材料的是初级加工者。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "兔"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q012",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“在草原上大量捕杀鹰，可能使鼠数量增多并破坏草原。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "捕食关系变化会影响整个食物网。",
+          "stepByStep": "鹰减少使鼠天敌减少，数量变化进一步影响植被。",
+          "dailyExample": "交通管制减少可能使路口拥堵加剧。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q013",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“非生物部分只为生物提供生存空间，不参与生态系统功能。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "非生物环境提供物质和能量并影响生物。",
+          "stepByStep": "光照影响光合作用，温度影响代谢。",
+          "dailyExample": "农作物生产离不开阳光、水和适宜温度。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“在食物网中，生产者固定的能量可通过多条路径传递给不同消费者。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "食物网反映多条取食关系。",
+          "stepByStep": "一种植物可被多种动物取食，一种动物也可取食多种食物。",
+          "dailyExample": "中央供应站可向多个门店供货。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q015",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“海洋生态系统是地球上最大的生态系统，生物圈只是其中一个组成部分。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "生物圈是最大的生态系统。",
+          "stepByStep": "海洋是其中重要类型，范围不能与整个生物圈等同。",
+          "dailyExample": "一个大海包含于地球，但海不等于整个地球。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q016",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“湿地生态系统具有净化水质、蓄洪抗旱等生态功能。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "湿地有“地球之肾”之称。",
+          "stepByStep": "湿地植物和微生物等参与净化。",
+          "dailyExample": "湿地像天然过滤池，可截留和转化污染物。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q017",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“森林生态系统通常比农田生态系统更稳定，因为生物种类更多。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生物多样性有利于生态系统稳定。",
+          "stepByStep": "复杂食物网和结构增强自我调节能力。",
+          "dailyExample": "多种产业相互支撑比单一产业更抗风险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q018",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“草原生态系统不适合发展畜牧业。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "草原可为草食动物提供资源。",
+          "stepByStep": "合理载畜和轮牧可兼顾利用与保护。",
+          "dailyExample": "草地像可更新资源，过度放牧会造成退化。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护生物多样性就是要求人类完全不利用任何生物资源。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "保护强调合理利用与可持续发展。",
+          "stepByStep": "应禁止掠夺式开发，维持生态平衡。",
+          "dailyExample": "节约用水不是不用水，而是合理使用。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生态系统中的生物种类和数量总保持绝对不变。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "生态系统稳定是相对的动态平衡。",
+          "stepByStep": "生物数量可在一定范围内波动。",
+          "dailyExample": "体温保持相对稳定，但并非每时每刻完全相同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“生态系统中的能量流动包括输入、传递、转化和散失等过程。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "能量流动贯穿各营养级。",
+          "stepByStep": "生产者固定太阳能，消费者获取并消耗能量。",
+          "dailyExample": "能源从发电到使用，经过多个转化和损耗环节。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u3-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“捕食食物链通常由绿色植物开始，分解者一般不写入捕食食物链。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "分解者一般不写入捕食食物链，但不等于不属于生态系统。",
+          "stepByStep": "分解者连接各营养级与无机环境。",
+          "dailyExample": "清洁工不在餐桌取食链中，却不可缺少。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-biology-u4": [
@@ -242,6 +1550,457 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "生物圈的范围包括？",
+        "answer": "D. 大气圈底部、水圈大部和岩石圈表面",
+        "explanation": {
+          "keyPointHint": "生物圈是最大的生态系统。",
+          "stepByStep": "其范围包括大气圈底部、水圈大部和岩石圈表面。",
+          "dailyExample": "地球像生命公寓，生物生活在其中特定区域。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 大气圈全部、水圈全部和岩石圈全部",
+          "B. 只有海洋",
+          "C. 只有陆地表面",
+          "D. 大气圈底部、水圈大部和岩石圈表面"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "生物圈的组成是？",
+        "answer": "D. 所有生物及其生存环境",
+        "explanation": {
+          "keyPointHint": "生物圈由生物及其环境共同组成。",
+          "stepByStep": "生物与环境之间不断进行物质和能量交换。",
+          "dailyExample": "城市既包括居民，也包括建筑和基础设施。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 只有全部生物",
+          "B. 只有非生物环境",
+          "C. 只有人类",
+          "D. 所有生物及其生存环境"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "保护生物圈的根本原因是？",
+        "answer": "D. 人类赖以生存的环境属于生物圈",
+        "explanation": {
+          "keyPointHint": "人类是生物圈的组成部分。",
+          "stepByStep": "生态破坏最终会影响人类生存发展。",
+          "dailyExample": "保护水源也是保护饮水安全。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 生物圈与人类无关",
+          "B. 生物圈只有动物",
+          "C. 生物圈不会变化",
+          "D. 人类赖以生存的环境属于生物圈"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "人口增长对资源和环境的影响是？",
+        "answer": "D. 会增加资源需求和环境压力",
+        "explanation": {
+          "keyPointHint": "人口增长会改变资源需求和环境压力。",
+          "stepByStep": "需协调人口、资源、环境与发展。",
+          "dailyExample": "聚会人数增加，所需食物和空间也增加。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 没有任何影响",
+          "B. 只会增加生物多样性",
+          "C. 必然消除污染",
+          "D. 会增加资源需求和环境压力"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "湿地破坏可能造成的影响是？",
+        "answer": "D. 水质净化和蓄洪能力下降",
+        "explanation": {
+          "keyPointHint": "湿地具有多种生态服务功能。",
+          "stepByStep": "围垦和污染可削弱湿地的净化与调蓄能力。",
+          "dailyExample": "破坏绿地会增加内涝和热岛效应风险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 水质必然改善",
+          "B. 洪涝风险降低",
+          "C. 生物栖息地增加",
+          "D. 水质净化和蓄洪能力下降"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q006",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "外来物种成为入侵种的关键特征是？",
+        "answer": "D. 缺乏天敌且繁殖迅速，挤压本地物种",
+        "explanation": {
+          "keyPointHint": "外来物种不一定有害，入侵种可能造成生态失衡。",
+          "stepByStep": "需评估风险，不能随意引入和放生。",
+          "dailyExample": "外来人员正常生活不构成问题，失控竞争才会影响秩序。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 所有外来物种都无害",
+          "B. 体型一定巨大",
+          "C. 一定生活在深海",
+          "D. 缺乏天敌且繁殖迅速，挤压本地物种"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "就地保护生物多样性的主要形式是？",
+        "answer": "D. 建立自然保护区",
+        "explanation": {
+          "keyPointHint": "就地保护可维护物种及其栖息环境。",
+          "stepByStep": "保护栖息地比单纯保护个体更根本。",
+          "dailyExample": "保护整个社区环境比只抢救少数居民更有效。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 把动物全部捕杀",
+          "B. 只建立基因库",
+          "C. 只人工繁育个体",
+          "D. 建立自然保护区"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "迁地保护的措施是？",
+        "answer": "D. 将濒危物种移到动物园、植物园或繁育中心",
+        "explanation": {
+          "keyPointHint": "迁地保护可补充就地保护。",
+          "stepByStep": "适用于栖息地严重破坏或极危物种。",
+          "dailyExample": "紧急转移可暂时保护个体，但原栖息地仍需恢复。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "A. 在原地建立保护区",
+          "B. 完全破坏栖息地",
+          "C. 只保护化石",
+          "D. 将濒危物种移到动物园、植物园或繁育中心"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q009",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "生物多样性的三个层次是物种多样性、遗传多样性和____多样性。",
+        "answer": "生态系统",
+        "explanation": {
+          "keyPointHint": "三个层次共同构成生物多样性。",
+          "stepByStep": "不仅保护物种，还要保护变异和生态系统。",
+          "dailyExample": "保护城市既保护居民，也保护文化和基础设施。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "生态系统"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q010",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "威胁生物生存的主要原因是栖息地____和丧失。",
+        "answer": "破坏",
+        "explanation": {
+          "keyPointHint": "三个层次共同构成生物多样性。",
+          "stepByStep": "不仅保护物种，还要保护变异和生态系统。",
+          "dailyExample": "保护城市既保护居民，也保护文化和基础设施。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "破坏"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "就地保护是在原地建立____保护区。",
+        "answer": "自然",
+        "explanation": {
+          "keyPointHint": "就地保护是在原地建立自然保护区。",
+          "stepByStep": "自然保护区保护物种及其栖息环境，是保护生物多样性最有效的措施之一。",
+          "dailyExample": "在原址修复古建筑能同时保护建筑本体和周边历史环境。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "自然"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "迁地保护常把濒危物种移到动物园、____或繁育中心。",
+        "answer": "植物园",
+        "explanation": {
+          "keyPointHint": "农业活动需兼顾产量与环境。",
+          "stepByStep": "过量养分流失可造成水体富营养化。",
+          "dailyExample": "肥料像调味品，适量有益，过量可能有害。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "植物园"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "保护生物多样性有利于维持生态____和人类可持续发展。",
+        "answer": "平衡",
+        "explanation": {
+          "keyPointHint": "保护生物多样性有利于维持生态平衡和人类可持续发展。",
+          "stepByStep": "生物多样性提供食物、药物和生态服务，保护它需要合理利用并减少破坏。",
+          "dailyExample": "保护水源既能维持生态平衡，也能保障人类饮水安全。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "acceptedAnswers": [
+          "平衡"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“大力开发自然资源一定会立即破坏生态，因此任何开发都应禁止。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "应合理开发和可持续利用，而非一刀切禁止。",
+          "stepByStep": "控制强度、恢复生态可兼顾发展保护。",
+          "dailyExample": "合理采伐与补植比完全禁伐更符合多种需求。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q015",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“垃圾分类回收有利于减少污染并促进资源再利用。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "垃圾分类是生态文明建设的具体行动。",
+          "stepByStep": "可回收物、厨余等分类处理提高资源效率。",
+          "dailyExample": "把不同垃圾分类投放便于后续处理。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q016",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“使用一次性餐具不会产生任何环境影响。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "一次性用品消耗资源和能源并产生垃圾。",
+          "stepByStep": "尽量重复使用可减少环境负担。",
+          "dailyExample": "自带水杯和购物袋可减少一次性消耗。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q017",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“低碳生活强调减少能源消耗和温室气体排放。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "节能与保护生物圈密切相关。",
+          "stepByStep": "绿色出行、节约用电等是常见做法。",
+          "dailyExample": "短距离步行或骑行可减少化石燃料使用。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护生态环境只需依靠政府，个人无需参与。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "生态文明建设需要全社会共同参与。",
+          "stepByStep": "个人消费、出行和垃圾投放都会影响环境。",
+          "dailyExample": "班级卫生需要每个人维护，不能只靠值日生。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q019",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“退耕还林还草有利于改善生态环境和保持水土。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "植被具有保持水土和改善生境作用。",
+          "stepByStep": "恢复植被可增强生态系统稳定性。",
+          "dailyExample": "山坡植树能减少雨水冲刷造成的土壤流失。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生态安全与国家安全和人类福祉密切相关。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生态安全是国家安全的重要基础。",
+          "stepByStep": "良好生态提供清洁水、空气和食物。",
+          "dailyExample": "上游水源保护关系整个流域居民健康。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“保护生物多样性应坚持保护优先、自然恢复为主。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "尊重自然规律有助于生态恢复。",
+          "stepByStep": "减少人为干扰并恢复栖息地。",
+          "dailyExample": "受伤肢体需要适当保护，而非过度干预。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-upper-biology-u4-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生物圈中的能量流动和物质循环把各生态系统联系起来。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "各生态系统不是孤立存在的。",
+          "stepByStep": "大气、水体和生物迁移促进联系。",
+          "dailyExample": "河流把上游和下游生态系统连接起来。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
+        "freePepBookId": "1343001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-biology-u1": [
@@ -302,6 +2061,447 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "植物的无性生殖是不经过两性生殖细胞结合，由母体直接产生新个体。判断正误。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "无性生殖保持母体遗传特性。",
+          "stepByStep": "扦插、嫁接、组织培养等不经过受精作用。",
+          "dailyExample": "同一品种月季扦插后通常保持母体性状。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“有性生殖是由两性生殖细胞结合形成受精卵，再由受精卵发育成新个体。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "有性生殖后代具有双亲遗传信息。",
+          "stepByStep": "精子与卵细胞结合是关键环节。",
+          "dailyExample": "人类和绝大多数动物的繁殖属于有性生殖。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“扦插、嫁接和压条都属于植物的无性生殖方式。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "这些方法不经过两性生殖细胞结合。",
+          "stepByStep": "利用植物营养器官再生能力繁殖。",
+          "dailyExample": "柳枝插入土壤后可生根。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "嫁接时，接上去的芽或枝条称为？",
+        "answer": "A. 接穗",
+        "explanation": {
+          "keyPointHint": "嫁接包括接穗和砧木。",
+          "stepByStep": "接穗决定品种性状，砧木主要提供根系。",
+          "dailyExample": "果树换品种常通过嫁接优良接穗。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "A. 接穗",
+          "B. 砧木",
+          "C. 胚乳",
+          "D. 柱头"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q005",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“嫁接成活的关键是接穗和砧木的形成层紧密结合。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "形成层具有分裂能力。",
+          "stepByStep": "两者形成层细胞愈合分裂，连接组织。",
+          "dailyExample": "伤口接合需要双方组织活跃并紧密贴合。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“嫁接属于有性生殖，后代通常具有较强变异性。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "嫁接属于无性生殖。",
+          "stepByStep": "后代通常保持接穗优良性状。",
+          "dailyExample": "同一品种桃树嫁接后多保持原有果实特点。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q007",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“植物组织培养能快速繁殖优良品种，并可用于培育脱毒苗。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "组织培养利用细胞全能性。",
+          "stepByStep": "在无菌条件下培养细胞或组织。",
+          "dailyExample": "少量茎尖可在短期内繁殖大量植株。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“昆虫发育过程中，从幼虫到成虫的形态结构和生活习性显著变化的现象叫变态发育。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "昆虫有完全变态和不完全变态。",
+          "stepByStep": "蝴蝶和蝗虫的发育过程不同。",
+          "dailyExample": "毛毛虫变成蝴蝶属于完全变态。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q009",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“完全变态发育经过卵、幼虫、蛹、成虫四个时期。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "完全变态有蛹期。",
+          "stepByStep": "家蚕、菜粉蝶等经历完全变态。",
+          "dailyExample": "蚕吐丝结茧是在蛹期前的重要变化。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q010",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“不完全变态发育经过卵、若虫、成虫三个时期，没有蛹期。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "不完全变态若虫与成虫相似。",
+          "stepByStep": "蝗虫、蟋蟀等属于不完全变态。",
+          "dailyExample": "蝗蝥与成虫相似，但翅未发育完全。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q011",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“家蚕的发育属于完全变态，蝗虫的发育属于不完全变态。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "是否有蛹期是重要区分。",
+          "stepByStep": "家蚕有蛹，蝗虫无蛹。",
+          "dailyExample": "养蚕时可观察吐丝结茧，田间可见蝗蝥。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q012",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“青蛙的生殖和发育离不开水，幼体蝌蚪用鳃呼吸。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "两栖动物生殖发育受水环境限制。",
+          "stepByStep": "蝌蚪在水中生活，成体可用肺和皮肤呼吸。",
+          "dailyExample": "雨后池塘中可见蝌蚪。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q013",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“青蛙的发育属于变态发育，成体与幼体差异很大。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "蝌蚪与成蛙形态、呼吸和运动不同。",
+          "stepByStep": "发育中尾部逐渐消失，四肢长出。",
+          "dailyExample": "观察蛙的成长可看到身体结构重组。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q014",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“鸟类体内受精，卵生，多数鸟类具有孵卵和育雏行为。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "鸟类生殖方式适应陆地生活。",
+          "stepByStep": "卵壳保护胚胎，亲代育雏提高存活率。",
+          "dailyExample": "燕子筑巢孵卵并喂养雏鸟。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q015",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“鸟卵的卵黄主要为胚胎发育提供营养。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "卵黄储存营养物质。",
+          "stepByStep": "胚盘位于卵黄表面，是发育部位。",
+          "dailyExample": "鸡蛋黄丰富，但胚胎发育部位是胚盘。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q016",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“鸟卵产出后，脱离母体也能在适宜温度下发育，因此不需要亲代照顾。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "鸟卵需适宜温度，许多鸟类还需孵卵育雏。",
+          "stepByStep": "低温不能正常发育，亲代行为提高孵化率。",
+          "dailyExample": "保温箱提供温度，野生鸟类靠亲代孵化。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q017",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“两栖动物的受精作用通常在水中进行。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多数两栖动物体外受精。",
+          "stepByStep": "精卵在水中结合，发育也在水中开始。",
+          "dailyExample": "蛙繁殖季节常出现抱对行为。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“所有昆虫都对人类有害，应全部消灭。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "昆虫与人类关系多样。",
+          "stepByStep": "许多昆虫传粉、分解，也有些是害虫。",
+          "dailyExample": "蜜蜂传粉对农业生产有益。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“家蚕的蛹期不取食，但体内进行剧烈变化。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "蛹是昆虫变态的重要阶段。",
+          "stepByStep": "幼虫组织解体重组形成成虫结构。",
+          "dailyExample": "看似静止不代表内部没有活动。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“所有动物的胚胎发育营养都来自卵黄。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "鸟类等卵黄供营养，哺乳动物胚胎主要靠母体。",
+          "stepByStep": "不同动物胚胎营养来源不同。",
+          "dailyExample": "鸡蛋和人类胚胎的营养供给方式不可混同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“植物的无性生殖后代通常只具有母体的遗传特性，变异性较小。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "无性生殖不经过受精卵形成。",
+          "stepByStep": "有利于保持优良性状，但遗传多样性较低。",
+          "dailyExample": "同一品种马铃薯繁殖通常性状较一致。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u1-q022",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "鸟卵中胚胎发育的部位是____。",
+        "answer": "胚盘",
+        "explanation": {
+          "keyPointHint": "胚盘位于卵黄表面。",
+          "stepByStep": "受精后胚盘发育成胚胎。",
+          "dailyExample": "观察新鲜鸡蛋可见卵黄上的小圆盘。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "acceptedAnswers": [
+          "胚盘"
+        ]
       }
     ],
     "g8-lower-biology-u2": [
@@ -362,6 +2562,450 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“遗传是指亲子代之间的相似性，变异是指亲子代之间及子代个体之间的差异。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "遗传与变异是生物普遍现象。",
+          "stepByStep": "二者共同构成生物多样性和稳定性基础。",
+          "dailyExample": "兄弟姐妹有相似特征，也存在差异。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q002",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“相对性状是指同种生物同一性状的不同表现类型。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "相对性状需同种、同一性状、不同表现。",
+          "stepByStep": "豌豆的圆粒与皱粒是一对相对性状。",
+          "dailyExample": "人的有耳垂与无耳垂可构成相对性状。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列属于相对性状的是？",
+        "answer": "A. 人的有耳垂和无耳垂",
+        "explanation": {
+          "keyPointHint": "比较对象须同种且同一性状。",
+          "stepByStep": "只有有耳垂与无耳垂符合定义。",
+          "dailyExample": "同项目的不同成绩可比较，不同项目不宜混比。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "A. 人的有耳垂和无耳垂",
+          "B. 狗的黄毛和猫的黑毛",
+          "C. 豌豆的圆粒和矮茎",
+          "D. 人的身高和体重"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“基因是有遗传效应的DNA片段，是控制生物性状的基本遗传单位。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "基因通过指导蛋白质合成影响性状。",
+          "stepByStep": "性状还受环境等因素影响。",
+          "dailyExample": "相同种子在不同光照下长势也可能不同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q005",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“一条染色体上通常含有一个DNA分子，一个DNA分子上有许多基因。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "染色体、DNA和基因有层级关系。",
+          "stepByStep": "染色体由DNA和蛋白质组成。",
+          "dailyExample": "一栋楼有许多房间，每间存放不同资料。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“体细胞中染色体通常成对存在，基因也往往成对存在。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "成对染色体一条来自父方一条来自母方。",
+          "stepByStep": "生殖细胞中染色体成单存在。",
+          "dailyExample": "成对资料副本一份来自父亲、一份来自母亲。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q007",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“在体细胞中，成对的染色体一条来自父方，一条来自母方。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "受精卵由精子和卵细胞结合形成。",
+          "stepByStep": "受精后恢复成对染色体。",
+          "dailyExample": "两个家庭各提供一份资料组成新档案。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生殖细胞中染色体数目是体细胞的一半。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "减数分裂使生殖细胞染色体成单。",
+          "stepByStep": "受精后受精卵恢复体细胞染色体数。",
+          "dailyExample": "两套资料各取一半合并成完整套件。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q009",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生男生女由卵细胞决定，与精子类型无关。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "男性产生含X或Y染色体的精子。",
+          "stepByStep": "卵细胞通常只含X染色体。",
+          "dailyExample": "最终组合取决于双方提供的类型。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q010",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“男性产生含X染色体和含Y染色体的两种精子，比例大致相当。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "两种精子与卵细胞结合机会接近。",
+          "stepByStep": "含X精子受精发育为女孩，含Y精子受精为男孩。",
+          "dailyExample": "随机抽取使两种组合机会接近。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q011",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生男生女机会均等，因此非医学需要的人工选择胎儿性别是被允许的。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "自然受精性别机会接近均等，但性别选择不符合伦理且违法。",
+          "stepByStep": "应尊重生命和法律规定，不进行非医学需要的性别选择。",
+          "dailyExample": "自然规律不等于可以任意干预。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q012",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“可遗传变异是由遗传物质改变引起的，不遗传变异仅由环境引起。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "区分变异是否可遗传看遗传物质是否改变。",
+          "stepByStep": "环境引起的表型变化通常不能遗传。",
+          "dailyExample": "晒黑不会改变基因，不能遗传给子女。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q013",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“镰刀型细胞贫血症是由遗传物质改变引起的可遗传变异。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "基因改变可导致血红蛋白异常。",
+          "stepByStep": "遗传信息改变会影响蛋白质结构和功能。",
+          "dailyExample": "程序代码出错可改变产品性状。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“宇航员在太空环境中身高暂时变化，属于不遗传变异。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "微重力环境可引起体态变化。",
+          "stepByStep": "遗传物质未改变，返回地面后通常恢复。",
+          "dailyExample": "姿势改变可影响测量身高，但不是基因变化。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q015",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“高产奶牛的选择培育利用了生物的遗传和变异。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "人工选择可积累优良变异。",
+          "stepByStep": "选择具有优良性状的个体繁殖。",
+          "dailyExample": "育种像筛选和培育更符合需求的品种。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q016",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“杂交育种可将不同亲本的优良性状组合到后代中。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "有性生殖增加重组机会。",
+          "stepByStep": "通过选择和培育固定优良性状。",
+          "dailyExample": "组合不同来源的优点形成新产品。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“基因组成不同的个体，表现型一定不同。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "表现型是基因型与环境共同作用结果。",
+          "stepByStep": "不同基因型可能表现相似，相同基因型也可能因环境不同而不同。",
+          "dailyExample": "同品种植物在不同水土条件下长势不同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“同卵双胞胎来自同一个受精卵，遗传物质通常基本相同。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "同卵双胞胎遗传背景高度相似。",
+          "stepByStep": "生活环境差异仍可造成表现差异。",
+          "dailyExample": "同型号手机装不同软件后体验也会不同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“所有变异对生物生存都有利。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "变异可分为有利、有害和中性。",
+          "stepByStep": "是否有益取决于具体环境。",
+          "dailyExample": "厚皮毛在寒冷处有利，在炎热处可能不利。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“普通辣椒种子在太空环境中经诱变后，可能产生可遗传的新性状。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "诱变可增加遗传变异。",
+          "stepByStep": "变异需筛选和培育，不一定都优良。",
+          "dailyExample": "随机修改代码后需测试筛选，不能保证改善。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“DNA是主要遗传物质，基因控制生物的性状。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多数生物以DNA储存遗传信息。",
+          "stepByStep": "性状形成受遗传和环境共同影响。",
+          "dailyExample": "图纸影响建筑，但施工条件也会影响成品。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u2-q022",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "生物的性状是____和____共同作用的结果。",
+        "answer": "基因型；环境",
+        "explanation": {
+          "keyPointHint": "表现型受基因型和环境影响。",
+          "stepByStep": "遗传物质提供基础，环境影响表现。",
+          "dailyExample": "同品种植物在不同光照下长势不同。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=28-55",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "acceptedAnswers": [
+          "基因型；环境",
+          "基因型和环境",
+          "基因；环境",
+          "遗传物质；环境"
+        ]
       }
     ],
     "g8-lower-biology-u3": [
@@ -422,6 +3066,445 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“研究生物进化最直接、最重要的证据是化石。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "化石保留古代生物遗体或遗迹。",
+          "stepByStep": "不同地层化石可显示生物演变顺序。",
+          "dailyExample": "历史档案为研究过去提供直接证据。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“化石在地层中的分布规律可反映生物由简单到复杂、由低等到高等、由水生到陆生的趋势。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "古老地层生物通常较简单。",
+          "stepByStep": "较新地层中生物结构更复杂、陆生类型更多。",
+          "dailyExample": "城市发展记录显示建筑和功能逐渐复杂。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“科学家通过比较不同地层中的化石，可以推测生物进化的大致历程。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "化石记录具有时间序列。",
+          "stepByStep": "结合地层年代和形态比较推断演化。",
+          "dailyExample": "按时间整理旧照片可还原家族变化。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“始祖鸟化石兼具鸟类和爬行动物的一些特征，说明鸟类与爬行动物有亲缘关系。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "过渡类型化石支持共同起源。",
+          "stepByStep": "始祖鸟有羽毛、翼，也有牙齿和尾椎等。",
+          "dailyExample": "混合特征的产品可提示技术演变的联系。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q005",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“生物的进化趋势是各种生物都向着更复杂、更高等的方向发展。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "进化不是线性进步，而是适应环境的多样化。",
+          "stepByStep": "简单生物在现代仍广泛存在并成功生存。",
+          "dailyExample": "不同工具各有用途，不能简单排序高低。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“达尔文自然选择学说的核心是过度繁殖、生存斗争、遗传变异、适者生存。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "自然选择解释生物适应性的形成。",
+          "stepByStep": "有利变异个体更易生存繁殖并传递性状。",
+          "dailyExample": "资源有限时更具优势者更可能留下后代。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“自然选择过程中，环境直接按生物需要产生有利变异。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "变异通常不定向，选择是定向的。",
+          "stepByStep": "环境筛选已有变异，而非按需创造变异。",
+          "dailyExample": "考试筛选已有能力，而不是按考生需要生成能力。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“在农药长期使用后，抗药性强的害虫更易存活并繁殖。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "农药构成选择压力。",
+          "stepByStep": "抗性个体比例增加，群体抗药性增强。",
+          "dailyExample": "淘汰赛使表现更强的选手进入下一轮。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q009",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“害虫抗药性增强是因为害虫‘学会’了抵抗农药。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "抗药性差异具有遗传基础。",
+          "stepByStep": "选择使抗性基因频率提高，不是主动学会。",
+          "dailyExample": "筛选擅长考试的人并不是他们临时学会答题。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q010",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“长颈鹿颈部经常伸长并遗传给后代，这是符合现代遗传学的解释。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "获得性性状通常不能直接遗传。",
+          "stepByStep": "自然选择更有利解释颈长差异的积累。",
+          "dailyExample": "锻炼让肌肉发达，但不会把后天肌肉直接传给子女。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q011",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护色是生物在进化中形成的、有利于躲避敌害或捕食的适应。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "适应是自然选择的结果。",
+          "stepByStep": "与环境色彩相似有利于生存繁殖。",
+          "dailyExample": "竹节虫外形像枝条，可减少被发现。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q012",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“尺蠖形似树枝属于拟态，可帮助其躲避天敌。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "拟态是形态或行为模拟环境物体。",
+          "stepByStep": "相似外形提高生存机会。",
+          "dailyExample": "伪装服可降低被发现的概率。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q013",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“生物的适应性是普遍存在的，因此生物对环境的适应是绝对完美的。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "适应具有相对性。",
+          "stepByStep": "环境改变后原有适应可能不再有利。",
+          "dailyExample": "厚羽绒服适合冬天，却不适合盛夏。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“人工选择是人们根据需求和爱好选择保留有利变异的过程。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "人工选择速度可快于自然选择。",
+          "stepByStep": "家养动植物多样性体现人工选择。",
+          "dailyExample": "不同犬种通过长期选择形成。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q015",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“自然选择保留的变异一定对人类有利。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "适者生存中的“适”指适应环境。",
+          "stepByStep": "对人类有害的生物也可适应其环境。",
+          "dailyExample": "杂草在农田中生命力强，却不受农民欢迎。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q016",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“原始生命起源于原始海洋的观点，认为无机物在特定条件下可形成有机小分子。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生命起源化学进化包括由无机到有机等阶段。",
+          "stepByStep": "米勒实验支持早期地球可合成有机小分子。",
+          "dailyExample": "实验模拟早期环境可检验起源假说。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q017",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“米勒实验证明了生命是在短时间内由无机物直接变成的。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "实验只验证了特定阶段的可能性。",
+          "stepByStep": "实验生成有机小分子，未生成完整生命。",
+          "dailyExample": "证明某一步可行不等于证明整个流程已完成。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“原始大气与现在大气相比，通常被认为缺少氧气。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "早期大气成分与现代大气差异很大。",
+          "stepByStep": "甲烷、氨、水蒸气等被认为是重要成分。",
+          "dailyExample": "地球环境随时间变化，不能用今天条件直接推断远古。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生物进化的总体趋势之一是由水生到陆生，但水生生物并未因此停止进化。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "进化是多个分支的适应过程。",
+          "stepByStep": "水生环境仍不断变化并产生新适应。",
+          "dailyExample": "城市扩张后，乡村地区也会持续发展。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q020",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“生物之间、生物与环境之间的相互影响推动生物进化。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "协同进化体现相互选择。",
+          "stepByStep": "捕食者与猎物、植物与传粉者共同演化。",
+          "dailyExample": "市场供需双方相互影响产品发展。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“比较不同生物的细胞色素c氨基酸序列，可为研究亲缘关系提供证据。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "分子证据可揭示进化关系。",
+          "stepByStep": "序列差异越小，通常亲缘关系越近。",
+          "dailyExample": "文本相似度可帮助判断版本来源。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u3-q022",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "自然选择学说认为，在生存斗争中适者生存，不适者被____。",
+        "answer": "淘汰",
+        "explanation": {
+          "keyPointHint": "自然选择通过生存斗争实现。",
+          "stepByStep": "不利变异个体更易被淘汰。",
+          "dailyExample": "环境筛选有利变异。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=56-77",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "acceptedAnswers": [
+          "淘汰"
+        ]
       }
     ],
     "g8-lower-biology-u4": [
@@ -482,6 +3565,445 @@
           "dailyExample": "结合日常生活（如勤洗手通风防传染病），生物概念记得更牢！"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY"
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q001",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“生物多样性包括物种多样性、遗传多样性和生态系统多样性。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "三个层次共同构成生物多样性。",
+          "stepByStep": "保护需从基因、物种和生态系统多层次开展。",
+          "dailyExample": "保护文化遗产既要保护个体作品，也要保护传承生态。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“我国生物种类丰富，因此没有任何生物资源面临威胁。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "我国生物多样性丰富，但也有物种受威胁。",
+          "stepByStep": "栖息地丧失、污染和过度利用会威胁物种。",
+          "dailyExample": "库存丰富不代表每种物资都不会短缺。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“我国特有的珍稀动物有大熊猫、金丝猴、朱鹮等。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "这些动物具有重要保护价值。",
+          "stepByStep": "保护珍稀物种需维护栖息环境和种群。",
+          "dailyExample": "朱鹮保护需要湿地栖息地恢复。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“威胁生物生存的主要原因是栖息地破坏和丧失。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "森林砍伐、湿地围垦等造成栖息地减少。",
+          "stepByStep": "栖息地破碎化会阻碍迁移和基因交流。",
+          "dailyExample": "道路和建筑分割绿地会影响动物活动。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q005",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生物多样性面临威胁还与环境污染、乱砍滥伐、滥捕乱猎和外来物种入侵有关。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多种人类活动影响生物多样性。",
+          "stepByStep": "应针对不同威胁采取保护措施。",
+          "dailyExample": "保护水库需同时控制污染和非法捕捞。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护生物多样性并不意味着禁止所有开发和利用。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "应合理利用并实现可持续利用。",
+          "stepByStep": "控制利用强度、保护关键生境可兼顾发展。",
+          "dailyExample": "森林可科学经营，但不能滥砍。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“就地保护是在原地建立自然保护区，保护生态系统和物种。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "就地保护维护自然栖息地。",
+          "stepByStep": "是最有效、最经济的保护方式之一。",
+          "dailyExample": "在原址修复古建筑能保留历史环境。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“迁地保护是把濒危物种迁到动物园、植物园或繁育中心。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "迁地保护是就地保护的补充。",
+          "stepByStep": "可用于繁育和迁地保存遗传资源。",
+          "dailyExample": "紧急避险可暂时保护个体，但仍需恢复原栖息地。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q009",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“建立自然保护区的主要意义是保护生物多样性及其栖息环境。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "保护区可保护物种和生态系统。",
+          "stepByStep": "通过减少干扰维持自然生态过程。",
+          "dailyExample": "医院隔离保护区可减少外界干扰。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q010",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护生物多样性只与保护野生动物有关，与植物和微生物无关。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "动物、植物和微生物都参与生态系统。",
+          "stepByStep": "保护任何一个类群都可能影响食物网和物质循环。",
+          "dailyExample": "拆除生态系统中任何环节都可能影响整体。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q011",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“栖息地破碎化会降低生物多样性，因为种群隔离和资源减少。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "栖息地连续性对物种生存重要。",
+          "stepByStep": "小种群更容易受到遗传漂变和灾害影响。",
+          "dailyExample": "道路分割湿地会阻碍动物迁移。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q012",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“外来物种进入新环境后，若缺乏天敌且繁殖迅速，可能成为入侵物种。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "入侵风险取决于生态和繁殖特征。",
+          "stepByStep": "入侵种可挤压本地物种生存空间。",
+          "dailyExample": "失控植物可能覆盖池塘影响水生生物。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q013",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“保护生物多样性有利于维持生态平衡和人类可持续发展。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生物多样性提供食物、药物和生态服务。",
+          "stepByStep": "物种丧失可能削弱生态系统稳定性。",
+          "dailyExample": "多种作物比单一品种更能分散风险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q014",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“建立基因库、种子库等属于遗传多样性保护措施。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "种质资源保存为未来利用提供材料。",
+          "stepByStep": "可保存稀有或地方品种遗传信息。",
+          "dailyExample": "种子像保存的软件版本，未来可恢复使用。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q015",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护生物多样性是每个公民的责任，应拒绝食用和购买非法野生动物制品。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "保护生物多样性是每个公民的责任，应拒绝食用和购买非法野生动物制品。",
+          "stepByStep": "减少非法制品需求有助于打击盗猎和非法贸易，保护需法律、管理和公众共同参与。",
+          "dailyExample": "拒绝购买非法野生动物制品，可以减少对盗猎行为的需求。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q016",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生态恢复可通过退耕还林还草、湿地修复和减少污染实现。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "恢复生态系统结构和功能是保护的重要途径。",
+          "stepByStep": "结合自然恢复和人工措施提高恢复效果。",
+          "dailyExample": "治理河流既要清理垃圾，也要恢复岸边植被。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q017",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“科学引进外来物种一定能提高当地生物多样性。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "外来物种可能带来入侵风险。",
+          "stepByStep": "引进前应进行风险评估和监测。",
+          "dailyExample": "新成员进入团队需要评估磨合风险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q018",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“保护生物多样性应遵循自然规律，合理利用资源并维持生态平衡。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "可持续发展要求兼顾当代和后代需求。",
+          "stepByStep": "保护与合理利用可以协调。",
+          "dailyExample": "合理轮作可保持土壤肥力并持续生产。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“保护濒危物种最有效的方法是只保护个体，不保护栖息地。”该说法是否正确？",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "栖息地保护是物种保护的根本。",
+          "stepByStep": "没有适宜环境，个体难以长期存活和繁殖。",
+          "dailyExample": "保护居民不能只救人而不重建家园。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“生物多样性越丰富，生态系统通常越稳定。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多样性增强食物网和自我调节能力。",
+          "stepByStep": "不同物种对环境变化有不同响应。",
+          "dailyExample": "投资组合多样比单一项目更能分散风险。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“对珍稀动植物资源，应在保护的前提下合理利用。”该说法是否正确？",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "依法保护和可持续利用并重。",
+          "stepByStep": "严格审批和监测可避免过度开发。",
+          "dailyExample": "限流参观既能保护遗址，也能让人们学习。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-biology-g8-lower-biology-u4-q022",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "保护生物多样性最有效的措施之一是就地保护，具体形式是建立____。",
+        "answer": "自然保护区",
+        "explanation": {
+          "keyPointHint": "就地保护维护物种及其栖息地。",
+          "stepByStep": "在原地保护生态系统和物种。",
+          "dailyExample": "保护区可减少人类干扰。"
+        },
+        "knowledgeTag": "BI-HUMAN-HEREDITY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 生物学 八年级下册.pdf#page=78-96",
+        "freePepBookId": "1343001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1343001202251/",
+        "acceptedAnswers": [
+          "自然保护区"
+        ]
       }
     ]
   }

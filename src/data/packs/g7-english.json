@@ -63,6 +63,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "字母表中，紧接在 F 后面的字母是 ____。",
+        "answer": "C. Gg",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。字母大小写和问候语要能结合语境准确使用。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“Gg”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "开学第一周，用英语认识来自不同班级的同学。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. Hh",
+          "B. Ff",
+          "C. Gg",
+          "D. Ee"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u1-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "早晨遇见同学，哪句问候最恰当？",
+        "answer": "B. Good morning! How are you?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。字母大小写和问候语要能结合语境准确使用。",
+          "stepByStep": "Good morning 用于早晨；How are you 是熟人间的友好问候。",
+          "dailyExample": "开学第一周，用英语认识来自不同班级的同学。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. Good evening! How old are you?",
+          "B. Good morning! How are you?",
+          "C. Goodbye! How are you?",
+          "D. Good night! How are you?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u1-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全字母：A B C D E ____ G",
+        "answer": "F",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。字母大小写和问候语要能结合语境准确使用。",
+          "stepByStep": "字母顺序中 E 后面是 F，F 后面才是 G。",
+          "dailyExample": "开学第一周，用英语认识来自不同班级的同学。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "F"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "英语字母有大写和小写两种形式。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。字母大小写和问候语要能结合语境准确使用。",
+          "stepByStep": "英语字母表包含 26 个字母，每个字母都有大写和小写形式。",
+          "dailyExample": "开学第一周，用英语认识来自不同班级的同学。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u1-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：录音中的场景最可能发生在什么时候？",
+        "answer": "A. In the morning.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。字母大小写和问候语要能结合语境准确使用。",
+          "stepByStep": "师生互相说 Good morning，说明是早晨。",
+          "dailyExample": "开学第一周，用英语认识来自不同班级的同学。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=1-6",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "listeningText": "Teacher: Good morning, class. Please open your books to page ten.\nStudents: Good morning, Miss Li.",
+        "options": [
+          "A. In the morning.",
+          "B. At midnight.",
+          "C. In the evening.",
+          "D. At night."
+        ]
       }
     ],
     "g7-upper-english-u2": [
@@ -119,6 +225,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "桌上有红色的书和蓝色的尺子，应说 “The book is ____.”",
+        "answer": "B. red",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。物品名称、颜色和位置要能整合成完整描述。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“red”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "整理课桌，用英语描述文具的位置和颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. green",
+          "B. red",
+          "C. yellow",
+          "D. blue"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述物品位置时，哪句正确？",
+        "answer": "B. The pencil box is on the desk.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。物品名称、颜色和位置要能整合成完整描述。",
+          "stepByStep": "单数主语用 is；on the desk 中 desk 前需加定冠词 the。",
+          "dailyExample": "整理课桌，用英语描述文具的位置和颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. The pencil box is on desk.",
+          "B. The pencil box is on the desk.",
+          "C. The pencil box are on the desk.",
+          "D. The pencil box on the desk is."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：The keys are ____ the sofa.（在……下面）",
+        "answer": "under",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。物品名称、颜色和位置要能整合成完整描述。",
+          "stepByStep": "“在……下面”用 under；on 是在上面，in 是在里面。",
+          "dailyExample": "整理课桌，用英语描述文具的位置和颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "under"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Keep your desk tidy.” 意思是把你的书桌弄乱。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。物品名称、颜色和位置要能整合成完整描述。",
+          "stepByStep": "tidy 是整洁的，Keep your desk tidy 表示保持桌面整洁。",
+          "dailyExample": "整理课桌，用英语描述文具的位置和颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u2-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：绿色尺子在哪里？",
+        "answer": "A. In the pencil box.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。物品名称、颜色和位置要能整合成完整描述。",
+          "stepByStep": "Tom 先说 in your pencil box，再补充 under the eraser；最佳答案是在铅笔盒里。",
+          "dailyExample": "整理课桌，用英语描述文具的位置和颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=7-12",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "listeningText": "May: Where is my green ruler?\nTom: It is in your pencil box, under the eraser.\nMay: Thanks. And where is my notebook?\nTom: It is on the teacher’s desk.",
+        "options": [
+          "A. In the pencil box.",
+          "B. Under the eraser only.",
+          "C. On the teacher’s desk.",
+          "D. Under the sofa."
+        ]
       }
     ],
     "g7-upper-english-u3": [
@@ -179,6 +391,112 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "羊的英文复数是 ____。",
+        "answer": "B. sheep",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动物和数字要能进行简单分类和计数。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“sheep”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参观学校农场，用英语记录动物数量。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. sheeps",
+          "B. sheep",
+          "C. sheepes",
+          "D. a sheep"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u3-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "询问农场动物数量，哪句正确？",
+        "answer": "B. How many hens are there?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动物和数字要能进行简单分类和计数。",
+          "stepByStep": "hens 是可数名词复数，用 How many；复数 be 动词用 are。",
+          "dailyExample": "参观学校农场，用英语记录动物数量。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. How many hens is there?",
+          "B. How many hens are there?",
+          "C. How many hen is there?",
+          "D. How much hens are there?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：There are twelve ____ (hen) on the farm.",
+        "answer": "hens",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动物和数字要能进行简单分类和计数。",
+          "stepByStep": "twelve 后接可数名词复数，hen 的复数是 hens。",
+          "dailyExample": "参观学校农场，用英语记录动物数量。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "hens"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“A cow gives us milk.” 表示奶牛给我们提供牛奶。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动物和数字要能进行简单分类和计数。",
+          "stepByStep": "cow 是奶牛，give us milk 表示提供牛奶，句子与释义一致。",
+          "dailyExample": "参观学校农场，用英语记录动物数量。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u3-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：农场有多少只母鸡？",
+        "answer": "A. Fifteen.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动物和数字要能进行简单分类和计数。",
+          "stepByStep": "录音第一句明确说 fifteen hens。",
+          "dailyExample": "参观学校农场，用英语记录动物数量。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=13-18",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "listeningText": "Farmer: There are fifteen hens and eight cows on this farm.\nMay: Are there any sheep?\nFarmer: Yes. There are twenty sheep near the river.",
+        "options": [
+          "A. Fifteen.",
+          "B. Eight.",
+          "C. Twenty.",
+          "D. Twelve."
+        ]
       }
     ],
     "g7-upper-english-u4": [
@@ -240,6 +558,134 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "介绍自己来自北京，应说 “I ____ from Beijing.”",
+        "answer": "A. am",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。自我介绍要正确使用 be 动词、姓名和来自哪里。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“am”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参加新生交流活动，准备一段自我介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. am",
+          "B. are",
+          "C. be",
+          "D. is"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "介绍新同学时，哪句表达正确？",
+        "answer": "D. This is my new classmate, Liu Chang.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。自我介绍要正确使用 be 动词、姓名和来自哪里。",
+          "stepByStep": "This is 用于介绍单个人；new classmate 前有形容词修饰，结构完整。",
+          "dailyExample": "参加新生交流活动，准备一段自我介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. This are my new classmate, Liu Chang.",
+          "B. This my new classmate, Liu Chang.",
+          "C. These is my new classmate, Liu Chang.",
+          "D. This is my new classmate, Liu Chang."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：My name ____ Lucy.",
+        "answer": "is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。自我介绍要正确使用 be 动词、姓名和来自哪里。",
+          "stepByStep": "My name 是单数主语，be 动词用 is。",
+          "dailyExample": "参加新生交流活动，准备一段自我介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "is"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Are you twelve?” 的肯定回答是 “No, I’m not.”。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。自我介绍要正确使用 be 动词、姓名和来自哪里。",
+          "stepByStep": "肯定回答应为 “Yes, I am.”；“No, I’m not.” 是否定回答。",
+          "dailyExample": "参加新生交流活动，准备一段自我介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u4-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 来自哪里？",
+        "answer": "A. Shanghai.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。自我介绍要正确使用 be 动词、姓名和来自哪里。",
+          "stepByStep": "录音中 May 明确说 I am from Shanghai。",
+          "dailyExample": "参加新生交流活动，准备一段自我介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "listeningText": "Tom: Hi, I am Tom. I am from London. What about you?\nMay: I am May. I am from Shanghai.\nTom: Nice to meet you, May.",
+        "options": [
+          "A. Shanghai.",
+          "B. Beijing.",
+          "C. London.",
+          "D. New York."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u4-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "你想知道同桌的姓名，哪句问法正确？",
+        "answer": "A. What is your name?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。自我介绍要正确使用 be 动词、姓名和来自哪里。",
+          "stepByStep": "What is your name? 是固定句型，your 后接单数名词 name，be 动词用 is。",
+          "dailyExample": "参加新生交流活动，准备一段自我介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=19-26",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. What is your name?",
+          "B. What are your name?",
+          "C. What your name?",
+          "D. What is you name?"
+        ]
       }
     ],
     "g7-upper-english-u5": [
@@ -296,6 +742,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“我哥哥的房间”应写 “my ____ room”。",
+        "answer": "A. brother’s",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。所有格要区分人与物，并正确使用撇号和 of 结构。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“brother’s”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "介绍家人照片，练习名词所有格。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. brother’s",
+          "B. brother",
+          "C. brothers",
+          "D. brothers’"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "介绍家人时，哪句表达正确？",
+        "answer": "C. This is a photo of my family.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。所有格要区分人与物，并正确使用撇号和 of 结构。",
+          "stepByStep": "a photo of... 表示……的照片；family 前已有 my，不需要所有格。",
+          "dailyExample": "介绍家人照片，练习名词所有格。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. This are a photo of my family.",
+          "B. This is a photo of my familys.",
+          "C. This is a photo of my family.",
+          "D. This is a photo my family."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全所有格：Lucy and Lily’s room is ____（我们的）.",
+        "answer": "ours",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。所有格要区分人与物，并正确使用撇号和 of 结构。",
+          "stepByStep": "空格后没有名词，需用名词性物主代词 ours；our 是形容词性物主代词。",
+          "dailyExample": "介绍家人照片，练习名词所有格。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "ours"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Children’s Day” 使用复数名词所有格形式。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。所有格要区分人与物，并正确使用撇号和 of 结构。",
+          "stepByStep": "child 的复数是 children，其所有格为 children’s，不是 childs’。",
+          "dailyExample": "介绍家人照片，练习名词所有格。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：用英语介绍一张全家福中的两位家庭成员。",
+        "answer": "This is my family photo. The woman next to my father is my aunt.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。所有格要区分人与物，并正确使用撇号和 of 结构。",
+          "stepByStep": "This is... 引出照片，next to 描述人物位置，所有格 father 前用 my。",
+          "dailyExample": "介绍家人照片，练习名词所有格。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=27-34",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "speakingTarget": "This is my family photo. The woman next to my father is my aunt."
       }
     ],
     "g7-upper-english-u6": [
@@ -356,6 +902,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "学校里可以上科学课的地方是 ____。",
+        "answer": "C. science lab",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。校园设施话题要正确使用 There be 和方位介词。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“science lab”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "带新朋友参观校园，练习指路。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. library",
+          "B. playground",
+          "C. science lab",
+          "D. cafeteria"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问校园设施位置时，哪句表达正确？",
+        "answer": "C. Is there a library in your school?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。校园设施话题要正确使用 There be 和方位介词。",
+          "stepByStep": "a library 是单数，用 Is there；疑问句末尾用问号。",
+          "dailyExample": "带新朋友参观校园，练习指路。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. Is there library in your school?",
+          "B. Are there a library in your school?",
+          "C. Is there a library in your school?",
+          "D. Is there a library in your school? yes."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u6-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：There ____ an art room and two science labs at school.",
+        "answer": "is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。校园设施话题要正确使用 There be 和方位介词。",
+          "stepByStep": "There be 遵循就近原则，最近的 an art room 是单数，所以用 is。",
+          "dailyExample": "带新朋友参观校园，练习指路。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "is"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“The gym is behind the library.” 说明体育馆在图书馆前面。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。校园设施话题要正确使用 There be 和方位介词。",
+          "stepByStep": "behind 表示在……后面，所以体育馆在图书馆后面。",
+          "dailyExample": "带新朋友参观校园，练习指路。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：给新同学指出从校门到图书馆的路线，至少用两个方位词。",
+        "answer": "Go straight and turn left at the gym. The library is next to the science lab.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。校园设施话题要正确使用 There be 和方位介词。",
+          "stepByStep": "Go straight 表示直走，turn left 表示左转，next to 说明终点位置。",
+          "dailyExample": "带新朋友参观校园，练习指路。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=35-42",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "speakingTarget": "Go straight and turn left at the gym. The library is next to the science lab."
       }
     ],
     "g7-upper-english-u7": [
@@ -417,6 +1063,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u7-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "最喜欢数学，应说 “My favourite ____ is maths.”",
+        "answer": "A. subject",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。学科喜好要正确使用连词和一般现在时。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“subject”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制定学习计划，用英语说明喜欢和擅长的科目。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. subject",
+          "B. subjects",
+          "C. colour",
+          "D. sport"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u7-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "表达学科喜好时，哪句正确？",
+        "answer": "B. I like science because it is interesting.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。学科喜好要正确使用连词和一般现在时。",
+          "stepByStep": "主语 I 后用 like；because 后是完整句子，interesting 是形容词。",
+          "dailyExample": "制定学习计划，用英语说明喜欢和擅长的科目。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. I likes science because it is interesting.",
+          "B. I like science because it is interesting.",
+          "C. I like science because it is interest.",
+          "D. I like science because is it interesting."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u7-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全连词：I like English, ____ my brother prefers maths.",
+        "answer": "but",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。学科喜好要正确使用连词和一般现在时。",
+          "stepByStep": "前后两个人喜好不同，表示转折用 but。",
+          "dailyExample": "制定学习计划，用英语说明喜欢和擅长的科目。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "but"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u7-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“My favourite subject is PE.” 中的 subject 意为“学科”。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。学科喜好要正确使用连词和一般现在时。",
+          "stepByStep": "subject 可以表示学校学习的学科，PE 是体育学科。",
+          "dailyExample": "制定学习计划，用英语说明喜欢和擅长的科目。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u7-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：介绍你最喜欢和最不喜欢的学科，并分别说明原因。",
+        "answer": "I like English because I enjoy reading stories. I do not like maths because I find it difficult.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。学科喜好要正确使用连词和一般现在时。",
+          "stepByStep": "because 后接完整句子，enjoy doing 和 find + 宾语 + 形容词结构要准确。",
+          "dailyExample": "制定学习计划，用英语说明喜欢和擅长的科目。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=43-50",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "speakingTarget": "I like English because I enjoy reading stories. I do not like maths because I find it difficult."
       }
     ],
     "g7-upper-english-u8": [
@@ -473,6 +1219,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u8-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "想加入篮球社，应填 “I want to join the ____ club.”",
+        "answer": "B. basketball",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。社团话题要用 can、can’t 和 want to 表达 abilities。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“basketball”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参加社团招新，用英语报名并说明能力。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. basketballs",
+          "B. basketball",
+          "C. basketball’s",
+          "D. basket"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u8-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达社团能力时，哪句正确？",
+        "answer": "B. I can play chess, but I cannot swim.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。社团话题要用 can、can’t 和 want to 表达 abilities。",
+          "stepByStep": "can 和 cannot 后都接动词原形；but 连接两个并列分句。",
+          "dailyExample": "参加社团招新，用英语报名并说明能力。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. I can to play chess, but I cannot to swim.",
+          "B. I can play chess, but I cannot swim.",
+          "C. I can playing chess, but I cannot swimming.",
+          "D. I can plays chess, but I cannot swims."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u8-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Can you ____（游泳）?",
+        "answer": "swim",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。社团话题要用 can、can’t 和 want to 表达 abilities。",
+          "stepByStep": "Can you...? 中 can 后用动词原形 swim。",
+          "dailyExample": "参加社团招新，用英语报名并说明能力。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "swim"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u8-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“I want to join the music club.” 表示想加入数学社团。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。社团话题要用 can、can’t 和 want to 表达 abilities。",
+          "stepByStep": "music club 是音乐社团，不是数学社团。",
+          "dailyExample": "参加社团招新，用英语报名并说明能力。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u8-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍你想加入的社团，并说明两项相关能力。",
+        "answer": "I want to join the music club because I can play the violin and sing.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。社团话题要用 can、can’t 和 want to 表达 abilities。",
+          "stepByStep": "want to 后接动词原形 join，because 后说明两项能力。",
+          "dailyExample": "参加社团招新，用英语报名并说明能力。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=51-58",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "speakingTarget": "I want to join the music club because I can play the violin and sing."
       }
     ],
     "g7-upper-english-u9": [
@@ -533,6 +1379,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u9-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "早上六点半起床，应说 “I get up at ____.”",
+        "answer": "A. six thirty",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息和时间表达要结合一般现在时和频度副词。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“six thirty”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "记录一天的时间安排，用英语介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. six thirty",
+          "B. six thirteen",
+          "C. half to seven",
+          "D. half six past"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u9-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述作息时，哪句表达正确？",
+        "answer": "D. I usually have lunch at twelve.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息和时间表达要结合一般现在时和频度副词。",
+          "stepByStep": "usually 描述日常习惯；具体钟点前用 at；主语 I 后用 have。",
+          "dailyExample": "记录一天的时间安排，用英语介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. I usually has lunch at twelve.",
+          "B. I usually having lunch at twelve.",
+          "C. I usually have lunch in twelve.",
+          "D. I usually have lunch at twelve."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u9-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：I go to bed at ____ (9:45).",
+        "answer": "a quarter to ten",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息和时间表达要结合一般现在时和频度副词。",
+          "stepByStep": "9:45 距离 10 点还有 15 分钟，用 a quarter to ten。",
+          "dailyExample": "记录一天的时间安排，用英语介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "a quarter to ten"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u9-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 几点吃早餐？",
+        "answer": "B. At seven.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息和时间表达要结合一般现在时和频度副词。",
+          "stepByStep": "录音中 May 说 I have breakfast at seven。",
+          "dailyExample": "记录一天的时间安排，用英语介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "listeningText": "Tom: What time do you get up on school days?\nMay: At six thirty. I have breakfast at seven.\nTom: I get up at seven and leave home at seven twenty.",
+        "options": [
+          "A. At six thirty.",
+          "B. At seven.",
+          "C. At eight.",
+          "D. At seven twenty."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u9-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：介绍你上学日的两个时间安排。",
+        "answer": "I get up at six thirty and start class at eight.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息和时间表达要结合一般现在时和频度副词。",
+          "stepByStep": "具体钟点前用 at，and 连接两个一般现在时的动作。",
+          "dailyExample": "记录一天的时间安排，用英语介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=59-66",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "speakingTarget": "I get up at six thirty and start class at eight."
       }
     ],
     "g7-upper-english-u10": [
@@ -594,6 +1543,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u10-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "十三岁生日应说 “my ____ birthday”。",
+        "answer": "B. thirteenth",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。生日话题要正确使用序数词和日期表达。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“thirteenth”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制作生日日历，用英语说明日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. thirteen",
+          "B. thirteenth",
+          "C. thirtieth",
+          "D. thirteeneth"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u10-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问生日日期时，哪句表达正确？",
+        "answer": "B. When is your birthday?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。生日话题要正确使用序数词和日期表达。",
+          "stepByStep": "your birthday 是单数，用 is；when 提问时间。",
+          "dailyExample": "制作生日日历，用英语说明日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "options": [
+          "A. When is your birthdays?",
+          "B. When is your birthday?",
+          "C. When your birthday is?",
+          "D. When are your birthday?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u10-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全序数词：My birthday is on June ____（二十二日）.",
+        "answer": "twenty-second",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。生日话题要正确使用序数词和日期表达。",
+          "stepByStep": "22 的序数词是 twenty-second，只把个位 two 变为 second。",
+          "dailyExample": "制作生日日历，用英语说明日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "acceptedAnswers": [
+          "twenty-second"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u10-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Lucy 的生日在什么时候？",
+        "answer": "B. August 15.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。生日话题要正确使用序数词和日期表达。",
+          "stepByStep": "录音中 Lucy 说 on August fifteenth，即 8 月 15 日。",
+          "dailyExample": "制作生日日历，用英语说明日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "listeningText": "Tom: When is your birthday, Lucy?\nLucy: It is on August fifteenth. What about you?\nTom: Mine is on July third.",
+        "options": [
+          "A. August 5.",
+          "B. August 15.",
+          "C. July 15.",
+          "D. July 3."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-upper-english-u10-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语介绍你家人的生日日期和年龄。",
+        "answer": "My mother’s birthday is on May fifth. She will be thirty-eight.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。生日话题要正确使用序数词和日期表达。",
+          "stepByStep": "具体日期前用 on，月份用名词，日用序数词；will be 表示将满某年龄。",
+          "dailyExample": "制作生日日历，用英语说明日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书英语七年级上册.pdf#page=67-76",
+        "freePepBookId": "1312001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001101241/",
+        "speakingTarget": "My mother’s birthday is on May fifth. She will be thirty-eight."
       }
     ],
     "g7-lower-english-u1": [
@@ -655,6 +1707,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "喜欢熊猫是因为它们可爱，应填 “I like pandas ____ they are cute.”",
+        "answer": "A. because",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。动物话题要用 why 和 because 表达原因。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“because”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察动物习性，用英语解释喜欢它们的原因。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. because",
+          "B. but",
+          "C. so",
+          "D. although"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "询问喜欢动物的原因，哪句表达正确？",
+        "answer": "B. Why do you like dogs?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。动物话题要用 why 和 because 表达原因。",
+          "stepByStep": "主语 you 借助 do 构成疑问句，后面 like 用原形。",
+          "dailyExample": "观察动物习性，用英语解释喜欢它们的原因。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. Why you like dogs?",
+          "B. Why do you like dogs?",
+          "C. Why do you likes dogs?",
+          "D. Why does you like dogs?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Pandas are in danger. We should ____ (protect) them.",
+        "answer": "protect",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。动物话题要用 why 和 because 表达原因。",
+          "stepByStep": "should 后接动词原形 protect。",
+          "dailyExample": "观察动物习性，用英语解释喜欢它们的原因。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "protect"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u1-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Tom 为什么喜欢大象？",
+        "answer": "C. They are smart.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。动物话题要用 why 和 because 表达原因。",
+          "stepByStep": "Tom 明确说 they are smart and never forget，smart 是关键词。",
+          "dailyExample": "观察动物习性，用英语解释喜欢它们的原因。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "May: Why do you like elephants?\nTom: Because they are smart and never forget.\nMay: I like pandas because they look lovely.",
+        "options": [
+          "A. They can fly.",
+          "B. They look lovely.",
+          "C. They are smart.",
+          "D. They are very small."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u1-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：介绍一种你喜欢的动物，并给出两个理由。",
+        "answer": "I like dogs because they are loyal and they can keep me company.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。动物话题要用 why 和 because 表达原因。",
+          "stepByStep": "because 后接完整句子，两个并列形容词或分句给出理由。",
+          "dailyExample": "观察动物习性，用英语解释喜欢它们的原因。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "I like dogs because they are loyal and they can keep me company."
       }
     ],
     "g7-lower-english-u2": [
@@ -711,6 +1866,131 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "禁止在走廊奔跑，应写 “____ in the hallway.”",
+        "answer": "D. Do not run",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“Do not run”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和同学制定自习课规则，练习提出要求。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. No to run",
+          "B. Not run",
+          "C. Do not running",
+          "D. Do not run"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达必须遵守规则时，哪句正确？",
+        "answer": "D. We must follow the school rules.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "stepByStep": "must 后接动词原形 follow；school rules 是固定搭配。",
+          "dailyExample": "和同学制定自习课规则，练习提出要求。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. We must to follow the school rules.",
+          "B. We must follows the school rules.",
+          "C. We must following the school rules.",
+          "D. We must follow the school rules."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：We have to ____ (wear) uniforms on Mondays.",
+        "answer": "wear",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "stepByStep": "have to 后接动词原形 wear。",
+          "dailyExample": "和同学制定自习课规则，练习提出要求。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "wear"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u2-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 建议怎样处理分歧？",
+        "answer": "A. Discuss calmly.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "stepByStep": "录音中 May 说 discuss it calmly instead of shouting。",
+          "dailyExample": "和同学制定自习课规则，练习提出要求。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "Teacher: What should you do if you disagree with a classmate?\nMay: We should discuss it calmly instead of shouting.\nTeacher: Good. That keeps order.",
+        "options": [
+          "A. Discuss calmly.",
+          "B. Leave the classroom.",
+          "C. Fight.",
+          "D. Shout at each other."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u2-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：给新同学提出三条校园规则，使用不同句型。",
+        "answer": "Do not run in the hallway. You must wear your badge. We have to keep the classroom clean.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "stepByStep": "分别使用否定祈使句、must 和 have to，避免全用一种句型。",
+          "dailyExample": "和同学制定自习课规则，练习提出要求。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "Do not run in the hallway. You must wear your badge. We have to keep the classroom clean."
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u2-q006",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "自习课需要保持安静，哪条规则最清楚且语法正确？",
+        "answer": "D. Keep quiet during self-study time.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "stepByStep": "祈使句以动词原形 Keep 开头；keep quiet 中 quiet 作宾语补足语，表示保持安静状态。",
+          "dailyExample": "和同学制定自习课规则，练习提出要求。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. Quiet during self-study time keep.",
+          "B. Keeping quiet during self-study time.",
+          "C. Keep quietly during self-study time.",
+          "D. Keep quiet during self-study time."
+        ]
       }
     ],
     "g7-lower-english-u3": [
@@ -771,6 +2051,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "每周游泳三次，应填 “I swim ____ a week.”",
+        "answer": "D. three times",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。运动频率要用 how often 和 every day 等表达。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“three times”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制定锻炼计划，用英语说明运动频率。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. third time",
+          "B. three time’s",
+          "C. three time",
+          "D. three times"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问锻炼频率时，哪句正确？",
+        "answer": "C. How often do you exercise?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。运动频率要用 how often 和 every day 等表达。",
+          "stepByStep": "How often 提问频率；主语 you 借助 do，exercise 用原形。",
+          "dailyExample": "制定锻炼计划，用英语说明运动频率。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. How often does you exercise?",
+          "B. How many time do you exercise?",
+          "C. How often do you exercise?",
+          "D. How often do you exercises?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u3-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：I play basketball ____ (two) a week.",
+        "answer": "twice",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。运动频率要用 how often 和 every day 等表达。",
+          "stepByStep": "两次用 twice，是 two times 的固定简略表达。",
+          "dailyExample": "制定锻炼计划，用英语说明运动频率。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "twice"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u3-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：李明一周跑几次？",
+        "answer": "A. Three times.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。运动频率要用 how often 和 every day 等表达。",
+          "stepByStep": "录音中 Li Ming 说 I run three times a week。",
+          "dailyExample": "制定锻炼计划，用英语说明运动频率。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "Coach: How often do you run, Li Ming?\nLi Ming: I run three times a week. I also swim on Sundays.\nCoach: That is a good habit.",
+        "options": [
+          "A. Three times.",
+          "B. Once.",
+          "C. Two times.",
+          "D. Every day."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u3-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：介绍你的运动习惯，包含项目、频率和感受。",
+        "answer": "I play badminton twice a week. It makes me feel energetic and relaxed.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。运动频率要用 how often 和 every day 等表达。",
+          "stepByStep": "twice a week 表示一周两次；make + 宾语 + 形容词表示使我感到……。",
+          "dailyExample": "制定锻炼计划，用英语说明运动频率。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=18-25",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "I play badminton twice a week. It makes me feel energetic and relaxed."
       }
     ],
     "g7-lower-english-u4": [
@@ -832,6 +2215,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "问对方茶还是咖啡，应说 “Would you like tea ____ coffee?”",
+        "answer": "D. or",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。选择疑问句要用 or 连接选项，并直接回答所选内容。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“or”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "设计健康菜单，练习选择疑问句。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. and",
+          "B. but",
+          "C. because",
+          "D. or"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "提供两种食物选择时，哪句正确？",
+        "answer": "C. Would you like rice or noodles?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。选择疑问句要用 or 连接选项，并直接回答所选内容。",
+          "stepByStep": "选择疑问句用 or 连接两个选项；would like 后 like 不变。",
+          "dailyExample": "设计健康菜单，练习选择疑问句。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. Would you like rice and noodles?",
+          "B. Would you like rice or noodle?",
+          "C. Would you like rice or noodles?",
+          "D. Would you likes rice or noodles?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u4-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：Do you want to eat here or ____ (take) it away?",
+        "answer": "take",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。选择疑问句要用 or 连接选项，并直接回答所选内容。",
+          "stepByStep": "or 连接两个并列的动词原形，前面是 eat，所以填 take。",
+          "dailyExample": "设计健康菜单，练习选择疑问句。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "take"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u4-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 选择了什么？",
+        "answer": "D. Salad.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。选择疑问句要用 or 连接选项，并直接回答所选内容。",
+          "stepByStep": "录音中 May 回答 Salad, please。",
+          "dailyExample": "设计健康菜单，练习选择疑问句。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "Waiter: Would you like some soup or salad?\nMay: Salad, please. And a glass of water.\nWaiter: Sure. Anything else?\nMay: No, thanks.",
+        "options": [
+          "A. Soup.",
+          "B. Coffee.",
+          "C. Rice.",
+          "D. Salad."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：用英语给同桌提供两种健康饮品选择，并回应对方。",
+        "answer": "Would you like milk or orange juice? Orange juice, please.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。选择疑问句要用 or 连接选项，并直接回答所选内容。",
+          "stepByStep": "Would you like... or...? 构成选择疑问句，回答直接选其中一种。",
+          "dailyExample": "设计健康菜单，练习选择疑问句。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "Would you like milk or orange juice? Orange juice, please."
       }
     ],
     "g7-lower-english-u5": [
@@ -888,6 +2374,131 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "此刻正在下雨，应说 “It ____.”",
+        "answer": "D. is raining",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时要能描述此刻的场景和动作。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“is raining”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察教室或街头场景，用英语现场报道。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. rain",
+          "B. rained",
+          "C. rains",
+          "D. is raining"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述正在进行的动作时，哪句正确？",
+        "answer": "A. They are talking about their plans now.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时要能描述此刻的场景和动作。",
+          "stepByStep": "now 提示现在进行时，结构为 are + talking。",
+          "dailyExample": "观察教室或街头场景，用英语现场报道。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. They are talking about their plans now.",
+          "B. They are talk about their plans now.",
+          "C. They talk about their plans now.",
+          "D. They is talking about their plans now."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Look! The children ____ (play) football on the playground.",
+        "answer": "are playing",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时要能描述此刻的场景和动作。",
+          "stepByStep": "Look! 提示正在发生，children 是复数，所以用 are playing。",
+          "dailyExample": "观察教室或街头场景，用英语现场报道。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "are playing"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u5-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：广场上有些人正在做什么？",
+        "answer": "D. Dancing and taking photos.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时要能描述此刻的场景和动作。",
+          "stepByStep": "录音中 Guest 说 Some are dancing, and others are taking photos。",
+          "dailyExample": "观察教室或街头场景，用英语现场报道。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "Reporter: What are people doing in the square now?\nGuest: Some are dancing, and others are taking photos.",
+        "options": [
+          "A. Cooking and cleaning.",
+          "B. Reading and writing.",
+          "C. Singing and running.",
+          "D. Dancing and taking photos."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语描述你此刻所在地方的三项活动。",
+        "answer": "Some students are reading in the library. Two boys are playing chess, and a girl is writing.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时要能描述此刻的场景和动作。",
+          "stepByStep": "三个分句都用现在进行时，准确描述正在发生的动作。",
+          "dailyExample": "观察教室或街头场景，用英语现场报道。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "Some students are reading in the library. Two boys are playing chess, and a girl is writing."
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u5-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "朋友问“你正在做什么”，你正在做作业，哪句回答正确？",
+        "answer": "D. I am doing my homework.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时要能描述此刻的场景和动作。",
+          "stepByStep": "问句用现在进行时，回答也应用 be + doing；I 后用 am doing。",
+          "dailyExample": "观察教室或街头场景，用英语现场报道。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=34-41",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. I does my homework now.",
+          "B. I do my homework now.",
+          "C. I am do my homework.",
+          "D. I am doing my homework."
+        ]
       }
     ],
     "g7-lower-english-u6": [
@@ -948,6 +2559,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "外面正在下雪，应说 “It is ____.”",
+        "answer": "B. snowing",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。天气话题要把天气状况与正在进行的动作结合起来。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“snowing”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察窗外天气，用英语描述人们的活动。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. snowy",
+          "B. snowing",
+          "C. snow",
+          "D. snowed"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述雨天情景时，哪句正确？",
+        "answer": "D. It is raining, so people are carrying umbrellas.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。天气话题要把天气状况与正在进行的动作结合起来。",
+          "stepByStep": "is raining 是现在进行时；so 引出结果，are carrying 也使用进行时。",
+          "dailyExample": "观察窗外天气，用英语描述人们的活动。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. It is rain, so people are carry umbrellas.",
+          "B. It is raining, so people are carried umbrellas.",
+          "C. It raining, so people carry umbrellas.",
+          "D. It is raining, so people are carrying umbrellas."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u6-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：The sun ____ (shine) brightly now.",
+        "answer": "is shining",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。天气话题要把天气状况与正在进行的动作结合起来。",
+          "stepByStep": "now 提示现在进行时，The sun 是单数，用 is shining。",
+          "dailyExample": "观察窗外天气，用英语描述人们的活动。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "is shining"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u6-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：山里现在的天气怎样？",
+        "answer": "B. Foggy, but getting brighter.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。天气话题要把天气状况与正在进行的动作结合起来。",
+          "stepByStep": "Tom 说 foggy now，但 the sun is coming out，说明有雾但正在转晴。",
+          "dailyExample": "观察窗外天气，用英语描述人们的活动。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "May: How is the weather in the mountains?\nTom: It is foggy now, but the sun is coming out.\nMay: Can we still go hiking?\nTom: Yes, but we should be careful.",
+        "options": [
+          "A. Snowy and cold.",
+          "B. Foggy, but getting brighter.",
+          "C. Rainy all day.",
+          "D. Sunny and hot."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语描述当前天气和人们的应对活动。",
+        "answer": "It is raining heavily. People are walking quickly with umbrellas.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。天气话题要把天气状况与正在进行的动作结合起来。",
+          "stepByStep": "is raining 描述天气，are walking 描述同时发生的动作。",
+          "dailyExample": "观察窗外天气，用英语描述人们的活动。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=42-49",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "It is raining heavily. People are walking quickly with umbrellas."
       }
     ],
     "g7-lower-english-u7": [
@@ -1009,6 +2723,128 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "昨天参观博物馆，应填 “I ____ the museum yesterday.”",
+        "answer": "D. visited",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要能叙述事件顺序并表达感受。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“visited”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "写一篇简短的周末日记，记录经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. visits",
+          "B. visit",
+          "C. visiting",
+          "D. visited"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u7-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "叙述过去经历时，哪句正确？",
+        "answer": "D. We had a great time at the park yesterday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要能叙述事件顺序并表达感受。",
+          "stepByStep": "yesterday 提示一般过去时，have 的过去式是 had。",
+          "dailyExample": "写一篇简短的周末日记，记录经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. We had a great time at the park tomorrow.",
+          "B. We were have a great time yesterday.",
+          "C. We have a great time at the park yesterday.",
+          "D. We had a great time at the park yesterday."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u7-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：Last Saturday, we ____ (go) to the cinema.",
+        "answer": "went",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要能叙述事件顺序并表达感受。",
+          "stepByStep": "Last Saturday 提示过去时，go 的过去式是 went。",
+          "dailyExample": "写一篇简短的周末日记，记录经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "went"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u7-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 上周日做了什么？",
+        "answer": "C. Visited a science museum.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要能叙述事件顺序并表达感受。",
+          "stepByStep": "录音中 May 直接说 visited the science museum。",
+          "dailyExample": "写一篇简短的周末日记，记录经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "Ben: What did you do last Sunday?\nMay: I visited the science museum and met a robot guide.\nBen: Was it interesting?\nMay: Yes, it answered all my questions.",
+        "options": [
+          "A. Went to the zoo.",
+          "B. Played football.",
+          "C. Visited a science museum.",
+          "D. Read at home."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u7-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语叙述你上次参加学校活动的过程和感受。",
+        "answer": "Last Friday, our class visited a farm. We fed the animals and learned how to plant vegetables. It was exciting.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要能叙述事件顺序并表达感受。",
+          "stepByStep": "Last Friday 提示过去时；visited、fed、learned、was 都用过去式。",
+          "dailyExample": "写一篇简短的周末日记，记录经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "Last Friday, our class visited a farm. We fed the animals and learned how to plant vegetables. It was exciting."
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u7-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用括号内动词的正确形式填空：We ____ (have) a picnic last Sunday.",
+        "answer": "had",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般过去时要能叙述事件顺序并表达感受。",
+          "stepByStep": "last Sunday 是一般过去时标志，have 的过去式是 had。",
+          "dailyExample": "写一篇简短的周末日记，记录经历。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=50-57",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "had"
+        ]
       }
     ],
     "g7-lower-english-u8": [
@@ -1065,6 +2901,126 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u8-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "故事开头“从前”应写 “____ upon a time”.",
+        "answer": "B. Once",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。寓言故事叙述要用一般过去时并理解寓意。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“Once”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "用英语复述寓言，练习过去时和故事开头。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. One",
+          "B. Once",
+          "C. First",
+          "D. Before"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u8-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "开始讲故事时，哪句表达最自然？",
+        "answer": "C. Once upon a time, there was a clever fox.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。寓言故事叙述要用一般过去时并理解寓意。",
+          "stepByStep": "Once upon a time 是固定故事开头；a clever fox 是单数，用 there was。",
+          "dailyExample": "用英语复述寓言，练习过去时和故事开头。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "options": [
+          "A. Once upon a time, there is a clever fox.",
+          "B. Once upon time, there was a clever fox.",
+          "C. Once upon a time, there was a clever fox.",
+          "D. Once upon a time, there were a clever fox."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u8-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：The fox ____ (think) of a good idea yesterday.",
+        "answer": "thought",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。寓言故事叙述要用一般过去时并理解寓意。",
+          "stepByStep": "think 的过去式是不规则变化 thought，不能写 thinked。",
+          "dailyExample": "用英语复述寓言，练习过去时和故事开头。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "acceptedAnswers": [
+          "thought"
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u8-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：老鼠怎样帮助了狮子？",
+        "answer": "D. It set the lion free.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。寓言故事叙述要用一般过去时并理解寓意。",
+          "stepByStep": "故事中老鼠帮助狮子，结尾说 It was free again，说明它让狮子重获自由。",
+          "dailyExample": "用英语复述寓言，练习过去时和故事开头。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "listeningText": "Storyteller: Once upon a time, a lion spared a small mouse. Later, the mouse helped the lion.\nChild: What happened to the lion in the end?\nStoryteller: It was free again, thanks to the mouse.",
+        "options": [
+          "A. It taught the lion to run.",
+          "B. It gave the lion food.",
+          "C. It built a house for the lion.",
+          "D. It set the lion free."
+        ]
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u8-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语讲一个简单寓言，至少包含一个对话和结局。",
+        "answer": "Once upon a time, a tortoise challenged a hare to a race. The hare laughed, “You are too slow!” The tortoise replied, “Let’s race!” The hare slept under a tree, but the tortoise kept walking. In the end, the tortoise won.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。寓言故事叙述要用一般过去时并理解寓意。",
+          "stepByStep": "故事用 once upon a time 开头，加入直接引语构成对话，叙述用过去时，结尾说明比赛结果。",
+          "dailyExample": "用英语复述寓言，练习过去时和故事开头。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "Once upon a time, a tortoise challenged a hare to a race. The hare laughed, “You are too slow!” The tortoise replied, “Let’s race!” The hare slept under a tree, but the tortoise kept walking. In the end, the tortoise won."
+      },
+      {
+        "id": "original-batch-english-g7-lower-english-u8-q006",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语迁移任务：用英语讲述“龟兔赛跑”的简短故事，并说明寓意。",
+        "answer": "Once upon a time, a tortoise and a hare had a race. The hare slept under a tree, but the tortoise kept going. In the end, the tortoise won. The story tells us not to be proud.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。寓言故事叙述要用一般过去时并理解寓意。",
+          "stepByStep": "使用故事开头和过去时，最后一句用 The story tells us... 点明寓意。",
+          "dailyExample": "用英语复述寓言，练习过去时和故事开头。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=58-67",
+        "freePepBookId": "1312001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
+        "speakingTarget": "Once upon a time, a tortoise and a hare had a race. The hare slept under a tree, but the tortoise kept going. In the end, the tortoise won. The story tells us not to be proud."
       }
     ]
   }

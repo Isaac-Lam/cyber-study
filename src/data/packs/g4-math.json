@@ -156,6 +156,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=2-25",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "由 6 个亿、25 个万和 8 个一组成的数是多少？",
+        "answer": "600250008",
+        "explanation": {
+          "keyPointHint": "大数读写要分级，亿以内数按个级和万级写出，再注意每级末尾的 0。",
+          "stepByStep": "6 个亿是 600000000，25 个万是 250000，8 个一是 8，合起来是 600250008。",
+          "dailyExample": "查看地图上的面积、人口或工程数据时，常要读写万以上的数。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=2-25",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "600025008",
+          "602500008",
+          "600250080",
+          "600250008"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "305008000 读作多少，填“____”。",
+        "answer": "三亿零五百万八千",
+        "explanation": {
+          "keyPointHint": "大数读写要分级，亿以内数按个级和万级写出，再注意每级末尾的 0。",
+          "stepByStep": "亿级是 3，万级是 0500，读作零五百万；个级 8000 读作八千，合起来是三亿零五百万八千。",
+          "dailyExample": "查看地图上的面积、人口或工程数据时，常要读写万以上的数。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=2-25",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "三亿零五百万八千"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 7600800 改写成用“万”作单位的数，是多少万？",
+        "answer": "760.08",
+        "explanation": {
+          "keyPointHint": "大数读写要分级，亿以内数按个级和万级写出，再注意每级末尾的 0。",
+          "stepByStep": "在万位后点小数点，去掉个级四个 0 并添“万”，得 760.08 万。",
+          "dailyExample": "查看地图上的面积、人口或工程数据时，常要读写万以上的数。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=2-25",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "760.8",
+          "760.08",
+          "76.008",
+          "7600.8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：每级末尾的 0 不读，其他数位有一个 0 或连续几个 0，都只读一个“零”。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "大数读写要分级，亿以内数按个级和万级写出，再注意每级末尾的 0。",
+          "stepByStep": "例如 305008000 中万级中间的 0 只读一个零。",
+          "dailyExample": "查看地图上的面积、人口或工程数据时，常要读写万以上的数。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=2-25",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-upper-math-u2": [
@@ -334,6 +417,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=26-39",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "从一个平角中剪去一个 35° 的角，剩下的角是多少度？",
+        "answer": "145",
+        "explanation": {
+          "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
+          "stepByStep": "180° - 35° = 145°。",
+          "dailyExample": "调整台灯照射角度、观察钟面夹角，都能帮助理解角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=26-39",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "135",
+          "155",
+          "145",
+          "55"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个 72° 的角，它的补角是多少度，填“____”。",
+        "answer": "108",
+        "explanation": {
+          "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
+          "stepByStep": "180° - 72° = 108°。",
+          "dailyExample": "调整台灯照射角度、观察钟面夹角，都能帮助理解角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=26-39",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "108"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "钟面上 5 时整，时针和分针组成的较小角是多少度？",
+        "answer": "150",
+        "explanation": {
+          "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
+          "stepByStep": "每个大格 30°，相隔 5 个大格，5 × 30° = 150°。",
+          "dailyExample": "调整台灯照射角度、观察钟面夹角，都能帮助理解角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=26-39",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "150",
+          "120",
+          "180",
+          "210"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把一个直角分成两个角，其中一个是 28°，另一个是多少度？",
+        "answer": "52",
+        "explanation": {
+          "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
+          "stepByStep": "90° - 28° = 52°。",
+          "dailyExample": "调整台灯照射角度、观察钟面夹角，都能帮助理解角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=26-39",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "62",
+          "72",
+          "152",
+          "52"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u2-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个 35° 的角，它的余角是多少度？",
+        "answer": "55",
+        "explanation": {
+          "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
+          "stepByStep": "90° - 35° = 55°。",
+          "dailyExample": "调整台灯照射角度、观察钟面夹角，都能帮助理解角。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=26-39",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "65",
+          "145",
+          "55",
+          "45"
+        ]
       }
     ],
     "g4-upper-math-u3": [
@@ -569,6 +759,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 145 × 32，结果是多少？",
+        "answer": "4640",
+        "explanation": {
+          "keyPointHint": "多位数乘两位数可拆成乘个位和乘整十数，再相加。",
+          "stepByStep": "145 × 2 = 290，145 × 30 = 4350，290 + 4350 = 4640。",
+          "dailyExample": "批量购买相同的书本或文具时，可用乘法计算总数量。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "4740",
+          "4640",
+          "4540",
+          "4650"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算 208 × 45，结果是多少，填“____”。",
+        "answer": "9360",
+        "explanation": {
+          "keyPointHint": "多位数乘两位数可拆成乘个位和乘整十数，再相加。",
+          "stepByStep": "208 × 5 = 1040，208 × 40 = 8320，合计 9360。",
+          "dailyExample": "批量购买相同的书本或文具时，可用乘法计算总数量。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "9360"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "每箱矿泉水 24 瓶，学校买来 125 箱，共有多少瓶？",
+        "answer": "3000",
+        "explanation": {
+          "keyPointHint": "多位数乘两位数可拆成乘个位和乘整十数，再相加。",
+          "stepByStep": "24 × 125 = 3000（瓶）。",
+          "dailyExample": "批量购买相同的书本或文具时，可用乘法计算总数量。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "2800",
+          "2500",
+          "2900",
+          "3000"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：竖式计算 126 × 34 时，用第二个因数的十位 3 去乘 126，得到的是 378 个十。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "多位数乘两位数可拆成乘个位和乘整十数，再相加。",
+          "stepByStep": "十位上的 3 表示 30，126 × 30 = 3780，也就是 378 个十。",
+          "dailyExample": "批量购买相同的书本或文具时，可用乘法计算总数量。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=40-57",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-upper-math-u4": [
@@ -723,6 +996,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=58-71",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "每本字典 28 元，买 15 本一共要多少元？",
+        "answer": "420",
+        "explanation": {
+          "keyPointHint": "总价 = 单价 × 数量，路程 = 速度 × 时间，要找准对应量。",
+          "stepByStep": "28 × 15 = 420（元）。",
+          "dailyExample": "购物小票和出行时间表都包含数量关系模型。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=58-71",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "420",
+          "400",
+          "430",
+          "410"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "汽车 3 小时行 216 千米，平均每小时行多少千米，填“____”。",
+        "answer": "72",
+        "explanation": {
+          "keyPointHint": "总价 = 单价 × 数量，路程 = 速度 × 时间，要找准对应量。",
+          "stepByStep": "速度 = 路程 ÷ 时间 = 216 ÷ 3 = 72（千米/时）。",
+          "dailyExample": "购物小票和出行时间表都包含数量关系模型。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=58-71",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "72"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "6 盒彩笔共 180 元，每盒彩笔多少元？",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "总价 = 单价 × 数量，路程 = 速度 × 时间，要找准对应量。",
+          "stepByStep": "180 ÷ 6 = 30（元）。",
+          "dailyExample": "购物小票和出行时间表都包含数量关系模型。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=58-71",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "35",
+          "20",
+          "30",
+          "25"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：已知速度和时间求路程，可以用速度乘时间。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "总价 = 单价 × 数量，路程 = 速度 × 时间，要找准对应量。",
+          "stepByStep": "路程 = 速度 × 时间，这是基本的行程数量关系。",
+          "dailyExample": "购物小票和出行时间表都包含数量关系模型。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=58-71",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-upper-math-u5": [
@@ -940,6 +1296,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个平行四边形的周长是 36 厘米，其中一条边长 10 厘米，相邻边是多少厘米？",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "平行四边形有两组对边平行，梯形只有一组对边平行，作高要标直角符号。",
+          "stepByStep": "平行四边形对边相等，相邻两边之和为 36 ÷ 2 = 18，所以邻边为 18 - 10 = 8（厘米）。",
+          "dailyExample": "测量伸缩门、梯子等实物，能感受平行四边形和梯形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "10",
+          "16",
+          "26",
+          "8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一个梯形上底 6 厘米、下底 10 厘米、高 4 厘米，面积是多少平方厘米，填“____”。",
+        "answer": "32",
+        "explanation": {
+          "keyPointHint": "平行四边形有两组对边平行，梯形只有一组对边平行，作高要标直角符号。",
+          "stepByStep": "面积 = (上底 + 下底) × 高 ÷ 2 = (6 + 10) × 4 ÷ 2 = 32（平方厘米）。",
+          "dailyExample": "测量伸缩门、梯子等实物，能感受平行四边形和梯形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "32"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "从平行四边形一个顶点到对边作垂线，这条垂线段通常称为什么？",
+        "answer": "高",
+        "explanation": {
+          "keyPointHint": "平行四边形有两组对边平行，梯形只有一组对边平行，作高要标直角符号。",
+          "stepByStep": "从一个顶点到对边的垂线段叫平行四边形的高。",
+          "dailyExample": "测量伸缩门、梯子等实物，能感受平行四边形和梯形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "中线",
+          "高",
+          "底",
+          "对角线"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：平行四边形具有稳定性，拉动后容易变形。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "平行四边形有两组对边平行，梯形只有一组对边平行，作高要标直角符号。",
+          "stepByStep": "平行四边形容易变形，不具有三角形那样的稳定性。",
+          "dailyExample": "测量伸缩门、梯子等实物，能感受平行四边形和梯形。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=72-89",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-upper-math-u6": [
@@ -1094,6 +1533,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=90-103",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一张条形统计图纵轴每格表示 5 人，某组直条高 4 格，该组有多少人？",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "条形统计图用直条长短表示数量，读图要看清横轴、纵轴和图例。",
+          "stepByStep": "5 × 4 = 20（人）。",
+          "dailyExample": "记录一周气温并画成条形统计图，可以直观比较高低。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=90-103",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "9",
+          "25",
+          "20",
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "周一卖出 35 瓶水，周二卖出 48 瓶，周二比周一多卖多少瓶，填“____”。",
+        "answer": "13",
+        "explanation": {
+          "keyPointHint": "条形统计图用直条长短表示数量，读图要看清横轴、纵轴和图例。",
+          "stepByStep": "48 - 35 = 13（瓶）。",
+          "dailyExample": "记录一周气温并画成条形统计图，可以直观比较高低。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=90-103",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "13"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "甲组 16 人、乙组 24 人、丙组 20 人，三组一共有多少人？",
+        "answer": "60",
+        "explanation": {
+          "keyPointHint": "条形统计图用直条长短表示数量，读图要看清横轴、纵轴和图例。",
+          "stepByStep": "16 + 24 + 20 = 60（人）。",
+          "dailyExample": "记录一周气温并画成条形统计图，可以直观比较高低。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=90-103",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "60",
+          "40",
+          "50",
+          "70"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：复式条形统计图中，不同组别通常要用不同颜色或纹样区分。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "条形统计图用直条长短表示数量，读图要看清横轴、纵轴和图例。",
+          "stepByStep": "图例和颜色能帮助读者区分不同组别。",
+          "dailyExample": "记录一周气温并画成条形统计图，可以直观比较高低。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=90-103",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-upper-math-u7": [
@@ -1248,6 +1770,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=104-115",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "笼子里有鸡和兔共 8 只，共 24 条腿，鸡和兔各有多少只？",
+        "answer": "鸡4只，兔4只",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法，假设全是鸡或全是兔，再调整腿数。",
+          "stepByStep": "假设全是鸡，应有 16 条腿，多 8 条；每只兔比鸡多 2 条腿，所以兔 4 只，鸡 4 只。",
+          "dailyExample": "估算停车场中两轮车和四轮车数量时，可以用假设法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=104-115",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "鸡2只，兔6只",
+          "鸡4只，兔4只",
+          "鸡5只，兔3只",
+          "鸡6只，兔2只"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u7-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "停车场有两轮车和四轮车共 10 辆，共 32 个轮子，两轮车和四轮车各多少辆，填“____”。",
+        "answer": "两轮车4辆，四轮车6辆",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法，假设全是鸡或全是兔，再调整腿数。",
+          "stepByStep": "假设全是两轮车，有 20 个轮子，少 12 个；每辆四轮车多 2 个轮子，所以四轮车 6 辆，两轮车 4 辆。",
+          "dailyExample": "估算停车场中两轮车和四轮车数量时，可以用假设法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=104-115",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "两轮车4辆，四轮车6辆"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u7-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一次抢答共有 12 道题，答对一题得 5 分，答错一题扣 2 分，小明得了 32 分，他答对几题？",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法，假设全是鸡或全是兔，再调整腿数。",
+          "stepByStep": "设答对 x 题，5x - 2(12 - x) = 32，解得 x = 8。",
+          "dailyExample": "估算停车场中两轮车和四轮车数量时，可以用假设法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=104-115",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "6",
+          "7",
+          "9",
+          "8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u7-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：鸡兔同笼中，假设全是鸡后，实际腿数比假设腿数多出的部分，是兔比鸡多出的腿造成的。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法，假设全是鸡或全是兔，再调整腿数。",
+          "stepByStep": "每把一只鸡换成一只兔，腿数增加 2。",
+          "dailyExample": "估算停车场中两轮车和四轮车数量时，可以用假设法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=104-115",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-upper-math-u8": [
@@ -1402,6 +2007,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=116-126",
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/"
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用简便方法计算 125 × 7 × 8，结果是多少？",
+        "answer": "7000",
+        "explanation": {
+          "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
+          "stepByStep": "先算 125 × 8 = 1000，再乘 7，得 7000。",
+          "dailyExample": "整理一学期的错题并说说错误原因，是有效的复习方法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=116-126",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "7000",
+          "7056",
+          "7120",
+          "6800"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u8-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个长方形长 15 厘米、宽 8 厘米，它的面积和周长分别是多少？请按“面积，周长”回答。____。",
+        "answer": "120平方厘米，46厘米",
+        "explanation": {
+          "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
+          "stepByStep": "面积 15 × 8 = 120（平方厘米），周长 (15 + 8) × 2 = 46（厘米）。",
+          "dailyExample": "整理一学期的错题并说说错误原因，是有效的复习方法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=116-126",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "acceptedAnswers": [
+          "120平方厘米，46厘米"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u8-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "图书馆有 2400 本书，其中故事书占 3/8，故事书有多少本？",
+        "answer": "900",
+        "explanation": {
+          "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
+          "stepByStep": "2400 ÷ 8 × 3 = 900（本）。",
+          "dailyExample": "整理一学期的错题并说说错误原因，是有效的复习方法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=116-126",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "600",
+          "1500",
+          "900",
+          "800"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u8-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "学校买 5 个足球，每个 68 元，付 400 元，应找回多少元？",
+        "answer": "60",
+        "explanation": {
+          "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
+          "stepByStep": "5 × 68 = 340（元），400 - 340 = 60（元）。",
+          "dailyExample": "整理一学期的错题并说说错误原因，是有效的复习方法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=116-126",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "70",
+          "60",
+          "50",
+          "40"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-upper-math-u8-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "计算 18 × 102，结果是多少？",
+        "answer": "1836",
+        "explanation": {
+          "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
+          "stepByStep": "18 × (100 + 2) = 1800 + 36 = 1836。",
+          "dailyExample": "整理一学期的错题并说说错误原因，是有效的复习方法。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书数学四年级上册.pdf#page=116-126",
+        "freePepBookId": "1221001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
+        "options": [
+          "1836",
+          "1800",
+          "1936",
+          "1824"
+        ]
       }
     ],
     "g4-lower-math-u1": [
@@ -1661,6 +2373,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 360 ÷ (12 + 6) × 4，结果是多少？",
+        "answer": "80",
+        "explanation": {
+          "keyPointHint": "混合运算先括号、再乘除、后加减，括号可以改变运算顺序。",
+          "stepByStep": "先算 12 + 6 = 18，再算 360 ÷ 18 = 20，最后 20 × 4 = 80。",
+          "dailyExample": "计算网购优惠总价时，要先算每项优惠或小计。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "10",
+          "120",
+          "60",
+          "80"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "计算 75 + 25 × 3 - 18，结果是多少，填“____”。",
+        "answer": "132",
+        "explanation": {
+          "keyPointHint": "混合运算先括号、再乘除、后加减，括号可以改变运算顺序。",
+          "stepByStep": "先算 25 × 3 = 75，再算 75 + 75 = 150，最后 150 - 18 = 132。",
+          "dailyExample": "计算网购优惠总价时，要先算每项优惠或小计。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "132"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 240 ÷ [6 × (8 - 3)]，结果是多少？",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "混合运算先括号、再乘除、后加减，括号可以改变运算顺序。",
+          "stepByStep": "先算 8 - 3 = 5，再算 6 × 5 = 30，最后 240 ÷ 30 = 8。",
+          "dailyExample": "计算网购优惠总价时，要先算每项优惠或小计。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "16",
+          "8",
+          "4",
+          "6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：计算 48 ÷ 6 × 2 时，因为乘号在后面，所以先算 6 × 2。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "混合运算先括号、再乘除、后加减，括号可以改变运算顺序。",
+          "stepByStep": "乘除是同级运算，应从左到右，先算 48 ÷ 6 = 8，再得 16。",
+          "dailyExample": "计算网购优惠总价时，要先算每项优惠或小计。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=2-12",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u2": [
@@ -1815,6 +2610,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=13-16",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "由 3 个小正方体搭成的模型，从上面看是横向一排 3 个正方形，从正面看也是 3 个，从侧面看呢？",
+        "answer": "1个正方形",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要逐层、逐行确定看到的正方形个数。",
+          "stepByStep": "三个正方体横向排成一行，侧面看时只能看到最前面一个正方形的面。",
+          "dailyExample": "用相同的小方块搭模型，可以帮助理解三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=13-16",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "3个正方形",
+          "6个正方形",
+          "1个正方形",
+          "2个正方形"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个立体图形从正面和左面看都是 2×2 的 4 个正方形，至少需要几个小正方体，填“____”。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要逐层、逐行确定看到的正方形个数。",
+          "stepByStep": "把 4 个小正方体摆成 2×2 的一层，就能同时满足正面和左面各看到 4 个正方形。",
+          "dailyExample": "用相同的小方块搭模型，可以帮助理解三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=13-16",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "观察物体时，从不同方向看到的平面图形统称为什么？",
+        "answer": "视图",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要逐层、逐行确定看到的正方形个数。",
+          "stepByStep": "从正面、侧面、上面观察得到的平面图形分别称为视图。",
+          "dailyExample": "用相同的小方块搭模型，可以帮助理解三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=13-16",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "视图",
+          "展开图",
+          "周长",
+          "体积"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：从不同方向观察同一物体，看到的形状可能不同。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要逐层、逐行确定看到的正方形个数。",
+          "stepByStep": "观察方向不同，看到的面及其组合也可能不同。",
+          "dailyExample": "用相同的小方块搭模型，可以帮助理解三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=13-16",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u3": [
@@ -2074,6 +2952,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用简便方法计算 36 × 99 + 36，结果是多少？",
+        "answer": "3600",
+        "explanation": {
+          "keyPointHint": "加法交换律、结合律和乘法交换律、结合律、分配律可以使计算简便。",
+          "stepByStep": "36 × 99 + 36 = 36 × (99 + 1) = 36 × 100 = 3600。",
+          "dailyExample": "分批发货计算总价时，凑整常常能减少计算量。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "3540",
+          "3600",
+          "3564",
+          "3599"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用简便方法计算 125 × 32 × 25，结果是多少，填“____”。",
+        "answer": "100000",
+        "explanation": {
+          "keyPointHint": "加法交换律、结合律和乘法交换律、结合律、分配律可以使计算简便。",
+          "stepByStep": "125 × 8 = 1000，32 ÷ 8 = 4，所以原式 = 1000 × 4 × 25 = 100000。",
+          "dailyExample": "分批发货计算总价时，凑整常常能减少计算量。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "100000"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用简便方法计算 476 + 298，结果是多少？",
+        "answer": "774",
+        "explanation": {
+          "keyPointHint": "加法交换律、结合律和乘法交换律、结合律、分配律可以使计算简便。",
+          "stepByStep": "476 + 298 = 476 + 300 - 2 = 774。",
+          "dailyExample": "分批发货计算总价时，凑整常常能减少计算量。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "764",
+          "784",
+          "754",
+          "774"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：25 × (40 + 4) = 25 × 40 + 25 × 4，运用了乘法分配律。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "加法交换律、结合律和乘法交换律、结合律、分配律可以使计算简便。",
+          "stepByStep": "一个数乘两个数的和，等于这个数分别乘两个加数，再相加。",
+          "dailyExample": "分批发货计算总价时，凑整常常能减少计算量。"
+        },
+        "knowledgeTag": "MA-CALC-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=17-31",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u4": [
@@ -2228,6 +3189,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=32-58",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 0.07 扩大到原数的 1000 倍，结果是多少？",
+        "answer": "70",
+        "explanation": {
+          "keyPointHint": "小数的性质是末尾添上或去掉 0，大小不变；小数点移动会改变大小。",
+          "stepByStep": "小数点向右移动三位，0.07 变成 70。",
+          "dailyExample": "商品价格写作 8.50 元或 8.5 元，数值相同但含义可能不同。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=32-58",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "70",
+          "7",
+          "0.7",
+          "700"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "把 85.6 缩小到原数的 1/100，结果是多少，填“____”。",
+        "answer": "0.856",
+        "explanation": {
+          "keyPointHint": "小数的性质是末尾添上或去掉 0，大小不变；小数点移动会改变大小。",
+          "stepByStep": "小数点向左移动两位，得 0.856。",
+          "dailyExample": "商品价格写作 8.50 元或 8.5 元，数值相同但含义可能不同。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=32-58",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "0.856"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u4-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个数的小数点向右移动一位后是 3.6，原数是多少？",
+        "answer": "0.36",
+        "explanation": {
+          "keyPointHint": "小数的性质是末尾添上或去掉 0，大小不变；小数点移动会改变大小。",
+          "stepByStep": "向右移一位扩大到 10 倍，原数 = 3.6 ÷ 10 = 0.36。",
+          "dailyExample": "商品价格写作 8.50 元或 8.5 元，数值相同但含义可能不同。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=32-58",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "3.06",
+          "0.036",
+          "0.36",
+          "36"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：0.5 和 0.50 大小相等，但 0.5 的计数单位是 0.1，0.50 的计数单位是 0.01。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "小数的性质是末尾添上或去掉 0，大小不变；小数点移动会改变大小。",
+          "stepByStep": "数的末尾添 0 不改变大小，却改变了最低数位的计数单位。",
+          "dailyExample": "商品价格写作 8.50 元或 8.5 元，数值相同但含义可能不同。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=32-58",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u5": [
@@ -2492,6 +3536,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个三角形的两个内角分别是 48° 和 67°，第三个内角是多少度？",
+        "answer": "65",
+        "explanation": {
+          "keyPointHint": "三角形任意两边之和大于第三边，内角和是 180°。",
+          "stepByStep": "180° - 48° - 67° = 65°。",
+          "dailyExample": "用三根木条围三角形时，长度必须满足三边关系。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "55",
+          "75",
+          "115",
+          "65"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "有三组小棒，长度分别为 2cm、3cm、5cm，3cm、4cm、5cm，4cm、4cm、8cm。哪一组能围成三角形，填“____”。",
+        "answer": "3cm、4cm、5cm",
+        "explanation": {
+          "keyPointHint": "三角形任意两边之和大于第三边，内角和是 180°。",
+          "stepByStep": "3 + 4 > 5，且任意两边之和都大于第三边，所以能围成三角形。",
+          "dailyExample": "用三根木条围三角形时，长度必须满足三边关系。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "3cm、4cm、5cm"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个等腰三角形顶角 40°，它的一个底角是多少度？",
+        "answer": "70",
+        "explanation": {
+          "keyPointHint": "三角形任意两边之和大于第三边，内角和是 180°。",
+          "stepByStep": "两个底角相等，各为 (180° - 40°) ÷ 2 = 70°。",
+          "dailyExample": "用三根木条围三角形时，长度必须满足三边关系。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "140",
+          "70",
+          "40",
+          "80"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：一个三角形的三个内角都小于 90°，它一定是锐角三角形。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "三角形任意两边之和大于第三边，内角和是 180°。",
+          "stepByStep": "锐角三角形的三个内角都是锐角，且和为 180°。",
+          "dailyExample": "用三根木条围三角形时，长度必须满足三边关系。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u6": [
@@ -2646,6 +3773,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=71-81",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 12.58 + 3.7，结果是多少？",
+        "answer": "16.28",
+        "explanation": {
+          "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+          "stepByStep": "把 3.7 写成 3.70，再按数位对齐相加，得 16.28。",
+          "dailyExample": "比较不同商品的单价差、计算总价时，都要准确进行小数加减。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=71-81",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "15.28",
+          "16.88",
+          "16.28",
+          "16.38"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "计算 20 - 6.45，结果是多少，填“____”。",
+        "answer": "13.55",
+        "explanation": {
+          "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+          "stepByStep": "20.00 - 6.45 = 13.55。",
+          "dailyExample": "比较不同商品的单价差、计算总价时，都要准确进行小数加减。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=71-81",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "13.55"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一桶油重 5.6 千克，用去 1.85 千克，还剩多少千克？",
+        "answer": "3.75",
+        "explanation": {
+          "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+          "stepByStep": "5.60 - 1.85 = 3.75（千克）。",
+          "dailyExample": "比较不同商品的单价差、计算总价时，都要准确进行小数加减。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=71-81",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "3.75",
+          "3.65",
+          "3.85",
+          "4.75"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u6-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小明买书花了 18.6 元，买笔花了 3.75 元，一共花了多少元？",
+        "answer": "22.35",
+        "explanation": {
+          "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+          "stepByStep": "18.60 + 3.75 = 22.35（元）。",
+          "dailyExample": "比较不同商品的单价差、计算总价时，都要准确进行小数加减。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=71-81",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "21.35",
+          "22.45",
+          "21.45",
+          "22.35"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u6-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一桶水重 8.5 千克，倒出 2.75 千克，还剩多少千克？",
+        "answer": "5.75",
+        "explanation": {
+          "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+          "stepByStep": "8.50 - 2.75 = 5.75（千克）。",
+          "dailyExample": "比较不同商品的单价差、计算总价时，都要准确进行小数加减。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=71-81",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "6.75",
+          "5.85",
+          "5.75",
+          "5.65"
+        ]
       }
     ],
     "g4-lower-math-u7": [
@@ -2800,6 +4034,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=82-89",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个长方形有几条对称轴？",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "轴对称图形沿对称轴对折后两侧能完全重合，平移不改变形状和大小。",
+          "stepByStep": "长方形有两条对称轴，分别是对边中点连线所在的直线。",
+          "dailyExample": "剪窗花、设计对称图案时，会用到轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=82-89",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "无数",
+          "2",
+          "1",
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u7-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "钟表的分针从 3 走到 6，绕中心旋转了多少度，填“____”。",
+        "answer": "90",
+        "explanation": {
+          "keyPointHint": "轴对称图形沿对称轴对折后两侧能完全重合，平移不改变形状和大小。",
+          "stepByStep": "每个大格是 30°，从 3 到 6 经过 3 个大格，3 × 30° = 90°。",
+          "dailyExample": "剪窗花、设计对称图案时，会用到轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=82-89",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "90"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u7-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把一个图形向右平移 6 格，图形的大小和形状发生变化了吗？",
+        "answer": "没有",
+        "explanation": {
+          "keyPointHint": "轴对称图形沿对称轴对折后两侧能完全重合，平移不改变形状和大小。",
+          "stepByStep": "平移只改变位置，不改变大小和形状。",
+          "dailyExample": "剪窗花、设计对称图案时，会用到轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=82-89",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "变大了",
+          "变小了",
+          "形状改变",
+          "没有"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u7-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：平移前后的图形对应点所连线段互相平行且相等。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "轴对称图形沿对称轴对折后两侧能完全重合，平移不改变形状和大小。",
+          "stepByStep": "这是平移的基本性质。",
+          "dailyExample": "剪窗花、设计对称图案时，会用到轴对称。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=82-89",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u8": [
@@ -2954,6 +4271,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=90-102",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一组数据 18、24、30、36、42 的平均数是多少？",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "平均数 = 总数 ÷ 份数，能反映一组数据的整体水平。",
+          "stepByStep": "总数为 150，150 ÷ 5 = 30。",
+          "dailyExample": "计算一周平均每天步数，可以帮助安排运动计划。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=90-102",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "30",
+          "28",
+          "32",
+          "36"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u8-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "前 3 天共读书 75 页，第 4 天读 25 页，这 4 天平均每天读多少页，填“____”。",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "平均数 = 总数 ÷ 份数，能反映一组数据的整体水平。",
+          "stepByStep": "总页数 75 + 25 = 100，100 ÷ 4 = 25（页）。",
+          "dailyExample": "计算一周平均每天步数，可以帮助安排运动计划。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=90-102",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "25"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u8-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "5 名同学平均身高 142 厘米，总身高是多少厘米？",
+        "answer": "710",
+        "explanation": {
+          "keyPointHint": "平均数 = 总数 ÷ 份数，能反映一组数据的整体水平。",
+          "stepByStep": "142 × 5 = 710（厘米）。",
+          "dailyExample": "计算一周平均每天步数，可以帮助安排运动计划。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=90-102",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "720",
+          "850",
+          "710",
+          "700"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u8-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：平均数一定等于这组数据中的某一个数。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "平均数 = 总数 ÷ 份数，能反映一组数据的整体水平。",
+          "stepByStep": "例如 1、2、6 的平均数是 3，3 不在原数据中。",
+          "dailyExample": "计算一周平均每天步数，可以帮助安排运动计划。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=90-102",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g4-lower-math-u9": [
@@ -3108,6 +4508,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=103-107",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u9-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "鸡兔同笼共有 15 个头、42 条腿，鸡有多少只？",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法或方程，求出一种数量后要检验另一种。",
+          "stepByStep": "假设全是鸡有 30 条腿，多 12 条；每只兔多 2 条腿，兔 6 只，鸡 15 - 6 = 9 只。",
+          "dailyExample": "用假设法估算不同座位数的车辆组合，能练习建模。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=103-107",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "6",
+          "8",
+          "12",
+          "9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u9-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "鸡兔同笼共有 12 个头、40 条腿，兔有多少只，填“____”。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法或方程，求出一种数量后要检验另一种。",
+          "stepByStep": "假设全是鸡有 24 条腿，多 16 条，每只兔多 2 条腿，所以兔 8 只。",
+          "dailyExample": "用假设法估算不同座位数的车辆组合，能练习建模。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=103-107",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "acceptedAnswers": [
+          "8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u9-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一次测验共 10 题，答对得 6 分，答错扣 2 分，总分为 28 分，答对几题？",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法或方程，求出一种数量后要检验另一种。",
+          "stepByStep": "设答对 x 题，6x - 2(10 - x) = 28，解得 x = 6。",
+          "dailyExample": "用假设法估算不同座位数的车辆组合，能练习建模。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=103-107",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "8",
+          "6",
+          "4",
+          "7"
+        ]
+      },
+      {
+        "id": "original-batch-math-g4-lower-math-u9-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：鸡兔同笼假设全是兔时，实际腿数比假设腿数少，说明要把部分兔换成鸡。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "鸡兔同笼可用假设法或方程，求出一种数量后要检验另一种。",
+          "stepByStep": "每只鸡比兔少 2 条腿，换回来后腿数减少。",
+          "dailyExample": "用假设法估算不同座位数的车辆组合，能练习建模。"
+        },
+        "knowledgeTag": "MA-CALC-MULT-DIV",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=103-107",
+        "freePepBookId": "1221001402131",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

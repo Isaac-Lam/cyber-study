@@ -220,6 +220,112 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=2-13",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "能帮妈妈摆餐具，应说 “I can ____ the table.”",
+        "answer": "D. set",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。情态动词 can 后接动词原形，用来表达家务能力。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“set”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和家人分工做家务，用英语说明自己会做什么。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. sets",
+          "B. setting",
+          "C. to set",
+          "D. set"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u1-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "表达“我会做饭”，哪句正确？",
+        "answer": "B. I can cook dinner.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。情态动词 can 后接动词原形，用来表达家务能力。",
+          "stepByStep": "can 是情态动词，后面必须接动词原形 cook，不能加-s、-ing 或 to。",
+          "dailyExample": "和家人分工做家务，用英语说明自己会做什么。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. I can cooks dinner.",
+          "B. I can cook dinner.",
+          "C. I can cooking dinner.",
+          "D. I can to cook dinner."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u1-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：My sister can ____（洗衣服）the clothes.",
+        "answer": "wash",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。情态动词 can 后接动词原形，用来表达家务能力。",
+          "stepByStep": "can 后用动词原形；“洗衣服”是 wash the clothes。",
+          "dailyExample": "和家人分工做家务，用英语说明自己会做什么。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "wash"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Can you sweep the floor?” 可以用 “Yes, I can.” 回答。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。情态动词 can 后接动词原形，用来表达家务能力。",
+          "stepByStep": "Can you...? 提问能力，肯定回答用 Yes, I can，情态动词保持一致。",
+          "dailyExample": "和家人分工做家务，用英语说明自己会做什么。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u1-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Tom 能帮忙做什么？",
+        "answer": "C. Water the flowers.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。情态动词 can 后接动词原形，用来表达家务能力。",
+          "stepByStep": "Tom 明确说 I can water the flowers，即浇花。",
+          "dailyExample": "和家人分工做家务，用英语说明自己会做什么。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "listeningText": "Mum: Can you help me, Tom?\nTom: Sure. I can water the flowers.\nMum: Thank you.",
+        "options": [
+          "A. Clean the window.",
+          "B. Wash the car.",
+          "C. Water the flowers.",
+          "D. Cook dinner."
+        ]
       }
     ],
     "g4-upper-english-u2": [
@@ -453,6 +559,134 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "朋友总是愿意帮助别人，可以说他/她很 ____。",
+        "answer": "A. helpful",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。描述朋友时，要把外貌、性格与具体行为联系起来。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“helpful”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察班级朋友的特点，用友善的话描述他们。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. helpful",
+          "B. shy",
+          "C. quiet",
+          "D. strict"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述朋友时，哪句正确？",
+        "answer": "D. He is tall and friendly.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。描述朋友时，要把外貌、性格与具体行为联系起来。",
+          "stepByStep": "主语 He 后用 is；friendly 是形容词，不需要加-s。",
+          "dailyExample": "观察班级朋友的特点，用友善的话描述他们。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. He tall and friendly.",
+          "B. He are tall and friendly.",
+          "C. He is tall and friendlys.",
+          "D. He is tall and friendly."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：My friend is very ____（文静的）.",
+        "answer": "quiet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。描述朋友时，要把外貌、性格与具体行为联系起来。",
+          "stepByStep": "“文静的”是 quiet；quite 意为“相当”，quietly 是副词。",
+          "dailyExample": "观察班级朋友的特点，用友善的话描述他们。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "quiet"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“She has glasses and short hair.” 是在描述性格。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。描述朋友时，要把外貌、性格与具体行为联系起来。",
+          "stepByStep": "glasses 和 short hair 都是外貌特征，不是性格特征。",
+          "dailyExample": "观察班级朋友的特点，用友善的话描述他们。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u2-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Anna 的核心特点是什么？",
+        "answer": "D. Friendly and kind.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。描述朋友时，要把外貌、性格与具体行为联系起来。",
+          "stepByStep": "录音提到 friendly、shares her books 和 kind of her，说明她友善且善良。",
+          "dailyExample": "观察班级朋友的特点，用友善的话描述他们。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "listeningText": "Lucy: Who is your best friend?\nMark: Anna. She is friendly and always shares her books.\nLucy: That is kind of her.",
+        "options": [
+          "A. Lazy and careless.",
+          "B. Strict and quiet.",
+          "C. Funny but rude.",
+          "D. Friendly and kind."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u2-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "朋友比赛失败后仍练习，你想夸他“不放弃”，应选哪句？",
+        "answer": "B. He never gives up.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。描述朋友时，要把外貌、性格与具体行为联系起来。",
+          "stepByStep": "主语 He 后用 gives；give up 是“放弃”的固定短语，up 是副词，代词 it 不能插入。",
+          "dailyExample": "观察班级朋友的特点，用友善的话描述他们。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. He never gives up it.",
+          "B. He never gives up.",
+          "C. He never gives in up.",
+          "D. He never give up."
+        ]
       }
     ],
     "g4-upper-english-u3": [
@@ -685,6 +919,112 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=26-37",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "社区里可以借书的地方是 ____。",
+        "answer": "C. library",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。There be 句型遵循就近原则，社区场所词汇要准确。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“library”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察自己居住的小区，用英语介绍配套设施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. hospital",
+          "B. museum",
+          "C. library",
+          "D. cinema"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述社区时，哪句正确？",
+        "answer": "C. There is a park near my home.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。There be 句型遵循就近原则，社区场所词汇要准确。",
+          "stepByStep": "a park 是单数，There be 用 is；一般陈述句用句号。",
+          "dailyExample": "观察自己居住的小区，用英语介绍配套设施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. There a park near my home.",
+          "B. There is a park near my home?",
+          "C. There is a park near my home.",
+          "D. There are a park near my home."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u3-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：There ____ two shops on this street.",
+        "answer": "are",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。There be 句型遵循就近原则，社区场所词汇要准确。",
+          "stepByStep": "two shops 是复数，There be 句型用 are。",
+          "dailyExample": "观察自己居住的小区，用英语介绍配套设施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "are"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“There is a bank next to the post office.” 说明银行在邮局旁边。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。There be 句型遵循就近原则，社区场所词汇要准确。",
+          "stepByStep": "next to 表示紧邻，句中的银行和邮局位置关系描述正确。",
+          "dailyExample": "观察自己居住的小区，用英语介绍配套设施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u3-q005",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：图书馆在哪里？",
+        "answer": "D. Next to the school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。There be 句型遵循就近原则，社区场所词汇要准确。",
+          "stepByStep": "录音第一句直接说 library next to the school。",
+          "dailyExample": "观察自己居住的小区，用英语介绍配套设施。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "listeningText": "Guide: Welcome to our neighbourhood. There is a library next to the school.\nTourist: Is there a supermarket nearby?\nGuide: Yes, it is behind the library.",
+        "options": [
+          "A. In front of the park.",
+          "B. Next to the museum.",
+          "C. Behind the supermarket.",
+          "D. Next to the school."
+        ]
       }
     ],
     "g4-upper-english-u4": [
@@ -858,6 +1198,125 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "看到有人正在扫街道，应说 “They are ____ the street.”",
+        "answer": "A. sweeping",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时表示此时此刻正在发生的动作。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“sweeping”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参加社区服务时，用英语描述大家正在做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. sweeping",
+          "B. sweeps",
+          "C. swept",
+          "D. sweep"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述正在进行的动作，哪句正确？",
+        "answer": "B. She is reading a book now.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时表示此时此刻正在发生的动作。",
+          "stepByStep": "now 提示现在进行时，结构为 be + doing；主语 She 用 is。",
+          "dailyExample": "参加社区服务时，用英语描述大家正在做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. She is read a book now.",
+          "B. She is reading a book now.",
+          "C. She reads a book now.",
+          "D. She are reading a book now."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Look! The students ____ (clean) the park.",
+        "answer": "are cleaning",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时表示此时此刻正在发生的动作。",
+          "stepByStep": "Look! 提示动作正在发生；students 是复数，所以填 are cleaning。",
+          "dailyExample": "参加社区服务时，用英语描述大家正在做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "are cleaning"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u4-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“He is watering the plants.” 描述的是过去经常发生的动作。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时表示此时此刻正在发生的动作。",
+          "stepByStep": "is watering 是现在进行时，描述此刻正在发生的动作，不是过去习惯。",
+          "dailyExample": "参加社区服务时，用英语描述大家正在做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：描述你或家人此刻正在做的一件事。",
+        "answer": "My father is cooking in the kitchen now.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时表示此时此刻正在发生的动作。",
+          "stepByStep": "现在进行时用 is/am/are + 动词-ing，now 是常见时间标志。",
+          "dailyExample": "参加社区服务时，用英语描述大家正在做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "speakingTarget": "My father is cooking in the kitchen now."
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u4-q006",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "用括号内动词的正确形式填空：Listen! The birds ____ (sing) in the tree.",
+        "answer": "are singing",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时表示此时此刻正在发生的动作。",
+          "stepByStep": "Listen! 提示正在发生，birds 是复数，因此用 are singing。",
+          "dailyExample": "参加社区服务时，用英语描述大家正在做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "are singing"
+        ]
       }
     ],
     "g4-upper-english-u5": [
@@ -1031,6 +1490,106 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=50-61",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "外面正在下雨，应该说 “It is ____”.",
+        "answer": "A. rainy",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。天气问答要区分温度、天气状况和穿衣建议。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“rainy”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "查看天气预报后，用英语和家人讨论出行。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. rainy",
+          "B. windy",
+          "C. cloudy",
+          "D. sunny"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问天气，哪句正确？",
+        "answer": "C. What is the weather like today?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。天气问答要区分温度、天气状况和穿衣建议。",
+          "stepByStep": "询问天气常用 What is the weather like...?，注意疑问句语序。",
+          "dailyExample": "查看天气预报后，用英语和家人讨论出行。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. What the weather is like?",
+          "B. How is the weather like?",
+          "C. What is the weather like today?",
+          "D. What is the weather today like is?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全疑问词：____ is the weather like in Beijing?",
+        "answer": "What",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。天气问答要区分温度、天气状况和穿衣建议。",
+          "stepByStep": "What is the weather like...? 是询问天气状况的固定句型。",
+          "dailyExample": "查看天气预报后，用英语和家人讨论出行。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "What"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“It is sunny today.” 表示今天晴朗。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。天气问答要区分温度、天气状况和穿衣建议。",
+          "stepByStep": "sunny 是晴朗的，该句与中文含义一致。",
+          "dailyExample": "查看天气预报后，用英语和家人讨论出行。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：根据天气给家人一条出行建议。",
+        "answer": "It is windy today. You should wear a coat.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。天气问答要区分温度、天气状况和穿衣建议。",
+          "stepByStep": "先用天气形容词描述状况，再用 should + 动词原形给出建议。",
+          "dailyExample": "查看天气预报后，用英语和家人讨论出行。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "speakingTarget": "It is windy today. You should wear a coat."
       }
     ],
     "g4-upper-english-u6": [
@@ -1204,6 +1763,106 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=62-75",
         "freePepBookId": "1212001401255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/"
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "天气炎热、可以游泳的季节是 ____。",
+        "answer": "D. summer",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。季节词汇要与天气、活动和衣物搭配。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“summer”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "根据四季变化整理衣物并安排活动。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. spring",
+          "B. winter",
+          "C. autumn",
+          "D. summer"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述季节时，哪句正确？",
+        "answer": "B. It is cool in autumn.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。季节词汇要与天气、活动和衣物搭配。",
+          "stepByStep": "autumn 前用 in；主语 It 后用 is，形容词放在 be 动词后。",
+          "dailyExample": "根据四季变化整理衣物并安排活动。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "A. It are cool in autumn.",
+          "B. It is cool in autumn.",
+          "C. It is cool in autumn?",
+          "D. It cool is in autumn."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u6-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全季节词：We wear warm clothes in ____（冬天）.",
+        "answer": "winter",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。季节词汇要与天气、活动和衣物搭配。",
+          "stepByStep": "“冬天”是 winter；注意拼写 w-i-n-t-e-r。",
+          "dailyExample": "根据四季变化整理衣物并安排活动。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "acceptedAnswers": [
+          "winter"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“We often fly kites in spring.” 是不合理的季节活动搭配。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。季节词汇要与天气、活动和衣物搭配。",
+          "stepByStep": "春天气候温和，适合放风筝，因此该搭配合理。",
+          "dailyExample": "根据四季变化整理衣物并安排活动。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-upper-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：说出你最喜欢的季节，并给出两个相关活动。",
+        "answer": "I like spring because it is warm. We can plant trees and fly kites.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。季节词汇要与天气、活动和衣物搭配。",
+          "stepByStep": "用 because 说明原因，再列两个与季节相符的活动。",
+          "dailyExample": "根据四季变化整理衣物并安排活动。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书英语（PEP）（三年级起点）四年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001401255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001401255/",
+        "speakingTarget": "I like spring because it is warm. We can plant trees and fly kites."
       }
     ],
     "g4-lower-english-u1": [
@@ -1377,6 +2036,132 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "图书馆里应保持安静，规则可写 “Keep ____ in the library.”",
+        "answer": "C. quiet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。班级规则常用情态动词和祈使句表达。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“quiet”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和同学一起制定班级公约，用英语说明规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. quite",
+          "B. quietly",
+          "C. quiet",
+          "D. quiteness"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达规则时，哪句正确？",
+        "answer": "C. We must listen to the teacher.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。班级规则常用情态动词和祈使句表达。",
+          "stepByStep": "must 后接动词原形 listen；listen to 是固定搭配。",
+          "dailyExample": "和同学一起制定班级公约，用英语说明规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. We must listening to the teacher.",
+          "B. We must to listen to the teacher.",
+          "C. We must listen to the teacher.",
+          "D. We must listens to the teacher."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全规则：Don’t ____（跑）in the classroom.",
+        "answer": "run",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。班级规则常用情态动词和祈使句表达。",
+          "stepByStep": "Don’t 后接动词原形，因此填 run。",
+          "dailyExample": "和同学一起制定班级公约，用英语说明规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "acceptedAnswers": [
+          "run"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u1-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：走廊里的规则是什么？",
+        "answer": "D. Do not run.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。班级规则常用情态动词和祈使句表达。",
+          "stepByStep": "录音明确说 No running in the hallway，即不要在走廊跑。",
+          "dailyExample": "和同学一起制定班级公约，用英语说明规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Teacher: Remember our class rules. No running in the hallway.\nStudent: So we should walk there?\nTeacher: Yes, keep to the right.",
+        "options": [
+          "A. Eat in class.",
+          "B. Play football.",
+          "C. Talk loudly.",
+          "D. Do not run."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u1-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：给新同学介绍两条班级规则。",
+        "answer": "Listen carefully in class and keep the classroom clean.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。班级规则常用情态动词和祈使句表达。",
+          "stepByStep": "用动词原形开头表达规则，and 连接两个并列要求。",
+          "dailyExample": "和同学一起制定班级公约，用英语说明规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "Listen carefully in class and keep the classroom clean."
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u1-q006",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听新录音选择答案：新同学可以做什么？",
+        "answer": "A. Drink water.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。班级规则常用情态动词和祈使句表达。",
+          "stepByStep": "Monitor 回答 Yes，说明可以喝水，但要保持桌面清洁。",
+          "dailyExample": "和同学一起制定班级公约，用英语说明规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Monitor: Please do not eat in the classroom.\nNew student: Can I drink water?\nMonitor: Yes, but please keep the desk clean.",
+        "options": [
+          "A. Drink water.",
+          "B. Eat an apple.",
+          "C. Run in the classroom.",
+          "D. Play cards."
+        ]
       }
     ],
     "g4-lower-english-u2": [
@@ -1550,6 +2335,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=14-25",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "睡觉前应关灯，可写 “____ the light before bed.”",
+        "answer": "C. Turn off",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。家庭规则要结合频率、家务和礼貌表达。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“Turn off”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和家人讨论家务分工与居家规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. Turn on",
+          "B. Turn up",
+          "C. Turn off",
+          "D. Turn down"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "表达家庭规则时，哪句正确？",
+        "answer": "B. You must keep your room tidy.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。家庭规则要结合频率、家务和礼貌表达。",
+          "stepByStep": "must 后接动词原形 keep；keep + 宾语 + 形容词表示保持某状态。",
+          "dailyExample": "和家人讨论家务分工与居家规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. You must to keep your room tidy.",
+          "B. You must keep your room tidy.",
+          "C. You must keeps your room tidy.",
+          "D. You must keeping your room tidy."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Please ____（整理）your bed after you get up.",
+        "answer": "make",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。家庭规则要结合频率、家务和礼貌表达。",
+          "stepByStep": "“整理床铺”是 make the bed；Please 后接动词原形。",
+          "dailyExample": "和家人讨论家务分工与居家规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "acceptedAnswers": [
+          "make"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u2-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 晚饭前应该做什么？",
+        "answer": "C. Wash her hands and help set the table.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。家庭规则要结合频率、家务和礼貌表达。",
+          "stepByStep": "录音中 May 列出 wash my hands 和 help Mum set the table 两件事。",
+          "dailyExample": "和家人讨论家务分工与居家规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Dad: What should you do before dinner?\nMay: Wash my hands and help Mum set the table.\nDad: Exactly.",
+        "options": [
+          "A. Play outside.",
+          "B. Watch TV and sleep.",
+          "C. Wash her hands and help set the table.",
+          "D. Clean the car only."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u2-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语说明你家的一条家务规则。",
+        "answer": "Everyone should put away their things after using them.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。家庭规则要结合频率、家务和礼貌表达。",
+          "stepByStep": "should 后接动词原形 put，after using them 说明规则发生的时间。",
+          "dailyExample": "和家人讨论家务分工与居家规则。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "Everyone should put away their things after using them."
       }
     ],
     "g4-lower-english-u3": [
@@ -1744,6 +2632,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "早上七点吃早餐，应说 “I have breakfast at ____.”",
+        "answer": "B. seven",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息要掌握时间表达和一般现在时。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“seven”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "规划自己的上学日作息，并用英语说明。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. nine",
+          "B. seven",
+          "C. eight",
+          "D. six"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述日常作息，哪句正确？",
+        "answer": "A. I get up at six thirty.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息要掌握时间表达和一般现在时。",
+          "stepByStep": "日常习惯用一般现在时，主语 I 后 get 不变；at 后接具体时间。",
+          "dailyExample": "规划自己的上学日作息，并用英语说明。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. I get up at six thirty.",
+          "B. I gets up at six thirty.",
+          "C. I get up at six thirty?",
+          "D. I getting up at six thirty."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u3-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全时间表达：half past six = ____.",
+        "answer": "six thirty",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息要掌握时间表达和一般现在时。",
+          "stepByStep": "half past six 是六点半，也可说 six thirty。",
+          "dailyExample": "规划自己的上学日作息，并用英语说明。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "acceptedAnswers": [
+          "six thirty"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u3-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Lily 周一几点上英语课？",
+        "answer": "D. At ten.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息要掌握时间表达和一般现在时。",
+          "stepByStep": "录音中 Lily 先说 On Mondays at ten o’clock，因此周一十点上课。",
+          "dailyExample": "规划自己的上学日作息，并用英语说明。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Tom: When do you have English class?\nLily: On Mondays at ten o’clock.\nTom: And on Wednesdays?\nLily: At two in the afternoon.",
+        "options": [
+          "A. At two.",
+          "B. At nine.",
+          "C. At seven.",
+          "D. At ten."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u3-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍你从起床到上学的时间安排。",
+        "answer": "I get up at six thirty and go to school at seven.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。日常作息要掌握时间表达和一般现在时。",
+          "stepByStep": "一般现在时描述作息，and 连接两个动作，时间前用 at。",
+          "dailyExample": "规划自己的上学日作息，并用英语说明。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "I get up at six thirty and go to school at seven."
       }
     ],
     "g4-lower-english-u4": [
@@ -2001,6 +2992,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想问铅笔多少钱，应说 “How ____ is this pencil?”",
+        "answer": "A. much",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。购物问答要能询问价格、数量和表达选择。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“much”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "在模拟商店中购买学习用品并完成对话。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. much",
+          "B. old",
+          "C. long",
+          "D. many"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "购物时，哪句表达正确？",
+        "answer": "A. May I have two pencils, please?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。购物问答要能询问价格、数量和表达选择。",
+          "stepByStep": "May I have...? 中 have 用原形；two 后接复数 pencils。",
+          "dailyExample": "在模拟商店中购买学习用品并完成对话。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. May I have two pencils, please?",
+          "B. May I having two pencils, please?",
+          "C. May I has two pencils, please?",
+          "D. May I have two pencil, please?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全购物用语：Here ____ the money.",
+        "answer": "is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。购物问答要能询问价格、数量和表达选择。",
+          "stepByStep": "money 是不可数名词，Here be 结构中用 is。",
+          "dailyExample": "在模拟商店中购买学习用品并完成对话。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "acceptedAnswers": [
+          "is"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u4-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：男孩买的是什么？",
+        "answer": "C. A blue bag.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。购物问答要能询问价格、数量和表达选择。",
+          "stepByStep": "男孩询问 this blue bag，并决定 I will take it，说明他要买蓝色书包。",
+          "dailyExample": "在模拟商店中购买学习用品并完成对话。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Shop assistant: Can I help you?\nBoy: Yes. How much is this blue bag?\nAssistant: It is forty-five yuan.\nBoy: I will take it.",
+        "options": [
+          "A. A blue pen.",
+          "B. A black bag.",
+          "C. A blue bag.",
+          "D. A pair of shoes."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：在模拟商店里询问一件物品的价格并表示购买。",
+        "answer": "How much is this notebook? I will take it.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。购物问答要能询问价格、数量和表达选择。",
+          "stepByStep": "How much 询问价格，I will take it 是购买时的自然表达。",
+          "dailyExample": "在模拟商店中购买学习用品并完成对话。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "How much is this notebook? I will take it."
       }
     ],
     "g4-lower-english-u5": [
@@ -2174,6 +3268,126 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "农场里产奶的动物是 ____。",
+        "answer": "A. cow",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动植物词汇要能区分单复数和典型特征。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“cow”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参观农场时，用英语记录看到的动物和植物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. cow",
+          "B. hen",
+          "C. horse",
+          "D. sheep"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述农场动物时，哪句正确？",
+        "answer": "C. There are some sheep on the farm.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动植物词汇要能区分单复数和典型特征。",
+          "stepByStep": "sheep 的单复数同形，复数前用 There are，不能写 sheeps。",
+          "dailyExample": "参观农场时，用英语记录看到的动物和植物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. There some sheep on the farm.",
+          "B. There are some sheeps on the farm.",
+          "C. There are some sheep on the farm.",
+          "D. There is some sheep on the farm."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u5-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：A ____ lays eggs.（母鸡）",
+        "answer": "hen",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动植物词汇要能区分单复数和典型特征。",
+          "stepByStep": "会下蛋的家禽是母鸡 hen；cock 是公鸡。",
+          "dailyExample": "参观农场时，用英语记录看到的动物和植物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "acceptedAnswers": [
+          "hen"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u5-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：山羊在哪里？",
+        "answer": "D. In the field.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动植物词汇要能区分单复数和典型特征。",
+          "stepByStep": "Farmer 说 goats 在 in the field，即田地里。",
+          "dailyExample": "参观农场时，用英语记录看到的动物和植物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Farmer: Welcome! The hens are behind the barn.\nVisitor: Can we feed the goats too?\nFarmer: Yes. They are in the field.",
+        "options": [
+          "A. On the roof.",
+          "B. Behind the barn.",
+          "C. In the river.",
+          "D. In the field."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍农场上的两种动物和一种作物。",
+        "answer": "There are cows and sheep on the farm. Farmers grow corn here.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动植物词汇要能区分单复数和典型特征。",
+          "stepByStep": "There are 后接复数动物，grow 表示种植，corn 是作物。",
+          "dailyExample": "参观农场时，用英语记录看到的动物和植物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "There are cows and sheep on the farm. Farmers grow corn here."
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u5-q006",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语迁移任务：你刚参观完农场，向同学描述你看到的动物和作物，至少说两句。",
+        "answer": "I saw cows, sheep and hens on the farm. The farmers grew corn and vegetables.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。农场动植物词汇要能区分单复数和典型特征。",
+          "stepByStep": "用一般过去时描述参观经历，saw 是 see 的过去式，grew 是 grow 的过去式。",
+          "dailyExample": "参观农场时，用英语记录看到的动物和植物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "I saw cows, sheep and hens on the farm. The farmers grew corn and vegetables."
       }
     ],
     "g4-lower-english-u6": [
@@ -2347,6 +3561,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=62-75",
         "freePepBookId": "1212001402255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/"
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "米饭来自农田里的 ____。",
+        "answer": "B. rice",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。餐桌礼仪与食物来源要结合文化情境理解。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“rice”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和家人准备一顿饭，讨论食物从哪里来。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. milk",
+          "B. rice",
+          "C. meat",
+          "D. eggs"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达食物来源时，哪句正确？",
+        "answer": "D. Milk comes from cows.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。餐桌礼仪与食物来源要结合文化情境理解。",
+          "stepByStep": "主语 Milk 是不可数名词，动词 come 加-s；from 表示来源。",
+          "dailyExample": "和家人准备一顿饭，讨论食物从哪里来。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "options": [
+          "A. Milk comes form cows.",
+          "B. Milk come from cows.",
+          "C. Milk comes from cow.",
+          "D. Milk comes from cows."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u6-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：We get wool from ____.",
+        "answer": "sheep",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。餐桌礼仪与食物来源要结合文化情境理解。",
+          "stepByStep": "羊提供羊毛 wool；hen 是母鸡，cow 提供牛奶，horse 不是主要羊毛来源。",
+          "dailyExample": "和家人准备一顿饭，讨论食物从哪里来。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "acceptedAnswers": [
+          "sheep"
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u6-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：客人入席前被提醒做什么？",
+        "answer": "C. Wash their hands.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。餐桌礼仪与食物来源要结合文化情境理解。",
+          "stepByStep": "Host 第一句提醒 wash your hands and sit down。",
+          "dailyExample": "和家人准备一顿饭，讨论食物从哪里来。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "listeningText": "Host: Dinner is ready. Please wash your hands and sit down.\nGuest: Thank you. The soup smells delicious.\nHost: Help yourself to some vegetables.",
+        "options": [
+          "A. Water the plants.",
+          "B. Clean the windows.",
+          "C. Wash their hands.",
+          "D. Wash the dishes."
+        ]
+      },
+      {
+        "id": "original-batch-english-g4-lower-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：用英语说明一条餐桌礼仪和一种食物的来源。",
+        "answer": "We should wait for everyone before dinner. Milk comes from cows.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。餐桌礼仪与食物来源要结合文化情境理解。",
+          "stepByStep": "第一句用 should 表达礼仪，第二句说明食物来源，注意 comes 的三单形式。",
+          "dailyExample": "和家人准备一顿饭，讨论食物从哪里来。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 英语 （PEP）（三年级起点）四年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001402255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001402255/",
+        "speakingTarget": "We should wait for everyone before dinner. Milk comes from cows."
       }
     ]
   }

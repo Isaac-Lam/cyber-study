@@ -62,6 +62,172 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q001",
+        "type": "fill",
+        "stem": "参观革命纪念馆，要珍惜今天来之不易的____生活。",
+        "answer": "幸福",
+        "acceptedAnswers": [
+          "幸福"
+        ],
+        "explanation": {
+          "keyPointHint": "革命文物承载着奋斗历史。",
+          "stepByStep": "了解先辈的艰苦斗争，能理解幸福生活的来之不易。",
+          "dailyExample": "参观烈士陵园时肃立默哀。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q002",
+        "type": "single",
+        "stem": "听到红军战士翻雪山、过草地的故事，你体会到？",
+        "options": [
+          "他们具有坚定信念和顽强意志",
+          "他们只是为了得到奖励",
+          "困难越大越应该放弃",
+          "只有战争年代才需要勇敢"
+        ],
+        "answer": "他们具有坚定信念和顽强意志",
+        "explanation": {
+          "keyPointHint": "革命精神包括信念、意志和奉献。",
+          "stepByStep": "在极端困难中坚持理想，体现了强大的精神力量。",
+          "dailyExample": "学习遇到困难时，提醒自己先完成一个小目标。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q003",
+        "type": "fill",
+        "stem": "中国共产党在革命斗争中始终为人民谋幸福，体现了鲜明的____宗旨。",
+        "answer": "全心全意为人民服务",
+        "acceptedAnswers": [
+          "全心全意为人民服务",
+          "为人民服务"
+        ],
+        "explanation": {
+          "keyPointHint": "党的根本宗旨是全心全意为人民服务。",
+          "stepByStep": "从革命年代的奋斗到今天的建设，都回应人民需要。",
+          "dailyExample": "社区干部为老人上门服务，就是在践行为民理念。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q004",
+        "type": "fill",
+        "stem": "革命先辈的奋斗为我们创造了今天的____生活。",
+        "answer": "幸福",
+        "acceptedAnswers": [
+          "幸福"
+        ],
+        "explanation": {
+          "keyPointHint": "历史与今天紧密相连。",
+          "stepByStep": "今天的和平与发展建立在先辈奋斗的基础上。",
+          "dailyExample": "珍惜粮食、认真学习，是铭记历史的一种方式。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q005",
+        "type": "single",
+        "stem": "学校组织祭扫烈士墓，哪种行为最合宜？",
+        "options": [
+          "在墓旁追逐打闹",
+          "献上小白花并认真听讲解",
+          "攀爬纪念碑拍照",
+          "嘲笑讲解员"
+        ],
+        "answer": "献上小白花并认真听讲解",
+        "explanation": {
+          "keyPointHint": "缅怀先烈需要庄重真诚。",
+          "stepByStep": "遵守场所秩序、尊重纪念设施，表达敬意。",
+          "dailyExample": "参加默哀仪式时保持安静、站姿端正。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q006",
+        "type": "single",
+        "stem": "有同学说“历史太久远，不用学”，你会回应？",
+        "options": [
+          "历史能帮助我们理解今天",
+          "你说得对，完全不用学",
+          "只有成绩差的人才学历史",
+          "历史只是背年份"
+        ],
+        "answer": "历史能帮助我们理解今天",
+        "explanation": {
+          "keyPointHint": "学习历史有助于认识来路。",
+          "stepByStep": "了解先辈选择与奋斗，能增强珍惜当下、开创未来的意识。",
+          "dailyExample": "听爷爷讲年轻时的工作变化，理解社会发展。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q007",
+        "type": "boolean",
+        "stem": "我们可以用讲革命故事的方式，把先辈的精神讲给同学听。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "传承红色基因需要真实了解。",
+          "stepByStep": "在尊重史实的基础上讲述，能激励自己成长。",
+          "dailyExample": "阅读一本少年英雄故事后，在班会上分享感悟。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u1-q008",
+        "type": "single",
+        "stem": "看到纪念馆里“禁止闪光灯”的标识，参观者应该？",
+        "options": [
+          "打开闪光灯拍清楚",
+          "关闭闪光灯并遵守规定",
+          "翻越护栏拍",
+          "把标识摘掉"
+        ],
+        "answer": "关闭闪光灯并遵守规定",
+        "explanation": {
+          "keyPointHint": "文物保护有专门要求。",
+          "stepByStep": "关闭闪光灯可以减少光对脆弱文物的损害。",
+          "dailyExample": "在博物馆拍摄展品前，先看是否可以拍照。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=2-25",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
       }
     ],
     "g5-upper-morality-u2": [
@@ -122,6 +288,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q001",
+        "type": "fill",
+        "stem": "社会主义建设需要艰苦____的精神。",
+        "answer": "创业",
+        "acceptedAnswers": [
+          "创业"
+        ],
+        "explanation": {
+          "keyPointHint": "社会主义建设需要创业精神。",
+          "stepByStep": "面对困难迎难而上，是建设新国家的重要力量。",
+          "dailyExample": "班级布置展台时一起想办法利用现有材料。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q002",
+        "type": "single",
+        "stem": "参观工业博物馆，看到老机床和新设备，可以认识到？",
+        "options": [
+          "技术进步与劳动创造有关",
+          "机器会自己出现",
+          "工人不需要学习",
+          "只有昂贵设备才有用"
+        ],
+        "answer": "技术进步与劳动创造有关",
+        "explanation": {
+          "keyPointHint": "社会主义建设成就是劳动和智慧的结晶。",
+          "stepByStep": "比较设备变化，能理解科技与生产的联系。",
+          "dailyExample": "观察家里不同年代的劳动工具，听长辈讲使用变化。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q003",
+        "type": "fill",
+        "stem": "人民当家作主，意味着国家的一切权力属于____。",
+        "answer": "人民",
+        "acceptedAnswers": [
+          "人民",
+          "人民群众"
+        ],
+        "explanation": {
+          "keyPointHint": "我国国家性质的核心是人民当家作主。",
+          "stepByStep": "人民通过法定途径参与国家和社会事务。",
+          "dailyExample": "参加社区议事，为公共空间改造提出建议。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q004",
+        "type": "boolean",
+        "stem": "社会主义建设与普通人的日常劳动无关。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "社会建设依靠各行各业劳动。",
+          "stepByStep": "粮食、交通、教育等都与每个人的工作相关。",
+          "dailyExample": "感谢为自己提供服务的劳动者。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q005",
+        "type": "single",
+        "stem": "在“我为社区建言”活动中，合理建议应？",
+        "options": [
+          "只说别人都不对",
+          "基于观察，提出具体可行的办法",
+          "在公共设施上涂鸦",
+          "辱骂不同意见的人"
+        ],
+        "answer": "基于观察，提出具体可行的办法",
+        "explanation": {
+          "keyPointHint": "参与公共事务要理性负责。",
+          "stepByStep": "观察问题并给出可行方案，才能推动改进。",
+          "dailyExample": "发现楼道照明不足，建议社区增加感应灯。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q006",
+        "type": "single",
+        "stem": "看到老照片里人们凭票购物，再看今天丰富的商品，可以体会到？",
+        "options": [
+          "国家发展带来了生活改善",
+          "票证越多越好",
+          "现在不需要劳动",
+          "商品丰富会浪费资源"
+        ],
+        "answer": "国家发展带来了生活改善",
+        "explanation": {
+          "keyPointHint": "经济发展改变日常生活。",
+          "stepByStep": "物质供应的改善是生产力发展和劳动积累的结果。",
+          "dailyExample": "和家人比较过去与现在的购物方式。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u2-q007",
+        "type": "boolean",
+        "stem": "珍惜今天的生活，就要继续勤奋学习、尊重劳动。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "历史教育最终要落实到当下行动。",
+          "stepByStep": "把感恩转化为学习和劳动，才能创造更好未来。",
+          "dailyExample": "认真完成值日，不浪费粮食。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=26-49",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
       }
     ],
     "g5-upper-morality-u3": [
@@ -182,6 +493,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q001",
+        "type": "fill",
+        "stem": "改革开放改善了人民____。",
+        "answer": "生活",
+        "acceptedAnswers": [
+          "生活"
+        ],
+        "explanation": {
+          "keyPointHint": "改革开放深刻影响社会生活。",
+          "stepByStep": "生产发展和收入提高丰富了人们的选择。",
+          "dailyExample": "采访家人记录交通工具的变化。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q002",
+        "type": "single",
+        "stem": "看到我国高铁技术不断进步，正确的态度是？",
+        "options": [
+          "与普通人无关",
+          "自豪，也要看到科研和劳动者的努力",
+          "认为全靠运气",
+          "不需要继续创新"
+        ],
+        "answer": "自豪，也要看到科研和劳动者的努力",
+        "explanation": {
+          "keyPointHint": "科技成就来自长期投入和协作。",
+          "stepByStep": "高铁网络是设计、制造、建设等众多劳动的成果。",
+          "dailyExample": "制作项目时感谢每位组员的具体贡献。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q003",
+        "type": "fill",
+        "stem": "改革开放是决定当代中国命运的关键____。",
+        "answer": "一招",
+        "acceptedAnswers": [
+          "一招",
+          "关键抉择"
+        ],
+        "explanation": {
+          "keyPointHint": "改革开放是强国之路。",
+          "stepByStep": "改革破除束缚、开放促进交流，推动社会发展。",
+          "dailyExample": "班级改进图书借阅办法，也是一种小改革尝试。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q004",
+        "type": "fill",
+        "stem": "国力提升后，仍要坚持开放____。",
+        "answer": "学习",
+        "acceptedAnswers": [
+          "学习",
+          "交流学习"
+        ],
+        "explanation": {
+          "keyPointHint": "开放学习与自主创新可以相互促进。",
+          "stepByStep": "借鉴有益经验并结合实际创新，有利于持续发展。",
+          "dailyExample": "学习同学整理错题的方法，再形成自己的体系。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q005",
+        "type": "single",
+        "stem": "了解台湾与大陆的历史文化联系，最合适的是？",
+        "options": [
+          "尊重历史事实，珍惜同胞亲情",
+          "编造对立故事",
+          "嘲笑台湾同学的口音",
+          "认为两地毫无关系"
+        ],
+        "answer": "尊重历史事实，珍惜同胞亲情",
+        "explanation": {
+          "keyPointHint": "祖国统一是中华民族的共同愿望。",
+          "stepByStep": "坚持一个中国原则，反对分裂，维护民族团结。",
+          "dailyExample": "与台湾同龄人交流时，尊重并分享共同文化。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q006",
+        "type": "single",
+        "stem": "新闻里我国援建海外团队改善当地交通，你的理解是？",
+        "options": [
+          "中国发展与世界相互联系",
+          "只有中国需要交通",
+          "帮助别人会让自己受损",
+          "国际合作毫无必要"
+        ],
+        "answer": "中国发展与世界相互联系",
+        "explanation": {
+          "keyPointHint": "开放发展包含互利合作。",
+          "stepByStep": "合作项目既服务当地，也促进共同发展。",
+          "dailyExample": "小组合作中，分享工具让整个任务更快完成。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u3-q007",
+        "type": "boolean",
+        "stem": "祖国统一是历史大势，也是每个公民维护国家利益的责任。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "维护国家统一是公民义务。",
+          "stepByStep": "尊重国家主权和领土完整，是基本的法治意识。",
+          "dailyExample": "看到损害国家领土完整的不实信息时，不传播并向老师反映。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=50-75",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
       }
     ],
     "g5-upper-morality-u4": [
@@ -242,6 +698,152 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q001",
+        "type": "fill",
+        "stem": "新时代是中国特色社会主义进入新的发展____。",
+        "answer": "阶段",
+        "acceptedAnswers": [
+          "阶段",
+          "历史阶段"
+        ],
+        "explanation": {
+          "keyPointHint": "新时代是新的历史方位。",
+          "stepByStep": "进入新时代意味着发展基础、目标和任务都有新特点。",
+          "dailyExample": "班级进入高年级时，也要重新制定学习目标。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q002",
+        "type": "single",
+        "stem": "看到家乡修建了更多口袋公园，下列分析合理的是？",
+        "options": [
+          "发展改善了公共服务",
+          "公园只是摆设",
+          "建设不需要维护",
+          "只有城市人口受益"
+        ],
+        "answer": "发展改善了公共服务",
+        "explanation": {
+          "keyPointHint": "发展成果要体现在民生改善上。",
+          "stepByStep": "公共空间增加提升了居民生活品质。",
+          "dailyExample": "观察社区新增的健身器材和步行道。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q003",
+        "type": "fill",
+        "stem": "新时代，党和国家更加重视保障和改善____，让人民生活更美好。",
+        "answer": "民生",
+        "acceptedAnswers": [
+          "民生",
+          "人民生活"
+        ],
+        "explanation": {
+          "keyPointHint": "新时代的发展坚持以人民为中心。",
+          "stepByStep": "教育、医疗、就业、养老等民生改善，关系每个人的生活。",
+          "dailyExample": "和家人了解社区养老服务站提供哪些便民服务。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q004",
+        "type": "boolean",
+        "stem": "新时代的成就意味着我们不必再努力了。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "成就不是终点，新征程仍需奋斗。",
+          "stepByStep": "不断满足人民新需要，必须继续改革创新。",
+          "dailyExample": "学会骑自行车后，还要练习遵守交通规则。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q005",
+        "type": "single",
+        "stem": "青年志愿者用数字设备帮助老人适应智慧生活，体现了？",
+        "options": [
+          "新时代青年可以主动担当",
+          "老人不需要帮助",
+          "数字设备没有缺点",
+          "志愿服务只是作秀"
+        ],
+        "answer": "新时代青年可以主动担当",
+        "explanation": {
+          "keyPointHint": "新时代青年要把个人成长融入社会需要。",
+          "stepByStep": "用自身特长解决实际问题，就是担当。",
+          "dailyExample": "教长辈使用视频通话，同时耐心讲解防诈骗知识。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q006",
+        "type": "single",
+        "stem": "面对“高质量发展”，下列做法最符合的是？",
+        "options": [
+          "只看速度不顾质量",
+          "只追求低价不顾安全",
+          "创新方法，提升产品和服务品质",
+          "重复浪费资源"
+        ],
+        "answer": "创新方法，提升产品和服务品质",
+        "explanation": {
+          "keyPointHint": "高质量发展重视质量、效率和可持续性。",
+          "stepByStep": "通过技术和管理的改进，让发展更有质量。",
+          "dailyExample": "做科学项目时记录问题并改进装置，而不是只求最快完成。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-upper-morality-u4-q007",
+        "type": "boolean",
+        "stem": "每个人都可以从自己的岗位和学习做起，为新时代发展作贡献。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "宏伟目标需要具体行动。",
+          "stepByStep": "认真工作、诚信经营、热心公益都在推动社会进步。",
+          "dailyExample": "在社区节约用水宣传活动中认真完成任务。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书道德与法治五年级上册.pdf#page=76-99",
+        "freePepBookId": "1284001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001501261/",
+        "difficulty": "standard"
       }
     ],
     "g5-lower-morality-u1": [
@@ -302,6 +904,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q001",
+        "type": "fill",
+        "stem": "良好家风要靠长辈的言传身教来____。",
+        "answer": "传承",
+        "acceptedAnswers": [
+          "传承",
+          "传递"
+        ],
+        "explanation": {
+          "keyPointHint": "家风通过言传身教代代相传。",
+          "stepByStep": "长辈的言行示范，是家风传承的重要方式。",
+          "dailyExample": "听家人讲老照片背后的故事。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q002",
+        "type": "single",
+        "stem": "奶奶每年给孩子们讲家规的由来，这主要是在传承？",
+        "options": [
+          "物质财富",
+          "家风和家庭文化",
+          "攀比习惯",
+          "邻里矛盾"
+        ],
+        "answer": "家风和家庭文化",
+        "explanation": {
+          "keyPointHint": "家风通过言传身教代代相传。",
+          "stepByStep": "讲家规的来历，能帮助晚辈理解价值取向。",
+          "dailyExample": "和家人整理老照片，听照片背后的故事。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q003",
+        "type": "fill",
+        "stem": "良好家风包括孝亲敬长、诚实守信、勤俭节约等，它影响每个成员的____。",
+        "answer": "品格",
+        "acceptedAnswers": [
+          "品格"
+        ],
+        "explanation": {
+          "keyPointHint": "家风是无声的教育。",
+          "stepByStep": "日常言行和价值选择会逐渐形成品格。",
+          "dailyExample": "家人吃饭不浪费，孩子也会学着按需盛饭。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q004",
+        "type": "boolean",
+        "stem": "家风只是父母对孩子的要求，长辈不需要以身作则。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "家风建设需要全家共同参与。",
+          "stepByStep": "长辈的言行示范，是家风传承的重要方式。",
+          "dailyExample": "家长答应孩子不迟到，自己就按时到校门口。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q005",
+        "type": "single",
+        "stem": "爷爷喜欢把旧物修好再用，最值得学习的是？",
+        "options": [
+          "过度节省影响安全",
+          "珍惜物品、勤俭节约",
+          "什么都不能扔",
+          "不再购买新物品"
+        ],
+        "answer": "珍惜物品、勤俭节约",
+        "explanation": {
+          "keyPointHint": "勤俭不是损害基本生活质量。",
+          "stepByStep": "在安全卫生前提下修旧利废，体现珍惜资源。",
+          "dailyExample": "把旧衬衫改成抹布，用于清洁。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q006",
+        "type": "single",
+        "stem": "家庭讨论暑假安排时，哪种方式更民主？",
+        "options": [
+          "父母说什么就是什么",
+          "每个人表达需求，共同商量",
+          "孩子可以完全不考虑安全",
+          "谁声音大听谁的"
+        ],
+        "answer": "每个人表达需求，共同商量",
+        "explanation": {
+          "keyPointHint": "家庭事务需要相互尊重。",
+          "stepByStep": "听取意见并兼顾规则，能形成可执行的计划。",
+          "dailyExample": "选择周末活动时，每人说一个理由。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u1-q007",
+        "type": "boolean",
+        "stem": "传承好家风，也要根据时代进步形成新的良好做法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "家风可以守正创新。",
+          "stepByStep": "保留诚信、和睦等价值，更新不合理的做法。",
+          "dailyExample": "把长辈节约的习惯与垃圾分类的新做法结合。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=2-25",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
       }
     ],
     "g5-lower-morality-u2": [
@@ -362,6 +1109,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q001",
+        "type": "fill",
+        "stem": "公益捐赠要尊重____者的实际需要。",
+        "answer": "受助",
+        "acceptedAnswers": [
+          "受助"
+        ],
+        "explanation": {
+          "keyPointHint": "公益行动要尊重受助者和实际需要。",
+          "stepByStep": "整理合适的物品，捐赠才真正有效。",
+          "dailyExample": "整理书架时把破损和缺页的书挑出不捐。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q002",
+        "type": "single",
+        "stem": "看到邻居老人不会使用手机预约，你可以？",
+        "options": [
+          "嘲笑他",
+          "教他操作，并提醒保护密码",
+          "替他记住所有支付密码",
+          "让他以后不要用手机"
+        ],
+        "answer": "教他操作，并提醒保护密码",
+        "explanation": {
+          "keyPointHint": "服务社会需要耐心和边界。",
+          "stepByStep": "帮助操作时保护隐私，比包办代替更安全。",
+          "dailyExample": "教爷爷使用挂号软件时，不代管验证码。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q003",
+        "type": "fill",
+        "stem": "参加志愿服务时，要按时到岗、服从安排，这体现了____。",
+        "answer": "责任",
+        "acceptedAnswers": [
+          "责任",
+          "责任心"
+        ],
+        "explanation": {
+          "keyPointHint": "志愿服务也需要契约精神。",
+          "stepByStep": "承诺参与就要认真履行，不能随意缺席。",
+          "dailyExample": "报名社区小小引导员后，提前十分钟到场。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q004",
+        "type": "boolean",
+        "stem": "做公益是为了得到表扬，没有奖励就不必参加。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "公益精神重在帮助他人。",
+          "stepByStep": "真正有价值的行动不一定有物质回报。",
+          "dailyExample": "在社区捡垃圾时，即使没人表扬也认真做好。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q005",
+        "type": "single",
+        "stem": "社区要设置宠物活动区，居民意见不同，应该？",
+        "options": [
+          "让爱狗的人强行决定",
+          "听取各方意见，讨论卫生和安全规则",
+          "把宠物全部遗弃",
+          "在网上辱骂反对者"
+        ],
+        "answer": "听取各方意见，讨论卫生和安全规则",
+        "explanation": {
+          "keyPointHint": "公共决策需要协商和规则。",
+          "stepByStep": "兼顾不同群体需求，才能提高方案可行性。",
+          "dailyExample": "班级选班服时，先征集意见再投票。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q006",
+        "type": "single",
+        "stem": "灾区需要干净衣物，你整理捐赠物品时首先考虑？",
+        "options": [
+          "款式是否流行",
+          "是否清洁、干燥、适合穿着",
+          "能不能卖钱",
+          "数量是否最多"
+        ],
+        "answer": "是否清洁、干燥、适合穿着",
+        "explanation": {
+          "keyPointHint": "捐赠应以受助者实际需要为中心。",
+          "stepByStep": "清洁和适用比数量、价格更重要。",
+          "dailyExample": "给同学分享备用文具时，先确认是他需要的。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u2-q007",
+        "type": "boolean",
+        "stem": "公益行动不一定轰轰烈烈，随手帮助他人也是奉献。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "奉献精神存在于日常。",
+          "stepByStep": "让座、指路、维护环境都能增进公共利益。",
+          "dailyExample": "把共享单车扶回规定停放区。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=26-49",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
       }
     ],
     "g5-lower-morality-u3": [
@@ -422,6 +1314,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q001",
+        "type": "single",
+        "stem": "学习中国近代史，最重要的态度是？",
+        "options": [
+          "只记故事不思考",
+          "理解先辈救亡图存的探索，珍惜今天",
+          "认为历史离现实很远",
+          "把屈辱历史当作笑谈"
+        ],
+        "answer": "理解先辈救亡图存的探索，珍惜今天",
+        "explanation": {
+          "keyPointHint": "历史学习要形成正确史观。",
+          "stepByStep": "了解民族奋斗历程，能增强责任意识。",
+          "dailyExample": "参观抗战纪念馆后，写下一条真实感受。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q002",
+        "type": "single",
+        "stem": "看到詹天佑主持修建铁路的故事，你体会到？",
+        "options": [
+          "面对技术困难可以自主创新",
+          "工程只靠运气",
+          "科学家不需要爱国",
+          "铁路与普通人无关"
+        ],
+        "answer": "面对技术困难可以自主创新",
+        "explanation": {
+          "keyPointHint": "民族精神体现在自强不息中。",
+          "stepByStep": "在困难面前勇于探索，是近代中国人的重要品质。",
+          "dailyExample": "科技制作失败时，查资料并改进设计。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q003",
+        "type": "fill",
+        "stem": "实现中华民族伟大复兴，需要一代又一代人____奋斗。",
+        "answer": "艰苦",
+        "acceptedAnswers": [
+          "艰苦",
+          "接续"
+        ],
+        "explanation": {
+          "keyPointHint": "民族复兴是长期而艰巨的任务。",
+          "stepByStep": "不同年代的人承担不同使命，需要接续努力。",
+          "dailyExample": "把自己的学习目标与国家需要联系起来。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q004",
+        "type": "boolean",
+        "stem": "近代中国的探索说明，团结奋斗对国家发展十分重要。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "历史发展表明团结和正确领导的重要性。",
+          "stepByStep": "从一次次探索到最终选择，历史体现了人民的力量。",
+          "dailyExample": "小组完成复杂任务时，统一目标并分工合作。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q005",
+        "type": "single",
+        "stem": "阅读五四运动资料时，最恰当的理解是？",
+        "options": [
+          "青年可以关心国家命运",
+          "学生不该过问公共事务",
+          "爱国只是口号",
+          "历史只有人物没有背景"
+        ],
+        "answer": "青年可以关心国家命运",
+        "explanation": {
+          "keyPointHint": "青年担当具有优良传统。",
+          "stepByStep": "了解青年在国家需要时挺身而出，能思考自身责任。",
+          "dailyExample": "关注社区公共问题并提出合理建议。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q006",
+        "type": "single",
+        "stem": "有同学把历史人物简单分成“好人坏人”，你会建议？",
+        "options": [
+          "只看一部影视剧就下结论",
+          "查阅可靠资料，放在时代背景中分析",
+          "完全凭个人好恶",
+          "拒绝学习历史"
+        ],
+        "answer": "查阅可靠资料，放在时代背景中分析",
+        "explanation": {
+          "keyPointHint": "历史评价要尊重事实和语境。",
+          "stepByStep": "多方面资料有助于形成客观认识。",
+          "dailyExample": "比较不同来源的新闻，再判断事件。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u3-q007",
+        "type": "boolean",
+        "stem": "学习历史可以只记结论，不需要证据和过程。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "结论应当建立在史实基础上。",
+          "stepByStep": "了解证据和因果，才能形成可靠认识。",
+          "dailyExample": "写研究报告时标明资料来源。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=50-85",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "advanced"
       }
     ],
     "g5-lower-morality-u4": [
@@ -482,6 +1522,153 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q001",
+        "type": "single",
+        "stem": "“中国梦”最根本的内涵是？",
+        "options": [
+          "国家富强、民族振兴、人民幸福",
+          "个人享乐",
+          "回到过去",
+          "与其他人隔绝"
+        ],
+        "answer": "国家富强、民族振兴、人民幸福",
+        "explanation": {
+          "keyPointHint": "中国梦是国家、民族和人民梦想的统一。",
+          "stepByStep": "国家发展、民族振兴最终都要落实到人民幸福。",
+          "dailyExample": "社区环境改善让居民生活更舒适，就是具体体现。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q002",
+        "type": "single",
+        "stem": "同学说“中国梦离我很远”，你会回应？",
+        "options": [
+          "每个人做好当下的事，就是在为实现梦想积蓄力量",
+          "确实完全无关",
+          "只有大人物才需要梦想",
+          "梦想就是等待"
+        ],
+        "answer": "每个人做好当下的事，就是在为实现梦想积蓄力量",
+        "explanation": {
+          "keyPointHint": "个人梦想与中国梦相互联系。",
+          "stepByStep": "认真学习、锤炼品格、增长本领，是少年能做的贡献。",
+          "dailyExample": "制定每日学习计划，提高服务社会的本领。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q003",
+        "type": "fill",
+        "stem": "实现中国梦需要弘扬中国精神，凝聚中国____。",
+        "answer": "力量",
+        "acceptedAnswers": [
+          "力量"
+        ],
+        "explanation": {
+          "keyPointHint": "共同目标和精神凝聚能形成合力。",
+          "stepByStep": "团结奋斗把个人努力汇聚成社会发展的力量。",
+          "dailyExample": "班级运动会需要每位同学参与协作。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q004",
+        "type": "boolean",
+        "stem": "中国梦只是国家的事，与青少年无关。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "青少年是未来的建设者。",
+          "stepByStep": "今天的学习和品格养成关系到未来贡献。",
+          "dailyExample": "参加科学社团，培养探索能力。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q005",
+        "type": "single",
+        "stem": "怎样把个人兴趣融入国家需要？",
+        "options": [
+          "只追求热门职业",
+          "了解社会需求，选择能发挥特长又有价值的方向",
+          "完全放弃兴趣",
+          "等待别人安排一切"
+        ],
+        "answer": "了解社会需求，选择能发挥特长又有价值的方向",
+        "explanation": {
+          "keyPointHint": "个人发展与社会需要可以统一。",
+          "stepByStep": "在兴趣基础上了解职业的社会价值，能作出更清晰选择。",
+          "dailyExample": "喜欢绘画，可以探索建筑设计或科普插画。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q006",
+        "type": "single",
+        "stem": "面对“卡脖子”技术问题，青少年现在可以做什么？",
+        "options": [
+          "立刻参与高风险实验",
+          "夯实基础、培养科学思维",
+          "认为与教育无关",
+          "抵制所有外国产品"
+        ],
+        "answer": "夯实基础、培养科学思维",
+        "explanation": {
+          "keyPointHint": "科技创新需要长期积累。",
+          "stepByStep": "扎实学习、勇于提问是未来创新的基础。",
+          "dailyExample": "参加学校机器人社团，从基础搭建练起。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g5-lower-morality-u4-q007",
+        "type": "boolean",
+        "stem": "实现中国梦既要仰望星空，也要脚踏实地。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "理想目标需要日常行动支撑。",
+          "stepByStep": "把远大目标分解为可执行的小步骤，才能不断接近。",
+          "dailyExample": "想成为医生，就从认真学习生物和锻炼身体做起。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 道德与法治 五年级下册.pdf#page=86-105",
+        "freePepBookId": "1284001502191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001502191/",
+        "difficulty": "standard"
       }
     ]
   }

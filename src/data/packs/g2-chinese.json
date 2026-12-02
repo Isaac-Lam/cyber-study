@@ -187,6 +187,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n河水受热变成水汽，水汽遇冷又变成小水滴。这次体验让我明白，“变化”不只是自然科普中的一个词，它还意味着事物出现不同状态。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对自然科普的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普议论文阅读】。看到数字是列数字，看到“比如”是举例子，议论文先找中心论点。",
+          "stepByStep": "短文先写具体见闻，再引出对“自然科普”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "读到不认识的词，我会联系前后句猜意思，再查字典验证。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "批评身边的人不爱观察，语气十分严厉",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "记录生活见闻，引出对自然科普的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n河水受热变成水汽，水汽遇冷又变成小水滴。这次体验让我明白，“变化”不只是自然科普中的一个词，它还意味着事物出现不同状态。\n文章只罗列自然科普的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文不仅有“事物出现不同状态”的解释，还联系了具体见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n河水受热变成水汽，水汽遇冷又变成小水滴。这次体验让我明白，“变化”不只是自然科普中的一个词，它还意味着事物出现不同状态。\n在“自然科普”的短文中，“变化”的意思是“____”。",
+        "answer": "事物出现不同状态",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“河水受热变成水汽，水汽遇冷又变成小水滴。”可知，“变化”在这里表示“事物出现不同状态”，不能只按字面猜意思。",
+          "dailyExample": "观察蚂蚁搬家时，我不急着下结论，而是多看几次再作判断。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "事物出现不同状态"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n河水受热变成水汽，水汽遇冷又变成小水滴。这次体验让我明白，“变化”不只是自然科普中的一个词，它还意味着事物出现不同状态。\n“河水受热变成水汽，水汽遇冷又变成小水滴。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对自然科普的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“自然科普”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "写周记前，我先回想最清楚的一个画面，再展开描写。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "批评身边的人不爱观察，语气十分严厉",
+          "记录生活见闻，引出对自然科普的理解",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "讲述一次争吵的完整过程，突出人物冲突"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u2": [
@@ -354,6 +437,89 @@
           "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
         },
         "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我说“一筐苹果、一片田、一棵树”，把数量说得清楚。由眼前的小事，我联想到量词运用。“量词”一词也因此变得具体：表示人、事物数量单位的词。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对量词运用的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先写具体见闻，再引出对“量词运用”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "整理书桌时，我把同一类文具放在一起，就像按部首给汉字归类一样。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "记录生活见闻，引出对量词运用的理解",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我说“一筐苹果、一片田、一棵树”，把数量说得清楚。由眼前的小事，我联想到量词运用。“量词”一词也因此变得具体：表示人、事物数量单位的词。\n结合语境，对“量词”理解正确的一项是（ ）。",
+        "answer": "表示人、事物数量单位的词",
+        "explanation": {
+          "keyPointHint": "本题重点考查【象形会意与形声识字】。偏旁表意思、声旁表读音，拆开偏旁就能猜出字的意思！",
+          "stepByStep": "短文明确写道，“量词”的意思是“表示人、事物数量单位的词”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "和家人游览公园时，我先总说景色，再挑一处细看，写景就有了顺序。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "options": [
+          "通过观察得到新认识",
+          "表示人、事物数量单位的词",
+          "世代相传的风俗习惯等",
+          "朋友之间亲近和睦的感情"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“超市水果区”的经历，用“量词”写一句表达体会的话。",
+        "answer": "我说“一筐苹果、一根香蕉、一颗葡萄”，把量词用得准确又自然。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“我说“一筐苹果、一根香蕉、一颗葡萄”，把量词用得准确又自然。”把“量词”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "听到同学讲故事，我会留意人物先做什么、后做什么，这能帮助复述。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "acceptedAnswers": [
+          "我说“一筐苹果、一根香蕉、一颗葡萄”，把量词用得准确又自然。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我说“一筐苹果、一片田、一棵树”，把数量说得清楚。由眼前的小事，我联想到量词运用。“量词”一词也因此变得具体：表示人、事物数量单位的词。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先叙述“我说“一筐苹果、一片田、一棵树”，把数量说得清楚。”，接着说这段经历让“我”理解了“量词”，顺序与判断一致。",
+          "dailyExample": "在超市比较两袋米的重量时，我先把共同单位统一，再作比较。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -540,6 +706,89 @@
           "dailyExample": "晴朗的夜晚抬头找一找北斗七星，像张衡一样保持对自然的好奇心！"
         },
         "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q001",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：通过观察得到新认识。",
+        "answer": "发现",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“通过观察得到新认识”，对应的词语是“发现”，书写时注意词语的固定写法。",
+          "dailyExample": "与同学合作办板报时，我们先分工，再互相检查，配合更顺利。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "发现"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我数星星时发现，星星的位置会随着时间慢慢移动。这是“夏夜阳台”中的一幕。我由此想到生活发现中的“发现”——通过观察得到新认识。\n“发现”在文中的意思是（ ）。",
+        "answer": "通过观察得到新认识",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文明确写道，“发现”的意思是“通过观察得到新认识”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "看体育比赛时，我既看全场形势，也看一个关键动作，概括更全面。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "在头脑中创造新的形象",
+          "朋友之间亲近和睦的感情",
+          "通过观察得到新认识",
+          "亲自去做以取得经验"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我数星星时发现，星星的位置会随着时间慢慢移动。这是“夏夜阳台”中的一幕。我由此想到生活发现中的“发现”——通过观察得到新认识。\n文章只罗列生活发现的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文不仅有“通过观察得到新认识”的解释，还写了“夏夜阳台”的见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "给远方的亲人打电话时，我先把最想说的事情说清楚，再补充细节。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n我数星星时发现，星星的位置会随着时间慢慢移动。这是“夏夜阳台”中的一幕。我由此想到生活发现中的“发现”——通过观察得到新认识。\n文章把生活经历与“生活发现”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会生活发现",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "作者没有停留在事情表面，而是由“我数星星时发现，星星的位置会随着时间慢慢移动。”进一步理解“发现”，体现了从生活中体会生活发现的思路。",
+          "dailyExample": "在厨房看家人包饺子，我把步骤顺序记下来，练习时就不慌不乱。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "作者认为学习生活发现只需背诵定义，不必联系生活",
+          "作者善于从生活现象中体会生活发现",
+          "作者主要回忆童年趣事，与生活发现没有关系",
+          "作者想证明所有生活现象都能用同一种方法解释"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -737,6 +986,88 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q001",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：可供欣赏的自然或人文景象。",
+        "answer": "景物",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "提示的意思正是“可供欣赏的自然或人文景象”，对应的词语是“景物”，书写时注意词语的固定写法。",
+          "dailyExample": "填写请假条时，我把原因写具体，收条的人一看就明白。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "acceptedAnswers": [
+          "景物"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n山间云雾散开时，远处的峰石一座座显露出来。后来，我把这段见闻写进观察笔记，并用“景物”概括自己的认识：可供欣赏的自然或人文景象。\n“景物”在文中的意思是（ ）。",
+        "answer": "可供欣赏的自然或人文景象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普议论文阅读】。看到数字是列数字，看到“比如”是举例子，议论文先找中心论点。",
+          "stepByStep": "短文明确写道，“景物”的意思是“可供欣赏的自然或人文景象”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "看完动画片后，我用自己的话讲给家人听，情节顺序更清楚。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "事物变化前显露的现象",
+          "由小到大、由弱到强的发展过程",
+          "表示人、事物数量单位的词",
+          "可供欣赏的自然或人文景象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n山间云雾散开时，远处的峰石一座座显露出来。后来，我把这段见闻写进观察笔记，并用“景物”概括自己的认识：可供欣赏的自然或人文景象。\n请联系“秋游的山间”的语境，写出“景物”的意思：____。",
+        "answer": "可供欣赏的自然或人文景象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "结合“山间云雾散开时，远处的峰石一座座显露出来。”可知，“景物”在这里表示“可供欣赏的自然或人文景象”，不能只按字面猜意思。",
+          "dailyExample": "在植物园观察树叶，我会比较正面、背面和边缘的不同。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "acceptedAnswers": [
+          "可供欣赏的自然或人文景象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n山间云雾散开时，远处的峰石一座座显露出来。后来，我把这段见闻写进观察笔记，并用“景物”概括自己的认识：可供欣赏的自然或人文景象。\n“山间云雾散开时，远处的峰石一座座显露出来。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对写景积累的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“写景积累”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "讨论周末安排时，我先说自己的观点，再举一个例子说明。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "记录生活见闻，引出对写景积累的理解",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉",
+          "只介绍一种物品的外形，不涉及作者感受"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u5": [
@@ -903,6 +1234,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q001",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n坐井观天的故事让我明白，眼界窄会限制对世界的认识。这段经历让我对寓言明理中的“寓意”有了具体理解：故事背后说明的道理。\n文中“寓意”的含义需要结合“坐井观天的故事让我明白，眼界窄会限制对世界的认识。”来理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者用具体见闻解释“寓意”，把词语放回短文的语境中，理解才准确。",
+          "dailyExample": "在早餐店看价目表时，我会留意量词是否用对，比如“一碗粥”和“一杯豆浆”。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n坐井观天的故事让我明白，眼界窄会限制对世界的认识。这段经历让我对寓言明理中的“寓意”有了具体理解：故事背后说明的道理。\n在“寓言明理”的短文中，“寓意”的意思是“____”。",
+        "answer": "故事背后说明的道理",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“坐井观天的故事让我明白，眼界窄会限制对世界的认识。”可知，“寓意”在这里表示“故事背后说明的道理”，不能只按字面猜意思。",
+          "dailyExample": "整理书桌时，我把同一类文具放在一起，就像按部首给汉字归类一样。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "故事背后说明的道理"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n坐井观天的故事让我明白，眼界窄会限制对世界的认识。这段经历让我对寓言明理中的“寓意”有了具体理解：故事背后说明的道理。\n“寓意”在文中的意思是（ ）。",
+        "answer": "故事背后说明的道理",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文明确写道，“寓意”的意思是“故事背后说明的道理”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "和家人游览公园时，我先总说景色，再挑一处细看，写景就有了顺序。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "生命力旺盛的景象",
+          "故事背后说明的道理",
+          "可供欣赏的自然或人文景象",
+          "朋友之间亲近和睦的感情"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n坐井观天的故事让我明白，眼界窄会限制对世界的认识。这段经历让我对寓言明理中的“寓意”有了具体理解：故事背后说明的道理。\n“坐井观天的故事让我明白，眼界窄会限制对世界的认识。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对寓言明理的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“寓言明理”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "听到同学讲故事，我会留意人物先做什么、后做什么，这能帮助复述。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "批评身边的人不爱观察，语气十分严厉",
+          "罗列许多互不相关的知识，没有中心话题",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "记录生活见闻，引出对寓言明理的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u6": [
@@ -1064,6 +1478,89 @@
           "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
         },
         "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q001",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。这是“我”在“学校红色故事墙”的见闻。由这件小事，我对伟人故事中的“品质”有了具体理解：人在行为中表现出的品德。\n在“伟人故事”的短文中，“品质”的意思是“____”。",
+        "answer": "人在行为中表现出的品德",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。”可知，“品质”在这里表示“人在行为中表现出的品德”，不能只按字面猜意思。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "人在行为中表现出的品德"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。这是“我”在“学校红色故事墙”的见闻。由这件小事，我对伟人故事中的“品质”有了具体理解：人在行为中表现出的品德。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先叙述“读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。”，接着说这段经历让“我”理解了“品质”，顺序与判断一致。",
+          "dailyExample": "观察蚂蚁搬家时，我不急着下结论，而是多看几次再作判断。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。这是“我”在“学校红色故事墙”的见闻。由这件小事，我对伟人故事中的“品质”有了具体理解：人在行为中表现出的品德。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对伟人故事的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写“学校红色故事墙”的具体见闻，再引出对“伟人故事”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "写周记前，我先回想最清楚的一个画面，再展开描写。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "批评身边的人不爱观察，语气十分严厉",
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对伟人故事的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。这是“我”在“学校红色故事墙”的见闻。由这件小事，我对伟人故事中的“品质”有了具体理解：人在行为中表现出的品德。\n“读到艰苦年代仍坚持做事的人物，我懂得了责任和担当。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对伟人故事的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写“学校红色故事墙”的具体见闻，再引出对“伟人故事”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "听演讲时，我会记下说话人反复强调的句子，那是他的主要观点。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "只介绍一种物品的外形，不涉及作者感受",
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对伟人故事的理解",
+          "批评身边的人不爱观察，语气十分严厉"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -1253,6 +1750,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n望着漫天雪花，我想象它们是一群悄悄降落的小精灵。回想这次经历，我更能理解想象写景中的“想象”了，它的意思就是在头脑中创造新的形象。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对想象写景的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写具体见闻，再引出对“想象写景”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "读到一条社区新闻，我先找开头概括事件的句子，再了解细节。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对想象写景的理解",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "只介绍一种物品的外形，不涉及作者感受"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n望着漫天雪花，我想象它们是一群悄悄降落的小精灵。回想这次经历，我更能理解想象写景中的“想象”了，它的意思就是在头脑中创造新的形象。\n文章把生活经历与“想象写景”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会想象写景",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者没有停留在事情表面，而是由“望着漫天雪花，我想象它们是一群悄悄降落的小精灵。”进一步理解“想象”，体现了从生活中体会想象写景的思路。",
+          "dailyExample": "向朋友推荐一本书时，我不只说“好看”，还会说一个具体理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者主要回忆童年趣事，与想象写景没有关系",
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者认为学习想象写景只需背诵定义，不必联系生活",
+          "作者善于从生活现象中体会想象写景"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n望着漫天雪花，我想象它们是一群悄悄降落的小精灵。回想这次经历，我更能理解想象写景中的“想象”了，它的意思就是在头脑中创造新的形象。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "秋天捡树叶时，我用颜色和形状给它们分类，再写几句观察。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：在头脑中创造新的形象。",
+        "answer": "想象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "提示的意思正是“在头脑中创造新的形象”，对应的词语是“想象”，书写时注意词语的固定写法。",
+          "dailyExample": "在车站等车时，我听到广播里的长句，会试着抓住时间、地点和事件。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "acceptedAnswers": [
+          "想象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u8": [
@@ -1414,6 +1994,89 @@
           "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
         },
         "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n朋友送来一张亲手做的卡片，我心里感到很温暖。这段生活体验让我把友善合作和“友谊”联系起来，对“朋友之间亲近和睦的感情”有了更清楚的认识。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对友善合作的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写具体见闻，再引出对“友善合作”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "整理照片时，我给每张照片写一句 图片说明，而不是只写“开心”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "罗列许多互不相关的知识，没有中心话题",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "记录生活见闻，引出对友善合作的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q002",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n朋友送来一张亲手做的卡片，我心里感到很温暖。这段生活体验让我把友善合作和“友谊”联系起来，对“朋友之间亲近和睦的感情”有了更清楚的认识。\n作者想说明学习友善合作不需要观察和思考。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者正是通过观察“朋友送来一张亲手做的卡片，我心里感到很温暖。”并思考其与“友谊”的联系，才得出新的理解，所以说不需要观察和思考是错误的。",
+          "dailyExample": "读到不认识的词，我会联系前后句猜意思，再查字典验证。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n朋友送来一张亲手做的卡片，我心里感到很温暖。这段生活体验让我把友善合作和“友谊”联系起来，对“朋友之间亲近和睦的感情”有了更清楚的认识。\n文章把生活经历与“友善合作”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会友善合作",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者没有停留在事情表面，而是由“朋友送来一张亲手做的卡片，我心里感到很温暖。”进一步理解“友谊”，体现了从生活中体会友善合作的思路。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者善于从生活现象中体会友善合作",
+          "作者认为学习友善合作只需背诵定义，不必联系生活",
+          "作者主要回忆童年趣事，与友善合作没有关系"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n朋友送来一张亲手做的卡片，我心里感到很温暖。这段生活体验让我把友善合作和“友谊”联系起来，对“朋友之间亲近和睦的感情”有了更清楚的认识。\n在“友善合作”的短文中，“友谊”的意思是“____”。",
+        "answer": "朋友之间亲近和睦的感情",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“朋友送来一张亲手做的卡片，我心里感到很温暖。”可知，“友谊”在这里表示“朋友之间亲近和睦的感情”，不能只按字面猜意思。",
+          "dailyExample": "观察蚂蚁搬家时，我不急着下结论，而是多看几次再作判断。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "朋友之间亲近和睦的感情"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -1587,6 +2250,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n柳枝发芽，草地泛绿，我感到处处充满新的生命。后来，我把这段见闻写进观察笔记，并用“生机”概括自己的认识：生命力旺盛的景象。\n“生机”在文中的意思是（ ）。",
+        "answer": "生命力旺盛的景象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "短文明确写道，“生机”的意思是“生命力旺盛的景象”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "向朋友推荐一本书时，我不只说“好看”，还会说一个具体理由。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "人在行为中表现出的品德",
+          "事物变化前显露的现象",
+          "设身处地理解别人的难处",
+          "生命力旺盛的景象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q002",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n柳枝发芽，草地泛绿，我感到处处充满新的生命。后来，我把这段见闻写进观察笔记，并用“生机”概括自己的认识：生命力旺盛的景象。\n作者想说明观察春天不需要仔细观察和思考。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "作者正是通过观察“柳枝发芽，草地泛绿，我感到处处充满新的生命。”并思考其与“生机”的联系，才得出新的理解，所以说不需要观察和思考是错误的。",
+          "dailyExample": "秋天捡树叶时，我用颜色和形状给它们分类，再写几句观察。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n柳枝发芽，草地泛绿，我感到处处充满新的生命。后来，我把这段见闻写进观察笔记，并用“生机”概括自己的认识：生命力旺盛的景象。\n“柳枝发芽，草地泛绿，我感到处处充满新的生命。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对春日观察的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“春日观察”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "在车站等车时，我听到广播里的长句，会试着抓住时间、地点和事件。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对春日观察的理解",
+          "只介绍一种物品的外形，不涉及作者感受"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“春天的河堤”的经历，用“生机”写一句表达体会的话。",
+        "answer": "春天的河堤上，柳树抽出新芽，到处充满生机。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“春天的河堤上，柳树抽出新芽，到处充满生机。”把“生机”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "做手工失败后，我把每一步记下来，第二次就能找到失败原因。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "acceptedAnswers": [
+          "春天的河堤上，柳树抽出新芽，到处充满生机。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u2": [
@@ -1748,6 +2494,89 @@
           "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
         },
         "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n看到同学没带伞，我先想到他可能会淋湿，便走过去一起撑伞。回想这次经历，我更能理解关爱他人中的“体谅”了，它的意思就是设身处地理解别人的难处。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对关爱他人的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写具体见闻，再引出对“关爱他人”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "读古诗时，我先在脑中画出画面，诗句的意思就更容易记住。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "只介绍一种物品的外形，不涉及作者感受",
+          "记录生活见闻，引出对关爱他人的理解",
+          "批评身边的人不爱观察，语气十分严厉",
+          "罗列许多互不相关的知识，没有中心话题"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n看到同学没带伞，我先想到他可能会淋湿，便走过去一起撑伞。回想这次经历，我更能理解关爱他人中的“体谅”了，它的意思就是设身处地理解别人的难处。\n文章把生活经历与“关爱他人”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会关爱他人",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者没有停留在事情表面，而是由“看到同学没带伞，我先想到他可能会淋湿，便走过去一起撑伞。”进一步理解“体谅”，体现了从生活中体会关爱他人的思路。",
+          "dailyExample": "路过老街招牌时，我把偏旁相同的字放在一起比较，识字更有趣。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者善于从生活现象中体会关爱他人",
+          "作者主要回忆童年趣事，与关爱他人没有关系",
+          "作者认为学习关爱他人只需背诵定义，不必联系生活",
+          "作者想证明所有生活现象都能用同一种方法解释"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n看到同学没带伞，我先想到他可能会淋湿，便走过去一起撑伞。回想这次经历，我更能理解关爱他人中的“体谅”了，它的意思就是设身处地理解别人的难处。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "记录一次小实验时，我分清“看到的现象”和“自己的猜想”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n看到同学没带伞，我先想到他可能会淋湿，便走过去一起撑伞。回想这次经历，我更能理解关爱他人中的“体谅”了，它的意思就是设身处地理解别人的难处。\n在“关爱他人”的短文中，“体谅”的意思是“____”。",
+        "answer": "设身处地理解别人的难处",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“看到同学没带伞，我先想到他可能会淋湿，便走过去一起撑伞。”可知，“体谅”在这里表示“设身处地理解别人的难处”，不能只按字面猜意思。",
+          "dailyExample": "向低年级同学介绍校园时，我按道路和建筑的位置来说明。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "设身处地理解别人的难处"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
@@ -1923,6 +2752,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q001",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n包粽子和贴春联这些做法，在一代代人中流传下来。这是“我”在“奶奶家的厨房”的见闻。由这件小事，我对传统文化中的“传统”有了具体理解：世代相传的风俗习惯等。\n这段话主要写“传统”的字形笔画，没有写生活经历。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文写的是“包粽子和贴春联这些做法，在一代代人中流传下来。”，并明确解释“传统”为“世代相传的风俗习惯等”，所以该说法与原文不符。",
+          "dailyExample": "读说明书时，我按“先—再—最后”的顺序找步骤，不容易弄错。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n包粽子和贴春联这些做法，在一代代人中流传下来。这是“我”在“奶奶家的厨房”的见闻。由这件小事，我对传统文化中的“传统”有了具体理解：世代相传的风俗习惯等。\n在“传统文化”的短文中，“传统”的意思是“____”。",
+        "answer": "世代相传的风俗习惯等",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "结合“包粽子和贴春联这些做法，在一代代人中流传下来。”可知，“传统”在这里表示“世代相传的风俗习惯等”，不能只按字面猜意思。",
+          "dailyExample": "散步看到影子变化，我会联想光和物体位置之间的关系。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "acceptedAnswers": [
+          "世代相传的风俗习惯等"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n包粽子和贴春联这些做法，在一代代人中流传下来。这是“我”在“奶奶家的厨房”的见闻。由这件小事，我对传统文化中的“传统”有了具体理解：世代相传的风俗习惯等。\n由“包粽子和贴春联这些做法，在一代代人中流传下来。”可以推知，作者更看重什么？",
+        "answer": "作者善于从生活现象中体会传统文化",
+        "explanation": {
+          "keyPointHint": "本题重点考查【近反义词、量词与多音字】。把词语放回具体句子里读一读，根据语境定读音和搭配。",
+          "stepByStep": "作者没有停留在事情表面，而是由“包粽子和贴春联这些做法，在一代代人中流传下来。”进一步理解“传统”，体现了从生活中体会传统文化的思路。",
+          "dailyExample": "填写请假条时，我把原因写具体，收条的人一看就明白。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "作者主要回忆童年趣事，与传统文化没有关系",
+          "作者认为学习传统文化只需背诵定义，不必联系生活",
+          "作者善于从生活现象中体会传统文化",
+          "作者想证明所有生活现象都能用同一种方法解释"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n包粽子和贴春联这些做法，在一代代人中流传下来。这是“我”在“奶奶家的厨房”的见闻。由这件小事，我对传统文化中的“传统”有了具体理解：世代相传的风俗习惯等。\n文章把生活经历与“传统文化”联系起来，主要目的是（ ）。",
+        "answer": "作者善于从生活现象中体会传统文化",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者没有停留在事情表面，而是由“包粽子和贴春联这些做法，在一代代人中流传下来。”进一步理解“传统”，体现了从生活中体会传统文化的思路。",
+          "dailyExample": "看完动画片后，我用自己的话讲给家人听，情节顺序更清楚。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者认为学习传统文化只需背诵定义，不必联系生活",
+          "作者善于从生活现象中体会传统文化",
+          "作者主要回忆童年趣事，与传统文化没有关系"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u4": [
@@ -2084,6 +2996,89 @@
           "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
         },
         "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。这次体验让我明白，“拟人”不只是童真想象中的一个词，它还意味着把物当作人来写。\n由“我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。”可以推知，作者更看重什么？",
+        "answer": "作者善于从生活现象中体会童真想象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者没有停留在事情表面，而是由“我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。”进一步理解“拟人”，体现了从生活中体会童真想象的思路。",
+          "dailyExample": "看到新闻里的数字，我会想想这个数字想说明什么，而不只记住数字。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "作者主要回忆童年趣事，与童真想象没有关系",
+          "作者善于从生活现象中体会童真想象",
+          "作者认为学习童真想象只需背诵定义，不必联系生活",
+          "作者想证明所有生活现象都能用同一种方法解释"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。这次体验让我明白，“拟人”不只是童真想象中的一个词，它还意味着把物当作人来写。\n在“童真想象”的短文中，“拟人”的意思是“____”。",
+        "answer": "把物当作人来写",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "结合“我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。”可知，“拟人”在这里表示“把物当作人来写”，不能只按字面猜意思。",
+          "dailyExample": "写旅行小记时，我按脚步移动的顺序写，读者就像和我一起走。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "acceptedAnswers": [
+          "把物当作人来写"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。这次体验让我明白，“拟人”不只是童真想象中的一个词，它还意味着把物当作人来写。\n文中“拟人”的含义需要结合“我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。”来理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "作者用具体见闻解释“拟人”，把词语放回短文的语境中，理解才准确。",
+          "dailyExample": "整理毕业照片时，我用一件小事表现一个人，比堆形容词更生动。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。这次体验让我明白，“拟人”不只是童真想象中的一个词，它还意味着把物当作人来写。\n“我把喜鹊当作会说话的孩子，想象它正在讲一天的经历。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对童真想象的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“童真想象”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "遇到难懂的文言句子，我先找出熟悉词，再根据上下文补足意思。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "记录生活见闻，引出对童真想象的理解"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
@@ -2314,6 +3309,67 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u5-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n小马没有只听别人说，而是自己试着走过河，得到了直接经验。这段生活体验让我把思考实践和“实践”联系起来，对“亲自去做以取得经验”有了更清楚的认识。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先叙述“小马没有只听别人说，而是自己试着走过河，得到了直接经验。”，接着说这段经历让“我”理解了“实践”，顺序与判断一致。",
+          "dailyExample": "整理照片时，我给每张照片写一句 图片说明，而不是只写“开心”。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u5-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“小区沙坑旁”的经历，用“实践”写一句表达体会的话。",
+        "answer": "在小区沙坑旁，我亲自堆了一个城堡，发现实践能让我获得新的经验。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“在小区沙坑旁，我亲自堆了一个城堡，发现实践能让我获得新的经验。”把“实践”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "读到不认识的词，我会联系前后句猜意思，再查字典验证。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "在小区沙坑旁，我亲自堆了一个城堡，发现实践能让我获得新的经验。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n小马没有只听别人说，而是自己试着走过河，得到了直接经验。这段生活体验让我把思考实践和“实践”联系起来，对“亲自去做以取得经验”有了更清楚的认识。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对思考实践的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先写具体见闻，再引出对“思考实践”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "记录生活见闻，引出对思考实践的理解",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "批评身边的人不爱观察，语气十分严厉"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u6": [
@@ -2481,6 +3537,67 @@
           "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
         },
         "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n蜻蜓飞得很低，空气闷闷的，我想到雨可能快要来了。这是“傍晚的操场”中的一幕。我由此想到自然奥秘中的“征兆”——事物变化前显露的现象。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对自然奥秘的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普议论文阅读】。看到数字是列数字，看到“比如”是举例子，议论文先找中心论点。",
+          "stepByStep": "短文先写“傍晚的操场”的具体见闻，再引出对“自然奥秘”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "整理书桌时，我把同一类文具放在一起，就像按部首给汉字归类一样。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "记录生活见闻，引出对自然奥秘的理解",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉",
+          "讲述一次争吵的完整过程，突出人物冲突"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u6-q002",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n蜻蜓飞得很低，空气闷闷的，我想到雨可能快要来了。这是“傍晚的操场”中的一幕。我由此想到自然奥秘中的“征兆”——事物变化前显露的现象。\n这段话写到了“傍晚的操场”中的经历。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "对照短文，这段话写到了“傍晚的操场”中的经历与原文信息一致。",
+          "dailyExample": "和家人游览公园时，我先总说景色，再挑一处细看，写景就有了顺序。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u6-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：事物变化前显露的现象。",
+        "answer": "征兆",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“事物变化前显露的现象”，对应的词语是“征兆”，书写时注意词语的固定写法。",
+          "dailyExample": "听到同学讲故事，我会留意人物先做什么、后做什么，这能帮助复述。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "征兆"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
@@ -2669,6 +3786,67 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u7-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n小毛虫慢慢结茧又变化，我明白了成长需要时间和耐心。由眼前的小事，我联想到成长蜕变。“成长”一词也因此变得具体：由小到大、由弱到强的发展过程。\n“成长”在文中的意思是（ ）。",
+        "answer": "由小到大、由弱到强的发展过程",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“成长”的意思是“由小到大、由弱到强的发展过程”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "写周记前，我先回想最清楚的一个画面，再展开描写。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "由小到大、由弱到强的发展过程",
+          "在头脑中创造新的形象",
+          "事物变化前显露的现象",
+          "人在行为中表现出的品德"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u7-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：由小到大、由弱到强的发展过程。",
+        "answer": "成长",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "提示的意思正是“由小到大、由弱到强的发展过程”，对应的词语是“成长”，书写时注意词语的固定写法。",
+          "dailyExample": "听演讲时，我会记下说话人反复强调的句子，那是他的主要观点。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "acceptedAnswers": [
+          "成长"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u7-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n小毛虫慢慢结茧又变化，我明白了成长需要时间和耐心。由眼前的小事，我联想到成长蜕变。“成长”一词也因此变得具体：由小到大、由弱到强的发展过程。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述“小毛虫慢慢结茧又变化，我明白了成长需要时间和耐心。”，接着说这段经历让“我”理解了“成长”，顺序与判断一致。",
+          "dailyExample": "参观博物馆时，我把展品说明和眼前实物联系起来，理解更直观。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u8": [
@@ -2838,6 +4016,67 @@
           "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
         },
         "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u8-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n听长辈讲牛郎织女的传说，我感受到古人对美好生活的向往。这段经历让我对神话传说中的“传说”有了具体理解：民间流传下来的故事。\n文章只罗列神话传说的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文不仅有“民间流传下来的故事”的解释，还联系了具体见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u8-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“夏夜院子里”的经历，用“传说”写一句表达体会的话。",
+        "answer": "夏夜的院子里，奶奶一边摇着扇子，一边给我讲牛郎织女的传说。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“夏夜的院子里，奶奶一边摇着扇子，一边给我讲牛郎织女的传说。”把“传说”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "观察蚂蚁搬家时，我不急着下结论，而是多看几次再作判断。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "夏夜的院子里，奶奶一边摇着扇子，一边给我讲牛郎织女的传说。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u8-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n听长辈讲牛郎织女的传说，我感受到古人对美好生活的向往。这段经历让我对神话传说中的“传说”有了具体理解：民间流传下来的故事。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对神话传说的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先写具体见闻，再引出对“神话传说”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "写周记前，我先回想最清楚的一个画面，再展开描写。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "记录生活见闻，引出对神话传说的理解",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉",
+          "讲述一次争吵的完整过程，突出人物冲突"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"

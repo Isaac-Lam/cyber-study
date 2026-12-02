@@ -62,6 +62,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我看春景时把喜悦写进草色和花香，景与情就融在一起。这是“我”在“春日郊游记录旁”的见闻。由这件小事，我对写景抒情中的“情景交融”有了具体理解：景物描写与感情融合。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述“我看春景时把喜悦写进草色和花香，景与情就融在一起。”，接着说这段经历让“我”理解了“情景交融”，顺序与判断一致。",
+          "dailyExample": "在厨房看家人包饺子，我把步骤顺序记下来，练习时就不慌不乱。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我看春景时把喜悦写进草色和花香，景与情就融在一起。这是“我”在“春日郊游记录旁”的见闻。由这件小事，我对写景抒情中的“情景交融”有了具体理解：景物描写与感情融合。\n在“写景抒情”的短文中，“情景交融”的意思是“____”。",
+        "answer": "景物描写与感情融合",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "结合“我看春景时把喜悦写进草色和花香，景与情就融在一起。”可知，“情景交融”在这里表示“景物描写与感情融合”，不能只按字面猜意思。",
+          "dailyExample": "读古诗时，我先在脑中画出画面，诗句的意思就更容易记住。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "acceptedAnswers": [
+          "景物描写与感情融合"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我看春景时把喜悦写进草色和花香，景与情就融在一起。这是“我”在“春日郊游记录旁”的见闻。由这件小事，我对写景抒情中的“情景交融”有了具体理解：景物描写与感情融合。\n“情景交融”在文中的意思是（ ）。",
+        "answer": "景物描写与感情融合",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文明确写道，“情景交融”的意思是“景物描写与感情融合”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "路过老街招牌时，我把偏旁相同的字放在一起比较，识字更有趣。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "用简练文字勾勒形象",
+          "景物描写与感情融合",
+          "细小处见真情",
+          "靠宁静专一来修养自身"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我看春景时把喜悦写进草色和花香，景与情就融在一起。这是“我”在“春日郊游记录旁”的见闻。由这件小事，我对写景抒情中的“情景交融”有了具体理解：景物描写与感情融合。\n请联系“春日郊游记录旁”的语境，写出“情景交融”的意思：____。",
+        "answer": "景物描写与感情融合",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "结合“我看春景时把喜悦写进草色和花香，景与情就融在一起。”可知，“情景交融”在这里表示“景物描写与感情融合”，不能只按字面猜意思。",
+          "dailyExample": "记录一次小实验时，我分清“看到的现象”和“自己的猜想”。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "acceptedAnswers": [
+          "景物描写与感情融合"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u2": [
@@ -122,6 +202,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n母亲忍住痛苦还提醒我加衣，这个细节让我难忘。这段经历让我对亲情叙事中的“细节”有了具体理解：细小的事情或细致的情节。\n“细节”在文中的意思是（ ）。",
+        "answer": "细小的事情或细致的情节",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“细节”的意思是“细小的事情或细致的情节”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "看完动画片后，我用自己的话讲给家人听，情节顺序更清楚。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "借事物表达志向品格",
+          "细小的事情或细致的情节",
+          "严密谨慎、尊重事实",
+          "景物描写与感情融合"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：细小的事情或细致的情节。",
+        "answer": "细节",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "提示的意思正是“细小的事情或细致的情节”，对应的词语是“细节”，书写时注意词语的固定写法。",
+          "dailyExample": "在植物园观察树叶，我会比较正面、背面和边缘的不同。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "细节"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n母亲忍住痛苦还提醒我加衣，这个细节让我难忘。这段经历让我对亲情叙事中的“细节”有了具体理解：细小的事情或细致的情节。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "讨论周末安排时，我先说自己的观点，再举一个例子说明。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "请以“母亲病房外”为情境，用“细节”写一个完整的句子。",
+        "answer": "母亲病房外，我看见她忍着疼痛还提醒我加衣，这个细节让我久久不能忘怀。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“母亲病房外，我看见她忍着疼痛还提醒我加衣，这个细节让我久久不能忘怀。”把“细节”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "整理照片时，我给每张照片写一句 图片说明，而不是只写“开心”。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "acceptedAnswers": [
+          "母亲病房外，我看见她忍着疼痛还提醒我加衣，这个细节让我久久不能忘怀。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u3": [
@@ -182,6 +342,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我复习学过的字义，再读《论语》句子，理解更深入。后来，我把这段见闻写进观察笔记，并用“温故知新”概括自己的认识：温习旧知识得到新体会。\n“温故知新”在文中的意思是（ ）。",
+        "answer": "温习旧知识得到新体会",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "短文明确写道，“温故知新”的意思是“温习旧知识得到新体会”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "遇到难懂的文言句子，我先找出熟悉词，再根据上下文补足意思。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "借事物表达志向品格",
+          "人物内在的品质追求",
+          "温习旧知识得到新体会",
+          "景物描写与感情融合"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我复习学过的字义，再读《论语》句子，理解更深入。后来，我把这段见闻写进观察笔记，并用“温故知新”概括自己的认识：温习旧知识得到新体会。\n在“文言名篇”的短文中，“温故知新”的意思是“____”。",
+        "answer": "温习旧知识得到新体会",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "结合“我复习学过的字义，再读《论语》句子，理解更深入。”可知，“温故知新”在这里表示“温习旧知识得到新体会”，不能只按字面猜意思。",
+          "dailyExample": "在早餐店看价目表时，我会留意量词是否用对，比如“一碗粥”和“一杯豆浆”。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "acceptedAnswers": [
+          "温习旧知识得到新体会"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n我复习学过的字义，再读《论语》句子，理解更深入。后来，我把这段见闻写进观察笔记，并用“温故知新”概括自己的认识：温习旧知识得到新体会。\n文中“____”的意思是“温习旧知识得到新体会”。请写出这个词语。",
+        "answer": "温故知新",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“温习旧知识得到新体会”，对应的词语是“温故知新”，书写时注意词语的固定写法。",
+          "dailyExample": "整理书桌时，我把同一类文具放在一起，就像按部首给汉字归类一样。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "温故知新"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n我复习学过的字义，再读《论语》句子，理解更深入。后来，我把这段见闻写进观察笔记，并用“温故知新”概括自己的认识：温习旧知识得到新体会。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述“我复习学过的字义，再读《论语》句子，理解更深入。”，接着说这段经历让“我”理解了“温故知新”，顺序与判断一致。",
+          "dailyExample": "和家人游览公园时，我先总说景色，再挑一处细看，写景就有了顺序。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u4": [
@@ -242,6 +482,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q001",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "联系“晚自习书桌旁”的经历，用“静以修身”写一句表达体会的话。",
+        "answer": "晚自习时，我静下心来排除杂念，认真检查作业，真正体会到静以修身的意义。",
+        "explanation": {
+          "keyPointHint": "本题要求把词语放进具体情境，写一句完整、通顺的话。用词要准确，句末标点要正确。",
+          "stepByStep": "示例“晚自习时，我静下心来排除杂念，认真检查作业，真正体会到静以修身的意义。”把“静以修身”放进具体情境，词语使用恰当，句意完整。",
+          "dailyExample": "讨论周末安排时，我先说自己的观点，再举一个例子说明。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "晚自习时，我静下心来排除杂念，认真检查作业，真正体会到静以修身的意义。"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n在安静中排除杂念，我能更专注地检查和规划自己。这是“晚自习书桌旁”中的一幕。我由此想到修身立志中的“静以修身”——靠宁静专一来修养自身。\n由“在安静中排除杂念，我能更专注地检查和规划自己。”可以推知，作者更看重什么？",
+        "answer": "作者善于从生活现象中体会修身立志",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者没有停留在事情表面，而是由“在安静中排除杂念，我能更专注地检查和规划自己。”进一步理解“静以修身”，体现了从生活中体会修身立志的思路。",
+          "dailyExample": "整理照片时，我给每张照片写一句 图片说明，而不是只写“开心”。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "作者主要回忆童年趣事，与修身立志没有关系",
+          "作者认为学习修身立志只需背诵定义，不必联系生活",
+          "作者善于从生活现象中体会修身立志",
+          "作者想证明所有生活现象都能用同一种方法解释"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n在安静中排除杂念，我能更专注地检查和规划自己。这是“晚自习书桌旁”中的一幕。我由此想到修身立志中的“静以修身”——靠宁静专一来修养自身。\n文中“____”的意思是“靠宁静专一来修养自身”。请写出这个词语。",
+        "answer": "静以修身",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“靠宁静专一来修养自身”，对应的词语是“静以修身”，书写时注意词语的固定写法。",
+          "dailyExample": "读到不认识的词，我会联系前后句猜意思，再查字典验证。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "静以修身"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n在安静中排除杂念，我能更专注地检查和规划自己。这是“晚自习书桌旁”中的一幕。我由此想到修身立志中的“静以修身”——靠宁静专一来修养自身。\n文中“静以修身”的含义需要结合“在安静中排除杂念，我能更专注地检查和规划自己。”来理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "作者用具体见闻解释“静以修身”，把词语放回“晚自习书桌旁”的情境中，理解才准确。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u5": [
@@ -302,6 +622,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q001",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n看大雁归来，我思考生命与季节、环境之间的联系。由眼前的小事，我联想到生命思考。“生命”一词也因此变得具体：生物存在和发展的过程。\n在“生命思考”的短文中，“生命”的意思是“____”。",
+        "answer": "生物存在和发展的过程",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“看大雁归来，我思考生命与季节、环境之间的联系。”可知，“生命”在这里表示“生物存在和发展的过程”，不能只按字面猜意思。",
+          "dailyExample": "整理书桌时，我把同一类文具放在一起，就像按部首给汉字归类一样。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "生物存在和发展的过程"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n看大雁归来，我思考生命与季节、环境之间的联系。由眼前的小事，我联想到生命思考。“生命”一词也因此变得具体：生物存在和发展的过程。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对生命思考的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先写具体见闻，再引出对“生命思考”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "和家人游览公园时，我先总说景色，再挑一处细看，写景就有了顺序。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "只介绍一种物品的外形，不涉及作者感受",
+          "批评身边的人不爱观察，语气十分严厉",
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对生命思考的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n看大雁归来，我思考生命与季节、环境之间的联系。由眼前的小事，我联想到生命思考。“生命”一词也因此变得具体：生物存在和发展的过程。\n“看大雁归来，我思考生命与季节、环境之间的联系。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对生命思考的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“生命思考”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "听到同学讲故事，我会留意人物先做什么、后做什么，这能帮助复述。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "记录生活见闻，引出对生命思考的理解",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "批评身边的人不爱观察，语气十分严厉"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n看大雁归来，我思考生命与季节、环境之间的联系。由眼前的小事，我联想到生命思考。“生命”一词也因此变得具体：生物存在和发展的过程。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先叙述“看大雁归来，我思考生命与季节、环境之间的联系。”，接着说这段经历让“我”理解了“生命”，顺序与判断一致。",
+          "dailyExample": "在超市比较两袋米的重量时，我先把共同单位统一，再作比较。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u6": [
@@ -362,6 +765,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q001",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "根据意思写词语：故意把特征放大或缩小。",
+        "answer": "夸张",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "提示的意思正是“故意把特征放大或缩小”，对应的词语是“夸张”，书写时注意词语的固定写法。",
+          "dailyExample": "给远方的亲人打电话时，我先把最想说的事情说清楚，再补充细节。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "acceptedAnswers": [
+          "夸张"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n把声音夸大到惊动全场，人物的得意就表现得鲜明。这次体验让我明白，“夸张”不只是想象联想中的一个词，它还意味着故意把特征放大或缩小。\n文章只罗列想象联想的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文不仅有“故意把特征放大或缩小”的解释，还联系了具体见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "在厨房看家人包饺子，我把步骤顺序记下来，练习时就不慌不乱。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n把声音夸大到惊动全场，人物的得意就表现得鲜明。这次体验让我明白，“夸张”不只是想象联想中的一个词，它还意味着故意把特征放大或缩小。\n由“把声音夸大到惊动全场，人物的得意就表现得鲜明。”可以推知，作者更看重什么？",
+        "answer": "作者善于从生活现象中体会想象联想",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "作者没有停留在事情表面，而是由“把声音夸大到惊动全场，人物的得意就表现得鲜明。”进一步理解“夸张”，体现了从生活中体会想象联想的思路。",
+          "dailyExample": "读古诗时，我先在脑中画出画面，诗句的意思就更容易记住。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "作者主要回忆童年趣事，与想象联想没有关系",
+          "作者善于从生活现象中体会想象联想",
+          "作者想证明所有生活现象都能用同一种方法解释",
+          "作者认为学习想象联想只需背诵定义，不必联系生活"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n把声音夸大到惊动全场，人物的得意就表现得鲜明。这次体验让我明白，“夸张”不只是想象联想中的一个词，它还意味着故意把特征放大或缩小。\n请联系“童话改编讨论会”的语境，写出“夸张”的意思：____。",
+        "answer": "故意把特征放大或缩小",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“把声音夸大到惊动全场，人物的得意就表现得鲜明。”可知，“夸张”在这里表示“故意把特征放大或缩小”，不能只按字面猜意思。",
+          "dailyExample": "路过老街招牌时，我把偏旁相同的字放在一起比较，识字更有趣。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "故意把特征放大或缩小"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-lower-chinese-u1": [
@@ -422,6 +905,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q001",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n邓稼先长期默默工作，体现了他献身科学的精神。回想这次经历，我更能理解人物精神中的“精神”了，它的意思就是人物内在的品质追求。\n在“人物精神”的短文中，“精神”的意思是“____”。",
+        "answer": "人物内在的品质追求",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“邓稼先长期默默工作，体现了他献身科学的精神。”可知，“精神”在这里表示“人物内在的品质追求”，不能只按字面猜意思。",
+          "dailyExample": "做手工失败后，我把每一步记下来，第二次就能找到失败原因。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "人物内在的品质追求"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n邓稼先长期默默工作，体现了他献身科学的精神。回想这次经历，我更能理解人物精神中的“精神”了，它的意思就是人物内在的品质追求。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对人物精神的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先写具体见闻，再引出对“人物精神”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "看天气预报时，我把“可能下雨”和“已经下雨”分清，表达更准确。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "只介绍一种物品的外形，不涉及作者感受",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉",
+          "记录生活见闻，引出对人物精神的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n邓稼先长期默默工作，体现了他献身科学的精神。回想这次经历，我更能理解人物精神中的“精神”了，它的意思就是人物内在的品质追求。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述具体见闻，再说明这次经历让“我”加深了对相关内容的理解，顺序与判断一致。",
+          "dailyExample": "家里聚餐时，我听长辈讲过去的做法，发现传统就藏在生活细节里。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n邓稼先长期默默工作，体现了他献身科学的精神。回想这次经历，我更能理解人物精神中的“精神”了，它的意思就是人物内在的品质追求。\n“邓稼先长期默默工作，体现了他献身科学的精神。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对人物精神的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先写具体见闻，再引出对“人物精神”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "读说明书时，我按“先—再—最后”的顺序找步骤，不容易弄错。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "只介绍一种物品的外形，不涉及作者感受",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "罗列许多互不相关的知识，没有中心话题",
+          "记录生活见闻，引出对人物精神的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u2": [
@@ -482,6 +1048,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的黄河不仅是一条河，也象征民族的精神。后来，我把这段见闻写进观察笔记，并用“象征”概括自己的认识：用具体事物表现抽象意义。\n“象征”在文中的意思是（ ）。",
+        "answer": "用具体事物表现抽象意义",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文明确写道，“象征”的意思是“用具体事物表现抽象意义”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "在家庭会议上，我认真听完不同意见，再说出自己的理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "故意把特征放大或缩小",
+          "用具体事物表现抽象意义",
+          "景物描写与感情融合",
+          "生物存在和发展的过程"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q002",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的黄河不仅是一条河，也象征民族的精神。后来，我把这段见闻写进观察笔记，并用“象征”概括自己的认识：用具体事物表现抽象意义。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【传统文化与寓言哲理】。读寓言既要看清故事过程，更要提炼故事背后教给我们的道理。",
+          "stepByStep": "短文先叙述“诗中的黄河不仅是一条河，也象征民族的精神。”，接着说这段经历让“我”理解了“象征”，顺序与判断一致。",
+          "dailyExample": "看到新闻里的数字，我会想想这个数字想说明什么，而不只记住数字。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的黄河不仅是一条河，也象征民族的精神。后来，我把这段见闻写进观察笔记，并用“象征”概括自己的认识：用具体事物表现抽象意义。\n“诗中的黄河不仅是一条河，也象征民族的精神。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对爱国诗文的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“爱国诗文”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "写旅行小记时，我按脚步移动的顺序写，读者就像和我一起走。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "记录生活见闻，引出对爱国诗文的理解",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "罗列许多互不相关的知识，没有中心话题",
+          "只介绍一种物品的外形，不涉及作者感受"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n诗中的黄河不仅是一条河，也象征民族的精神。后来，我把这段见闻写进观察笔记，并用“象征”概括自己的认识：用具体事物表现抽象意义。\n在“爱国诗文”的短文中，“象征”的意思是“____”。",
+        "answer": "用具体事物表现抽象意义",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“诗中的黄河不仅是一条河，也象征民族的精神。”可知，“象征”在这里表示“用具体事物表现抽象意义”，不能只按字面猜意思。",
+          "dailyExample": "整理毕业照片时，我用一件小事表现一个人，比堆形容词更生动。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "用具体事物表现抽象意义"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u3": [
@@ -542,6 +1191,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用几句朴素动作和语言，就把人物写得真实。这段经历让我对细节描写中的“白描”有了具体理解：用简练文字勾勒形象。\n文章只罗列细节描写的定义，没有联系生活。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文不仅有“用简练文字勾勒形象”的解释，还联系了具体见闻，因此“没有联系生活”不正确。",
+          "dailyExample": "读到不认识的词，我会联系前后句猜意思，再查字典验证。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用几句朴素动作和语言，就把人物写得真实。这段经历让我对细节描写中的“白描”有了具体理解：用简练文字勾勒形象。\n在“细节描写”的短文中，“白描”的意思是“____”。",
+        "answer": "用简练文字勾勒形象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "结合“作者用几句朴素动作和语言，就把人物写得真实。”可知，“白描”在这里表示“用简练文字勾勒形象”，不能只按字面猜意思。",
+          "dailyExample": "在社区图书角，我注意到不同类型的书有不同的表达方式。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "acceptedAnswers": [
+          "用简练文字勾勒形象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用几句朴素动作和语言，就把人物写得真实。这段经历让我对细节描写中的“白描”有了具体理解：用简练文字勾勒形象。\n请联系“老街速写本旁”的语境，写出“白描”的意思：____。",
+        "answer": "用简练文字勾勒形象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“作者用几句朴素动作和语言，就把人物写得真实。”可知，“白描”在这里表示“用简练文字勾勒形象”，不能只按字面猜意思。",
+          "dailyExample": "观察蚂蚁搬家时，我不急着下结论，而是多看几次再作判断。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "用简练文字勾勒形象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用几句朴素动作和语言，就把人物写得真实。这段经历让我对细节描写中的“白描”有了具体理解：用简练文字勾勒形象。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对细节描写的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文先写具体见闻，再引出对“细节描写”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "写周记前，我先回想最清楚的一个画面，再展开描写。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "批评身边的人不爱观察，语气十分严厉",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "记录生活见闻，引出对细节描写的理解",
+          "罗列许多互不相关的知识，没有中心话题"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u4": [
@@ -602,6 +1331,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者写莲出淤泥而不染，借此表达高洁的志趣。由眼前的小事，我联想到托物言志。“托物言志”一词也因此变得具体：借事物表达志向品格。\n这段话主要写“我”怎样的体会？",
+        "answer": "记录生活见闻，引出对托物言志的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写具体见闻，再引出对“托物言志”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "写旅行小记时，我按脚步移动的顺序写，读者就像和我一起走。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "批评身边的人不爱观察，语气十分严厉",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "讲述一次争吵的完整过程，突出人物冲突",
+          "记录生活见闻，引出对托物言志的理解"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者写莲出淤泥而不染，借此表达高洁的志趣。由眼前的小事，我联想到托物言志。“托物言志”一词也因此变得具体：借事物表达志向品格。\n“作者写莲出淤泥而不染，借此表达高洁的志趣。”这件事在文中起什么作用？",
+        "answer": "记录生活见闻，引出对托物言志的理解",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先写具体见闻，再引出对“托物言志”的理解，因此内容中心是生活见闻与学习体会的结合。",
+          "dailyExample": "整理毕业照片时，我用一件小事表现一个人，比堆形容词更生动。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "记录生活见闻，引出对托物言志的理解",
+          "只介绍一种物品的外形，不涉及作者感受",
+          "罗列许多互不相关的知识，没有中心话题",
+          "批评身边的人不爱观察，语气十分严厉"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者写莲出淤泥而不染，借此表达高洁的志趣。由眼前的小事，我联想到托物言志。“托物言志”一词也因此变得具体：借事物表达志向品格。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "短文先叙述“作者写莲出淤泥而不染，借此表达高洁的志趣。”，接着说这段经历让“我”理解了“托物言志”，顺序与判断一致。",
+          "dailyExample": "遇到难懂的文言句子，我先找出熟悉词，再根据上下文补足意思。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者写莲出淤泥而不染，借此表达高洁的志趣。由眼前的小事，我联想到托物言志。“托物言志”一词也因此变得具体：借事物表达志向品格。\n在“托物言志”的短文中，“托物言志”的意思是“____”。",
+        "answer": "借事物表达志向品格",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“作者写莲出淤泥而不染，借此表达高洁的志趣。”可知，“托物言志”在这里表示“借事物表达志向品格”，不能只按字面猜意思。",
+          "dailyExample": "在早餐店看价目表时，我会留意量词是否用对，比如“一碗粥”和“一杯豆浆”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "借事物表达志向品格"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u5": [
@@ -662,6 +1474,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q001",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n繁盛的花瀑衬托出生命的力量，也触发我的感悟。这是“紫藤萝花架旁”中的一幕。我由此想到借景抒情中的“衬托”——用周围景物突出主要对象。\n在“借景抒情”的短文中，“衬托”的意思是“____”。",
+        "answer": "用周围景物突出主要对象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "结合“繁盛的花瀑衬托出生命的力量，也触发我的感悟。”可知，“衬托”在这里表示“用周围景物突出主要对象”，不能只按字面猜意思。",
+          "dailyExample": "观察蚂蚁搬家时，我不急着下结论，而是多看几次再作判断。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "acceptedAnswers": [
+          "用周围景物突出主要对象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n繁盛的花瀑衬托出生命的力量，也触发我的感悟。这是“紫藤萝花架旁”中的一幕。我由此想到借景抒情中的“衬托”——用周围景物突出主要对象。\n“衬托”在文中的意思是（ ）。",
+        "answer": "用周围景物突出主要对象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【古诗词默写与意境赏析】。先在脑海里画出诗句的画面，再记准关键字词与炼字手法。",
+          "stepByStep": "短文明确写道，“衬托”的意思是“用周围景物突出主要对象”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "写周记前，我先回想最清楚的一个画面，再展开描写。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "用具体事物表现抽象意义",
+          "细小处见真情",
+          "用周围景物突出主要对象",
+          "生物存在和发展的过程"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "阅读下面的原创短文，完成题目。\n繁盛的花瀑衬托出生命的力量，也触发我的感悟。这是“紫藤萝花架旁”中的一幕。我由此想到借景抒情中的“衬托”——用周围景物突出主要对象。\n文中“衬托”的含义需要结合“繁盛的花瀑衬托出生命的力量，也触发我的感悟。”来理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "作者用具体见闻解释“衬托”，把词语放回“紫藤萝花架旁”的情境中，理解才准确。",
+          "dailyExample": "听演讲时，我会记下说话人反复强调的句子，那是他的主要观点。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n繁盛的花瀑衬托出生命的力量，也触发我的感悟。这是“紫藤萝花架旁”中的一幕。我由此想到借景抒情中的“衬托”——用周围景物突出主要对象。\n请联系“紫藤萝花架旁”的语境，写出“衬托”的意思：____。",
+        "answer": "用周围景物突出主要对象",
+        "explanation": {
+          "keyPointHint": "本题重点考查【文言文字义与名著常识】。善用组词法理解单音节古字，特别留心古今异义词与一词多义。",
+          "stepByStep": "结合“繁盛的花瀑衬托出生命的力量，也触发我的感悟。”可知，“衬托”在这里表示“用周围景物突出主要对象”，不能只按字面猜意思。",
+          "dailyExample": "参观博物馆时，我把展品说明和眼前实物联系起来，理解更直观。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "acceptedAnswers": [
+          "用周围景物突出主要对象"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u6": [
@@ -722,6 +1614,86 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q001",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用准确的参数和过程呈现探索，体现科学写作的严谨。这段生活体验让我把科学人文和“严谨”联系起来，对“严密谨慎、尊重事实”有了更清楚的认识。\n文章的写法是先写生活见闻，再写自己的理解。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【说明方法与科普议论文阅读】。看到数字是列数字，看到“比如”是举例子，议论文先找中心论点。",
+          "stepByStep": "短文先叙述“作者用准确的参数和过程呈现探索，体现科学写作的严谨。”，接着说这段经历让“我”理解了“严谨”，顺序与判断一致。",
+          "dailyExample": "向朋友推荐一本书时，我不只说“好看”，还会说一个具体理由。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用准确的参数和过程呈现探索，体现科学写作的严谨。这段生活体验让我把科学人文和“严谨”联系起来，对“严密谨慎、尊重事实”有了更清楚的认识。\n在“科学人文”的短文中，“严谨”的意思是“____”。",
+        "answer": "严密谨慎、尊重事实",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "结合“作者用准确的参数和过程呈现探索，体现科学写作的严谨。”可知，“严谨”在这里表示“严密谨慎、尊重事实”，不能只按字面猜意思。",
+          "dailyExample": "秋天捡树叶时，我用颜色和形状给它们分类，再写几句观察。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "严密谨慎、尊重事实"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用准确的参数和过程呈现探索，体现科学写作的严谨。这段生活体验让我把科学人文和“严谨”联系起来，对“严密谨慎、尊重事实”有了更清楚的认识。\n“严谨”在文中的意思是（ ）。",
+        "answer": "严密谨慎、尊重事实",
+        "explanation": {
+          "keyPointHint": "本题重点考查【修辞手法、关联词与病句修改】。比喻找本体喻体，病句先缩句查主谓宾是否完整搭配。",
+          "stepByStep": "短文明确写道，“严谨”的意思是“严密谨慎、尊重事实”。其他选项词义不同，放回句中会使解释与原文不符。",
+          "dailyExample": "在车站等车时，我听到广播里的长句，会试着抓住时间、地点和事件。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "细小处见真情",
+          "温习旧知识得到新体会",
+          "借事物表达志向品格",
+          "严密谨慎、尊重事实"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "阅读下面的原创短文，完成题目。\n作者用准确的参数和过程呈现探索，体现科学写作的严谨。这段生活体验让我把科学人文和“严谨”联系起来，对“严密谨慎、尊重事实”有了更清楚的认识。\n文中“____”的意思是“严密谨慎、尊重事实”。请写出这个词语。",
+        "answer": "严谨",
+        "explanation": {
+          "keyPointHint": "本题重点考查【课文中心句与主旨理解】。先找自然段的开头句、结尾句和过渡句，结合人物描写提炼主旨。",
+          "stepByStep": "提示的意思正是“严密谨慎、尊重事实”，对应的词语是“严谨”，书写时注意词语的固定写法。",
+          "dailyExample": "做手工失败后，我把每一步记下来，第二次就能找到失败原因。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "acceptedAnswers": [
+          "严谨"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ]
   }

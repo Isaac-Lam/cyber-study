@@ -62,6 +62,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q001",
+        "type": "single",
+        "stem": "放学路上有人向你索要零花钱，最安全的做法是？",
+        "options": [
+          "把钱给他后不告诉任何人",
+          "保持冷静，拒绝并尽快向可信任的成年人求助",
+          "和他对打",
+          "带他去家里拿钱"
+        ],
+        "answer": "保持冷静，拒绝并尽快向可信任的成年人求助",
+        "explanation": {
+          "keyPointHint": "面对侵害要优先保护自身安全。",
+          "stepByStep": "避免激怒对方，及时求助比独自对抗更安全。",
+          "dailyExample": "在人多场所遇到纠缠，走向保安或店员并说明情况。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q002",
+        "type": "single",
+        "stem": "关于法律的作用，下列理解正确的是？",
+        "options": [
+          "法律只惩罚坏人，与好人无关",
+          "法律规范行为，也保护合法权益",
+          "法律离儿童生活很远",
+          "法律可以由个人随意改变"
+        ],
+        "answer": "法律规范行为，也保护合法权益",
+        "explanation": {
+          "keyPointHint": "法律具有规范和保护作用。",
+          "stepByStep": "法律通过权利义务安排维护社会秩序。",
+          "dailyExample": "交通法规既约束驾驶，也保护行人。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q003",
+        "type": "fill",
+        "stem": "在我国，____是最高的法律，具有最高法律效力。",
+        "answer": "宪法",
+        "acceptedAnswers": [
+          "宪法",
+          "《中华人民共和国宪法》"
+        ],
+        "explanation": {
+          "keyPointHint": "宪法是治国安邦的总章程。",
+          "stepByStep": "其他法律不得与宪法相抵触。",
+          "dailyExample": "学习校规时，也要理解国家法律是更高的行为准则。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q004",
+        "type": "fill",
+        "stem": "未成年人实施违法行为，也可能承担相应的____责任。",
+        "answer": "法律",
+        "acceptedAnswers": [
+          "法律",
+          "违法"
+        ],
+        "explanation": {
+          "keyPointHint": "法律责任与年龄、行为性质有关。",
+          "stepByStep": "未成年人实施违法行为，也要根据年龄、行为性质和情节依法承担责任。",
+          "dailyExample": "未成年人欺凌造成损害，监护人要承担相应责任。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q005",
+        "type": "single",
+        "stem": "你在超市发现保安怀疑你偷东西并要求搜身，应该？",
+        "options": [
+          "默默忍受随便搜",
+          "明确拒绝，要求联系家长或报警",
+          "打翻货架抗议",
+          "偷偷拿走商品报复"
+        ],
+        "answer": "明确拒绝，要求联系家长或报警",
+        "explanation": {
+          "keyPointHint": "公民的人身权利受法律保护。",
+          "stepByStep": "非法搜查侵犯人身自由和人格尊严，应依法求助。",
+          "dailyExample": "遇到陌生人强行翻书包，向老师和家长说明。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q006",
+        "type": "single",
+        "stem": "小明看到有人随意占用盲道摆摊，最合适的做法是？",
+        "options": [
+          "认为与自己无关",
+          "向城市管理或社区渠道反映",
+          "把摊点全部砸毁",
+          "在网上辱骂摊主家人"
+        ],
+        "answer": "向城市管理或社区渠道反映",
+        "explanation": {
+          "keyPointHint": "维护公共规则应通过合法渠道。",
+          "stepByStep": "盲道关系视障人士安全，报告有助于依法治理。",
+          "dailyExample": "发现消防通道被堵，及时告诉物业或消防部门。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u1-q007",
+        "type": "boolean",
+        "stem": "未成年人同样享有人身自由、人格尊严等权利。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "权利保护不以年龄为界限。",
+          "stepByStep": "法律保障未成年人的人格和人身权利。",
+          "dailyExample": "任何人不能随意搜身、侮辱或体罚学生。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
       }
     ],
     "g6-upper-morality-u2": [
@@ -122,6 +270,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q001",
+        "type": "single",
+        "stem": "作为公民，下列哪项既是权利也是义务？",
+        "options": [
+          "受教育",
+          "随意发表侮辱言论",
+          "拒绝遵守交通规则",
+          "损坏公共设施"
+        ],
+        "answer": "受教育",
+        "explanation": {
+          "keyPointHint": "受教育具有权利和义务的双重性质。",
+          "stepByStep": "国家保障受教育机会，适龄儿童也应履行接受义务教育的义务。",
+          "dailyExample": "按时入学、认真完成学习任务，是履行受教育义务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q002",
+        "type": "single",
+        "stem": "同学在网络上发布你的隐私照片，正确做法是？",
+        "options": [
+          "也公开他的隐私报复",
+          "要求删除，保留证据并告诉家长老师",
+          "沉默忍受永远不说",
+          "煽动同学围攻"
+        ],
+        "answer": "要求删除，保留证据并告诉家长老师",
+        "explanation": {
+          "keyPointHint": "隐私权受法律保护。",
+          "stepByStep": "要求停止侵害并寻求帮助，能有效维护权利。",
+          "dailyExample": "有人未经同意发你的家庭住址时，立即告知监护人。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q003",
+        "type": "fill",
+        "stem": "公民的权利和义务是____的，不能只享受权利而不履行义务。",
+        "answer": "统一",
+        "acceptedAnswers": [
+          "统一",
+          "相一致"
+        ],
+        "explanation": {
+          "keyPointHint": "权利义务相统一。",
+          "stepByStep": "享有权利以尊重他人权利为前提，也要承担相应义务。",
+          "dailyExample": "有使用公共图书馆的权利，也有爱护图书的义务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q004",
+        "type": "boolean",
+        "stem": "公民可以只享受权利，不履行任何义务。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "权利义务相互依存。",
+          "stepByStep": "权利保障与义务履行共同维护社会秩序。",
+          "dailyExample": "使用道路的权利与遵守交通规则的义务相伴而生。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q005",
+        "type": "single",
+        "stem": "下列行为属于自觉履行公民义务的是？",
+        "options": [
+          "依法纳税",
+          "破坏文物",
+          "侮辱国旗",
+          "拒绝兵役登记（适龄且符合条件时）"
+        ],
+        "answer": "依法纳税",
+        "explanation": {
+          "keyPointHint": "公民应依法履行宪法和法律规定的基本义务。",
+          "stepByStep": "依法纳税是公民基本义务，逃避缴税要承担法律责任。",
+          "dailyExample": "购物后按规定索取发票，也便于税收管理。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q006",
+        "type": "single",
+        "stem": "公民提出建议时，哪种方式更理性有效？",
+        "options": [
+          "在公共场所堵门",
+          "通过合法渠道反映具体问题",
+          "编造谣言引起恐慌",
+          "辱骂工作人员"
+        ],
+        "answer": "通过合法渠道反映具体问题",
+        "explanation": {
+          "keyPointHint": "行使权利要在法律允许范围内。",
+          "stepByStep": "具体、理性、有证据的建议更利于问题解决。",
+          "dailyExample": "向社区建议增设自行车架，并说明观察到的需求。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u2-q007",
+        "type": "boolean",
+        "stem": "尊重他人的权利，是每个人享有权利的重要前提。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "权利有边界，不得损害国家、社会、集体和他人利益。",
+          "stepByStep": "行使个人自由时也要尊重他人。",
+          "dailyExample": "在公共场所听音乐要控制音量，不影响他人。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "advanced"
       }
     ],
     "g6-upper-morality-u3": [
@@ -182,6 +478,153 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q001",
+        "type": "single",
+        "stem": "我国人民通过人民代表大会行使国家权力，这说明？",
+        "options": [
+          "国家权力属于人民",
+          "人大代表可以不受法律约束",
+          "政府由个人任命",
+          "公民无需参与公共事务"
+        ],
+        "answer": "国家权力属于人民",
+        "explanation": {
+          "keyPointHint": "人民代表大会制度是我国的根本政治制度。",
+          "stepByStep": "人民选举代表组成人大，统一行使国家权力。",
+          "dailyExample": "班级通过学生代表收集意见，类似协商参与。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q002",
+        "type": "single",
+        "stem": "人民政府在社区设置便民服务窗口，主要体现？",
+        "options": [
+          "国家机构为人民服务",
+          "政府只管理不服务",
+          "公民可以不配合",
+          "便民服务是商业活动"
+        ],
+        "answer": "国家机构为人民服务",
+        "explanation": {
+          "keyPointHint": "国家机构是人民利益的组织保障。",
+          "stepByStep": "行政机关依法履行职能，回应公共需求。",
+          "dailyExample": "在政务服务中心咨询办事流程。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q003",
+        "type": "fill",
+        "stem": "人民法院依法独立公正行使____权。",
+        "answer": "审判",
+        "acceptedAnswers": [
+          "审判"
+        ],
+        "explanation": {
+          "keyPointHint": "不同国家机关有不同职权。",
+          "stepByStep": "法院负责审理案件、解决纠纷。",
+          "dailyExample": "了解法院庭审公开规则，理解司法程序。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q004",
+        "type": "boolean",
+        "stem": "国家机关工作人员可以凌驾于法律之上。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "任何组织和个人都没有超越宪法法律的特权。",
+          "stepByStep": "权力来自人民，必须依法行使。",
+          "dailyExample": "发现公职人员违法线索，可向纪检监察机关举报。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q005",
+        "type": "single",
+        "stem": "在学校门口看到交通秩序混乱，可以向哪个部门反映？",
+        "options": [
+          "公安机关交通管理部门",
+          "随机找网友处理",
+          "自己设置收费站",
+          "要求同学轮流指挥"
+        ],
+        "answer": "公安机关交通管理部门",
+        "explanation": {
+          "keyPointHint": "不同公共事务有对应管理机关。",
+          "stepByStep": "交通秩序由交管部门依法管理。",
+          "dailyExample": "发现校门口违停，可告诉老师或通过正规渠道反映。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q006",
+        "type": "single",
+        "stem": "人大代表走进社区收集意见，体现的是？",
+        "options": [
+          "人大代表来自人民、对人民负责",
+          "代表可以为个人办事",
+          "公民无法参与",
+          "人大与政府是同一机关"
+        ],
+        "answer": "人大代表来自人民、对人民负责",
+        "explanation": {
+          "keyPointHint": "人大代表由人民选举产生并接受监督。",
+          "stepByStep": "听取和反映群众意见，是代表履职的重要方式。",
+          "dailyExample": "班委收集同学建议后，在班会中如实反映。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u3-q007",
+        "type": "boolean",
+        "stem": "人民法院、人民检察院和公安机关的职权不能混为一谈。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "国家机构分工负责、相互配合、相互制约。",
+          "stepByStep": "依法分工才能保障权力规范运行。",
+          "dailyExample": "班级里学习、纪律、劳动委员各有职责又相互配合。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=46-71",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
       }
     ],
     "g6-upper-morality-u4": [
@@ -242,6 +685,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q001",
+        "type": "single",
+        "stem": "网络游戏客服要求小学生转账解冻账号，最正确的做法是？",
+        "options": [
+          "偷偷用父母手机转账",
+          "拒绝转账并告诉家长",
+          "把验证码发给他",
+          "借钱也要解冻"
+        ],
+        "answer": "拒绝转账并告诉家长",
+        "explanation": {
+          "keyPointHint": "未成年人要提高网络财产保护意识。",
+          "stepByStep": "解冻账号是常见诈骗话术，涉及转账必须告诉监护人。",
+          "dailyExample": "有人自称客服退款时，通过官方平台核实。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q002",
+        "type": "single",
+        "stem": "放学后有人在校门口强行拉扯你，你应该？",
+        "options": [
+          "大声呼救并跑向人多处",
+          "跟他去偏僻地方",
+          "把家庭地址告诉他",
+          "独自跟他走"
+        ],
+        "answer": "大声呼救并跑向人多处",
+        "explanation": {
+          "keyPointHint": "遭遇侵害时要制造求助机会。",
+          "stepByStep": "向人群和可信任的成年人靠近，能更快获得保护。",
+          "dailyExample": "在商场发现被尾随，走向服务台并联系家长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q003",
+        "type": "fill",
+        "stem": "我国专门保护未成年人的两部重要法律是未成年人保护法和预防未成年人____法。",
+        "answer": "犯罪",
+        "acceptedAnswers": [
+          "犯罪",
+          "违法犯罪"
+        ],
+        "explanation": {
+          "keyPointHint": "未成年人保护有专门法律体系。",
+          "stepByStep": "两部法律分别侧重保护预防和犯罪预防矫治。",
+          "dailyExample": "遇到校园欺凌，可以向老师、家长和有关部门求助。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q004",
+        "type": "boolean",
+        "stem": "遭受欺凌后因为害羞就永远不说，是对自己负责。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "沉默可能使侵害持续。",
+          "stepByStep": "及时求助、保留证据，有助于保护自己和他人。",
+          "dailyExample": "被起侮辱性外号时，告诉老师并记录发生时间。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q005",
+        "type": "single",
+        "stem": "同学让你一起给低年级学生起外号，你应该？",
+        "options": [
+          "跟着叫才显得合群",
+          "拒绝并劝阻，必要时告诉老师",
+          "起更难听的外号",
+          "把视频发到网上"
+        ],
+        "answer": "拒绝并劝阻，必要时告诉老师",
+        "explanation": {
+          "keyPointHint": "拒绝欺凌是对自己和他人负责。",
+          "stepByStep": "欺凌会伤害人格尊严，不应以“开玩笑”为借口。",
+          "dailyExample": "看到有人被嘲笑身材，站出来表示这不合适。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q006",
+        "type": "single",
+        "stem": "关于家庭保护，下列做法正确的是？",
+        "options": [
+          "家长只关心成绩，不关心孩子情绪",
+          "家长尊重孩子并履行监护职责",
+          "家长让孩子独自做危险工作",
+          "家长随意翻看孩子全部隐私"
+        ],
+        "answer": "家长尊重孩子并履行监护职责",
+        "explanation": {
+          "keyPointHint": "家庭保护要求依法履行监护职责并尊重未成年人。",
+          "stepByStep": "关心身心健康、保障安全、尊重人格都不可或缺。",
+          "dailyExample": "家长和孩子商量上网时间，比单纯砸设备更有助于保护。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-upper-morality-u4-q007",
+        "type": "boolean",
+        "stem": "未成年人的保护需要家庭、学校、社会、网络、政府和司法共同发力。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "未成年人保护是全社会的共同责任。",
+          "stepByStep": "六大保护形成合力，才能构建安全成长环境。",
+          "dailyExample": "学校心理老师发现异常后，与家长共同制定支持计划。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书道德与法治六年级上册.pdf#page=72-95",
+        "freePepBookId": "1284001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001601261/",
+        "difficulty": "standard"
       }
     ],
     "g6-lower-morality-u1": [
@@ -302,6 +893,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q001",
+        "type": "single",
+        "stem": "同桌不小心把水洒到你的作业本上，你很生气。更成熟的处理是？",
+        "options": [
+          "把他的作业扔进垃圾桶",
+          "先说明损失和感受，再商量补救",
+          "当众羞辱他",
+          "以后处处针对他"
+        ],
+        "answer": "先说明损失和感受，再商量补救",
+        "explanation": {
+          "keyPointHint": "宽容不是无原则，而是理性处理冲突。",
+          "stepByStep": "表达真实感受并提出补救，比报复更能解决问题。",
+          "dailyExample": "朋友弄坏你的笔，商量赔偿并提醒他以后小心。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q002",
+        "type": "single",
+        "stem": "别人指出你的错误，但语气让你不舒服，你应该？",
+        "options": [
+          "只关注语气，拒绝听内容",
+          "冷静听取合理部分，也表达感受",
+          "立刻骂回去",
+          "以后不接触任何人"
+        ],
+        "answer": "冷静听取合理部分，也表达感受",
+        "explanation": {
+          "keyPointHint": "自我反思要能区分内容和表达方式。",
+          "stepByStep": "合理意见即使语气不佳，也值得认真考虑。",
+          "dailyExample": "妈妈说房间乱时，先整理，再和她商量提醒方式。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q003",
+        "type": "fill",
+        "stem": "学会____，能帮助我们理解他人，减少误解。",
+        "answer": "换位思考",
+        "acceptedAnswers": [
+          "换位思考",
+          "设身处地"
+        ],
+        "explanation": {
+          "keyPointHint": "换位思考是理解他人的方法。",
+          "stepByStep": "设身处地想处境，能避免只从自己角度判断。",
+          "dailyExample": "排队时想想前面的人也有急事，就少一些催促。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q004",
+        "type": "boolean",
+        "stem": "宽容意味着别人怎样欺负我，我都不能拒绝。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "宽容有底线，不能纵容违法和伤害。",
+          "stepByStep": "对一般过失可以包容，对欺凌应明确拒绝并求助。",
+          "dailyExample": "偶尔的无心碰撞可以原谅，持续辱骂要报告老师。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q005",
+        "type": "single",
+        "stem": "你被误会拿了同学的钱，最有助于澄清的是？",
+        "options": [
+          "偷偷把钱塞回去",
+          "冷静说明并请老师协助核实",
+          "打碎教室玻璃转移注意",
+          "把同学的钱包藏起来"
+        ],
+        "answer": "冷静说明并请老师协助核实",
+        "explanation": {
+          "keyPointHint": "面对误会要坚持事实和合理程序。",
+          "stepByStep": "说明情况并借助可信第三方核实，能避免冲突升级。",
+          "dailyExample": "发现物品不见了，请老师帮忙按顺序查找。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q006",
+        "type": "single",
+        "stem": "朋友考试失利，哪种安慰最有效？",
+        "options": [
+          "说“你太笨了”",
+          "“一次考试不代表全部，我们一起找原因”",
+          "“别学了，去玩吧”",
+          "在班里宣传他的分数"
+        ],
+        "answer": "“一次考试不代表全部，我们一起找原因”",
+        "explanation": {
+          "keyPointHint": "真诚安慰要尊重对方并提供支持。",
+          "stepByStep": "肯定价值、分析原因，能帮助恢复信心。",
+          "dailyExample": "朋友比赛失误后，肯定他的准备并陪他总结经验。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u1-q007",
+        "type": "boolean",
+        "stem": "尊重自己与尊重他人并不矛盾，一个自重的人也会尊重别人。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "自尊与尊重他人相互联系。",
+          "stepByStep": "既不贬低自己，也不轻视他人，才是健康自尊。",
+          "dailyExample": "敢于拒绝不合理要求，同时礼貌说明理由。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
       }
     ],
     "g6-lower-morality-u2": [
@@ -362,6 +1101,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q001",
+        "type": "single",
+        "stem": "关于人类与自然的关系，下列观点正确的是？",
+        "options": [
+          "自然可以无限索取",
+          "人与自然生命共同体，要和谐共生",
+          "保护自然只是科学家的事",
+          "发展必然破坏环境"
+        ],
+        "answer": "人与自然生命共同体，要和谐共生",
+        "explanation": {
+          "keyPointHint": "生态文明强调人与自然和谐共生。",
+          "stepByStep": "保护自然就是保护人类生存发展的基础。",
+          "dailyExample": "节约一张纸，也是在减少对森林资源的压力。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q002",
+        "type": "single",
+        "stem": "某地为了短期利益排污，造成河流污染，最恰当评价是？",
+        "options": [
+          "发展可以不惜环境代价",
+          "破坏生态最终损害人类自身",
+          "污染只影响鱼",
+          "只要赚钱就合理"
+        ],
+        "answer": "破坏生态最终损害人类自身",
+        "explanation": {
+          "keyPointHint": "生态环境具有公共性和长期性。",
+          "stepByStep": "破坏环境会产生外部成本，最终由社会承担。",
+          "dailyExample": "向河里倒油漆，会影响下游居民饮水。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q003",
+        "type": "fill",
+        "stem": "我国把每年6月5日定为环境日，提醒人们____环境。",
+        "answer": "保护",
+        "acceptedAnswers": [
+          "保护",
+          "爱护"
+        ],
+        "explanation": {
+          "keyPointHint": "环境意识需要转化为行动。",
+          "stepByStep": "认识生态价值并参与保护，是公民责任。",
+          "dailyExample": "参加社区河道清洁活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q004",
+        "type": "boolean",
+        "stem": "自然资源取之不尽，用之不竭，不需要节约。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "许多资源有限且分布不均。",
+          "stepByStep": "合理利用和循环再生才能保障长远发展。",
+          "dailyExample": "旧课本循环使用，减少纸张消耗。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q005",
+        "type": "single",
+        "stem": "青藏高原生态保护中，牧民减少过度放牧，说明？",
+        "options": [
+          "保护生态需要转变发展方式",
+          "牧民不需要生活",
+          "草原可以随意开垦",
+          "生态保护与民生无关"
+        ],
+        "answer": "保护生态需要转变发展方式",
+        "explanation": {
+          "keyPointHint": "生态保护与改善民生可以协调推进。",
+          "stepByStep": "合理轮牧、生态补偿等能实现保护与发展双赢。",
+          "dailyExample": "家庭阳台种菜时，先了解承重和防水安全。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q006",
+        "type": "single",
+        "stem": "发现有人非法捕猎野生动物，正确做法是？",
+        "options": [
+          "跟着购买",
+          "向林草或公安部门举报",
+          "把动物抢来私养",
+          "网上传播交易信息"
+        ],
+        "answer": "向林草或公安部门举报",
+        "explanation": {
+          "keyPointHint": "野生动物保护需要依法参与。",
+          "stepByStep": "非法捕猎可能构成犯罪，举报有助于维护生态安全。",
+          "dailyExample": "看到有人售卖保护动物，记下信息并告诉家长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u2-q007",
+        "type": "boolean",
+        "stem": "建设美丽中国，需要每个人都践行绿色低碳的生活方式。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "生态文明建设人人有责。",
+          "stepByStep": "节能、节水、绿色出行都是具体参与。",
+          "dailyExample": "短途出行优先步行或骑自行车。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
       }
     ],
     "g6-lower-morality-u3": [
@@ -422,6 +1309,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q001",
+        "type": "single",
+        "stem": "学校举办国际文化节，最恰当的做法是？",
+        "options": [
+          "只展示本国文化，嘲笑其他文化",
+          "了解差异，尊重每种文化的价值",
+          "强迫别人接受自己的习俗",
+          "给文化贴高低标签"
+        ],
+        "answer": "了解差异，尊重每种文化的价值",
+        "explanation": {
+          "keyPointHint": "文化多样性是人类社会的基本特征。",
+          "stepByStep": "各民族文化一律平等，应交流互鉴。",
+          "dailyExample": "品尝不同地方美食时，了解背后的习俗。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q002",
+        "type": "single",
+        "stem": "看到外国建筑风格独特，你认为？",
+        "options": [
+          "应该全部照搬",
+          "可以在保护自身文化基础上欣赏借鉴",
+          "说明本国建筑落后",
+          "可以随意破坏"
+        ],
+        "answer": "可以在保护自身文化基础上欣赏借鉴",
+        "explanation": {
+          "keyPointHint": "文化借鉴要以自身主体性为基础。",
+          "stepByStep": "吸收有益成果，同时保持文化特色。",
+          "dailyExample": "学习新的绘画技巧，同时保留自己的表达风格。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q003",
+        "type": "fill",
+        "stem": "面对不同文化，我们应持有平等、开放和____的态度。",
+        "answer": "包容",
+        "acceptedAnswers": [
+          "包容",
+          "尊重"
+        ],
+        "explanation": {
+          "keyPointHint": "尊重文化差异是文明交流的前提。",
+          "stepByStep": "避免偏见，才能进行有效对话。",
+          "dailyExample": "同学饮食习惯不同，不取笑他的选择。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q004",
+        "type": "boolean",
+        "stem": "文化差异意味着不同文化之间无法交流。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "差异正是交流互鉴的基础。",
+          "stepByStep": "相互学习能丰富各自文化。",
+          "dailyExample": "学习其他民族乐器的演奏方法。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q005",
+        "type": "single",
+        "stem": "互联网上有人发布侮辱某国人民的言论，你应该？",
+        "options": [
+          "跟着转发",
+          "指出这种以偏概全会加深偏见",
+          "编造更多谣言",
+          "要求所有外国同学道歉"
+        ],
+        "answer": "指出这种以偏概全会加深偏见",
+        "explanation": {
+          "keyPointHint": "文化交流要反对歧视和刻板印象。",
+          "stepByStep": "以群体概括个人、煽动对立都不文明。",
+          "dailyExample": "评价一个人根据其行为，而不是国籍。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q006",
+        "type": "single",
+        "stem": "传统节日走向世界，最合适的方式是？",
+        "options": [
+          "强迫外国人庆祝",
+          "用真实生动的故事介绍文化内涵",
+          "把习俗宣传成迷信",
+          "嘲笑不过节的人"
+        ],
+        "answer": "用真实生动的故事介绍文化内涵",
+        "explanation": {
+          "keyPointHint": "文化传播重在真实和尊重。",
+          "stepByStep": "讲清历史、价值和当代表达，才能增进理解。",
+          "dailyExample": "向外国朋友介绍春节时，也询问他们的节日。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u3-q007",
+        "type": "boolean",
+        "stem": "尊重文化多样性，也要珍惜和传承自己的优秀传统文化。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "文化自信与尊重多样性相互促进。",
+          "stepByStep": "只有扎根本土，才能更好参与世界交流。",
+          "dailyExample": "学习书法，也欣赏其他国家的艺术。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=46-69",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
       }
     ],
     "g6-lower-morality-u4": [
@@ -482,6 +1517,174 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q001",
+        "type": "single",
+        "stem": "关于战争对平民的影响，下列认识正确的是？",
+        "options": [
+          "战争离儿童很远",
+          "战争造成生命财产损失，和平十分珍贵",
+          "战争只影响参战军人",
+          "强权就是公理"
+        ],
+        "answer": "战争造成生命财产损失，和平十分珍贵",
+        "explanation": {
+          "keyPointHint": "和平是共同愿望，战争带来深重灾难。",
+          "stepByStep": "理解战争代价，才能珍惜和平并维护和平。",
+          "dailyExample": "通过历史图片了解普通家庭在战乱中的流离失所。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q002",
+        "type": "single",
+        "stem": "联合国在维护世界和平方面发挥作用，下列做法体现其宗旨的是？",
+        "options": [
+          "推动冲突各方通过对话解决争端",
+          "支持任何国家扩张领土",
+          "鼓励恐怖袭击",
+          "只保护发达国家"
+        ],
+        "answer": "推动冲突各方通过对话解决争端",
+        "explanation": {
+          "keyPointHint": "联合国以维护国际和平与安全为重要宗旨。",
+          "stepByStep": "通过斡旋、维和等方式推动和平解决争端。",
+          "dailyExample": "同学发生矛盾时，请老师帮助双方对话。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q003",
+        "type": "fill",
+        "stem": "构建人类命运共同体，需要各国人民同舟共济、____共赢。",
+        "answer": "合作",
+        "acceptedAnswers": [
+          "合作",
+          "互利"
+        ],
+        "explanation": {
+          "keyPointHint": "全球性挑战需要共同应对。",
+          "stepByStep": "气候、疾病等问题跨越国界，合作才能有效应对。",
+          "dailyExample": "全球环保行动需要每个人减少浪费。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q004",
+        "type": "boolean",
+        "stem": "国家之间只有竞争，没有合作，竞争必然导致战争。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "国际关系既有竞争也有合作。",
+          "stepByStep": "通过规则和对话处理分歧，可以避免冲突升级。",
+          "dailyExample": "小组既有分工也有比较，但可以通过合作完成任务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q005",
+        "type": "single",
+        "stem": "某国发生严重灾害，国际社会提供援助，这体现了？",
+        "options": [
+          "人类命运与共",
+          "援助都是为了控制别国",
+          "灾害只与当地人有关",
+          "国际社会没有共同利益"
+        ],
+        "answer": "人类命运与共",
+        "explanation": {
+          "keyPointHint": "共同挑战使各国利益相互关联。",
+          "stepByStep": "人道主义援助体现对人类共同价值的守护。",
+          "dailyExample": "邻校发生困难时，可以力所能及地提供帮助。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q006",
+        "type": "fill",
+        "stem": "消除贫困是国际社会的重要目标，需要各方加强____。",
+        "answer": "合作",
+        "acceptedAnswers": [
+          "合作",
+          "共同努力"
+        ],
+        "explanation": {
+          "keyPointHint": "全球减贫需要共同合作。",
+          "stepByStep": "分享经验、提供支持并增强发展能力，有助于各国共同减贫。",
+          "dailyExample": "班级帮扶学习困难同学，要既给方法也给鼓励。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q007",
+        "type": "boolean",
+        "stem": "维护世界和平只是政府和军人的事，与青少年无关。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "和平需要全社会共同维护。",
+          "stepByStep": "尊重生命、反对歧视、理性表达都是青少年的参与。",
+          "dailyExample": "在网上看到煽动暴力内容时，不转发并举报。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g6-lower-morality-u4-q008",
+        "type": "single",
+        "stem": "如果未来你参与国际交流，最恰当的做法是？",
+        "options": [
+          "认为自己文化最优越",
+          "尊重差异，讲好真实的中国故事",
+          "强迫别人接受自己的习俗",
+          "回避所有合作"
+        ],
+        "answer": "尊重差异，讲好真实的中国故事",
+        "explanation": {
+          "keyPointHint": "全球视野与平等尊重相辅相成。",
+          "stepByStep": "自信表达、倾听他人，能促进相互理解。",
+          "dailyExample": "与外国同龄人交流时，既介绍家乡也询问对方生活。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 道德与法治 六年级下册.pdf#page=70-95",
+        "freePepBookId": "1284001602191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001602191/",
+        "difficulty": "basic"
       }
     ]
   }
