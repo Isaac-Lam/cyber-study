@@ -354,7 +354,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   )}
                 </span>
                 <span className={`flex-1 font-medium leading-snug ${scale.option}`}>
-                  {opt}
+                  {isBooleanOption ? opt : opt.replace(new RegExp(`^${letterBadge}[.．、]\\s*`), '')}
                 </span>
               </button>
             );

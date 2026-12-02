@@ -163,23 +163,25 @@
         "id": "original-batch-math-g1-upper-math-u1-q001",
         "type": "single",
         "difficulty": "standard",
-        "stem": "操场上，小舟数出 3 个跳绳和 2 个篮球，一共有多少个器材？",
-        "answer": "5",
+        "stem": "看数线，从绿色圆点出发，向右跳到红色圆点。如果从红点再向右跳同样远，会落在哪个数上？",
+        "answer": "B. 8",
         "explanation": {
-          "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
-          "stepByStep": "把两部分合起来用加法：3 + 2 = 5（个）。",
-          "dailyExample": "整理玩具时先按颜色分类，清点数量就是在练习数感。"
+          "keyPointHint": "先读出两个点之间隔着几格。",
+          "stepByStep": "绿点在2，红点在5，这一跳是3格。从5再向右跳3格，落在8。",
+          "dailyExample": "跳格子时，可以从上一次落脚的地方继续数。"
         },
         "knowledgeTag": "MA-NUM-CALC20",
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "5",
-          "4",
-          "6",
-          "7"
-        ]
+          "A. 6",
+          "B. 8",
+          "C. 9",
+          "D. 7"
+        ],
+        "svgPreset": "math-numberline-0-10",
+        "imageCaption": "数线上两个彩色圆点"
       },
       {
         "id": "original-batch-math-g1-upper-math-u1-q002",
@@ -205,7 +207,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "科学角放着 6 片落叶，取走 2 片后，还剩多少片？",
-        "answer": "4",
+        "answer": "C. 4",
         "explanation": {
           "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
           "stepByStep": "6 - 2 = 4（片），取走用减法。",
@@ -216,10 +218,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "5",
-          "8",
-          "4",
-          "3"
+          "A. 5",
+          "B. 8",
+          "C. 4",
+          "D. 3"
         ]
       },
       {
@@ -227,7 +229,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "小安把 8 颗彩珠串成两条手链，一条用了 3 颗，另一条用了多少颗？",
-        "answer": "5",
+        "answer": "B. 5",
         "explanation": {
           "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
           "stepByStep": "从总数 8 中去掉 3：8 - 3 = 5（颗）。",
@@ -238,10 +240,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "11",
-          "5",
-          "4",
-          "6"
+          "A. 11",
+          "B. 5",
+          "C. 4",
+          "D. 6"
         ]
       },
       {
@@ -249,7 +251,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "做早操时，第一排 5 人，第二排 4 人，共多少人？",
-        "answer": "9",
+        "answer": "A. 9",
         "explanation": {
           "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
           "stepByStep": "5 + 4 = 9（人）。",
@@ -260,10 +262,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "9",
-          "8",
-          "10",
-          "1"
+          "A. 9",
+          "B. 8",
+          "C. 10",
+          "D. 1"
         ]
       }
     ],
@@ -448,7 +450,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "盘子里有 2 颗草莓和 1 颗蓝莓，合起来共有几颗水果？",
-        "answer": "3",
+        "answer": "D. 3",
         "explanation": {
           "keyPointHint": "5 以内加减要联系分与合，理解“合起来”与“去掉”。",
           "stepByStep": "2 + 1 = 3（颗）。",
@@ -459,10 +461,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "2",
-          "4",
-          "5",
-          "3"
+          "A. 2",
+          "B. 4",
+          "C. 5",
+          "D. 3"
         ]
       },
       {
@@ -489,7 +491,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "小鹿有 5 根胡萝卜，送给同学 2 根，自己还剩几根？",
-        "answer": "3",
+        "answer": "B. 3",
         "explanation": {
           "keyPointHint": "5 以内加减要联系分与合，理解“合起来”与“去掉”。",
           "stepByStep": "5 - 2 = 3（根）。",
@@ -500,10 +502,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "7",
-          "3",
-          "2",
-          "4"
+          "A. 7",
+          "B. 3",
+          "C. 2",
+          "D. 4"
         ]
       },
       {
@@ -816,7 +818,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "先来了 3 名同学，又来 2 名，最后又来 4 名，现在共有多少名？",
-        "answer": "9",
+        "answer": "C. 9",
         "explanation": {
           "keyPointHint": "10 以内连加、连减要按从左到右的顺序计算。",
           "stepByStep": "3 + 2 + 4 = 9（名）。",
@@ -827,10 +829,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "10",
-          "7",
-          "9",
-          "8"
+          "A. 10",
+          "B. 7",
+          "C. 9",
+          "D. 8"
         ]
       },
       {
@@ -857,7 +859,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "鸟窝里原有 8 颗蛋，打破 2 颗，又孵出 3 只小鸟，现在按“剩下的蛋和小鸟”合算共有几个？",
-        "answer": "9",
+        "answer": "A. 9",
         "explanation": {
           "keyPointHint": "10 以内连加、连减要按从左到右的顺序计算。",
           "stepByStep": "8 - 2 + 3 = 9（个）。",
@@ -868,10 +870,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "9",
-          "7",
-          "10",
-          "13"
+          "A. 9",
+          "B. 7",
+          "C. 10",
+          "D. 13"
         ]
       },
       {
@@ -1079,7 +1081,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "积木盒里有 3 个正方体和 2 个长方体，一共有多少块积木？",
-        "answer": "5",
+        "answer": "B. 5",
         "explanation": {
           "keyPointHint": "辨认立体图形时，可以看面的形状，再试着滚一滚、堆一堆。",
           "stepByStep": "3 + 2 = 5（块）。",
@@ -1090,10 +1092,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "2",
-          "5",
-          "4",
-          "6"
+          "A. 2",
+          "B. 5",
+          "C. 4",
+          "D. 6"
         ]
       },
       {
@@ -1120,7 +1122,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "小仓把 2 个圆柱和 3 个球装进袋子，袋中共有多少个立体图形？",
-        "answer": "5",
+        "answer": "D. 5",
         "explanation": {
           "keyPointHint": "辨认立体图形时，可以看面的形状，再试着滚一滚、堆一堆。",
           "stepByStep": "2 + 3 = 5（个）。",
@@ -1131,10 +1133,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "4",
-          "6",
-          "3",
-          "5"
+          "A. 4",
+          "B. 6",
+          "C. 3",
+          "D. 5"
         ]
       },
       {
@@ -1318,7 +1320,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一盒彩笔有 10 支，旁边还有 4 支，一共有多少支？",
-        "answer": "14",
+        "answer": "A. 14",
         "explanation": {
           "keyPointHint": "十几由一个十和几个一组成，数位顺序是个位、十位。",
           "stepByStep": "10 + 4 = 14（支），14 里面有 1 个十和 4 个一。",
@@ -1329,10 +1331,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "14",
-          "13",
-          "15",
-          "104"
+          "A. 14",
+          "B. 13",
+          "C. 15",
+          "D. 104"
         ]
       },
       {
@@ -1359,7 +1361,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "17 个灯笼挂上 2 个后共有多少个？",
-        "answer": "19",
+        "answer": "C. 19",
         "explanation": {
           "keyPointHint": "十几由一个十和几个一组成，数位顺序是个位、十位。",
           "stepByStep": "17 + 2 = 19（个）。",
@@ -1370,10 +1372,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "20",
-          "15",
-          "19",
-          "18"
+          "A. 20",
+          "B. 15",
+          "C. 19",
+          "D. 18"
         ]
       },
       {
@@ -1557,7 +1559,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "小鹿摘了 8 个苹果，又摘了 5 个，一共摘了多少个？",
-        "answer": "13",
+        "answer": "D. 13",
         "explanation": {
           "keyPointHint": "进位加法可以用凑十法，先把一个加数凑成 10。",
           "stepByStep": "把 5 分成 2 和 3：8 + 2 = 10，10 + 3 = 13（个）。",
@@ -1568,10 +1570,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "12",
-          "14",
-          "15",
-          "13"
+          "A. 12",
+          "B. 14",
+          "C. 15",
+          "D. 13"
         ]
       },
       {
@@ -1598,7 +1600,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "7 位客人入座，又来了 8 位，餐桌共接待多少位？",
-        "answer": "15",
+        "answer": "B. 15",
         "explanation": {
           "keyPointHint": "进位加法可以用凑十法，先把一个加数凑成 10。",
           "stepByStep": "把 8 分成 3 和 5：7 + 3 = 10，10 + 5 = 15（位）。",
@@ -1609,10 +1611,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "13",
-          "15",
-          "14",
-          "16"
+          "A. 13",
+          "B. 15",
+          "C. 14",
+          "D. 16"
         ]
       },
       {
@@ -1950,7 +1952,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "周一读了 6 页，周二读了 8 页，两天一共读了多少页？",
-        "answer": "14",
+        "answer": "C. 14",
         "explanation": {
           "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
           "stepByStep": "6 + 8 = 14（页）。",
@@ -1961,10 +1963,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "13",
-          "16",
-          "14",
-          "12"
+          "A. 13",
+          "B. 16",
+          "C. 14",
+          "D. 12"
         ]
       },
       {
@@ -1991,7 +1993,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "先摆出 9 根小棒，拿走 5 根，又摆上 4 根，现在有多少根？",
-        "answer": "8",
+        "answer": "A. 8",
         "explanation": {
           "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
           "stepByStep": "9 - 5 + 4 = 8（根）。",
@@ -2002,10 +2004,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "8",
-          "7",
-          "9",
-          "10"
+          "A. 8",
+          "B. 7",
+          "C. 9",
+          "D. 10"
         ]
       },
       {
@@ -2013,7 +2015,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "停车场有 12 辆车，开走 5 辆又开来 6 辆，现在有多少辆？",
-        "answer": "13",
+        "answer": "D. 13",
         "explanation": {
           "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
           "stepByStep": "12 - 5 + 6 = 13（辆）。",
@@ -2024,10 +2026,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "11",
-          "14",
-          "17",
-          "13"
+          "A. 11",
+          "B. 14",
+          "C. 17",
+          "D. 13"
         ]
       },
       {
@@ -2035,7 +2037,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "文具盒里原有 10 支铅笔，用了 3 支又放入 5 支，现在有多少支？",
-        "answer": "12",
+        "answer": "C. 12",
         "explanation": {
           "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
           "stepByStep": "10 - 3 + 5 = 12（支）。",
@@ -2046,10 +2048,10 @@
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
         "options": [
-          "13",
-          "18",
-          "12",
-          "11"
+          "A. 13",
+          "B. 18",
+          "C. 12",
+          "D. 11"
         ]
       }
     ],
@@ -2213,7 +2215,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "手工课做了 4 个圆和 3 个三角形，一共做了多少个图形？",
-        "answer": "7",
+        "answer": "B. 7",
         "explanation": {
           "keyPointHint": "按边数和角的特征区分长方形、正方形、三角形和圆。",
           "stepByStep": "4 + 3 = 7（个）。",
@@ -2224,10 +2226,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "5",
-          "7",
-          "6",
-          "8"
+          "A. 5",
+          "B. 7",
+          "C. 6",
+          "D. 8"
         ]
       },
       {
@@ -2254,7 +2256,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "小明沿正方形手帕的边走一圈，经过了 4 条边，每条边都一样长。这句话中的正方形有几条边？",
-        "answer": "4",
+        "answer": "D. 4",
         "explanation": {
           "keyPointHint": "按边数和角的特征区分长方形、正方形、三角形和圆。",
           "stepByStep": "正方形有 4 条边。",
@@ -2265,10 +2267,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "3",
-          "5",
-          "6",
-          "4"
+          "A. 3",
+          "B. 5",
+          "C. 6",
+          "D. 4"
         ]
       },
       {
@@ -2536,7 +2538,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "小明有 13 元，买笔记本花了 5 元，还剩多少元？",
-        "answer": "8",
+        "answer": "A. 8",
         "explanation": {
           "keyPointHint": "20 以内退位减法可以用破十法，也可以想加法算减法。",
           "stepByStep": "13 - 5 = 8（元）。",
@@ -2547,10 +2549,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "8",
-          "7",
-          "9",
-          "18"
+          "A. 8",
+          "B. 7",
+          "C. 9",
+          "D. 18"
         ]
       },
       {
@@ -2577,7 +2579,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "树上有 11 个柿子，摘下 6 个，还剩多少个？",
-        "answer": "5",
+        "answer": "C. 5",
         "explanation": {
           "keyPointHint": "20 以内退位减法可以用破十法，也可以想加法算减法。",
           "stepByStep": "11 - 6 = 5（个）。",
@@ -2588,10 +2590,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "6",
-          "17",
-          "5",
-          "4"
+          "A. 6",
+          "B. 17",
+          "C. 5",
+          "D. 4"
         ]
       },
       {
@@ -2775,7 +2777,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一捆小棒有 10 根，4 捆又加 6 根，一共有多少根？",
-        "answer": "46",
+        "answer": "D. 46",
         "explanation": {
           "keyPointHint": "百以内数由几个十和几个一组成，要按数位读数、写数。",
           "stepByStep": "4 个十是 40，再加 6：40 + 6 = 46（根）。",
@@ -2786,10 +2788,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "45",
-          "47",
-          "40",
-          "46"
+          "A. 45",
+          "B. 47",
+          "C. 40",
+          "D. 46"
         ]
       },
       {
@@ -2816,7 +2818,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "数到 58 后面紧接着的两个数是多少？请按顺序填“____，____”。",
-        "answer": "59，60",
+        "answer": "B. 59，60",
         "explanation": {
           "keyPointHint": "百以内数由几个十和几个一组成，要按数位读数、写数。",
           "stepByStep": "58 的个位 8 再加 1 满十，向十位进 1，得到 59；再往后是 60。",
@@ -2827,10 +2829,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "59，61",
-          "59，60",
-          "57，59",
-          "60，61"
+          "A. 59，61",
+          "B. 59，60",
+          "C. 57，59",
+          "D. 60，61"
         ]
       },
       {
@@ -3014,7 +3016,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "操场上有 24 名同学，又来 15 名，现在有多少名？",
-        "answer": "39",
+        "answer": "C. 39",
         "explanation": {
           "keyPointHint": "100 以内口算可以先算整十数，再算个位数。",
           "stepByStep": "24 + 15 = 39（名），先算 20 + 10 = 30，再算 4 + 5 = 9。",
@@ -3025,10 +3027,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "40",
-          "29",
-          "39",
-          "38"
+          "A. 40",
+          "B. 29",
+          "C. 39",
+          "D. 38"
         ]
       },
       {
@@ -3055,7 +3057,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "水果店上午卖出 36 千克，下午卖出 27 千克，共卖出多少千克？",
-        "answer": "63",
+        "answer": "A. 63",
         "explanation": {
           "keyPointHint": "100 以内口算可以先算整十数，再算个位数。",
           "stepByStep": "36 + 27 = 63（千克）。",
@@ -3066,10 +3068,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "63",
-          "62",
-          "64",
-          "53"
+          "A. 63",
+          "B. 62",
+          "C. 64",
+          "D. 53"
         ]
       },
       {
@@ -3253,7 +3255,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "用竖式计算 47 + 26，结果是多少？",
-        "answer": "73",
+        "answer": "B. 73",
         "explanation": {
           "keyPointHint": "笔算加减法要相同数位对齐，从个位算起。",
           "stepByStep": "个位 7 + 6 = 13，写 3 进 1；十位 4 + 2 + 1 = 7，得 73。",
@@ -3264,10 +3266,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "83",
-          "73",
-          "63",
-          "72"
+          "A. 83",
+          "B. 73",
+          "C. 63",
+          "D. 72"
         ]
       },
       {
@@ -3294,7 +3296,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "仓库有 68 箱饮料，运来 25 箱后，共有多少箱？",
-        "answer": "93",
+        "answer": "D. 93",
         "explanation": {
           "keyPointHint": "笔算加减法要相同数位对齐，从个位算起。",
           "stepByStep": "68 + 25 = 93（箱）。",
@@ -3305,10 +3307,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "83",
-          "92",
-          "103",
-          "93"
+          "A. 83",
+          "B. 92",
+          "C. 103",
+          "D. 93"
         ]
       },
       {
@@ -3492,7 +3494,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "盒子里有 28 朵干花，其中红花 9 朵，其余是黄花，黄花有多少朵？",
-        "answer": "19",
+        "answer": "A. 19",
         "explanation": {
           "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
           "stepByStep": "28 - 9 = 19（朵）。",
@@ -3503,10 +3505,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "19",
-          "18",
-          "20",
-          "37"
+          "A. 19",
+          "B. 18",
+          "C. 20",
+          "D. 37"
         ]
       },
       {
@@ -3533,7 +3535,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "小红有 35 颗星星，小军比她少 8 颗，小军有多少颗？",
-        "answer": "27",
+        "answer": "C. 27",
         "explanation": {
           "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
           "stepByStep": "35 - 8 = 27（颗）。",
@@ -3544,10 +3546,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "43",
-          "26",
-          "27",
-          "28"
+          "A. 43",
+          "B. 26",
+          "C. 27",
+          "D. 28"
         ]
       },
       {
@@ -3555,7 +3557,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "班级买来 50 个本子，发给男生 21 个、女生 19 个，还剩多少个？",
-        "answer": "10",
+        "answer": "B. 10",
         "explanation": {
           "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
           "stepByStep": "50 - 21 - 19 = 10（个）。",
@@ -3566,10 +3568,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "29",
-          "10",
-          "9",
-          "11"
+          "A. 29",
+          "B. 10",
+          "C. 9",
+          "D. 11"
         ]
       },
       {
@@ -3577,7 +3579,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "买一副手套 12 元，一顶帽子 8 元，一共多少元？",
-        "answer": "20",
+        "answer": "A. 20",
         "explanation": {
           "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
           "stepByStep": "12 + 8 = 20（元）。",
@@ -3588,10 +3590,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "20",
-          "18",
-          "21",
-          "4"
+          "A. 20",
+          "B. 18",
+          "C. 21",
+          "D. 4"
         ]
       }
     ],
@@ -3881,7 +3883,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一支铅笔 2 元 5 角，一块橡皮 1 元 5 角，一共要付多少元多少角？",
-        "answer": "4元0角",
+        "answer": "B. 4元0角",
         "explanation": {
           "keyPointHint": "人民币单位有元、角、分，付款时要注意币值。",
           "stepByStep": "2 元 5 角 + 1 元 5 角 = 4 元（5 角 + 5 角 = 1 元）。",
@@ -3892,10 +3894,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "3元",
-          "4元0角",
-          "5元",
-          "4元"
+          "A. 3元",
+          "B. 4元0角",
+          "C. 5元",
+          "D. 4元"
         ]
       },
       {
@@ -3922,7 +3924,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一瓶饮料 3 元，一个面包 2 元，带 5 元够不够？",
-        "answer": "够",
+        "answer": "B. 够",
         "explanation": {
           "keyPointHint": "人民币单位有元、角、分，付款时要注意币值。",
           "stepByStep": "3 + 2 = 5（元），带的钱正好够。",
@@ -3933,10 +3935,10 @@
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
         "options": [
-          "少1元",
-          "够",
-          "不够",
-          "多1元"
+          "A. 少1元",
+          "B. 够",
+          "C. 不够",
+          "D. 多1元"
         ]
       },
       {

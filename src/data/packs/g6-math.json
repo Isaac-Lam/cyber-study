@@ -270,7 +270,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一根绳子长 24 米，用去 3/8，用去多少米？",
-        "answer": "9",
+        "answer": "D. 9",
         "explanation": {
           "keyPointHint": "求一个数的几分之几用乘法，先找准单位“1”。",
           "stepByStep": "24 × 3/8 = 9（米）。",
@@ -281,10 +281,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "6",
-          "8",
-          "18",
-          "9"
+          "A. 6",
+          "B. 8",
+          "C. 18",
+          "D. 9"
         ]
       },
       {
@@ -311,7 +311,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一条路长 300 米，已修 2/5，还剩多少米？",
-        "answer": "180",
+        "answer": "B. 180",
         "explanation": {
           "keyPointHint": "求一个数的几分之几用乘法，先找准单位“1”。",
           "stepByStep": "300 × (1 - 2/5) = 300 × 3/5 = 180（米）。",
@@ -322,10 +322,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "150",
-          "180",
-          "120",
-          "200"
+          "A. 150",
+          "B. 180",
+          "C. 120",
+          "D. 200"
         ]
       },
       {
@@ -506,26 +506,30 @@
         "id": "g6-upper-math-u2-mm2",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "看路线图：从家到学校全程共 1000 米，小明从家走到公园已走了全程的 40%，他还要再走 ____ 米才能到学校。",
+        "stem": "看路线图，从书店到学校的路程占家到学校全程的百分之几？请在空格内填数：____%。",
         "svgPreset": "math-route-school",
-        "imageCaption": "家—公园—学校路线百分比示意图",
-        "answer": "600",
+        "imageCaption": "家—书店—学校路线示意图",
+        "answer": "60",
         "explanation": {
           "keyPointHint": "本题重点考查【分数、百分数与比例应用】中的百分数剩余量计算。",
-          "stepByStep": "已走 40%，还剩 1 - 40% = 60%，1000 × 60% = 600（米）。",
+          "stepByStep": "全程320＋480＝800米。从书店到学校占全程的480÷800＝60%。",
           "dailyExample": "手机电量显示还剩 60% 时，和路程进度条的百分数道理是一样的。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=19-27",
         "freePepBookId": "1221001601261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "60",
+          "60%"
+        ]
       },
       {
         "id": "original-batch-math-g6-upper-math-u2-q001",
         "type": "single",
         "difficulty": "standard",
         "stem": "以学校为观测点，图书馆在东偏北 30° 方向、距离 400 米，图书馆在学校的哪个方向？",
-        "answer": "东偏北30°",
+        "answer": "C. 东偏北30°",
         "explanation": {
           "keyPointHint": "描述位置要确定观测点、方向和距离，方向用角度表示。",
           "stepByStep": "方向由“东偏北 30°”确定，距离为 400 米。",
@@ -536,10 +540,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "东偏南30°",
-          "西偏北30°",
-          "东偏北30°",
-          "北偏东30°"
+          "A. 东偏南30°",
+          "B. 西偏北30°",
+          "C. 东偏北30°",
+          "D. 北偏东30°"
         ]
       },
       {
@@ -566,7 +570,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一辆车从 A 地到 B 地，先向东行 200 米，再向北行 200 米，B 地在 A 地的什么方向？",
-        "answer": "东北方向",
+        "answer": "A. 东北方向",
         "explanation": {
           "keyPointHint": "描述位置要确定观测点、方向和距离，方向用角度表示。",
           "stepByStep": "同时有向东和向北的分量，因此 B 地在 A 地的东北方向。",
@@ -577,10 +581,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "东北方向",
-          "东南方向",
-          "西北方向",
-          "西南方向"
+          "A. 东北方向",
+          "B. 东南方向",
+          "C. 西北方向",
+          "D. 西南方向"
         ]
       },
       {
@@ -825,7 +829,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 3/4 ÷ 2/3，结果是多少？",
-        "answer": "9/8",
+        "answer": "B. 9/8",
         "explanation": {
           "keyPointHint": "分数除法转化为乘倒数，工程问题常把工作总量看作单位 1。",
           "stepByStep": "3/4 × 3/2 = 9/8。",
@@ -836,10 +840,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "6/8",
-          "9/8",
-          "1/2",
-          "8/9"
+          "A. 6/8",
+          "B. 9/8",
+          "C. 1/2",
+          "D. 8/9"
         ]
       },
       {
@@ -866,7 +870,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一根 3/2 米长的绳子，每 3/4 米剪一段，可以剪几段？",
-        "answer": "2",
+        "answer": "D. 2",
         "explanation": {
           "keyPointHint": "分数除法转化为乘倒数，工程问题常把工作总量看作单位 1。",
           "stepByStep": "3/2 ÷ 3/4 = 3/2 × 4/3 = 2（段）。",
@@ -877,10 +881,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "1",
-          "3",
-          "8/9",
-          "2"
+          "A. 1",
+          "B. 3",
+          "C. 8/9",
+          "D. 2"
         ]
       },
       {
@@ -1146,7 +1150,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 18 : 24 化成最简单的整数比，结果是多少？",
-        "answer": "3:4",
+        "answer": "A. 3:4",
         "explanation": {
           "keyPointHint": "比的前项和后项同时乘或除以同一个不为 0 的数，比值不变。",
           "stepByStep": "18 和 24 同除以最大公因数 6，得 3:4。",
@@ -1157,10 +1161,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "3:4",
-          "4:3",
-          "6:8",
-          "2:3"
+          "A. 3:4",
+          "B. 4:3",
+          "C. 6:8",
+          "D. 2:3"
         ]
       },
       {
@@ -1187,7 +1191,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个三角形内角比是 2:3:4，三个角各是多少度？请按从小到大回答。",
-        "answer": "40°，60°，80°",
+        "answer": "C. 40°，60°，80°",
         "explanation": {
           "keyPointHint": "比的前项和后项同时乘或除以同一个不为 0 的数，比值不变。",
           "stepByStep": "总份数 2 + 3 + 4 = 9，每份 180 ÷ 9 = 20°，三角分别为 40°、60°、80°。",
@@ -1198,10 +1202,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "36°，54°，90°",
-          "20°，30°，130°",
-          "40°，60°，80°",
-          "30°，45°，105°"
+          "A. 36°，54°，90°",
+          "B. 20°，30°，130°",
+          "C. 40°，60°，80°",
+          "D. 30°，45°，105°"
         ]
       },
       {
@@ -1401,7 +1405,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个圆半径 5 厘米，周长和面积分别是多少？请按“π 的倍数”回答，格式“周长，面积”。",
-        "answer": "10π厘米，25π平方厘米",
+        "answer": "D. 10π厘米，25π平方厘米",
         "explanation": {
           "keyPointHint": "圆的周长 = 2πr，面积 = πr²，半圆周长还要加直径。",
           "stepByStep": "周长 2πr = 10π（厘米），面积 πr² = 25π（平方厘米）。",
@@ -1412,10 +1416,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "5π厘米，25π平方厘米",
-          "10π厘米，10π平方厘米",
-          "25π厘米，10π平方厘米",
-          "10π厘米，25π平方厘米"
+          "A. 5π厘米，25π平方厘米",
+          "B. 10π厘米，10π平方厘米",
+          "C. 25π厘米，10π平方厘米",
+          "D. 10π厘米，25π平方厘米"
         ]
       },
       {
@@ -1442,7 +1446,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个圆环外半径 6 厘米、内半径 4 厘米，面积是多少平方厘米？（π 取 3.14）",
-        "answer": "62.8",
+        "answer": "B. 62.8",
         "explanation": {
           "keyPointHint": "圆的周长 = 2πr，面积 = πr²，半圆周长还要加直径。",
           "stepByStep": "圆环面积 = π(6² - 4²) = 3.14 × 20 = 62.8（平方厘米）。",
@@ -1453,10 +1457,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "31.4",
-          "62.8",
-          "20",
-          "125.6"
+          "A. 31.4",
+          "B. 62.8",
+          "C. 20",
+          "D. 125.6"
         ]
       },
       {
@@ -1725,7 +1729,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一件衣服原价 200 元，打八五折出售，现价多少元？",
-        "answer": "170",
+        "answer": "C. 170",
         "explanation": {
           "keyPointHint": "百分数是表示一个数是另一个数的百分之几，增减百分数要找准单位“1”。",
           "stepByStep": "八五折表示按原价的 85% 付款，200 × 85% = 170（元）。",
@@ -1736,10 +1740,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "180",
-          "175",
-          "170",
-          "160"
+          "A. 180",
+          "B. 175",
+          "C. 170",
+          "D. 160"
         ]
       },
       {
@@ -1977,7 +1981,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "在一个扇形统计图中，表示“35%”的扇形的圆心角是多少度？",
-        "answer": "126",
+        "answer": "B. 126",
         "explanation": {
           "keyPointHint": "扇形统计图用整个圆表示总体，用扇形面积表示部分所占百分比。",
           "stepByStep": "整个圆为 360°，360° × 35% = 126°。",
@@ -1988,10 +1992,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "144",
-          "126",
-          "35",
-          "70"
+          "A. 144",
+          "B. 126",
+          "C. 35",
+          "D. 70"
         ]
       },
       {
@@ -2018,7 +2022,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一项支出占总预算的 25%，总预算 8000 元，这项支出多少元？",
-        "answer": "2000",
+        "answer": "D. 2000",
         "explanation": {
           "keyPointHint": "扇形统计图用整个圆表示总体，用扇形面积表示部分所占百分比。",
           "stepByStep": "8000 × 25% = 2000（元）。",
@@ -2029,10 +2033,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "1600",
-          "2500",
-          "3200",
-          "2000"
+          "A. 1600",
+          "B. 2500",
+          "C. 3200",
+          "D. 2000"
         ]
       },
       {
@@ -2214,7 +2218,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "1 + 3 + 5 + 7 + 9 等于多少？",
-        "answer": "25",
+        "answer": "A. 25",
         "explanation": {
           "keyPointHint": "数与形结合可以发现规律，例如连续奇数之和与平方数的关系。",
           "stepByStep": "前 5 个连续奇数的和等于 5² = 25。",
@@ -2225,10 +2229,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "25",
-          "20",
-          "24",
-          "30"
+          "A. 25",
+          "B. 20",
+          "C. 24",
+          "D. 30"
         ]
       },
       {
@@ -2255,7 +2259,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "用 12 根同样长的小棒摆成一个“田”字形，它由几个小正方形组成？",
-        "answer": "4",
+        "answer": "C. 4",
         "explanation": {
           "keyPointHint": "数与形结合可以发现规律，例如连续奇数之和与平方数的关系。",
           "stepByStep": "田字形有上、下、左、右 4 个小正方形。",
@@ -2266,10 +2270,10 @@
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
         "options": [
-          "5",
-          "9",
-          "4",
-          "3"
+          "A. 5",
+          "B. 9",
+          "C. 4",
+          "D. 3"
         ]
       },
       {
@@ -2451,7 +2455,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "某地海拔 -35 米，比海平面低多少米？",
-        "answer": "35",
+        "answer": "D. 35",
         "explanation": {
           "keyPointHint": "正负数可以表示相反意义的量，数轴上右边的数比左边大。",
           "stepByStep": "-35 米表示在海平面下 35 米，所以比海平面低 35 米。",
@@ -2462,10 +2466,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "-35",
-          "0",
-          "70",
-          "35"
+          "A. -35",
+          "B. 0",
+          "C. 70",
+          "D. 35"
         ]
       },
       {
@@ -2492,7 +2496,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一天最高气温 8℃，最低气温 -3℃，最高气温比最低气温高多少℃？",
-        "answer": "11",
+        "answer": "B. 11",
         "explanation": {
           "keyPointHint": "正负数可以表示相反意义的量，数轴上右边的数比左边大。",
           "stepByStep": "8 - (-3) = 11（℃）。",
@@ -2503,10 +2507,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "-11",
-          "11",
-          "5",
-          "-5"
+          "A. -11",
+          "B. 11",
+          "C. 5",
+          "D. -5"
         ]
       },
       {
@@ -2754,7 +2758,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一台冰箱原价 4000 元，降价 15% 后售价多少元？",
-        "answer": "3400",
+        "answer": "C. 3400",
         "explanation": {
           "keyPointHint": "折扣、成数、税率、利率都要先判断单位“1”，再用乘法或除法。",
           "stepByStep": "4000 × (1 - 15%) = 3400（元）。",
@@ -2765,10 +2769,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "3850",
-          "600",
-          "3400",
-          "3600"
+          "A. 3850",
+          "B. 600",
+          "C. 3400",
+          "D. 3600"
         ]
       },
       {
@@ -2795,7 +2799,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "李阿姨工资 6000 元，超过 5000 元的部分按 3% 缴税，她应缴税多少元？",
-        "answer": "30",
+        "answer": "A. 30",
         "explanation": {
           "keyPointHint": "折扣、成数、税率、利率都要先判断单位“1”，再用乘法或除法。",
           "stepByStep": "应税部分 6000 - 5000 = 1000 元，1000 × 3% = 30（元）。",
@@ -2806,10 +2810,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "30",
-          "60",
-          "150",
-          "180"
+          "A. 30",
+          "B. 60",
+          "C. 150",
+          "D. 180"
         ]
       },
       {
@@ -3099,7 +3103,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个圆柱底面半径 3 厘米、高 5 厘米，体积是多少立方厘米？（π 取 3.14）",
-        "answer": "141.3",
+        "answer": "B. 141.3",
         "explanation": {
           "keyPointHint": "圆柱侧面积 = 底面周长 × 高，体积 = 底面积 × 高；等底等高圆锥体积是圆柱的 1/3。",
           "stepByStep": "体积 = πr²h = 3.14 × 3² × 5 = 141.3（立方厘米）。",
@@ -3110,10 +3114,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "282.6",
-          "141.3",
-          "94.2",
-          "45"
+          "A. 282.6",
+          "B. 141.3",
+          "C. 94.2",
+          "D. 45"
         ]
       },
       {
@@ -3140,7 +3144,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个圆锥与圆柱等底等高，圆锥体积 24 立方厘米，圆柱体积是多少？",
-        "answer": "72",
+        "answer": "D. 72",
         "explanation": {
           "keyPointHint": "圆柱侧面积 = 底面周长 × 高，体积 = 底面积 × 高；等底等高圆锥体积是圆柱的 1/3。",
           "stepByStep": "圆柱体积是圆锥的 3 倍，24 × 3 = 72（立方厘米）。",
@@ -3151,10 +3155,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "8",
-          "48",
-          "24",
-          "72"
+          "A. 8",
+          "B. 48",
+          "C. 24",
+          "D. 72"
         ]
       },
       {
@@ -3420,7 +3424,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一幅地图比例尺是 1:50000，图上 4 厘米表示实际多少千米？",
-        "answer": "2",
+        "answer": "A. 2",
         "explanation": {
           "keyPointHint": "正比例中比值一定，反比例中乘积一定；比例尺 = 图上距离:实际距离。",
           "stepByStep": "4 × 50000 = 200000 厘米 = 2 千米。",
@@ -3431,10 +3435,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "2",
-          "0.2",
-          "20",
-          "200"
+          "A. 2",
+          "B. 0.2",
+          "C. 20",
+          "D. 200"
         ]
       },
       {
@@ -3672,7 +3676,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个盒子里有红、蓝、黄三种颜色的袜子，任意取，至少取几只才能保证有一双同色？",
-        "answer": "4",
+        "answer": "D. 4",
         "explanation": {
           "keyPointHint": "鸽巢原理要先确定抽屉数，再考虑最不利情况。",
           "stepByStep": "最不利情况先取到红、蓝、黄各 1 只，共 3 只且没有同色；再取 1 只必与已有某只同色，所以至少 4 只。",
@@ -3683,10 +3687,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "2",
-          "3",
-          "5",
-          "4"
+          "A. 2",
+          "B. 3",
+          "C. 5",
+          "D. 4"
         ]
       },
       {
@@ -3713,7 +3717,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一副扑克牌去掉大小王，任意抽牌，至少抽几张才能保证有两张花色相同？",
-        "answer": "5",
+        "answer": "B. 5",
         "explanation": {
           "keyPointHint": "鸽巢原理要先确定抽屉数，再考虑最不利情况。",
           "stepByStep": "四种花色看作 4 个抽屉，最不利先抽 4 张且花色各不相同，第 5 张必与某张同色。",
@@ -3724,10 +3728,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "14",
-          "5",
-          "4",
-          "13"
+          "A. 14",
+          "B. 5",
+          "C. 4",
+          "D. 13"
         ]
       },
       {
@@ -3909,7 +3913,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个半径 4 厘米的圆，面积是多少平方厘米？（π 取 3.14）",
-        "answer": "50.24",
+        "answer": "C. 50.24",
         "explanation": {
           "keyPointHint": "总复习要综合运用数与代数、图形几何和统计知识，注意检查单位。",
           "stepByStep": "3.14 × 4² = 50.24（平方厘米）。",
@@ -3920,10 +3924,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "12.56",
-          "200.96",
-          "50.24",
-          "25.12"
+          "A. 12.56",
+          "B. 200.96",
+          "C. 50.24",
+          "D. 25.12"
         ]
       },
       {
@@ -3950,7 +3954,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个长方体长 5 分米、宽 4 分米、高 3 分米，体积是多少立方分米？",
-        "answer": "60",
+        "answer": "A. 60",
         "explanation": {
           "keyPointHint": "总复习要综合运用数与代数、图形几何和统计知识，注意检查单位。",
           "stepByStep": "5 × 4 × 3 = 60（立方分米）。",
@@ -3961,10 +3965,10 @@
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
         "options": [
-          "60",
-          "47",
-          "94",
-          "12"
+          "A. 60",
+          "B. 47",
+          "C. 94",
+          "D. 12"
         ]
       },
       {

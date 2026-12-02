@@ -65,7 +65,7 @@ export const SVG_PRESET_CATALOG: readonly SvgPresetOption[] = [
     id: 'math-route-school',
     subject: 'math',
     label: '上学路线图',
-    description: '路线图示意图：家 → 公园 → 学校的路线与距离标注',
+    description: '路线图示意图：家 → 书店（320 米）→ 学校（480 米）',
   },
   {
     id: 'math-triangle-angle',

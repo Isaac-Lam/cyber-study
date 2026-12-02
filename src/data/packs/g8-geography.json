@@ -169,7 +169,7 @@
         "options": [
           "A. 大杂居、小聚居、交错居住",
           "B. 完全集中居住",
-          "C. 各民族互不往来",
+          "C. 各民族集中在各自的省区，省区之间相互隔绝",
           "D. 只分布在边境"
         ]
       },
@@ -200,7 +200,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "我国纬度位置大部分位于？",
-        "answer": "C. 北温带，小部分在热带",
+        "answer": "C. 北温带",
         "explanation": {
           "keyPointHint": "本题重点考查中国纬度位置。",
           "stepByStep": "我国没有寒带，北回归线穿过南部。",
@@ -212,8 +212,8 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
           "A. 全部位于寒带",
-          "B. 大部分位于南温带",
-          "C. 北温带，小部分在热带",
+          "B. 南温带，少部分位于南半球的热带地区",
+          "C. 北温带",
           "D. 全部位于热带"
         ]
       },
@@ -608,7 +608,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "我国地势的总体特征是？",
-        "answer": "A. 西高东低，呈阶梯状分布",
+        "answer": "A. 西高东低，呈阶梯状",
         "explanation": {
           "keyPointHint": "本题重点考查中国地形地势。",
           "stepByStep": "我国地势分三级阶梯，总体向西升高。",
@@ -619,10 +619,10 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 西高东低，呈阶梯状分布",
+          "A. 西高东低，呈阶梯状",
           "B. 东高西低",
           "C. 南高北低",
-          "D. 四周高中间低"
+          "D. 从四周向中央降低，以环状盆地为中心"
         ]
       },
       {
@@ -740,7 +740,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "黄河泥沙含量大的主要原因是？",
-        "answer": "C. 中游流经水土流失严重的黄土高原",
+        "answer": "C. 中游水土流失严重",
         "explanation": {
           "keyPointHint": "本题重点考查黄河。",
           "stepByStep": "黄土高原土质疏松、植被破坏后水土流失严重。",
@@ -752,8 +752,8 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
           "A. 上游冰川广布",
-          "B. 河口三角洲人口少",
-          "C. 中游流经水土流失严重的黄土高原",
+          "B. 泥沙主要来自河口三角洲倒灌回中游的海水",
+          "C. 中游水土流失严重",
           "D. 下游结冰期长"
         ]
       },
@@ -762,7 +762,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "我国气候的主要特征是？",
-        "answer": "B. 气候复杂多样，季风气候显著",
+        "answer": "B. 气候多样，季风显著",
         "explanation": {
           "keyPointHint": "本题重点考查中国气候。",
           "stepByStep": "我国跨多个温度带和干湿地区，东部季风显著。",
@@ -773,8 +773,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 只有一个温度带",
-          "B. 气候复杂多样，季风气候显著",
+          "A. 全国以单一温度带和单一降水类型为主",
+          "B. 气候多样，季风显著",
           "C. 全年高温",
           "D. 全年干燥"
         ]
@@ -784,7 +784,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "我国年降水量空间分布的总趋势是？",
-        "answer": "A. 从东南沿海向西北内陆递减",
+        "answer": "A. 东南向西北递减",
         "explanation": {
           "keyPointHint": "本题重点考查中国降水。",
           "stepByStep": "夏季风和海陆位置使东南沿海水汽充足，内陆递减。",
@@ -795,8 +795,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 从东南沿海向西北内陆递减",
-          "B. 从西北向东南递减",
+          "A. 东南向西北递减",
+          "B. 从西北干旱内陆向东南沿海逐渐减少",
           "C. 各地完全相等",
           "D. 从北向南递减"
         ]
@@ -1148,7 +1148,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "我国土地资源的基本国情是？",
-        "answer": "A. 总量丰富，人均占有量少",
+        "answer": "A. 总量大，人均少",
         "explanation": {
           "keyPointHint": "本题重点考查中国土地资源。",
           "stepByStep": "我国土地总面积大，但人口多，人均耕地较少。",
@@ -1159,8 +1159,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 总量丰富，人均占有量少",
-          "B. 人均占有量最多",
+          "A. 总量大，人均少",
+          "B. 人均土地面积和土地总量均居世界第一位",
           "C. 各种土地都稀缺",
           "D. 土地资源无限"
         ]
@@ -1170,7 +1170,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "我国耕地主要分布在？",
-        "answer": "D. 东部季风区的平原和丘陵",
+        "answer": "D. 东部的平原和丘陵",
         "explanation": {
           "keyPointHint": "本题重点考查中国耕地。",
           "stepByStep": "东部水热条件较好，地形较平坦，适合耕作。",
@@ -1181,10 +1181,10 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 西部高山高原",
+          "A. 西部高山上终年积雪和冰川广布的地带",
           "B. 西北荒漠",
           "C. 南极洲",
-          "D. 东部季风区的平原和丘陵"
+          "D. 东部的平原和丘陵"
         ]
       },
       {
@@ -1203,7 +1203,7 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 各地均匀",
+          "A. 东西部差别很小，各纬度的水资源也均匀分布",
           "B. 西多东少",
           "C. 南多北少，东多西少",
           "D. 北多南少"
@@ -1236,7 +1236,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "我国水能资源主要分布在？",
-        "answer": "A. 河流上游，落差较大的地区",
+        "answer": "A. 河流落差大的河段",
         "explanation": {
           "keyPointHint": "本题重点考查中国水能。",
           "stepByStep": "上游河段落差大、水流急，水能资源丰富。",
@@ -1247,9 +1247,9 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 河流上游，落差较大的地区",
+          "A. 河流落差大的河段",
           "B. 下游平原",
-          "C. 河口三角洲",
+          "C. 河流入海口水面宽阔而地势平坦的河段",
           "D. 沙漠地区"
         ]
       },
@@ -1258,7 +1258,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "我国煤炭资源分布较广，其中煤炭工业基础较好的地区是？",
-        "answer": "D. 山西和内蒙古等地",
+        "answer": "D. 山西、内蒙古",
         "explanation": {
           "keyPointHint": "本题重点考查中国矿产。",
           "stepByStep": "山西、内蒙古、陕西等地煤炭资源丰富。",
@@ -1271,8 +1271,8 @@
         "options": [
           "A. 台湾岛",
           "B. 海南岛",
-          "C. 青藏高原腹地",
-          "D. 山西和内蒙古等地"
+          "C. 以发展渔业为主的南海珊瑚岛礁地区",
+          "D. 山西、内蒙古"
         ]
       },
       {
@@ -1346,7 +1346,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "保护耕地最合理的做法是？",
-        "answer": "D. 节约集约用地，严格控制乱占耕地",
+        "answer": "D. 节约集约用地，保护耕地",
         "explanation": {
           "keyPointHint": "本题重点考查耕地保护。",
           "stepByStep": "我国人多地少，必须守住耕地保护红线。",
@@ -1359,8 +1359,8 @@
         "options": [
           "A. 大量围湖造田",
           "B. 在陡坡开荒",
-          "C. 随意建设工业园区",
-          "D. 节约集约用地，严格控制乱占耕地"
+          "C. 优先把城郊优质农田用作新工业园，再到山上补种",
+          "D. 节约集约用地，保护耕地"
         ]
       },
       {
@@ -1688,7 +1688,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "我国农业发展的基本特点是？",
-        "answer": "A. 东部种植业发达，西部畜牧业发达",
+        "answer": "A. 东耕西牧",
         "explanation": {
           "keyPointHint": "本题重点考查中国农业。",
           "stepByStep": "自然条件和农业历史使我国农业地域差异明显。",
@@ -1699,8 +1699,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 东部种植业发达，西部畜牧业发达",
-          "B. 全国都以渔业为主",
+          "A. 东耕西牧",
+          "B. 东部和西部都应以海洋捕捞为主导产业",
           "C. 农业只分布在城市",
           "D. 各地种植相同作物"
         ]
@@ -1754,7 +1754,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "我国工业布局的总体特点是？",
-        "answer": "B. 沿海、沿江、沿铁路线分布较集中",
+        "answer": "B. 沿海、沿江、沿铁路集中",
         "explanation": {
           "keyPointHint": "本题重点考查中国工业。",
           "stepByStep": "交通、资源、市场和工业基础影响工业布局。",
@@ -1766,9 +1766,9 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
           "A. 只分布在农村",
-          "B. 沿海、沿江、沿铁路线分布较集中",
+          "B. 沿海、沿江、沿铁路集中",
           "C. 只分布在高原",
-          "D. 均匀分布在全国每个角落"
+          "D. 各工业区平均分配在全国各地，和交通条件无关"
         ]
       },
       {
@@ -1776,7 +1776,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "高新技术产业布局主要依赖于？",
-        "answer": "A. 科技、人才和交通信息条件",
+        "answer": "A. 科技和人才等条件",
         "explanation": {
           "keyPointHint": "本题重点考查中国高新技术。",
           "stepByStep": "高新技术产业对知识、技术和信息要求高。",
@@ -1787,8 +1787,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 科技、人才和交通信息条件",
-          "B. 只依赖煤炭储量",
+          "A. 科技和人才等条件",
+          "B. 只要附近有煤矿，研发机构和技术人才可以忽略",
           "C. 只依赖土地面积",
           "D. 只依赖降水量"
         ]
@@ -1864,7 +1864,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "管道运输最适合运送？",
-        "answer": "A. 石油和天然气",
+        "answer": "A. 石油、天然气",
         "explanation": {
           "keyPointHint": "本题重点考查交通运输选择。",
           "stepByStep": "管道连续性强，适合运输气体和液体。",
@@ -1875,8 +1875,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 石油和天然气",
-          "B. 旅客",
+          "A. 石油、天然气",
+          "B. 需要全程保持完整包装的大型机械设备",
           "C. 鲜奶",
           "D. 家具"
         ]
@@ -1886,7 +1886,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "发展旅游业对区域经济的积极影响是？",
-        "answer": "D. 带动相关产业和就业",
+        "answer": "D. 带动就业和相关产业",
         "explanation": {
           "keyPointHint": "本题重点考查中国服务业。",
           "stepByStep": "旅游业可带动餐饮、住宿、交通和手工业。",
@@ -1897,10 +1897,10 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 必然破坏所有环境",
+          "A. 旅游收入主要来自外地，无法带动当地服务业",
           "B. 完全没有经济收益",
           "C. 使交通不再重要",
-          "D. 带动相关产业和就业"
+          "D. 带动就业和相关产业"
         ]
       },
       {
@@ -2316,7 +2316,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "沙尘暴天气对日常生活的影响是？",
-        "answer": "A. 能见度降低，需防护呼吸道",
+        "answer": "A. 能见度下降，需防沙尘",
         "explanation": {
           "keyPointHint": "本题重点考查沙尘天气。",
           "stepByStep": "沙尘悬浮空中降低能见度，并影响空气质量。",
@@ -2327,8 +2327,8 @@
         "freePepBookId": "1338001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
-          "A. 能见度降低，需防护呼吸道",
-          "B. 空气湿度必然升高",
+          "A. 能见度下降，需防沙尘",
+          "B. 天空中的沙尘会减少空气中的悬浮颗粒物",
           "C. 昼夜消失",
           "D. 河流全部结冰"
         ]
@@ -2338,7 +2338,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "下列行为有利于防治土地荒漠化的是？",
-        "answer": "D. 退耕还林还草，合理放牧",
+        "answer": "D. 恢复植被，合理放牧",
         "explanation": {
           "keyPointHint": "本题重点考查生态保护。",
           "stepByStep": "恢复植被、控制载畜量可固定土壤、减缓荒漠化。",
@@ -2351,8 +2351,8 @@
         "options": [
           "A. 过度樵采",
           "B. 扩大载畜量",
-          "C. 开垦固定沙地",
-          "D. 退耕还林还草，合理放牧"
+          "C. 开垦已固定的沙地，用扩大耕地来减少风沙",
+          "D. 恢复植被，合理放牧"
         ]
       },
       {
@@ -2372,7 +2372,7 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001201251/",
         "options": [
           "A. 无限开发资源",
-          "B. 只追求经济总量",
+          "B. 把提高工业总产值作为唯一目标，生态治理等发展后再开始",
           "C. 绿色发展、人与自然和谐共生",
           "D. 先污染后治理"
         ]
@@ -2395,7 +2395,7 @@
         "options": [
           "A. 非法捕猎",
           "B. 建立自然保护区",
-          "C. 引入外来物种",
+          "C. 大量引入生长快的外来物种，取代本地物种",
           "D. 砍伐森林"
         ]
       },
@@ -2880,7 +2880,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "下列景观最可能出现在南方地区的是？",
-        "answer": "D. 稻田、茶园和常绿阔叶林",
+        "answer": "D. 稻田、茶园、常绿阔叶林",
         "explanation": {
           "keyPointHint": "本题重点考查南方地区特征。",
           "stepByStep": "南方水热充足，常绿阔叶林和水田广布。",
@@ -2891,10 +2891,10 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 沙漠、骆驼和绿洲",
+          "A. 流动沙丘、成片耐旱荒漠植被和山麓绿洲",
           "B. 青稞田和牦牛",
           "C. 落叶松林和冰屋",
-          "D. 稻田、茶园和常绿阔叶林"
+          "D. 稻田、茶园、常绿阔叶林"
         ]
       },
       {
@@ -2968,7 +2968,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "我国区域发展应遵循的基本原则是？",
-        "answer": "D. 因地制宜，发挥优势，协调发展",
+        "answer": "D. 因地制宜，优势互补",
         "explanation": {
           "keyPointHint": "本题重点考查区域协调发展。",
           "stepByStep": "不同区域自然和人文条件不同，应因地制宜。",
@@ -2979,10 +2979,10 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 各地发展同一模式",
+          "A. 各地区不论资源条件，统一使用同一种产业模式",
           "B. 只开发东部",
           "C. 破坏环境换取增长",
-          "D. 因地制宜，发挥优势，协调发展"
+          "D. 因地制宜，优势互补"
         ]
       },
       {
@@ -3332,7 +3332,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "东北三省发展重工业的有利条件是？",
-        "answer": "D. 煤、铁、石油等矿产资源丰富",
+        "answer": "D. 煤铁等矿产丰富",
         "explanation": {
           "keyPointHint": "本题重点考查东北三省工业。",
           "stepByStep": "丰富矿产、交通和工业基础促进重工业发展。",
@@ -3344,9 +3344,9 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
           "A. 全年高温",
-          "B. 热带雨林广布",
+          "B. 大片热带雨林提供了全年充足的热量和木材",
           "C. 水能资源为零",
-          "D. 煤、铁、石油等矿产资源丰富"
+          "D. 煤铁等矿产丰富"
         ]
       },
       {
@@ -3376,7 +3376,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "黄土高原最突出的生态环境问题是？",
-        "answer": "B. 水土流失严重",
+        "answer": "B. 水土流失",
         "explanation": {
           "keyPointHint": "本题重点考查黄土高原。",
           "stepByStep": "土质疏松、降水集中、植被破坏导致水土流失。",
@@ -3387,8 +3387,8 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 火山喷发",
-          "B. 水土流失严重",
+          "A. 沿海风暴潮不断侵蚀高原边缘的海岸",
+          "B. 水土流失",
           "C. 海水倒灌",
           "D. 冰川消融"
         ]
@@ -3442,7 +3442,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "北京中轴线、故宫等文化遗产保护的意义是？",
-        "answer": "C. 传承历史文化，增强文化自信",
+        "answer": "C. 传承历史文化",
         "explanation": {
           "keyPointHint": "本题重点考查北京文化保护。",
           "stepByStep": "保护文化遗产有利于传承中华文明。",
@@ -3453,9 +3453,9 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 禁止游客参观",
+          "A. 封闭古建筑群，使城市居民不再接触这些遗产",
           "B. 改变历史原貌",
-          "C. 传承历史文化，增强文化自信",
+          "C. 传承历史文化",
           "D. 全部拆除重建"
         ]
       },
@@ -3464,7 +3464,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "华北平原水资源紧张，下列措施合理的是？",
-        "answer": "B. 节约用水，发展节水农业",
+        "answer": "B. 发展节水农业",
         "explanation": {
           "keyPointHint": "本题重点考查华北地区水资源。",
           "stepByStep": "华北人口城市密集、用水需求大，需节水护水。",
@@ -3476,9 +3476,9 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
           "A. 围湖造田",
-          "B. 节约用水，发展节水农业",
+          "B. 发展节水农业",
           "C. 大水漫灌",
-          "D. 污染地下水"
+          "D. 增加对地下水的抽取来长期维持高耗水灌溉"
         ]
       },
       {
@@ -3508,7 +3508,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "东北三省传统民居墙体较厚、屋顶较陡，主要适应？",
-        "answer": "D. 冬季寒冷、降雪较多",
+        "answer": "D. 冬季寒冷多雪",
         "explanation": {
           "keyPointHint": "本题重点考查东北民居。",
           "stepByStep": "厚墙保温，陡屋顶便于排雪。",
@@ -3519,10 +3519,10 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 全年炎热",
+          "A. 夏季台风全年频繁，冬季几乎没有降雪",
           "B. 终年干旱",
           "C. 全年无雪",
-          "D. 冬季寒冷、降雪较多"
+          "D. 冬季寒冷多雪"
         ]
       },
       {
@@ -3917,7 +3917,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "长江三角洲地区发展农业的有利条件是？",
-        "answer": "B. 地势低平、水网密布、气候湿润",
+        "answer": "B. 地势低平，水网密布",
         "explanation": {
           "keyPointHint": "本题重点考查长江三角洲。",
           "stepByStep": "长江三角洲水热充足、地形平坦。",
@@ -3928,8 +3928,8 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 海拔过高",
-          "B. 地势低平、水网密布、气候湿润",
+          "A. 海拔高、气温低，冰雪覆盖提供广泛耕地",
+          "B. 地势低平，水网密布",
           "C. 沙漠广布",
           "D. 全年严寒"
         ]
@@ -4005,7 +4005,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "台湾岛地形的主要特征是？",
-        "answer": "B. 东高西低，山脉主要分布在东部",
+        "answer": "B. 东部多山，西部多平原",
         "explanation": {
           "keyPointHint": "本题重点考查台湾省地形。",
           "stepByStep": "台湾山脉纵贯东部，西部有平原。",
@@ -4016,8 +4016,8 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 全岛都是平原",
-          "B. 东高西低，山脉主要分布在东部",
+          "A. 全岛以平原为主，东西之间几乎没有地势差异",
+          "B. 东部多山，西部多平原",
           "C. 西高东低",
           "D. 中部是海洋"
         ]
@@ -4413,7 +4413,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "西北地区降水量空间分布的大致规律是？",
-        "answer": "D. 从东向西逐渐减少",
+        "answer": "D. 自东向西减少",
         "explanation": {
           "keyPointHint": "本题重点考查西北地区降水。",
           "stepByStep": "距海越来越远，夏季风影响减弱，降水递减。",
@@ -4424,10 +4424,10 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 从西向东减少",
+          "A. 从干旱的西部盆地向东部草原逐渐减少",
           "B. 各地相同",
           "C. 从南向北增加",
-          "D. 从东向西逐渐减少"
+          "D. 自东向西减少"
         ]
       },
       {
@@ -4457,7 +4457,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "西北地区绿洲农业主要分布在？",
-        "answer": "B. 水源较充足的河流沿岸和山麓地带",
+        "answer": "B. 沿河、山麓等有水地带",
         "explanation": {
           "keyPointHint": "本题重点考查西北地区农业。",
           "stepByStep": "绿洲依靠高山冰雪融水、河流或地下水灌溉。",
@@ -4469,9 +4469,9 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
           "A. 盐湖中心",
-          "B. 水源较充足的河流沿岸和山麓地带",
+          "B. 沿河、山麓等有水地带",
           "C. 沙漠中心",
-          "D. 高山冰川顶部"
+          "D. 远离河流和地下水的流动沙丘腹地"
         ]
       },
       {
@@ -4523,7 +4523,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "新疆瓜果特别甜，主要原因是？",
-        "answer": "C. 光照充足、昼夜温差大",
+        "answer": "C. 日照足，昼夜温差大",
         "explanation": {
           "keyPointHint": "本题重点考查西北地区农业。",
           "stepByStep": "白天光合作用强，夜间呼吸弱，有利于糖分积累。",
@@ -4534,9 +4534,9 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 土壤盐碱化",
+          "A. 土壤含盐越多，瓜果制造和积累的糖分就越多",
           "B. 冬季漫长",
-          "C. 光照充足、昼夜温差大",
+          "C. 日照足，昼夜温差大",
           "D. 全年多雨"
         ]
       },
@@ -4545,7 +4545,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "西北地区荒漠化的人为原因主要是？",
-        "answer": "B. 过度放牧、过度樵采和不合理开垦",
+        "answer": "B. 过牧、过樵、不合理开垦",
         "explanation": {
           "keyPointHint": "本题重点考查荒漠化成因。",
           "stepByStep": "不合理土地利用破坏植被，加剧风蚀。",
@@ -4556,8 +4556,8 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 保护湿地",
-          "B. 过度放牧、过度樵采和不合理开垦",
+          "A. 围栏轮牧、恢复草地植被和限制开垦陡坡",
+          "B. 过牧、过樵、不合理开垦",
           "C. 植树种草",
           "D. 退耕还林"
         ]
@@ -4956,7 +4956,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "青藏高原空气稀薄，主要因为？",
-        "answer": "D. 海拔高，大气层较薄",
+        "answer": "D. 海拔高",
         "explanation": {
           "keyPointHint": "本题重点考查青藏地区大气。",
           "stepByStep": "海拔升高，空气密度降低。",
@@ -4967,10 +4967,10 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 纬度低",
+          "A. 纬度越低空气越稀薄，与海拔关系不大",
           "B. 距海近",
           "C. 森林多",
-          "D. 海拔高，大气层较薄"
+          "D. 海拔高"
         ]
       },
       {
@@ -5000,7 +5000,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "青藏地区发展农业的不利条件是？",
-        "answer": "B. 气温低、热量不足",
+        "answer": "B. 气温低，热量不足",
         "explanation": {
           "keyPointHint": "本题重点考查青藏地区农业。",
           "stepByStep": "高寒气候限制作物生长，无霜期短。",
@@ -5012,8 +5012,8 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
           "A. 太阳辐射弱",
-          "B. 气温低、热量不足",
-          "C. 水源不足全部",
+          "B. 气温低，热量不足",
+          "C. 地处赤道附近，全年高温使作物无法成熟",
           "D. 地形完全平坦"
         ]
       },
@@ -5132,7 +5132,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "保护青藏地区生态环境的合理做法是？",
-        "answer": "D. 建立自然保护区，合理控制放牧",
+        "answer": "D. 设立保护区，控制放牧",
         "explanation": {
           "keyPointHint": "本题重点考查青藏地区生态保护。",
           "stepByStep": "高寒生态脆弱，恢复缓慢，需严格保护。",
@@ -5145,8 +5145,8 @@
         "options": [
           "A. 大规模开矿",
           "B. 捕杀珍稀动物",
-          "C. 大量开采地下水",
-          "D. 建立自然保护区，合理控制放牧"
+          "C. 增加高寒草场载畜量，用扩大开采来恢复湿地",
+          "D. 设立保护区，控制放牧"
         ]
       },
       {
@@ -5551,7 +5551,7 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 封闭排他",
+          "A. 要求各国采用完全相同的发展模式，把本国利益放在首位",
           "B. 相互尊重、公平正义、合作共赢",
           "C. 强权政治",
           "D. 零和博弈"
@@ -5584,7 +5584,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "我国发展进口博览会的主要意义是？",
-        "answer": "D. 扩大开放，让世界共享中国市场机遇",
+        "answer": "D. 共享中国市场机遇",
         "explanation": {
           "keyPointHint": "本题重点考查中国开放。",
           "stepByStep": "进博会促进国际贸易和开放合作。",
@@ -5595,10 +5595,10 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 关闭国内市场",
+          "A. 限制国外产品展示，并把国内市场留给本国企业",
           "B. 禁止出口",
           "C. 割裂全球经济",
-          "D. 扩大开放，让世界共享中国市场机遇"
+          "D. 共享中国市场机遇"
         ]
       },
       {
@@ -5650,7 +5650,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "我国参与联合国事务的主要方式是？",
-        "answer": "A. 参与维和、人道援助和多边合作",
+        "answer": "A. 参与维和与多边合作",
         "explanation": {
           "keyPointHint": "本题重点考查联合国与中国。",
           "stepByStep": "我国是联合国重要成员，支持多边主义。",
@@ -5661,9 +5661,9 @@
         "freePepBookId": "1338001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1338001202251/",
         "options": [
-          "A. 参与维和、人道援助和多边合作",
+          "A. 参与维和与多边合作",
           "B. 取代联合国",
-          "C. 退出国际组织",
+          "C. 退出主要国际组织，依靠单方面行动来解决争端",
           "D. 拒绝合作"
         ]
       },

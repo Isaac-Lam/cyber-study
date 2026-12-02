@@ -162,7 +162,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "由 6 个亿、25 个万和 8 个一组成的数是多少？",
-        "answer": "600250008",
+        "answer": "D. 600250008",
         "explanation": {
           "keyPointHint": "大数读写要分级，亿以内数按个级和万级写出，再注意每级末尾的 0。",
           "stepByStep": "6 个亿是 600000000，25 个万是 250000，8 个一是 8，合起来是 600250008。",
@@ -173,10 +173,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "600025008",
-          "602500008",
-          "600250080",
-          "600250008"
+          "A. 600025008",
+          "B. 602500008",
+          "C. 600250080",
+          "D. 600250008"
         ]
       },
       {
@@ -203,7 +203,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 7600800 改写成用“万”作单位的数，是多少万？",
-        "answer": "760.08",
+        "answer": "B. 760.08",
         "explanation": {
           "keyPointHint": "大数读写要分级，亿以内数按个级和万级写出，再注意每级末尾的 0。",
           "stepByStep": "在万位后点小数点，去掉个级四个 0 并添“万”，得 760.08 万。",
@@ -214,10 +214,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "760.8",
-          "760.08",
-          "76.008",
-          "7600.8"
+          "A. 760.8",
+          "B. 760.08",
+          "C. 76.008",
+          "D. 7600.8"
         ]
       },
       {
@@ -423,7 +423,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "从一个平角中剪去一个 35° 的角，剩下的角是多少度？",
-        "answer": "145",
+        "answer": "C. 145",
         "explanation": {
           "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
           "stepByStep": "180° - 35° = 145°。",
@@ -434,10 +434,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "135",
-          "155",
-          "145",
-          "55"
+          "A. 135",
+          "B. 155",
+          "C. 145",
+          "D. 55"
         ]
       },
       {
@@ -464,7 +464,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "钟面上 5 时整，时针和分针组成的较小角是多少度？",
-        "answer": "150",
+        "answer": "A. 150",
         "explanation": {
           "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
           "stepByStep": "每个大格 30°，相隔 5 个大格，5 × 30° = 150°。",
@@ -475,10 +475,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "150",
-          "120",
-          "180",
-          "210"
+          "A. 150",
+          "B. 120",
+          "C. 180",
+          "D. 210"
         ]
       },
       {
@@ -486,7 +486,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "把一个直角分成两个角，其中一个是 28°，另一个是多少度？",
-        "answer": "52",
+        "answer": "D. 52",
         "explanation": {
           "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
           "stepByStep": "90° - 28° = 52°。",
@@ -497,10 +497,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "62",
-          "72",
-          "152",
-          "52"
+          "A. 62",
+          "B. 72",
+          "C. 152",
+          "D. 52"
         ]
       },
       {
@@ -508,7 +508,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个 35° 的角，它的余角是多少度？",
-        "answer": "55",
+        "answer": "C. 55",
         "explanation": {
           "keyPointHint": "角的大小与边画出的长短无关，量角时要对准中心、看清零刻度线。",
           "stepByStep": "90° - 35° = 55°。",
@@ -519,10 +519,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "65",
-          "145",
-          "55",
-          "45"
+          "A. 65",
+          "B. 145",
+          "C. 55",
+          "D. 45"
         ]
       }
     ],
@@ -765,7 +765,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 145 × 32，结果是多少？",
-        "answer": "4640",
+        "answer": "B. 4640",
         "explanation": {
           "keyPointHint": "多位数乘两位数可拆成乘个位和乘整十数，再相加。",
           "stepByStep": "145 × 2 = 290，145 × 30 = 4350，290 + 4350 = 4640。",
@@ -776,10 +776,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "4740",
-          "4640",
-          "4540",
-          "4650"
+          "A. 4740",
+          "B. 4640",
+          "C. 4540",
+          "D. 4650"
         ]
       },
       {
@@ -806,7 +806,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "每箱矿泉水 24 瓶，学校买来 125 箱，共有多少瓶？",
-        "answer": "3000",
+        "answer": "D. 3000",
         "explanation": {
           "keyPointHint": "多位数乘两位数可拆成乘个位和乘整十数，再相加。",
           "stepByStep": "24 × 125 = 3000（瓶）。",
@@ -817,10 +817,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "2800",
-          "2500",
-          "2900",
-          "3000"
+          "A. 2800",
+          "B. 2500",
+          "C. 2900",
+          "D. 3000"
         ]
       },
       {
@@ -1002,7 +1002,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "每本字典 28 元，买 15 本一共要多少元？",
-        "answer": "420",
+        "answer": "A. 420",
         "explanation": {
           "keyPointHint": "总价 = 单价 × 数量，路程 = 速度 × 时间，要找准对应量。",
           "stepByStep": "28 × 15 = 420（元）。",
@@ -1013,10 +1013,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "420",
-          "400",
-          "430",
-          "410"
+          "A. 420",
+          "B. 400",
+          "C. 430",
+          "D. 410"
         ]
       },
       {
@@ -1043,7 +1043,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "6 盒彩笔共 180 元，每盒彩笔多少元？",
-        "answer": "30",
+        "answer": "C. 30",
         "explanation": {
           "keyPointHint": "总价 = 单价 × 数量，路程 = 速度 × 时间，要找准对应量。",
           "stepByStep": "180 ÷ 6 = 30（元）。",
@@ -1054,10 +1054,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "35",
-          "20",
-          "30",
-          "25"
+          "A. 35",
+          "B. 20",
+          "C. 30",
+          "D. 25"
         ]
       },
       {
@@ -1302,7 +1302,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个平行四边形的周长是 36 厘米，其中一条边长 10 厘米，相邻边是多少厘米？",
-        "answer": "8",
+        "answer": "D. 8",
         "explanation": {
           "keyPointHint": "平行四边形有两组对边平行，梯形只有一组对边平行，作高要标直角符号。",
           "stepByStep": "平行四边形对边相等，相邻两边之和为 36 ÷ 2 = 18，所以邻边为 18 - 10 = 8（厘米）。",
@@ -1313,10 +1313,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "10",
-          "16",
-          "26",
-          "8"
+          "A. 10",
+          "B. 16",
+          "C. 26",
+          "D. 8"
         ]
       },
       {
@@ -1343,7 +1343,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "从平行四边形一个顶点到对边作垂线，这条垂线段通常称为什么？",
-        "answer": "高",
+        "answer": "B. 高",
         "explanation": {
           "keyPointHint": "平行四边形有两组对边平行，梯形只有一组对边平行，作高要标直角符号。",
           "stepByStep": "从一个顶点到对边的垂线段叫平行四边形的高。",
@@ -1354,10 +1354,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "中线",
-          "高",
-          "底",
-          "对角线"
+          "A. 中线",
+          "B. 高",
+          "C. 底",
+          "D. 对角线"
         ]
       },
       {
@@ -1539,7 +1539,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一张条形统计图纵轴每格表示 5 人，某组直条高 4 格，该组有多少人？",
-        "answer": "20",
+        "answer": "C. 20",
         "explanation": {
           "keyPointHint": "条形统计图用直条长短表示数量，读图要看清横轴、纵轴和图例。",
           "stepByStep": "5 × 4 = 20（人）。",
@@ -1550,10 +1550,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "9",
-          "25",
-          "20",
-          "4"
+          "A. 9",
+          "B. 25",
+          "C. 20",
+          "D. 4"
         ]
       },
       {
@@ -1580,7 +1580,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "甲组 16 人、乙组 24 人、丙组 20 人，三组一共有多少人？",
-        "answer": "60",
+        "answer": "A. 60",
         "explanation": {
           "keyPointHint": "条形统计图用直条长短表示数量，读图要看清横轴、纵轴和图例。",
           "stepByStep": "16 + 24 + 20 = 60（人）。",
@@ -1591,10 +1591,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "60",
-          "40",
-          "50",
-          "70"
+          "A. 60",
+          "B. 40",
+          "C. 50",
+          "D. 70"
         ]
       },
       {
@@ -1776,7 +1776,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "笼子里有鸡和兔共 8 只，共 24 条腿，鸡和兔各有多少只？",
-        "answer": "鸡4只，兔4只",
+        "answer": "B. 鸡4只，兔4只",
         "explanation": {
           "keyPointHint": "鸡兔同笼可用假设法，假设全是鸡或全是兔，再调整腿数。",
           "stepByStep": "假设全是鸡，应有 16 条腿，多 8 条；每只兔比鸡多 2 条腿，所以兔 4 只，鸡 4 只。",
@@ -1787,10 +1787,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "鸡2只，兔6只",
-          "鸡4只，兔4只",
-          "鸡5只，兔3只",
-          "鸡6只，兔2只"
+          "A. 鸡2只，兔6只",
+          "B. 鸡4只，兔4只",
+          "C. 鸡5只，兔3只",
+          "D. 鸡6只，兔2只"
         ]
       },
       {
@@ -1817,7 +1817,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一次抢答共有 12 道题，答对一题得 5 分，答错一题扣 2 分，小明得了 32 分，他答对几题？",
-        "answer": "8",
+        "answer": "D. 8",
         "explanation": {
           "keyPointHint": "鸡兔同笼可用假设法，假设全是鸡或全是兔，再调整腿数。",
           "stepByStep": "设答对 x 题，5x - 2(12 - x) = 32，解得 x = 8。",
@@ -1828,10 +1828,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "6",
-          "7",
-          "9",
-          "8"
+          "A. 6",
+          "B. 7",
+          "C. 9",
+          "D. 8"
         ]
       },
       {
@@ -2013,7 +2013,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "用简便方法计算 125 × 7 × 8，结果是多少？",
-        "answer": "7000",
+        "answer": "A. 7000",
         "explanation": {
           "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
           "stepByStep": "先算 125 × 8 = 1000，再乘 7，得 7000。",
@@ -2024,10 +2024,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "7000",
-          "7056",
-          "7120",
-          "6800"
+          "A. 7000",
+          "B. 7056",
+          "C. 7120",
+          "D. 6800"
         ]
       },
       {
@@ -2054,7 +2054,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "图书馆有 2400 本书，其中故事书占 3/8，故事书有多少本？",
-        "answer": "900",
+        "answer": "C. 900",
         "explanation": {
           "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
           "stepByStep": "2400 ÷ 8 × 3 = 900（本）。",
@@ -2065,10 +2065,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "600",
-          "1500",
-          "900",
-          "800"
+          "A. 600",
+          "B. 1500",
+          "C. 900",
+          "D. 800"
         ]
       },
       {
@@ -2076,7 +2076,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "学校买 5 个足球，每个 68 元，付 400 元，应找回多少元？",
-        "answer": "60",
+        "answer": "B. 60",
         "explanation": {
           "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
           "stepByStep": "5 × 68 = 340（元），400 - 340 = 60（元）。",
@@ -2087,10 +2087,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "70",
-          "60",
-          "50",
-          "40"
+          "A. 70",
+          "B. 60",
+          "C. 50",
+          "D. 40"
         ]
       },
       {
@@ -2098,7 +2098,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "计算 18 × 102，结果是多少？",
-        "answer": "1836",
+        "answer": "A. 1836",
         "explanation": {
           "keyPointHint": "总复习要先审题，选择运算律、计算方法或数量关系。",
           "stepByStep": "18 × (100 + 2) = 1800 + 36 = 1836。",
@@ -2109,10 +2109,10 @@
         "freePepBookId": "1221001401261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001401261/",
         "options": [
-          "1836",
-          "1800",
-          "1936",
-          "1824"
+          "A. 1836",
+          "B. 1800",
+          "C. 1936",
+          "D. 1824"
         ]
       }
     ],
@@ -2379,7 +2379,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 360 ÷ (12 + 6) × 4，结果是多少？",
-        "answer": "80",
+        "answer": "D. 80",
         "explanation": {
           "keyPointHint": "混合运算先括号、再乘除、后加减，括号可以改变运算顺序。",
           "stepByStep": "先算 12 + 6 = 18，再算 360 ÷ 18 = 20，最后 20 × 4 = 80。",
@@ -2390,10 +2390,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "10",
-          "120",
-          "60",
-          "80"
+          "A. 10",
+          "B. 120",
+          "C. 60",
+          "D. 80"
         ]
       },
       {
@@ -2420,7 +2420,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 240 ÷ [6 × (8 - 3)]，结果是多少？",
-        "answer": "8",
+        "answer": "B. 8",
         "explanation": {
           "keyPointHint": "混合运算先括号、再乘除、后加减，括号可以改变运算顺序。",
           "stepByStep": "先算 8 - 3 = 5，再算 6 × 5 = 30，最后 240 ÷ 30 = 8。",
@@ -2431,10 +2431,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "16",
-          "8",
-          "4",
-          "6"
+          "A. 16",
+          "B. 8",
+          "C. 4",
+          "D. 6"
         ]
       },
       {
@@ -2616,7 +2616,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "由 3 个小正方体搭成的模型，从上面看是横向一排 3 个正方形，从正面看也是 3 个，从侧面看呢？",
-        "answer": "1个正方形",
+        "answer": "C. 1个正方形",
         "explanation": {
           "keyPointHint": "观察由小正方体搭成的图形，要逐层、逐行确定看到的正方形个数。",
           "stepByStep": "三个正方体横向排成一行，侧面看时只能看到最前面一个正方形的面。",
@@ -2627,10 +2627,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "3个正方形",
-          "6个正方形",
-          "1个正方形",
-          "2个正方形"
+          "A. 3个正方形",
+          "B. 6个正方形",
+          "C. 1个正方形",
+          "D. 2个正方形"
         ]
       },
       {
@@ -2657,7 +2657,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "观察物体时，从不同方向看到的平面图形统称为什么？",
-        "answer": "视图",
+        "answer": "A. 视图",
         "explanation": {
           "keyPointHint": "观察由小正方体搭成的图形，要逐层、逐行确定看到的正方形个数。",
           "stepByStep": "从正面、侧面、上面观察得到的平面图形分别称为视图。",
@@ -2668,10 +2668,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "视图",
-          "展开图",
-          "周长",
-          "体积"
+          "A. 视图",
+          "B. 展开图",
+          "C. 周长",
+          "D. 体积"
         ]
       },
       {
@@ -2958,7 +2958,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "用简便方法计算 36 × 99 + 36，结果是多少？",
-        "answer": "3600",
+        "answer": "B. 3600",
         "explanation": {
           "keyPointHint": "加法交换律、结合律和乘法交换律、结合律、分配律可以使计算简便。",
           "stepByStep": "36 × 99 + 36 = 36 × (99 + 1) = 36 × 100 = 3600。",
@@ -2969,10 +2969,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "3540",
-          "3600",
-          "3564",
-          "3599"
+          "A. 3540",
+          "B. 3600",
+          "C. 3564",
+          "D. 3599"
         ]
       },
       {
@@ -2999,7 +2999,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "用简便方法计算 476 + 298，结果是多少？",
-        "answer": "774",
+        "answer": "D. 774",
         "explanation": {
           "keyPointHint": "加法交换律、结合律和乘法交换律、结合律、分配律可以使计算简便。",
           "stepByStep": "476 + 298 = 476 + 300 - 2 = 774。",
@@ -3010,10 +3010,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "764",
-          "784",
-          "754",
-          "774"
+          "A. 764",
+          "B. 784",
+          "C. 754",
+          "D. 774"
         ]
       },
       {
@@ -3195,7 +3195,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 0.07 扩大到原数的 1000 倍，结果是多少？",
-        "answer": "70",
+        "answer": "A. 70",
         "explanation": {
           "keyPointHint": "小数的性质是末尾添上或去掉 0，大小不变；小数点移动会改变大小。",
           "stepByStep": "小数点向右移动三位，0.07 变成 70。",
@@ -3206,10 +3206,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "70",
-          "7",
-          "0.7",
-          "700"
+          "A. 70",
+          "B. 7",
+          "C. 0.7",
+          "D. 700"
         ]
       },
       {
@@ -3236,7 +3236,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个数的小数点向右移动一位后是 3.6，原数是多少？",
-        "answer": "0.36",
+        "answer": "C. 0.36",
         "explanation": {
           "keyPointHint": "小数的性质是末尾添上或去掉 0，大小不变；小数点移动会改变大小。",
           "stepByStep": "向右移一位扩大到 10 倍，原数 = 3.6 ÷ 10 = 0.36。",
@@ -3247,10 +3247,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "3.06",
-          "0.036",
-          "0.36",
-          "36"
+          "A. 3.06",
+          "B. 0.036",
+          "C. 0.36",
+          "D. 36"
         ]
       },
       {
@@ -3541,23 +3541,25 @@
         "id": "original-batch-math-g4-lower-math-u5-q001",
         "type": "single",
         "difficulty": "standard",
-        "stem": "一个三角形的两个内角分别是 48° 和 67°，第三个内角是多少度？",
-        "answer": "65",
+        "stem": "根据图上已知的两个角求出顶角，再比较三个角。最大的角比最小的角大多少度？",
+        "answer": "B. 20°",
         "explanation": {
-          "keyPointHint": "三角形任意两边之和大于第三边，内角和是 180°。",
-          "stepByStep": "180° - 48° - 67° = 65°。",
-          "dailyExample": "用三根木条围三角形时，长度必须满足三边关系。"
+          "keyPointHint": "先算出问号处的角，再比较。",
+          "stepByStep": "顶角为180°－60°－50°＝70°，最大角与最小角相差70°－50°＝20°。",
+          "dailyExample": "检验三角尺的角时，先确认三个角的和为180°。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "55",
-          "75",
-          "115",
-          "65"
-        ]
+          "A. 70°",
+          "B. 20°",
+          "C. 60°",
+          "D. 10°"
+        ],
+        "svgPreset": "math-triangle-angle",
+        "imageCaption": "三角形的两个底角和待求顶角"
       },
       {
         "id": "original-batch-math-g4-lower-math-u5-q002",
@@ -3583,7 +3585,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个等腰三角形顶角 40°，它的一个底角是多少度？",
-        "answer": "70",
+        "answer": "B. 70",
         "explanation": {
           "keyPointHint": "三角形任意两边之和大于第三边，内角和是 180°。",
           "stepByStep": "两个底角相等，各为 (180° - 40°) ÷ 2 = 70°。",
@@ -3594,10 +3596,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "140",
-          "70",
-          "40",
-          "80"
+          "A. 140",
+          "B. 70",
+          "C. 40",
+          "D. 80"
         ]
       },
       {
@@ -3779,7 +3781,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 12.58 + 3.7，结果是多少？",
-        "answer": "16.28",
+        "answer": "C. 16.28",
         "explanation": {
           "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
           "stepByStep": "把 3.7 写成 3.70，再按数位对齐相加，得 16.28。",
@@ -3790,10 +3792,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "15.28",
-          "16.88",
-          "16.28",
-          "16.38"
+          "A. 15.28",
+          "B. 16.88",
+          "C. 16.28",
+          "D. 16.38"
         ]
       },
       {
@@ -3820,7 +3822,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一桶油重 5.6 千克，用去 1.85 千克，还剩多少千克？",
-        "answer": "3.75",
+        "answer": "A. 3.75",
         "explanation": {
           "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
           "stepByStep": "5.60 - 1.85 = 3.75（千克）。",
@@ -3831,10 +3833,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "3.75",
-          "3.65",
-          "3.85",
-          "4.75"
+          "A. 3.75",
+          "B. 3.65",
+          "C. 3.85",
+          "D. 4.75"
         ]
       },
       {
@@ -3842,7 +3844,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "小明买书花了 18.6 元，买笔花了 3.75 元，一共花了多少元？",
-        "answer": "22.35",
+        "answer": "D. 22.35",
         "explanation": {
           "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
           "stepByStep": "18.60 + 3.75 = 22.35（元）。",
@@ -3853,10 +3855,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "21.35",
-          "22.45",
-          "21.45",
-          "22.35"
+          "A. 21.35",
+          "B. 22.45",
+          "C. 21.45",
+          "D. 22.35"
         ]
       },
       {
@@ -3864,7 +3866,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一桶水重 8.5 千克，倒出 2.75 千克，还剩多少千克？",
-        "answer": "5.75",
+        "answer": "C. 5.75",
         "explanation": {
           "keyPointHint": "小数加减法要把小数点对齐，也就是相同数位对齐。",
           "stepByStep": "8.50 - 2.75 = 5.75（千克）。",
@@ -3875,10 +3877,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "6.75",
-          "5.85",
-          "5.75",
-          "5.65"
+          "A. 6.75",
+          "B. 5.85",
+          "C. 5.75",
+          "D. 5.65"
         ]
       }
     ],
@@ -4040,7 +4042,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个长方形有几条对称轴？",
-        "answer": "2",
+        "answer": "B. 2",
         "explanation": {
           "keyPointHint": "轴对称图形沿对称轴对折后两侧能完全重合，平移不改变形状和大小。",
           "stepByStep": "长方形有两条对称轴，分别是对边中点连线所在的直线。",
@@ -4051,10 +4053,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "无数",
-          "2",
-          "1",
-          "4"
+          "A. 无数",
+          "B. 2",
+          "C. 1",
+          "D. 4"
         ]
       },
       {
@@ -4081,7 +4083,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把一个图形向右平移 6 格，图形的大小和形状发生变化了吗？",
-        "answer": "没有",
+        "answer": "D. 没有",
         "explanation": {
           "keyPointHint": "轴对称图形沿对称轴对折后两侧能完全重合，平移不改变形状和大小。",
           "stepByStep": "平移只改变位置，不改变大小和形状。",
@@ -4092,10 +4094,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "变大了",
-          "变小了",
-          "形状改变",
-          "没有"
+          "A. 变大了",
+          "B. 变小了",
+          "C. 形状改变",
+          "D. 没有"
         ]
       },
       {
@@ -4277,7 +4279,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一组数据 18、24、30、36、42 的平均数是多少？",
-        "answer": "30",
+        "answer": "A. 30",
         "explanation": {
           "keyPointHint": "平均数 = 总数 ÷ 份数，能反映一组数据的整体水平。",
           "stepByStep": "总数为 150，150 ÷ 5 = 30。",
@@ -4288,10 +4290,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "30",
-          "28",
-          "32",
-          "36"
+          "A. 30",
+          "B. 28",
+          "C. 32",
+          "D. 36"
         ]
       },
       {
@@ -4318,7 +4320,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "5 名同学平均身高 142 厘米，总身高是多少厘米？",
-        "answer": "710",
+        "answer": "C. 710",
         "explanation": {
           "keyPointHint": "平均数 = 总数 ÷ 份数，能反映一组数据的整体水平。",
           "stepByStep": "142 × 5 = 710（厘米）。",
@@ -4329,10 +4331,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "720",
-          "850",
-          "710",
-          "700"
+          "A. 720",
+          "B. 850",
+          "C. 710",
+          "D. 700"
         ]
       },
       {
@@ -4514,7 +4516,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "鸡兔同笼共有 15 个头、42 条腿，鸡有多少只？",
-        "answer": "9",
+        "answer": "D. 9",
         "explanation": {
           "keyPointHint": "鸡兔同笼可用假设法或方程，求出一种数量后要检验另一种。",
           "stepByStep": "假设全是鸡有 30 条腿，多 12 条；每只兔多 2 条腿，兔 6 只，鸡 15 - 6 = 9 只。",
@@ -4525,10 +4527,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "6",
-          "8",
-          "12",
-          "9"
+          "A. 6",
+          "B. 8",
+          "C. 12",
+          "D. 9"
         ]
       },
       {
@@ -4555,7 +4557,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一次测验共 10 题，答对得 6 分，答错扣 2 分，总分为 28 分，答对几题？",
-        "answer": "6",
+        "answer": "B. 6",
         "explanation": {
           "keyPointHint": "鸡兔同笼可用假设法或方程，求出一种数量后要检验另一种。",
           "stepByStep": "设答对 x 题，6x - 2(10 - x) = 28，解得 x = 6。",
@@ -4566,10 +4568,10 @@
         "freePepBookId": "1221001402131",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/",
         "options": [
-          "8",
-          "6",
-          "4",
-          "7"
+          "A. 8",
+          "B. 6",
+          "C. 4",
+          "D. 7"
         ]
       },
       {

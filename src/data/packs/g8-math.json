@@ -68,7 +68,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个三角形的两个内角为 35° 和 65°，第三个内角及这个三角形的类型分别是什么？",
-        "answer": "80°，锐角三角形",
+        "answer": "B. 80°，锐角三角形",
         "explanation": {
           "keyPointHint": "三角形三边关系、内角和与外角性质要结合图形分析。",
           "stepByStep": "第三角 180° - 35° - 65° = 80°，三个角都小于 90°，是锐角三角形。",
@@ -79,10 +79,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "70°，锐角三角形",
-          "80°，锐角三角形",
-          "80°，直角三角形",
-          "100°，钝角三角形"
+          "A. 70°，锐角三角形",
+          "B. 80°，锐角三角形",
+          "C. 80°，直角三角形",
+          "D. 100°，钝角三角形"
         ]
       },
       {
@@ -109,7 +109,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "两根长度分别为 5 和 9 的木棒，第三根木棒长度可以是下列哪一个？",
-        "answer": "6",
+        "answer": "D. 6",
         "explanation": {
           "keyPointHint": "三角形三边关系、内角和与外角性质要结合图形分析。",
           "stepByStep": "第三边需满足 4 < x < 14，只有 6 符合。",
@@ -120,10 +120,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "3",
-          "4",
-          "15",
-          "6"
+          "A. 3",
+          "B. 4",
+          "C. 15",
+          "D. 6"
         ]
       },
       {
@@ -211,7 +211,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "在△ABC 和△DEF 中，AB = DE，AC = DF，还需补充哪个条件才能用 SSS 判定全等？",
-        "answer": "BC = EF",
+        "answer": "A. BC = EF",
         "explanation": {
           "keyPointHint": "证明全等要找准对应边和对应角，SSS、SAS、ASA、AAS 各有条件。",
           "stepByStep": "已有两组对应边相等，再补第三组边 BC = EF，即满足 SSS。",
@@ -222,10 +222,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "BC = EF",
-          "∠A = ∠D",
-          "∠B = ∠E",
-          "∠C = ∠F"
+          "A. BC = EF",
+          "B. ∠A = ∠D",
+          "C. ∠B = ∠E",
+          "D. ∠C = ∠F"
         ]
       },
       {
@@ -253,7 +253,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "两个全等三角形的面积分别为 S₁ 和 S₂，S₁ 与 S₂ 有什么关系？",
-        "answer": "S₁ = S₂",
+        "answer": "C. S₁ = S₂",
         "explanation": {
           "keyPointHint": "证明全等要找准对应边和对应角，SSS、SAS、ASA、AAS 各有条件。",
           "stepByStep": "全等三角形能够完全重合，所以面积相等。",
@@ -264,10 +264,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "S₁ > S₂",
-          "S₁ + S₂ = 0",
-          "S₁ = S₂",
-          "S₁ = 2S₂"
+          "A. S₁ > S₂",
+          "B. S₁ + S₂ = 0",
+          "C. S₁ = S₂",
+          "D. S₁ = 2S₂"
         ]
       },
       {
@@ -355,7 +355,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "等腰三角形底边上的高把顶角分成两个 35° 的角，顶角是多少度？",
-        "answer": "70",
+        "answer": "D. 70",
         "explanation": {
           "keyPointHint": "轴对称图形对应点连线被对称轴垂直平分，等腰三角形三线合一。",
           "stepByStep": "顶角被高平分，所以顶角为 35° × 2 = 70°。",
@@ -366,10 +366,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "35",
-          "55",
-          "140",
-          "70"
+          "A. 35",
+          "B. 55",
+          "C. 140",
+          "D. 70"
         ]
       },
       {
@@ -396,7 +396,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个等腰三角形顶角 50°，它的一个底角是多少度？",
-        "answer": "65",
+        "answer": "B. 65",
         "explanation": {
           "keyPointHint": "轴对称图形对应点连线被对称轴垂直平分，等腰三角形三线合一。",
           "stepByStep": "底角 = (180° - 50°) ÷ 2 = 65°。",
@@ -407,10 +407,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "130",
-          "65",
-          "50",
-          "75"
+          "A. 130",
+          "B. 65",
+          "C. 50",
+          "D. 75"
         ]
       },
       {
@@ -498,7 +498,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 a³ · a⁴，结果是多少？",
-        "answer": "a⁷",
+        "answer": "C. a⁷",
         "explanation": {
           "keyPointHint": "幂的运算要分清指数，整式乘法可用公式简化，乘法公式不能记错中间项。",
           "stepByStep": "同底数幂相乘，底数不变、指数相加，3 + 4 = 7。",
@@ -509,10 +509,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "a¹",
-          "2a⁷",
-          "a⁷",
-          "a¹²"
+          "A. a¹",
+          "B. 2a⁷",
+          "C. a⁷",
+          "D. a¹²"
         ]
       },
       {
@@ -657,7 +657,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "把 x² - 9 因式分解，结果是多少？",
-        "answer": "(x+3)(x-3)",
+        "answer": "B. (x+3)(x-3)",
         "explanation": {
           "keyPointHint": "因式分解要分解到每个因式不能再分解为止，注意整体思想。",
           "stepByStep": "x² - 9 = x² - 3²，符合平方差公式，得 (x + 3)(x - 3)。",
@@ -668,10 +668,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "x(x-9)",
-          "(x+3)(x-3)",
-          "(x-3)²",
-          "(x+9)(x-9)"
+          "A. x(x-9)",
+          "B. (x+3)(x-3)",
+          "C. (x-3)²",
+          "D. (x+9)(x-9)"
         ]
       },
       {
@@ -698,7 +698,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 3x² - 12x 因式分解，结果是多少？",
-        "answer": "3x(x-4)",
+        "answer": "D. 3x(x-4)",
         "explanation": {
           "keyPointHint": "因式分解要分解到每个因式不能再分解为止，注意整体思想。",
           "stepByStep": "提取公因式 3x，得 3x(x - 4)。",
@@ -709,10 +709,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "3(x²-4)",
-          "3x(x+4)",
-          "x(3x-12)",
-          "3x(x-4)"
+          "A. 3(x²-4)",
+          "B. 3x(x+4)",
+          "C. x(3x-12)",
+          "D. 3x(x-4)"
         ]
       },
       {
@@ -800,7 +800,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "当 x 取什么值时，分式 1/(x - 3) 无意义？",
-        "answer": "x = 3",
+        "answer": "A. x = 3",
         "explanation": {
           "keyPointHint": "分式有意义要求分母不为 0，约分和通分要因式分解，解分式方程必须检验。",
           "stepByStep": "分母为 0 时无意义，所以 x - 3 = 0，即 x = 3。",
@@ -811,10 +811,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "x = 3",
-          "x = 0",
-          "x = -3",
-          "x = 1"
+          "A. x = 3",
+          "B. x = 0",
+          "C. x = -3",
+          "D. x = 1"
         ]
       },
       {
@@ -841,7 +841,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "解分式方程 2/(x - 1) = 3，并检验，x 等于多少？",
-        "answer": "5/3",
+        "answer": "C. 5/3",
         "explanation": {
           "keyPointHint": "分式有意义要求分母不为 0，约分和通分要因式分解，解分式方程必须检验。",
           "stepByStep": "2 = 3(x - 1)，得 x = 5/3；代入时分母 2/3 不为 0，是原方程的解。",
@@ -852,10 +852,10 @@
         "freePepBookId": "1321001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001201251/",
         "options": [
-          "1",
-          "-5/3",
-          "5/3",
-          "3/2"
+          "A. 1",
+          "B. -5/3",
+          "C. 5/3",
+          "D. 3/2"
         ]
       },
       {
@@ -943,7 +943,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "计算 √18 - √8，结果是多少？",
-        "answer": "√2",
+        "answer": "D. √2",
         "explanation": {
           "keyPointHint": "二次根式加减要先把各根式化成最简二次根式，再合并同类根式。",
           "stepByStep": "√18 = 3√2，√8 = 2√2，相减得 √2。",
@@ -954,10 +954,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "√10",
-          "2√2",
-          "10",
-          "√2"
+          "A. √10",
+          "B. 2√2",
+          "C. 10",
+          "D. √2"
         ]
       },
       {
@@ -984,7 +984,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "化简 √(3/4)，结果是多少？",
-        "answer": "√3/2",
+        "answer": "B. √3/2",
         "explanation": {
           "keyPointHint": "二次根式加减要先把各根式化成最简二次根式，再合并同类根式。",
           "stepByStep": "√(3/4) = √3/√4 = √3/2。",
@@ -995,10 +995,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "2√3",
-          "√3/2",
-          "√3/4",
-          "3/2"
+          "A. 2√3",
+          "B. √3/2",
+          "C. √3/4",
+          "D. 3/2"
         ]
       },
       {
@@ -1086,7 +1086,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "直角三角形两直角边为 6 和 8，斜边长多少？",
-        "answer": "10",
+        "answer": "C. 10",
         "explanation": {
           "keyPointHint": "勾股定理只适用于直角三角形，已知两边求第三边要先判断斜边。",
           "stepByStep": "c² = 6² + 8² = 100，所以 c = 10。",
@@ -1097,10 +1097,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "12",
-          "14",
-          "10",
-          "7"
+          "A. 12",
+          "B. 14",
+          "C. 10",
+          "D. 7"
         ]
       },
       {
@@ -1127,7 +1127,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个长方形长 9、宽 12，对角线长多少？",
-        "answer": "15",
+        "answer": "A. 15",
         "explanation": {
           "keyPointHint": "勾股定理只适用于直角三角形，已知两边求第三边要先判断斜边。",
           "stepByStep": "对角线² = 9² + 12² = 225，所以对角线长 15。",
@@ -1138,10 +1138,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "15",
-          "13",
-          "21",
-          "√21"
+          "A. 15",
+          "B. 13",
+          "C. 21",
+          "D. √21"
         ]
       },
       {
@@ -1229,7 +1229,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个八边形的内角和是多少度？",
-        "answer": "1080",
+        "answer": "B. 1080",
         "explanation": {
           "keyPointHint": "多边形内角和为 (n - 2)×180°，特殊四边形要抓住定义和性质。",
           "stepByStep": "(8 - 2) × 180° = 1080°。",
@@ -1240,10 +1240,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "1440",
-          "1080",
-          "900",
-          "1260"
+          "A. 1440",
+          "B. 1080",
+          "C. 900",
+          "D. 1260"
         ]
       },
       {
@@ -1270,7 +1270,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个菱形两条对角线长 6 和 8，面积是多少？",
-        "answer": "24",
+        "answer": "D. 24",
         "explanation": {
           "keyPointHint": "多边形内角和为 (n - 2)×180°，特殊四边形要抓住定义和性质。",
           "stepByStep": "菱形面积 = 两条对角线乘积的一半，6 × 8 ÷ 2 = 24。",
@@ -1281,10 +1281,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "14",
-          "48",
-          "12",
-          "24"
+          "A. 14",
+          "B. 48",
+          "C. 12",
+          "D. 24"
         ]
       },
       {
@@ -1372,7 +1372,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "函数 y = 2x - 3 中，当 x = 4 时，y 等于多少？",
-        "answer": "5",
+        "answer": "A. 5",
         "explanation": {
           "keyPointHint": "函数要明确自变量取值范围，给定自变量求函数值就是代入计算。",
           "stepByStep": "y = 2 × 4 - 3 = 5。",
@@ -1383,10 +1383,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "5",
-          "3",
-          "7",
-          "11"
+          "A. 5",
+          "B. 3",
+          "C. 7",
+          "D. 11"
         ]
       },
       {
@@ -1532,7 +1532,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一次函数 y = -2x + 5 的图像经过哪一点？",
-        "answer": "(0，5)",
+        "answer": "D. (0，5)",
         "explanation": {
           "keyPointHint": "一次函数 y = kx + b 中，k 决定增减趋势，b 是与 y 轴交点的纵坐标。",
           "stepByStep": "令 x = 0，得 y = 5，所以图像经过 (0，5)。",
@@ -1543,10 +1543,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "(0，-2)",
-          "(5，0)",
-          "(2，5)",
-          "(0，5)"
+          "A. (0，-2)",
+          "B. (5，0)",
+          "C. (2，5)",
+          "D. (0，5)"
         ]
       },
       {
@@ -1573,7 +1573,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "当 k < 0、b > 0 时，直线 y = kx + b 不经过哪个象限？",
-        "answer": "第三象限",
+        "answer": "B. 第三象限",
         "explanation": {
           "keyPointHint": "一次函数 y = kx + b 中，k 决定增减趋势，b 是与 y 轴交点的纵坐标。",
           "stepByStep": "直线从左到右下降，且与 y 轴正半轴相交，经过第一、二、四象限，不经过第三象限。",
@@ -1584,10 +1584,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "第四象限",
-          "第三象限",
-          "第一象限",
-          "第二象限"
+          "A. 第四象限",
+          "B. 第三象限",
+          "C. 第一象限",
+          "D. 第二象限"
         ]
       },
       {
@@ -1675,7 +1675,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "数据 2、4、6、8 的方差是多少？",
-        "answer": "5",
+        "answer": "C. 5",
         "explanation": {
           "keyPointHint": "平均数、中位数、众数从不同角度描述数据，方差越小波动越小。",
           "stepByStep": "平均数为 5，方差为 [(2-5)²+(4-5)²+(6-5)²+(8-5)²]/4 = 20/4 = 5。",
@@ -1686,10 +1686,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "20",
-          "√5",
-          "5",
-          "4"
+          "A. 20",
+          "B. √5",
+          "C. 5",
+          "D. 4"
         ]
       },
       {
@@ -1716,7 +1716,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "数据 1、2、3、4、100 的中位数是多少？",
-        "answer": "3",
+        "answer": "A. 3",
         "explanation": {
           "keyPointHint": "平均数、中位数、众数从不同角度描述数据，方差越小波动越小。",
           "stepByStep": "数据已排序，位于中间的是 3，所以中位数为 3。",
@@ -1727,10 +1727,10 @@
         "freePepBookId": "1321001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001202251/",
         "options": [
-          "3",
-          "2",
-          "4",
-          "22"
+          "A. 3",
+          "B. 2",
+          "C. 4",
+          "D. 22"
         ]
       },
       {

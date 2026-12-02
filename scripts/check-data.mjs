@@ -204,7 +204,10 @@ for (const file of packFiles) {
           if (q.options.some((o) => typeof o !== 'string' || !o.trim())) {
             pushError(`${loc}: empty option in options`);
           }
-          if (new Set(q.options).size !== q.options.length) {
+          const optionTexts = q.options.map((option) =>
+            typeof option === 'string' ? option.trim().replace(/^[A-D][.．、]\s*/u, '').trim() : option
+          );
+          if (new Set(optionTexts).size !== q.options.length) {
             pushError(`${loc}: duplicate options`);
           }
           if (!q.options.includes(q.answer)) {
@@ -215,6 +218,9 @@ for (const file of packFiles) {
           pushError(`${loc}: unexpected boolean/judge answer "${q.answer}"`);
         }
       } else if (q.type === 'fill') {
+        if (pack.subject === 'chinese' && /写一个完整的句子|写一句表达体会的话/u.test(q.stem)) {
+          pushError(`${loc}: open-ended writing prompt cannot be graded as an exact-match blank`);
+        }
         if (typeof q.answer !== 'string' || !q.answer.trim()) {
           pushError(`${loc}: empty fill answer`);
         }

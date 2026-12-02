@@ -1304,11 +1304,11 @@
         "id": "original-batch-physics-g9-upper-physics-u3-q008",
         "type": "single",
         "difficulty": "standard",
-        "stem": "串联电路的基本特点是？",
+        "stem": "看图，闭合开关 S 后，电流经过 L1 再经过 L2。比较两盏灯中的电流，哪项正确？",
         "answer": "B. 电流处处相等",
         "explanation": {
           "keyPointHint": "本题考查电流与电路。串联电路只有一条电流路径。",
-          "stepByStep": "电流依次通过各用电器，各处电流相等。",
+          "stepByStep": "图中电源和两灯之间只有一条通路，串联电路各处电流相等。",
           "dailyExample": "旧式节日彩灯串联时，一个损坏可能导致整串熄灭。"
         },
         "knowledgeTag": "PH-ELEC-ENERGY",
@@ -1320,7 +1320,9 @@
           "B. 电流处处相等",
           "C. 各支路电压相等",
           "D. 一条支路断开不影响其他支路"
-        ]
+        ],
+        "svgPreset": "phy-circuit-series",
+        "imageCaption": "两盏灯和开关的连接图"
       },
       {
         "id": "original-batch-physics-g9-upper-physics-u3-q009",

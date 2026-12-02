@@ -1655,10 +1655,10 @@
         "type": "fill",
         "difficulty": "advanced",
         "stem": "用高锰酸钾制氧气的化学方程式中，高锰酸钾的系数是____，生成氧气的系数是____。",
-        "answer": "2；3",
+        "answer": "2；1",
         "explanation": {
           "keyPointHint": "方程式配平",
-          "stepByStep": "2KMnO₄△K₂MnO₄+MnO₂+O₂↑，各元素原子数守恒。",
+          "stepByStep": "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂↑（加热）。右侧三项分别含4、2、2个氧原子，共8个；左侧需2个KMnO₄，右侧O₂的系数为1。",
           "dailyExample": "配料表比例固定才能得到确定产品，方程式系数也需固定。"
         },
         "knowledgeTag": "CHM-MATTER-REACT",
@@ -1666,8 +1666,11 @@
         "freePepBookId": "1342001301241",
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "acceptedAnswers": [
-          "2；3",
-          "2,3"
+          "2；1",
+          "2,1",
+          "2;1",
+          "2，1",
+          "2、1"
         ]
       },
       {

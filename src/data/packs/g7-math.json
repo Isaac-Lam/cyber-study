@@ -219,7 +219,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 -3、1.5、0、-1/2 按从小到大排列，正确的是哪一组？",
-        "answer": "-3 < -1/2 < 0 < 1.5",
+        "answer": "B. -3 < -1/2 < 0 < 1.5",
         "explanation": {
           "keyPointHint": "有理数包括整数、有限小数和无限循环小数，数轴上右边的数更大。",
           "stepByStep": "负数小于 0 和正数；两个负数比较，-3 在 -1/2 左侧，所以 -3 < -1/2。",
@@ -230,10 +230,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "1.5 < 0 < -1/2 < -3",
-          "-3 < -1/2 < 0 < 1.5",
-          "-1/2 < -3 < 0 < 1.5",
-          "-3 < 0 < -1/2 < 1.5"
+          "A. 1.5 < 0 < -1/2 < -3",
+          "B. -3 < -1/2 < 0 < 1.5",
+          "C. -1/2 < -3 < 0 < 1.5",
+          "D. -3 < 0 < -1/2 < 1.5"
         ]
       },
       {
@@ -260,7 +260,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "数轴上点 M 表示 -4，将它向右移动 6 个单位，点 N 表示什么数？",
-        "answer": "2",
+        "answer": "D. 2",
         "explanation": {
           "keyPointHint": "有理数包括整数、有限小数和无限循环小数，数轴上右边的数更大。",
           "stepByStep": "-4 + 6 = 2，所以 N 表示 2。",
@@ -271,10 +271,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "-10",
-          "-2",
-          "10",
-          "2"
+          "A. -10",
+          "B. -2",
+          "C. 10",
+          "D. 2"
         ]
       },
       {
@@ -505,7 +505,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "计算 (-3) × 4 + (-12) ÷ (-3)，结果是多少？",
-        "answer": "-8",
+        "answer": "A. -8",
         "explanation": {
           "keyPointHint": "有理数运算要先定符号，再算绝对值，乘除同号得正、异号得负。",
           "stepByStep": "(-3) × 4 = -12，(-12) ÷ (-3) = 4，所以 -12 + 4 = -8。",
@@ -516,10 +516,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "-8",
-          "-16",
-          "8",
-          "-4"
+          "A. -8",
+          "B. -16",
+          "C. 8",
+          "D. -4"
         ]
       },
       {
@@ -546,7 +546,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "计算 (-6) ÷ (2 - 5)，结果是多少？",
-        "answer": "2",
+        "answer": "C. 2",
         "explanation": {
           "keyPointHint": "有理数运算要先定符号，再算绝对值，乘除同号得正、异号得负。",
           "stepByStep": "2 - 5 = -3，(-6) ÷ (-3) = 2。",
@@ -557,10 +557,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "3",
-          "-3",
-          "2",
-          "-2"
+          "A. 3",
+          "B. -3",
+          "C. 2",
+          "D. -2"
         ]
       },
       {
@@ -648,7 +648,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "某停车场第一小时收 a 元，之后每小时收 b 元。停车 4 小时应付多少元？",
-        "answer": "a+3b",
+        "answer": "D. a+3b",
         "explanation": {
           "keyPointHint": "列代数式要先找数量关系，代入求值时按运算顺序计算。",
           "stepByStep": "第一小时费用 a 元，后三小时费用 3b 元，共 a + 3b 元。",
@@ -659,10 +659,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "4(a+b)",
-          "4a+b",
-          "a+4b",
-          "a+3b"
+          "A. 4(a+b)",
+          "B. 4a+b",
+          "C. a+4b",
+          "D. a+3b"
         ]
       },
       {
@@ -689,7 +689,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个两位数十位数字为 a、个位数字为 b，这个两位数怎样表示？",
-        "answer": "10a+b",
+        "answer": "B. 10a+b",
         "explanation": {
           "keyPointHint": "列代数式要先找数量关系，代入求值时按运算顺序计算。",
           "stepByStep": "十位上的 a 表示 a 个十，即 10a，再加个位 b。",
@@ -700,10 +700,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "10b+a",
-          "10a+b",
-          "a+b",
-          "ab"
+          "A. 10b+a",
+          "B. 10a+b",
+          "C. a+b",
+          "D. ab"
         ]
       },
       {
@@ -791,7 +791,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "化简 3a + 2b - 5a + 4b，结果是多少？",
-        "answer": "-2a+6b",
+        "answer": "C. -2a+6b",
         "explanation": {
           "keyPointHint": "合并同类项要系数相加、字母部分不变，去括号要注意符号。",
           "stepByStep": "a 项：3a - 5a = -2a；b 项：2b + 4b = 6b。",
@@ -802,10 +802,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "-2a-6b",
-          "2a+6b",
-          "-2a+6b",
-          "8a-2b"
+          "A. -2a-6b",
+          "B. 2a+6b",
+          "C. -2a+6b",
+          "D. 8a-2b"
         ]
       },
       {
@@ -950,7 +950,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "解方程 3(x - 2) = x + 8，x 等于多少？",
-        "answer": "7",
+        "answer": "B. 7",
         "explanation": {
           "keyPointHint": "解一元一次方程要通过等式性质，把未知数系数化为 1。",
           "stepByStep": "3x - 6 = x + 8，2x = 14，所以 x = 7。",
@@ -961,10 +961,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "8",
-          "7",
-          "5",
-          "6"
+          "A. 8",
+          "B. 7",
+          "C. 5",
+          "D. 6"
         ]
       },
       {
@@ -991,7 +991,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "某数的 2 倍加 5 等于该数的 4 倍减 1，这个数是多少？",
-        "answer": "3",
+        "answer": "D. 3",
         "explanation": {
           "keyPointHint": "解一元一次方程要通过等式性质，把未知数系数化为 1。",
           "stepByStep": "设这个数为 x，2x + 5 = 4x - 1，得 2x = 6，x = 3。",
@@ -1002,10 +1002,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "2",
-          "4",
-          "6",
-          "3"
+          "A. 2",
+          "B. 4",
+          "C. 6",
+          "D. 3"
         ]
       },
       {
@@ -1093,7 +1093,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "线段 AB 长 12 厘米，M 是 AB 的中点，AM 长多少厘米？",
-        "answer": "6",
+        "answer": "A. 6",
         "explanation": {
           "keyPointHint": "线段中点把线段分成相等两部分，两点确定一条直线，角由具有公共端点的两条射线组成。",
           "stepByStep": "中点把线段平分，AM = 12 ÷ 2 = 6（厘米）。",
@@ -1104,10 +1104,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "6",
-          "3",
-          "8",
-          "12"
+          "A. 6",
+          "B. 3",
+          "C. 8",
+          "D. 12"
         ]
       },
       {
@@ -1134,7 +1134,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个角为 65°，它的余角是多少度？",
-        "answer": "25",
+        "answer": "C. 25",
         "explanation": {
           "keyPointHint": "线段中点把线段分成相等两部分，两点确定一条直线，角由具有公共端点的两条射线组成。",
           "stepByStep": "余角与它相加为 90°，90° - 65° = 25°。",
@@ -1145,10 +1145,10 @@
         "freePepBookId": "1321001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001101241/",
         "options": [
-          "115",
-          "155",
-          "25",
-          "35"
+          "A. 115",
+          "B. 155",
+          "C. 25",
+          "D. 35"
         ]
       },
       {
@@ -1236,7 +1236,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "两条直线相交，一个角为 48°，它的对顶角是多少度？",
-        "answer": "48",
+        "answer": "C. 48",
         "explanation": {
           "keyPointHint": "对顶角相等，邻补角互补；平行线判定与性质要注意条件与结论互换。",
           "stepByStep": "对顶角相等，所以对顶角为 48°。",
@@ -1247,9 +1247,9 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "42",
-          "132",
-          "48"
+          "A. 42",
+          "B. 132",
+          "C. 48"
         ]
       },
       {
@@ -1276,7 +1276,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "直线 a∥b，被直线 c 所截，∠1 = 115°，与它互补的邻补角是多少度？",
-        "answer": "65",
+        "answer": "B. 65",
         "explanation": {
           "keyPointHint": "对顶角相等，邻补角互补；平行线判定与性质要注意条件与结论互换。",
           "stepByStep": "邻补角之和为 180°，180° - 115° = 65°。",
@@ -1287,10 +1287,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "115",
-          "65",
-          "55",
-          "75"
+          "A. 115",
+          "B. 65",
+          "C. 55",
+          "D. 75"
         ]
       },
       {
@@ -1378,7 +1378,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "√81 的值是多少？",
-        "answer": "9",
+        "answer": "C. 9",
         "explanation": {
           "keyPointHint": "算术平方根是非负数，立方根保留原数符号，实数与数轴上的点一一对应。",
           "stepByStep": "9² = 81，算术平方根取非负值，所以 √81 = 9。",
@@ -1389,10 +1389,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "-9",
-          "18",
-          "9",
-          "±9"
+          "A. -9",
+          "B. 18",
+          "C. 9",
+          "D. ±9"
         ]
       },
       {
@@ -1420,7 +1420,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "计算 √12 + √27，结果是多少？",
-        "answer": "5√3",
+        "answer": "A. 5√3",
         "explanation": {
           "keyPointHint": "算术平方根是非负数，立方根保留原数符号，实数与数轴上的点一一对应。",
           "stepByStep": "√12 = 2√3，√27 = 3√3，合并得 5√3。",
@@ -1431,10 +1431,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "5√3",
-          "√39",
-          "6√3",
-          "3√5"
+          "A. 5√3",
+          "B. √39",
+          "C. 6√3",
+          "D. 3√5"
         ]
       },
       {
@@ -1522,7 +1522,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "点 P(-3，2) 在哪一个象限？",
-        "answer": "第二象限",
+        "answer": "B. 第二象限",
         "explanation": {
           "keyPointHint": "平面直角坐标系先横坐标后纵坐标，点在不同象限坐标符号不同。",
           "stepByStep": "横坐标为负、纵坐标为正，符合第二象限。",
@@ -1533,10 +1533,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "第四象限",
-          "第二象限",
-          "第一象限",
-          "第三象限"
+          "A. 第四象限",
+          "B. 第二象限",
+          "C. 第一象限",
+          "D. 第三象限"
         ]
       },
       {
@@ -1564,7 +1564,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "点 M(4，1) 向下平移 3 个单位，再向左平移 2 个单位，新坐标是多少？",
-        "answer": "(2，-2)",
+        "answer": "D. (2，-2)",
         "explanation": {
           "keyPointHint": "平面直角坐标系先横坐标后纵坐标，点在不同象限坐标符号不同。",
           "stepByStep": "横坐标 4 - 2 = 2，纵坐标 1 - 3 = -2。",
@@ -1575,10 +1575,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "(6，-2)",
-          "(2，4)",
-          "(-2，-2)",
-          "(2，-2)"
+          "A. (6，-2)",
+          "B. (2，4)",
+          "C. (-2，-2)",
+          "D. (2，-2)"
         ]
       },
       {
@@ -1666,7 +1666,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "方程组 x + y = 9，x - y = 3 的解是多少？请按“x，y”回答。",
-        "answer": "6，3",
+        "answer": "A. 6，3",
         "explanation": {
           "keyPointHint": "二元一次方程组用代入或加减消元，消去一个未知数后求另一个。",
           "stepByStep": "两式相加得 2x = 12，x = 6；代入得 y = 3。",
@@ -1677,10 +1677,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "6，3",
-          "3，6",
-          "4，5",
-          "7，2"
+          "A. 6，3",
+          "B. 3，6",
+          "C. 4，5",
+          "D. 7，2"
         ]
       },
       {
@@ -1824,7 +1824,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "解不等式 2x - 5 > 3，解集是什么？",
-        "answer": "x > 4",
+        "answer": "D. x > 4",
         "explanation": {
           "keyPointHint": "不等式两边乘除负数要变号，解集在数轴上表示时注意空心和实心点。",
           "stepByStep": "2x > 8，所以 x > 4。",
@@ -1835,10 +1835,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "x < 4",
-          "x > -1",
-          "x ≥ 4",
-          "x > 4"
+          "A. x < 4",
+          "B. x > -1",
+          "C. x ≥ 4",
+          "D. x > 4"
         ]
       },
       {
@@ -1866,7 +1866,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "不等式组 x - 1 > 0 且 x < 5 的整数解有哪些？",
-        "answer": "2、3、4",
+        "answer": "B. 2、3、4",
         "explanation": {
           "keyPointHint": "不等式两边乘除负数要变号，解集在数轴上表示时注意空心和实心点。",
           "stepByStep": "由 x > 1 且 x < 5，整数解为 2、3、4。",
@@ -1877,10 +1877,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "2、3、4、5",
-          "2、3、4",
-          "1、2、3、4",
-          "0、1、2、3"
+          "A. 2、3、4、5",
+          "B. 2、3、4",
+          "C. 1、2、3、4",
+          "D. 0、1、2、3"
         ]
       },
       {
@@ -1968,7 +1968,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "要了解全校学生最喜欢的运动，下列抽样方式最合理的是哪一个？",
-        "answer": "从各年级随机抽取部分学生",
+        "answer": "C. 从各年级随机抽取部分学生",
         "explanation": {
           "keyPointHint": "调查方式要合理，统计图选择要符合数据特点，样本要有代表性。",
           "stepByStep": "各年级随机抽样覆盖面广、随机性好，更能代表全校学生。",
@@ -1979,10 +1979,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "只调查六年级男生",
-          "只调查校门口遇到的10人",
-          "从各年级随机抽取部分学生",
-          "只调查篮球队"
+          "A. 只调查六年级男生",
+          "B. 只调查校门口遇到的10人",
+          "C. 从各年级随机抽取部分学生",
+          "D. 只调查篮球队"
         ]
       },
       {
@@ -2009,7 +2009,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一组数据 2、4、6、8 的中位数是多少？",
-        "answer": "5",
+        "answer": "A. 5",
         "explanation": {
           "keyPointHint": "调查方式要合理，统计图选择要符合数据特点，样本要有代表性。",
           "stepByStep": "中间两个数为 4 和 6，中位数为 (4 + 6) ÷ 2 = 5。",
@@ -2020,10 +2020,10 @@
         "freePepBookId": "1321001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001102241/",
         "options": [
-          "5",
-          "4",
-          "6",
-          "20"
+          "A. 5",
+          "B. 4",
+          "C. 6",
+          "D. 20"
         ]
       },
       {

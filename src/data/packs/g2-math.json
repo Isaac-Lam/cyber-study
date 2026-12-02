@@ -161,9 +161,9 @@
         "id": "g2-upper-math-u1-mm1",
         "type": "single",
         "difficulty": "basic",
-        "stem": "看路线图：乐乐从家出发，先走 300 米到公园，再走 500 米到学校，他一共走了多少米？",
+        "stem": "看路线图，乐乐从家经过书店走到学校，两段路程合起来是多少米？",
         "svgPreset": "math-route-school",
-        "imageCaption": "家—公园—学校路线示意图",
+        "imageCaption": "家—书店—学校路线示意图",
         "options": [
           "A. 200 米",
           "B. 700 米",
@@ -173,7 +173,7 @@
         "answer": "C. 800 米",
         "explanation": {
           "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】及整百数加法。",
-          "stepByStep": "两段路程相加：300 + 500 = 800（米）。",
+          "stepByStep": "先读图，从家到书店是320米，从书店到学校是480米。合起来是320＋480＝800（米）。",
           "dailyExample": "早上从家走去地铁站再步行到学校，把两段路加起来就是总路程。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
@@ -186,7 +186,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "阅读角有 12 本书，分为绘本和科普书两类，其中绘本 7 本，科普书有多少本？",
-        "answer": "5",
+        "answer": "C. 5",
         "explanation": {
           "keyPointHint": "分类时要按同一个标准，分类后可用统计表表示数量。",
           "stepByStep": "12 - 7 = 5（本）。",
@@ -197,10 +197,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "4",
-          "19",
-          "5",
-          "6"
+          "A. 4",
+          "B. 19",
+          "C. 5",
+          "D. 6"
         ]
       },
       {
@@ -227,7 +227,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "卫生角有 14 件物品，其中扫把 3 把，其余是抹布，抹布有多少条？",
-        "answer": "11",
+        "answer": "A. 11",
         "explanation": {
           "keyPointHint": "分类时要按同一个标准，分类后可用统计表表示数量。",
           "stepByStep": "14 - 3 = 11（条）。",
@@ -238,10 +238,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "11",
-          "10",
-          "12",
-          "17"
+          "A. 11",
+          "B. 10",
+          "C. 12",
+          "D. 17"
         ]
       },
       {
@@ -468,7 +468,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "每个笔筒插 4 支笔，3 个笔筒一共插多少支？",
-        "answer": "12",
+        "answer": "B. 12",
         "explanation": {
           "keyPointHint": "表内乘法表示几个相同加数的和，可用乘法口诀求积。",
           "stepByStep": "4 × 3 = 12（支）。",
@@ -479,10 +479,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "16",
-          "12",
-          "7",
-          "9"
+          "A. 16",
+          "B. 12",
+          "C. 7",
+          "D. 9"
         ]
       },
       {
@@ -509,7 +509,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "2 排座位，每排 8 个座位，共有多少个座位？",
-        "answer": "16",
+        "answer": "D. 16",
         "explanation": {
           "keyPointHint": "表内乘法表示几个相同加数的和，可用乘法口诀求积。",
           "stepByStep": "2 × 8 = 16（个）。",
@@ -520,10 +520,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "10",
-          "14",
-          "18",
-          "16"
+          "A. 10",
+          "B. 14",
+          "C. 18",
+          "D. 16"
         ]
       },
       {
@@ -705,7 +705,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 12 块饼干平均分给 3 人，每人分到几块？",
-        "answer": "4",
+        "answer": "A. 4",
         "explanation": {
           "keyPointHint": "平均分要用除法，要区分“每几个一份”和“平均分成几份”。",
           "stepByStep": "12 ÷ 3 = 4（块）。",
@@ -716,10 +716,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "4",
-          "3",
-          "5",
-          "9"
+          "A. 4",
+          "B. 3",
+          "C. 5",
+          "D. 9"
         ]
       },
       {
@@ -746,7 +746,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把 20 颗糖平均装进 4 个袋子，每袋有几颗？",
-        "answer": "5",
+        "answer": "C. 5",
         "explanation": {
           "keyPointHint": "平均分要用除法，要区分“每几个一份”和“平均分成几份”。",
           "stepByStep": "20 ÷ 4 = 5（颗）。",
@@ -757,10 +757,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "6",
-          "16",
-          "5",
-          "4"
+          "A. 6",
+          "B. 16",
+          "C. 5",
+          "D. 4"
         ]
       },
       {
@@ -1005,7 +1005,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一把直尺长 20 厘米，几把这样的直尺接起来长 1 米？",
-        "answer": "5",
+        "answer": "D. 5",
         "explanation": {
           "keyPointHint": "量较短物体用厘米，量较长距离用米，1 米 = 100 厘米。",
           "stepByStep": "1 米 = 100 厘米，100 ÷ 20 = 5（把）。",
@@ -1016,10 +1016,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "4",
-          "10",
-          "20",
-          "5"
+          "A. 4",
+          "B. 10",
+          "C. 20",
+          "D. 5"
         ]
       },
       {
@@ -1046,7 +1046,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "彩带长 2 米，剪下 80 厘米，还剩多少厘米？",
-        "answer": "120",
+        "answer": "B. 120",
         "explanation": {
           "keyPointHint": "量较短物体用厘米，量较长距离用米，1 米 = 100 厘米。",
           "stepByStep": "2 米 = 200 厘米，200 - 80 = 120（厘米）。",
@@ -1057,10 +1057,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "280",
-          "120",
-          "100",
-          "110"
+          "A. 280",
+          "B. 120",
+          "C. 100",
+          "D. 110"
         ]
       },
       {
@@ -1368,7 +1368,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "每盒装 7 个鸡蛋，4 盒共有多少个？",
-        "answer": "28",
+        "answer": "C. 28",
         "explanation": {
           "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
           "stepByStep": "7 × 4 = 28（个）。",
@@ -1379,10 +1379,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "24",
-          "32",
-          "28",
-          "21"
+          "A. 24",
+          "B. 32",
+          "C. 28",
+          "D. 21"
         ]
       },
       {
@@ -1409,7 +1409,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "把 36 个橘子平均分成 6 份，每份有几个？",
-        "answer": "6",
+        "answer": "A. 6",
         "explanation": {
           "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
           "stepByStep": "36 ÷ 6 = 6（个）。",
@@ -1420,10 +1420,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "6",
-          "5",
-          "7",
-          "30"
+          "A. 6",
+          "B. 5",
+          "C. 7",
+          "D. 30"
         ]
       },
       {
@@ -1431,7 +1431,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "45 块积木，每 9 块搭一座小桥，可以搭几座？",
-        "answer": "5",
+        "answer": "D. 5",
         "explanation": {
           "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
           "stepByStep": "45 ÷ 9 = 5（座）。",
@@ -1442,10 +1442,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "4",
-          "6",
-          "36",
-          "5"
+          "A. 4",
+          "B. 6",
+          "C. 36",
+          "D. 5"
         ]
       },
       {
@@ -1453,7 +1453,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "每串有 9 颗珠子，6 串共有多少颗？",
-        "answer": "54",
+        "answer": "C. 54",
         "explanation": {
           "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
           "stepByStep": "9 × 6 = 54（颗）。",
@@ -1464,10 +1464,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "56",
-          "63",
-          "54",
-          "45"
+          "A. 56",
+          "B. 63",
+          "C. 54",
+          "D. 45"
         ]
       }
     ],
@@ -1933,7 +1933,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "6 个同学，每人做 7 道题，一共做多少道？",
-        "answer": "42",
+        "answer": "B. 42",
         "explanation": {
           "keyPointHint": "复习乘除法时，先判断是求总数还是平均分，再列式。",
           "stepByStep": "6 × 7 = 42（道）。",
@@ -1944,10 +1944,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "48",
-          "42",
-          "13",
-          "36"
+          "A. 48",
+          "B. 42",
+          "C. 13",
+          "D. 36"
         ]
       },
       {
@@ -1974,7 +1974,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "每张纸可以做 4 个风车，做 9 张纸能做多少个？",
-        "answer": "36",
+        "answer": "D. 36",
         "explanation": {
           "keyPointHint": "复习乘除法时，先判断是求总数还是平均分，再列式。",
           "stepByStep": "4 × 9 = 36（个）。",
@@ -1985,10 +1985,10 @@
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
         "options": [
-          "13",
-          "32",
-          "40",
-          "36"
+          "A. 13",
+          "B. 32",
+          "C. 40",
+          "D. 36"
         ]
       },
       {
@@ -2191,7 +2191,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "电影 7 时 30 分开始，这里的 30 分应怎样从钟面上看？",
-        "answer": "分针指向6",
+        "answer": "A. 分针指向6",
         "explanation": {
           "keyPointHint": "钟面上短针是时针、长针是分针，会辨认时和分。",
           "stepByStep": "钟面每个大格是 5 分钟，30 分对应 6 个大格，分针指向 6。",
@@ -2202,10 +2202,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "分针指向6",
-          "时针指向6",
-          "分针指向3",
-          "时针指向12"
+          "A. 分针指向6",
+          "B. 时针指向6",
+          "C. 分针指向3",
+          "D. 时针指向12"
         ]
       },
       {
@@ -2231,11 +2231,11 @@
         "id": "original-batch-math-g2-lower-math-u1-q003",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一节课从 9 时 05 分开始，到 9 时 35 分结束，经过多少分钟？",
-        "answer": "30",
+        "stem": "图中是上课时的钟面。上午9时下课，这节课上了多少分钟？",
+        "answer": "C. 30",
         "explanation": {
           "keyPointHint": "钟面上短针是时针、长针是分针，会辨认时和分。",
-          "stepByStep": "35 - 5 = 30（分钟）。",
+          "stepByStep": "上课时是8时30分，再过30分钟到9时。",
           "dailyExample": "给自己制作作息时间表，可以练习读取钟面时间。"
         },
         "knowledgeTag": "MA-UNIT-TIME",
@@ -2243,11 +2243,13 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "35",
-          "40",
-          "30",
-          "20"
-        ]
+          "A. 15",
+          "B. 20",
+          "C. 30",
+          "D. 45"
+        ],
+        "svgPreset": "math-clock-8-30",
+        "imageCaption": "上课时教室里的钟面"
       },
       {
         "id": "original-batch-math-g2-lower-math-u1-q004",
@@ -2595,7 +2597,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "17 支铅笔平均分给 5 人，每人几支，还剩几支？请按“每人几支，剩几支”回答。",
-        "answer": "3支，2支",
+        "answer": "D. 3支，2支",
         "explanation": {
           "keyPointHint": "有余数除法中，余数必须比除数小。",
           "stepByStep": "17 ÷ 5 = 3（支）……2（支），余数 2 小于除数 5。",
@@ -2606,10 +2608,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "2支，3支",
-          "4支，1支",
-          "3支，3支",
-          "3支，2支"
+          "A. 2支，3支",
+          "B. 4支，1支",
+          "C. 3支，3支",
+          "D. 3支，2支"
         ]
       },
       {
@@ -2636,7 +2638,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "在有余数除法中，除数是 6，余数最大可以是几？",
-        "answer": "5",
+        "answer": "B. 5",
         "explanation": {
           "keyPointHint": "有余数除法中，余数必须比除数小。",
           "stepByStep": "余数必须小于除数，所以最大是 6 - 1 = 5。",
@@ -2647,10 +2649,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "7",
-          "5",
-          "4",
-          "6"
+          "A. 7",
+          "B. 5",
+          "C. 4",
+          "D. 6"
         ]
       },
       {
@@ -2937,7 +2939,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "红花有 8 朵，黄花有 24 朵，黄花的朵数是红花的几倍？",
-        "answer": "3",
+        "answer": "C. 3",
         "explanation": {
           "keyPointHint": "求一个数是另一个数的几倍用除法，求几倍是多少用乘法。",
           "stepByStep": "24 ÷ 8 = 3，黄花的朵数是红花的 3 倍。",
@@ -2948,10 +2950,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "4",
-          "16",
-          "3",
-          "2"
+          "A. 4",
+          "B. 16",
+          "C. 3",
+          "D. 2"
         ]
       },
       {
@@ -2978,7 +2980,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "小华有 5 枚邮票，小明的邮票比小华的 3 倍多 2 枚，小明有多少枚？",
-        "answer": "17",
+        "answer": "A. 17",
         "explanation": {
           "keyPointHint": "求一个数是另一个数的几倍用除法，求几倍是多少用乘法。",
           "stepByStep": "5 × 3 + 2 = 17（枚）。",
@@ -2989,10 +2991,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "17",
-          "15",
-          "16",
-          "18"
+          "A. 17",
+          "B. 15",
+          "C. 16",
+          "D. 18"
         ]
       },
       {
@@ -3194,7 +3196,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "3 个千、6 个百、5 个十和 2 个一组成的数是多少？",
-        "answer": "3652",
+        "answer": "B. 3652",
         "explanation": {
           "keyPointHint": "万以内数要按个、十、百、千位读写，中间有 0 要特别注意。",
           "stepByStep": "千位 3、百位 6、十位 5、个位 2，合起来是 3652。",
@@ -3205,10 +3207,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "3052",
-          "3652",
-          "3562",
-          "3625"
+          "A. 3052",
+          "B. 3652",
+          "C. 3562",
+          "D. 3625"
         ]
       },
       {
@@ -3235,7 +3237,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "用 8、0、4、0 组成只读一个“零”的最大四位数，这个数是多少？",
-        "answer": "8040",
+        "answer": "D. 8040",
         "explanation": {
           "keyPointHint": "万以内数要按个、十、百、千位读写，中间有 0 要特别注意。",
           "stepByStep": "从大到小排列非零数字为 8、4、把两个 0 分别放在百位和个位，得 8040，读作八千零四十。",
@@ -3246,10 +3248,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "8400",
-          "8004",
-          "4080",
-          "8040"
+          "A. 8400",
+          "B. 8004",
+          "C. 4080",
+          "D. 8040"
         ]
       },
       {
@@ -3431,7 +3433,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "计算 2356 + 1487，结果是多少？",
-        "answer": "3843",
+        "answer": "A. 3843",
         "explanation": {
           "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
           "stepByStep": "个位 6 + 7 = 13；十位 5 + 8 + 1 = 14；百位 3 + 4 + 1 = 8；千位 2 + 1 = 3，得 3843。",
@@ -3442,10 +3444,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "3843",
-          "3833",
-          "3743",
-          "3853"
+          "A. 3843",
+          "B. 3833",
+          "C. 3743",
+          "D. 3853"
         ]
       },
       {
@@ -3472,7 +3474,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "图书馆原有故事书 3200 本，借出 856 本，还剩多少本？",
-        "answer": "2344",
+        "answer": "C. 2344",
         "explanation": {
           "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
           "stepByStep": "3200 - 856 = 2344（本）。",
@@ -3483,10 +3485,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "2444",
-          "2354",
-          "2344",
-          "2334"
+          "A. 2444",
+          "B. 2354",
+          "C. 2344",
+          "D. 2334"
         ]
       },
       {
@@ -3494,7 +3496,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "超市上午收款 4580 元，下午收款 3265 元，全天共收款多少元？",
-        "answer": "7845",
+        "answer": "B. 7845",
         "explanation": {
           "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
           "stepByStep": "4580 + 3265 = 7845（元）。",
@@ -3505,10 +3507,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "8855",
-          "7845",
-          "7745",
-          "7835"
+          "A. 8855",
+          "B. 7845",
+          "C. 7745",
+          "D. 7835"
         ]
       },
       {
@@ -3516,7 +3518,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "计算 1600 + 700，结果是多少？",
-        "answer": "2300",
+        "answer": "A. 2300",
         "explanation": {
           "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
           "stepByStep": "16 个百加 7 个百是 23 个百，即 2300。",
@@ -3527,10 +3529,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "2300",
-          "2200",
-          "2400",
-          "1700"
+          "A. 2300",
+          "B. 2200",
+          "C. 2400",
+          "D. 1700"
         ]
       }
     ],
@@ -4168,7 +4170,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一辆车坐 8 人，3 辆车坐满后又来了 5 人，现在共有多少人？",
-        "answer": "29",
+        "answer": "D. 29",
         "explanation": {
           "keyPointHint": "连环画问题要把多个步骤按顺序列式，并检查单位。",
           "stepByStep": "8 × 3 + 5 = 29（人）。",
@@ -4179,10 +4181,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "24",
-          "27",
-          "34",
-          "29"
+          "A. 24",
+          "B. 27",
+          "C. 34",
+          "D. 29"
         ]
       },
       {
@@ -4209,7 +4211,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "每组种 6 棵树，4 组一共种多少棵？",
-        "answer": "24",
+        "answer": "B. 24",
         "explanation": {
           "keyPointHint": "连环画问题要把多个步骤按顺序列式，并检查单位。",
           "stepByStep": "6 × 4 = 24（棵）。",
@@ -4220,10 +4222,10 @@
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
         "options": [
-          "28",
-          "24",
-          "10",
-          "18"
+          "A. 28",
+          "B. 24",
+          "C. 10",
+          "D. 18"
         ]
       },
       {

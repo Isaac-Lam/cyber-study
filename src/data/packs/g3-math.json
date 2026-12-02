@@ -186,7 +186,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个由 3 个小正方体横向排成一行的模型，从正面和从上面看，分别能看到几个正方形？",
-        "answer": "都是3个",
+        "answer": "C. 都是3个",
         "explanation": {
           "keyPointHint": "观察物体时要确定观察方向，分清看到的平面形状。",
           "stepByStep": "三个正方体横向排成一行，从正面看是 3 个正方形，从上面看也是 3 个正方形。",
@@ -197,10 +197,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "正面3个，上面1个",
-          "正面1个，上面3个",
-          "都是3个",
-          "都是1个"
+          "A. 正面3个，上面1个",
+          "B. 正面1个，上面3个",
+          "C. 都是3个",
+          "D. 都是1个"
         ]
       },
       {
@@ -227,7 +227,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个正方体任意从正面、侧面或上面观察，看到的都是什么平面图形？",
-        "answer": "正方形",
+        "answer": "A. 正方形",
         "explanation": {
           "keyPointHint": "观察物体时要确定观察方向，分清看到的平面形状。",
           "stepByStep": "正方体的六个面都是正方形，所以三个方向看到的都是正方形。",
@@ -238,10 +238,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "正方形",
-          "长方形",
-          "三角形",
-          "圆"
+          "A. 正方形",
+          "B. 长方形",
+          "C. 三角形",
+          "D. 圆"
         ]
       },
       {
@@ -435,7 +435,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 24 + 6 × 3，结果是多少？",
-        "answer": "42",
+        "answer": "B. 42",
         "explanation": {
           "keyPointHint": "混合运算先算乘除，再算加减；有括号的先算括号里面。",
           "stepByStep": "先算 6 × 3 = 18，再算 24 + 18 = 42。",
@@ -446,10 +446,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "36",
-          "42",
-          "90",
-          "30"
+          "A. 36",
+          "B. 42",
+          "C. 90",
+          "D. 30"
         ]
       },
       {
@@ -476,7 +476,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "学校买 5 盒粉笔，每盒 8 支，又单独买了 6 支，一共有多少支？",
-        "answer": "46",
+        "answer": "D. 46",
         "explanation": {
           "keyPointHint": "混合运算先算乘除，再算加减；有括号的先算括号里面。",
           "stepByStep": "5 × 8 + 6 = 46（支）。",
@@ -487,10 +487,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "40",
-          "44",
-          "70",
-          "46"
+          "A. 40",
+          "B. 44",
+          "C. 70",
+          "D. 46"
         ]
       },
       {
@@ -772,7 +772,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一根绳子长 3 米 25 厘米，合多少厘米？",
-        "answer": "325",
+        "answer": "A. 325",
         "explanation": {
           "keyPointHint": "长度相邻单位进率是 10，千米与米之间是 1000，质量单位也要看清。",
           "stepByStep": "3 米 = 300 厘米，300 + 25 = 325（厘米）。",
@@ -783,10 +783,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "325",
-          "35",
-          "3025",
-          "3250"
+          "A. 325",
+          "B. 35",
+          "C. 3025",
+          "D. 3250"
         ]
       },
       {
@@ -813,7 +813,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "汽车每小时行 60 千米，2 小时行多少千米？",
-        "answer": "120",
+        "answer": "C. 120",
         "explanation": {
           "keyPointHint": "长度相邻单位进率是 10，千米与米之间是 1000，质量单位也要看清。",
           "stepByStep": "60 × 2 = 120（千米）。",
@@ -824,10 +824,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "100",
-          "180",
-          "120",
-          "60"
+          "A. 100",
+          "B. 180",
+          "C. 120",
+          "D. 60"
         ]
       },
       {
@@ -1147,7 +1147,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 128 × 4，结果是多少？",
-        "answer": "512",
+        "answer": "D. 512",
         "explanation": {
           "keyPointHint": "多位数乘一位数要相同数位对齐，乘到哪一位满几十就向前进位。",
           "stepByStep": "4 × 8 = 32，写 2 进 3；4 × 2 + 3 = 11，写 1 进 1；4 × 1 + 1 = 5，得 512。",
@@ -1158,10 +1158,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "502",
-          "452",
-          "522",
-          "512"
+          "A. 502",
+          "B. 452",
+          "C. 522",
+          "D. 512"
         ]
       },
       {
@@ -1188,7 +1188,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "每箱苹果 24 千克，15 箱共有多少千克？",
-        "answer": "360",
+        "answer": "B. 360",
         "explanation": {
           "keyPointHint": "多位数乘一位数要相同数位对齐，乘到哪一位满几十就向前进位。",
           "stepByStep": "24 × 15 = 360（千克）。",
@@ -1199,10 +1199,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "390",
-          "360",
-          "240",
-          "350"
+          "A. 390",
+          "B. 360",
+          "C. 240",
+          "D. 350"
         ]
       },
       {
@@ -1384,7 +1384,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "过一点能画几条直线？",
-        "answer": "无数条",
+        "answer": "C. 无数条",
         "explanation": {
           "keyPointHint": "线段有两个端点，射线有一个端点，直线没有端点；角按大小分类。",
           "stepByStep": "经过一点可以沿不同方向画直线，数量无限。",
@@ -1395,10 +1395,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "2条",
-          "3条",
-          "无数条",
-          "1条"
+          "A. 2条",
+          "B. 3条",
+          "C. 无数条",
+          "D. 1条"
         ]
       },
       {
@@ -1425,7 +1425,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "3 时整，钟面上时针和分针组成的较小角是什么角？",
-        "answer": "直角",
+        "answer": "A. 直角",
         "explanation": {
           "keyPointHint": "线段有两个端点，射线有一个端点，直线没有端点；角按大小分类。",
           "stepByStep": "3 时整，时针指向 3、分针指向 12，相隔 3 个大格，3 × 30° = 90°，是直角。",
@@ -1436,10 +1436,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "直角",
-          "锐角",
-          "钝角",
-          "平角"
+          "A. 直角",
+          "B. 锐角",
+          "C. 钝角",
+          "D. 平角"
         ]
       },
       {
@@ -1447,7 +1447,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "从 8 时到 9 时，分针转过的角度是多少度？",
-        "answer": "360°",
+        "answer": "D. 360°",
         "explanation": {
           "keyPointHint": "线段有两个端点，射线有一个端点，直线没有端点；角按大小分类。",
           "stepByStep": "分针一小时转一圈，一圈是 360°。",
@@ -1458,10 +1458,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "30°",
-          "180°",
-          "90°",
-          "360°"
+          "A. 30°",
+          "B. 180°",
+          "C. 90°",
+          "D. 360°"
         ]
       },
       {
@@ -1469,7 +1469,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "从直线外一点到这条直线可以画几条垂线？",
-        "answer": "1条",
+        "answer": "C. 1条",
         "explanation": {
           "keyPointHint": "线段有两个端点，射线有一个端点，直线没有端点；角按大小分类。",
           "stepByStep": "过直线外一点，有且只有一条直线与已知直线垂直。",
@@ -1480,10 +1480,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "2条",
-          "无数条",
-          "1条",
-          "0条"
+          "A. 2条",
+          "B. 无数条",
+          "C. 1条",
+          "D. 0条"
         ]
       }
     ],
@@ -1645,7 +1645,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个蛋糕平均切成 8 块，吃掉 3 块，吃了这个蛋糕的几分之几？",
-        "answer": "3/8",
+        "answer": "B. 3/8",
         "explanation": {
           "keyPointHint": "分数表示把一个整体平均分成若干份，分母表示份数，分子表示取了几份。",
           "stepByStep": "平均分成 8 份，取其中 3 份，用 3/8 表示。",
@@ -1656,10 +1656,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "5/8",
-          "3/8",
-          "8/3",
-          "3/5"
+          "A. 5/8",
+          "B. 3/8",
+          "C. 8/3",
+          "D. 3/5"
         ]
       },
       {
@@ -1686,7 +1686,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一张纸涂色部分占 4/7，涂色部分表示把这张纸平均分成几份后取 4 份？",
-        "answer": "7",
+        "answer": "D. 7",
         "explanation": {
           "keyPointHint": "分数表示把一个整体平均分成若干份，分母表示份数，分子表示取了几份。",
           "stepByStep": "分母 7 表示平均分成 7 份。",
@@ -1697,10 +1697,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "4",
-          "3",
-          "11",
-          "7"
+          "A. 4",
+          "B. 3",
+          "C. 11",
+          "D. 7"
         ]
       },
       {
@@ -2186,7 +2186,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "2 件上衣分别配 3 条裤子，一共有多少种不同搭配？",
-        "answer": "6",
+        "answer": "A. 6",
         "explanation": {
           "keyPointHint": "搭配问题可以用列举或连线，做到不重复、不遗漏。",
           "stepByStep": "每件上衣都能配 3 条裤子，2 × 3 = 6（种）。",
@@ -2197,10 +2197,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "6",
-          "5",
-          "4",
-          "8"
+          "A. 6",
+          "B. 5",
+          "C. 4",
+          "D. 8"
         ]
       },
       {
@@ -2227,7 +2227,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "用 2、5、8 组成没有重复数字的两位数，一共可以组成多少个？",
-        "answer": "6",
+        "answer": "C. 6",
         "explanation": {
           "keyPointHint": "搭配问题可以用列举或连线，做到不重复、不遗漏。",
           "stepByStep": "十位有 3 种选择，个位还剩 2 种选择，3 × 2 = 6（个）。",
@@ -2238,10 +2238,10 @@
         "freePepBookId": "1221001301251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001301251/",
         "options": [
-          "5",
-          "9",
-          "6",
-          "3"
+          "A. 5",
+          "B. 9",
+          "C. 6",
+          "D. 3"
         ]
       },
       {
@@ -2423,7 +2423,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "小明从学校向东走到书店，返回时应向哪个方向走？",
-        "answer": "西",
+        "answer": "D. 西",
         "explanation": {
           "keyPointHint": "先确定观察中心，再按上北下南左西右东判断方向。",
           "stepByStep": "东和西相对，去时向东，返回就向西。",
@@ -2434,10 +2434,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "东",
-          "南",
-          "北",
-          "西"
+          "A. 东",
+          "B. 南",
+          "C. 北",
+          "D. 西"
         ]
       },
       {
@@ -2464,7 +2464,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "小芳从家出发先向北走，再向东走到学校，她从学校回家应先向哪走再向哪走？",
-        "answer": "先向西，再向南",
+        "answer": "B. 先向西，再向南",
         "explanation": {
           "keyPointHint": "先确定观察中心，再按上北下南左西右东判断方向。",
           "stepByStep": "返回路线与去时方向相反，顺序也要倒过来，所以先西后南。",
@@ -2475,10 +2475,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "先向北，再向西",
-          "先向西，再向南",
-          "先向东，再向南",
-          "先向南，再向西"
+          "A. 先向北，再向西",
+          "B. 先向西，再向南",
+          "C. 先向东，再向南",
+          "D. 先向南，再向西"
         ]
       },
       {
@@ -2849,7 +2849,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 846 ÷ 4，结果是多少？",
-        "answer": "211……2",
+        "answer": "C. 211……2",
         "explanation": {
           "keyPointHint": "除数是一位数的除法要从高位除起，除到被除数哪一位，商就写在那一位上。",
           "stepByStep": "8 ÷ 4 = 2；4 ÷ 4 = 1；6 ÷ 4 = 1 余 2，所以商 211，余 2。",
@@ -2860,10 +2860,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "212……2",
-          "211……4",
-          "211……2",
-          "201……2"
+          "A. 212……2",
+          "B. 211……4",
+          "C. 211……2",
+          "D. 201……2"
         ]
       },
       {
@@ -2890,7 +2890,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "720 本练习本平均分给 8 个班，每班分到多少本？",
-        "answer": "90",
+        "answer": "A. 90",
         "explanation": {
           "keyPointHint": "除数是一位数的除法要从高位除起，除到被除数哪一位，商就写在那一位上。",
           "stepByStep": "720 ÷ 8 = 90（本）。",
@@ -2901,10 +2901,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "90",
-          "80",
-          "9",
-          "900"
+          "A. 90",
+          "B. 80",
+          "C. 9",
+          "D. 900"
         ]
       },
       {
@@ -3086,7 +3086,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "下表是阅读记录：周一故事书 18 本、科普书 12 本；周二故事书 20 本、科普书 16 本。周一两种书共多少本？",
-        "answer": "30",
+        "answer": "B. 30",
         "explanation": {
           "keyPointHint": "复式统计表把两组数据放在同一张表中，便于比较。",
           "stepByStep": "18 + 12 = 30（本）。",
@@ -3097,10 +3097,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "36",
-          "30",
-          "6",
-          "28"
+          "A. 36",
+          "B. 30",
+          "C. 6",
+          "D. 28"
         ]
       },
       {
@@ -3127,7 +3127,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "阅读记录：周一故事书 18 本、科普书 12 本；周二故事书 20 本、科普书 16 本。两天一共卖出故事书多少本？",
-        "answer": "38",
+        "answer": "D. 38",
         "explanation": {
           "keyPointHint": "复式统计表把两组数据放在同一张表中，便于比较。",
           "stepByStep": "18 + 20 = 38（本）。",
@@ -3138,10 +3138,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "36",
-          "40",
-          "32",
-          "38"
+          "A. 36",
+          "B. 40",
+          "C. 32",
+          "D. 38"
         ]
       },
       {
@@ -3428,7 +3428,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "计算 23 × 14，结果是多少？",
-        "answer": "322",
+        "answer": "A. 322",
         "explanation": {
           "keyPointHint": "两位数乘两位数用竖式计算，注意第二个因数的十位要与被乘数的十位对齐。",
           "stepByStep": "23 × 4 = 92，23 × 10 = 230，92 + 230 = 322。",
@@ -3439,10 +3439,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "322",
-          "282",
-          "312",
-          "332"
+          "A. 322",
+          "B. 282",
+          "C. 312",
+          "D. 332"
         ]
       },
       {
@@ -3469,7 +3469,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "每筐橘子 32 千克，18 筐共有多少千克？",
-        "answer": "576",
+        "answer": "C. 576",
         "explanation": {
           "keyPointHint": "两位数乘两位数用竖式计算，注意第二个因数的十位要与被乘数的十位对齐。",
           "stepByStep": "32 × 18 = 576（千克）。",
@@ -3480,10 +3480,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "566",
-          "586",
-          "576",
-          "486"
+          "A. 566",
+          "B. 586",
+          "C. 576",
+          "D. 486"
         ]
       },
       {
@@ -3491,7 +3491,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "教室有 24 排座位，每排 16 个，共有多少个座位？",
-        "answer": "384",
+        "answer": "B. 384",
         "explanation": {
           "keyPointHint": "两位数乘两位数用竖式计算，注意第二个因数的十位要与被乘数的十位对齐。",
           "stepByStep": "24 × 16 = 384（个）。",
@@ -3502,10 +3502,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "340",
-          "384",
-          "374",
-          "394"
+          "A. 340",
+          "B. 384",
+          "C. 374",
+          "D. 394"
         ]
       },
       {
@@ -3513,7 +3513,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 42 × 11，结果是多少？",
-        "answer": "462",
+        "answer": "A. 462",
         "explanation": {
           "keyPointHint": "两位数乘两位数用竖式计算，注意第二个因数的十位要与被乘数的十位对齐。",
           "stepByStep": "42 × 10 + 42 = 420 + 42 = 462。",
@@ -3524,10 +3524,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "462",
-          "452",
-          "472",
-          "442"
+          "A. 462",
+          "B. 452",
+          "C. 472",
+          "D. 442"
         ]
       }
     ],
@@ -3793,11 +3793,11 @@
         "id": "original-batch-math-g3-lower-math-u5-q001",
         "type": "single",
         "difficulty": "basic",
-        "stem": "一个长方形花坛长 12 米、宽 7 米，面积是多少平方米？",
-        "answer": "84",
+        "stem": "看图，两张同样大小的长方形卡片并排放，中间没有空隙也没有重叠。它们合起来的面积是多少平方厘米？",
+        "answer": "D. 80",
         "explanation": {
           "keyPointHint": "长方形面积 = 长 × 宽，正方形面积 = 边长 × 边长。",
-          "stepByStep": "12 × 7 = 84（平方米）。",
+          "stepByStep": "每张卡片的面积是8×5＝40平方厘米，两张合计40×2＝80平方厘米。",
           "dailyExample": "铺地垫、贴墙纸时，估算需要多少材料要用面积。"
         },
         "knowledgeTag": "MA-GEO-PLANE",
@@ -3805,11 +3805,13 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "19",
-          "38",
-          "94",
-          "84"
-        ]
+          "A. 40",
+          "B. 26",
+          "C. 52",
+          "D. 80"
+        ],
+        "svgPreset": "math-rect-8x5",
+        "imageCaption": "长方形卡片的边长"
       },
       {
         "id": "original-batch-math-g3-lower-math-u5-q002",
@@ -3835,7 +3837,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "长方形操场长 80 米、宽 50 米，面积是多少平方米？",
-        "answer": "4000",
+        "answer": "B. 4000",
         "explanation": {
           "keyPointHint": "长方形面积 = 长 × 宽，正方形面积 = 边长 × 边长。",
           "stepByStep": "80 × 50 = 4000（平方米）。",
@@ -3846,10 +3848,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "40000",
-          "4000",
-          "260",
-          "400"
+          "A. 40000",
+          "B. 4000",
+          "C. 260",
+          "D. 400"
         ]
       },
       {
@@ -4199,7 +4201,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "2025 年全年有多少天？",
-        "answer": "365",
+        "answer": "C. 365",
         "explanation": {
           "keyPointHint": "一年有 12 个月，大月 31 天、小月 30 天，平年二月 28 天。",
           "stepByStep": "2025 不是 4 的倍数，是平年；12 个月共 365 天。",
@@ -4210,10 +4212,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "366",
-          "360",
-          "365",
-          "364"
+          "A. 366",
+          "B. 360",
+          "C. 365",
+          "D. 364"
         ]
       },
       {
@@ -4240,7 +4242,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一场展览从 6 月 28 日开始，到 7 月 3 日结束（包含起止两天），共展出几天？",
-        "answer": "6",
+        "answer": "A. 6",
         "explanation": {
           "keyPointHint": "一年有 12 个月，大月 31 天、小月 30 天，平年二月 28 天。",
           "stepByStep": "6 月 28、29、30 日共 3 天，7 月 1、2、3 日共 3 天，3 + 3 = 6（天）。",
@@ -4251,10 +4253,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "6",
-          "5",
-          "7",
-          "8"
+          "A. 6",
+          "B. 5",
+          "C. 7",
+          "D. 8"
         ]
       },
       {
@@ -4436,7 +4438,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "3.45 中的“4”在哪一个数位上，表示什么？",
-        "answer": "十分位，表示4个0.1",
+        "answer": "B. 十分位，表示4个0.1",
         "explanation": {
           "keyPointHint": "小数数位包括十分之一和百分之一，比较大小先看整数部分。",
           "stepByStep": "小数点后第一位是十分位，3.45 中的 4 表示 4 个 0.1。",
@@ -4447,10 +4449,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "千分位，表示4个0.001",
-          "十分位，表示4个0.1",
-          "百分位，表示4个0.01",
-          "个位，表示4个1"
+          "A. 千分位，表示4个0.001",
+          "B. 十分位，表示4个0.1",
+          "C. 百分位，表示4个0.01",
+          "D. 个位，表示4个1"
         ]
       },
       {
@@ -4477,7 +4479,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一支铅笔 1.5 元，一块橡皮 0.8 元，一共多少元？",
-        "answer": "2.3",
+        "answer": "D. 2.3",
         "explanation": {
           "keyPointHint": "小数数位包括十分之一和百分之一，比较大小先看整数部分。",
           "stepByStep": "1.5 + 0.8 = 2.3（元）。",
@@ -4488,10 +4490,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "1.3",
-          "2.13",
-          "2.8",
-          "2.3"
+          "A. 1.3",
+          "B. 2.13",
+          "C. 2.8",
+          "D. 2.3"
         ]
       },
       {
@@ -4673,7 +4675,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "4 名同学每两人握一次手，一共要握几次？",
-        "answer": "6",
+        "answer": "A. 6",
         "explanation": {
           "keyPointHint": "搭配要有序思考，先固定一个元素，再枚举其他元素。",
           "stepByStep": "4 × (4 - 1) ÷ 2 = 6（次）。",
@@ -4684,10 +4686,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "6",
-          "4",
-          "8",
-          "12"
+          "A. 6",
+          "B. 4",
+          "C. 8",
+          "D. 12"
         ]
       },
       {
@@ -4714,7 +4716,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "2 种主食配 3 种菜，每种主食都可分别搭配每种菜，共有多少种搭配？",
-        "answer": "6",
+        "answer": "C. 6",
         "explanation": {
           "keyPointHint": "搭配要有序思考，先固定一个元素，再枚举其他元素。",
           "stepByStep": "2 × 3 = 6（种）。",
@@ -4725,10 +4727,10 @@
         "freePepBookId": "1221001302251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001302251/",
         "options": [
-          "4",
-          "8",
-          "6",
-          "5"
+          "A. 4",
+          "B. 8",
+          "C. 6",
+          "D. 5"
         ]
       },
       {

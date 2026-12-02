@@ -330,7 +330,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 3.6 × 2.5，结果是多少？",
-        "answer": "9",
+        "answer": "C. 9",
         "explanation": {
           "keyPointHint": "小数乘法先按整数乘法计算，再根据因数的小数位数确定积的小数点。",
           "stepByStep": "36 × 25 = 900，两个因数共有两位小数，所以积为 9.00，即 9。",
@@ -341,10 +341,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "9.5",
-          "0.9",
-          "9",
-          "8.1"
+          "A. 9.5",
+          "B. 0.9",
+          "C. 9",
+          "D. 8.1"
         ]
       },
       {
@@ -371,7 +371,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "每千克苹果 7.8 元，买 2.5 千克需要多少元？",
-        "answer": "19.5",
+        "answer": "A. 19.5",
         "explanation": {
           "keyPointHint": "小数乘法先按整数乘法计算，再根据因数的小数位数确定积的小数点。",
           "stepByStep": "7.8 × 2.5 = 19.5（元）。",
@@ -382,10 +382,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "19.5",
-          "18.5",
-          "20.5",
-          "195"
+          "A. 19.5",
+          "B. 18.5",
+          "C. 20.5",
+          "D. 195"
         ]
       },
       {
@@ -567,7 +567,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "小乐在教室的座位是第 4 列第 3 行，用数对怎样表示？",
-        "answer": "(4，3)",
+        "answer": "B. (4，3)",
         "explanation": {
           "keyPointHint": "数对中前一个数表示列，后一个数表示行，顺序不能颠倒。",
           "stepByStep": "数对先写列数再写行数，所以是 (4，3)。",
@@ -578,10 +578,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "(3，3)",
-          "(4，3)",
-          "(3，4)",
-          "(4，4)"
+          "A. (3，3)",
+          "B. (4，3)",
+          "C. (3，4)",
+          "D. (4，4)"
         ]
       },
       {
@@ -608,7 +608,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "点 P 从 (3，2) 向右平移 4 格，再向上平移 1 格，新位置是多少？",
-        "answer": "(7，3)",
+        "answer": "D. (7，3)",
         "explanation": {
           "keyPointHint": "数对中前一个数表示列，后一个数表示行，顺序不能颠倒。",
           "stepByStep": "列 3 + 4 = 7，行 2 + 1 = 3，所以是 (7，3)。",
@@ -619,10 +619,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "(7，1)",
-          "(3，6)",
-          "(-1，3)",
-          "(7，3)"
+          "A. (7，1)",
+          "B. (3，6)",
+          "C. (-1，3)",
+          "D. (7，3)"
         ]
       },
       {
@@ -888,7 +888,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 7.5 ÷ 0.5，结果是多少？",
-        "answer": "15",
+        "answer": "A. 15",
         "explanation": {
           "keyPointHint": "小数除法要转化成除数是整数的除法，商的近似数按指定精度取近似值。",
           "stepByStep": "被除数和除数同时乘 10，变成 75 ÷ 5 = 15。",
@@ -899,10 +899,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "15",
-          "1.5",
-          "150",
-          "0.15"
+          "A. 15",
+          "B. 1.5",
+          "C. 150",
+          "D. 0.15"
         ]
       },
       {
@@ -1140,7 +1140,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "袋中有 3 个红球、2 个白球，任意摸一个，摸到红球的可能性是多少？",
-        "answer": "3/5",
+        "answer": "D. 3/5",
         "explanation": {
           "keyPointHint": "可能性可以用分数表示，事件发生越确定，可能性越接近 1。",
           "stepByStep": "共有 5 个球，红球 3 个，所以可能性为 3/5。",
@@ -1151,10 +1151,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "2/5",
-          "3/2",
-          "1/2",
-          "3/5"
+          "A. 2/5",
+          "B. 3/2",
+          "C. 1/2",
+          "D. 3/5"
         ]
       },
       {
@@ -1181,7 +1181,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "盒中有 8 个蓝球，没有其他颜色的球，任意摸一个，摸到蓝球的可能性是多少？",
-        "answer": "1",
+        "answer": "B. 1",
         "explanation": {
           "keyPointHint": "可能性可以用分数表示，事件发生越确定，可能性越接近 1。",
           "stepByStep": "全部都是蓝球，摸到蓝球是必然事件，可能性为 1。",
@@ -1192,10 +1192,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "1/8",
-          "1",
-          "0",
-          "8"
+          "A. 1/8",
+          "B. 1",
+          "C. 0",
+          "D. 8"
         ]
       },
       {
@@ -1545,7 +1545,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "方程 3x + 7 = 25 的解是多少？",
-        "answer": "6",
+        "answer": "C. 6",
         "explanation": {
           "keyPointHint": "列方程解题要先设未知数，再找等量关系，解方程后要检验。",
           "stepByStep": "3x = 25 - 7 = 18，所以 x = 6。",
@@ -1556,10 +1556,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "7",
-          "8",
-          "6",
-          "5"
+          "A. 7",
+          "B. 8",
+          "C. 6",
+          "D. 5"
         ]
       },
       {
@@ -1586,7 +1586,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个数的 3 倍比它的 5 倍少 18，这个数是多少？",
-        "answer": "9",
+        "answer": "A. 9",
         "explanation": {
           "keyPointHint": "列方程解题要先设未知数，再找等量关系，解方程后要检验。",
           "stepByStep": "设这个数为 x，5x - 3x = 18，2x = 18，x = 9。",
@@ -1597,10 +1597,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "9",
-          "6",
-          "12",
-          "18"
+          "A. 9",
+          "B. 6",
+          "C. 12",
+          "D. 18"
         ]
       },
       {
@@ -1821,7 +1821,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一块平行四边形菜地底 18 米、高 12 米，面积是多少平方米？",
-        "answer": "216",
+        "answer": "B. 216",
         "explanation": {
           "keyPointHint": "平行四边形面积 = 底 × 高，三角形面积 = 底 × 高 ÷ 2，梯形面积 = (上底 + 下底) × 高 ÷ 2。",
           "stepByStep": "18 × 12 = 216（平方米）。",
@@ -1832,10 +1832,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "432",
-          "216",
-          "60",
-          "108"
+          "A. 432",
+          "B. 216",
+          "C. 60",
+          "D. 108"
         ]
       },
       {
@@ -1862,7 +1862,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个梯形上底 8 厘米、下底 14 厘米、高 6 厘米，面积是多少平方厘米？",
-        "answer": "66",
+        "answer": "D. 66",
         "explanation": {
           "keyPointHint": "平行四边形面积 = 底 × 高，三角形面积 = 底 × 高 ÷ 2，梯形面积 = (上底 + 下底) × 高 ÷ 2。",
           "stepByStep": "(8 + 14) × 6 ÷ 2 = 66（平方厘米）。",
@@ -1873,10 +1873,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "132",
-          "48",
-          "84",
-          "66"
+          "A. 132",
+          "B. 48",
+          "C. 84",
+          "D. 66"
         ]
       },
       {
@@ -2058,7 +2058,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一条 40 米长的小路，每隔 5 米栽一棵树，两端都栽，需要多少棵？",
-        "answer": "9",
+        "answer": "A. 9",
         "explanation": {
           "keyPointHint": "两端都栽时棵数 = 间隔数 + 1；两端都不栽时棵数 = 间隔数 - 1。",
           "stepByStep": "间隔数 40 ÷ 5 = 8，两端都栽，棵数 = 8 + 1 = 9。",
@@ -2069,10 +2069,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "9",
-          "7",
-          "8",
-          "10"
+          "A. 9",
+          "B. 7",
+          "C. 8",
+          "D. 10"
         ]
       },
       {
@@ -2099,7 +2099,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "把一根木头锯成 5 段，每锯一次用时 3 分钟，一共需要多少分钟？",
-        "answer": "12",
+        "answer": "C. 12",
         "explanation": {
           "keyPointHint": "两端都栽时棵数 = 间隔数 + 1；两端都不栽时棵数 = 间隔数 - 1。",
           "stepByStep": "锯成 5 段需要锯 4 次，4 × 3 = 12（分钟）。",
@@ -2110,10 +2110,10 @@
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
         "options": [
-          "15",
-          "18",
-          "12",
-          "9"
+          "A. 15",
+          "B. 18",
+          "C. 12",
+          "D. 9"
         ]
       },
       {
@@ -2295,7 +2295,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个物体由 4 个小正方体组成，从上面看是 2×2 的四个正方形，从正面看只有一行两个正方形，怎样摆放可以满足？",
-        "answer": "摆成一层2行2列",
+        "answer": "D. 摆成一层2行2列",
         "explanation": {
           "keyPointHint": "观察由小正方体搭成的图形，要分层、按行列数清。",
           "stepByStep": "四个正方体在同一层按 2 行 2 列摆开，上面看是 2×2，正面看是一行 2 个。",
@@ -2306,10 +2306,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "摆成一行4个",
-          "摆成2层每层2个叠在同列",
-          "摆成2层每层2个叠在同一格",
-          "摆成一层2行2列"
+          "A. 摆成一行4个",
+          "B. 摆成2层每层2个叠在同列",
+          "C. 摆成2层每层2个叠在同一格",
+          "D. 摆成一层2行2列"
         ]
       },
       {
@@ -2336,7 +2336,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "从正面看一个物体是两层，下面 3 个、上面 1 个正方形，至少需要几个小正方体？",
-        "answer": "4",
+        "answer": "B. 4",
         "explanation": {
           "keyPointHint": "观察由小正方体搭成的图形，要分层、按行列数清。",
           "stepByStep": "下面一层至少 3 个，上面一层至少 1 个，共 4 个。",
@@ -2347,10 +2347,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "6",
-          "4",
-          "3",
-          "5"
+          "A. 6",
+          "B. 4",
+          "C. 3",
+          "D. 5"
         ]
       },
       {
@@ -2532,7 +2532,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "24 的所有正因数一共有多少个？",
-        "answer": "8",
+        "answer": "C. 8",
         "explanation": {
           "keyPointHint": "一个数的因数和倍数都要考虑是否为正整数，质数只有 1 和它本身两个因数。",
           "stepByStep": "24 的正因数为 1、2、3、4、6、8、12、24，共 8 个。",
@@ -2543,10 +2543,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "7",
-          "10",
-          "8",
-          "6"
+          "A. 7",
+          "B. 10",
+          "C. 8",
+          "D. 6"
         ]
       },
       {
@@ -2700,7 +2700,7 @@
         "stem": "一个正方体的棱长是 6 厘米，它的体积是多少？",
         "options": [
           "A. 216 立方厘米",
-          "B. 216 立方厘米",
+          "B. 108 立方厘米",
           "C. 72 立方厘米",
           "D. 36 立方厘米"
         ],
@@ -2723,7 +2723,7 @@
         "options": [
           "A. 24 平方厘米",
           "B. 8 平方厘米",
-          "C. 8 平方厘米",
+          "C. 16 平方厘米",
           "D. 4 平方厘米"
         ],
         "answer": "A. 24 平方厘米",
@@ -2768,7 +2768,7 @@
           "A. 96 平方厘米",
           "B. 64 平方厘米",
           "C. 16 平方厘米",
-          "D. 16 平方厘米"
+          "D. 48 平方厘米"
         ],
         "answer": "A. 96 平方厘米",
         "explanation": {
@@ -2976,7 +2976,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个正方体棱长 6 厘米，它的表面积和体积分别是多少？请按“表面积，体积”回答。",
-        "answer": "216平方厘米，216立方厘米",
+        "answer": "B. 216平方厘米，216立方厘米",
         "explanation": {
           "keyPointHint": "长方体表面积 = (长×宽 + 长×高 + 宽×高)×2，体积 = 长×宽×高。",
           "stepByStep": "表面积 6 × 6 × 6 = 216（平方厘米），体积也是 6 × 6 × 6 = 216（立方厘米），单位不同。",
@@ -2987,10 +2987,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "216厘米，216平方厘米",
-          "216平方厘米，216立方厘米",
-          "36平方厘米，216立方厘米",
-          "216平方厘米，36立方厘米"
+          "A. 216厘米，216平方厘米",
+          "B. 216平方厘米，216立方厘米",
+          "C. 36平方厘米，216立方厘米",
+          "D. 216平方厘米，36立方厘米"
         ]
       },
       {
@@ -3017,7 +3017,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个长方体铁块体积 90 立方厘米，底面积 15 平方厘米，高是多少厘米？",
-        "answer": "6",
+        "answer": "D. 6",
         "explanation": {
           "keyPointHint": "长方体表面积 = (长×宽 + 长×高 + 宽×高)×2，体积 = 长×宽×高。",
           "stepByStep": "高 = 体积 ÷ 底面积 = 90 ÷ 15 = 6（厘米）。",
@@ -3028,10 +3028,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "5",
-          "8",
-          "75",
-          "6"
+          "A. 5",
+          "B. 8",
+          "C. 75",
+          "D. 6"
         ]
       },
       {
@@ -3401,23 +3401,25 @@
         "id": "original-batch-math-g5-lower-math-u4-q001",
         "type": "single",
         "difficulty": "standard",
-        "stem": "把 18/24 约成最简分数，结果是多少？",
-        "answer": "3/4",
+        "stem": "把图中每一小份再平均分成6份。如果涂色保持原样，下面哪个分数用新的总份数表示涂色部分？",
+        "answer": "D. 18/24",
         "explanation": {
-          "keyPointHint": "约分和通分依据分数的基本性质，公分母通常取分母的最小公倍数。",
-          "stepByStep": "18 和 24 的最大公因数是 6，分子分母同除以 6，得 3/4。",
-          "dailyExample": "调配饮料、比较不同规格包装的性价比时，会用到分数。"
+          "keyPointHint": "同时考虑涂色份数和总份数怎样改变。",
+          "stepByStep": "原来涂了3份，共4份。每份分成6份，涂色就占18份，总数为24份，所以是18/24。",
+          "dailyExample": "切蛋糕时，把每一块再对半切，不会改变原有蛋糕的总量。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "3/4",
-          "6/8",
-          "9/12",
-          "2/3"
-        ]
+          "A. 6/24",
+          "B. 3/24",
+          "C. 18/4",
+          "D. 18/24"
+        ],
+        "svgPreset": "math-fraction-3-4",
+        "imageCaption": "分成相等扇形的圆"
       },
       {
         "id": "original-batch-math-g5-lower-math-u4-q002",
@@ -3443,7 +3445,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "3/7 的分子加上 6，要使分数大小不变，分母应变成多少？",
-        "answer": "21",
+        "answer": "C. 21",
         "explanation": {
           "keyPointHint": "约分和通分依据分数的基本性质，公分母通常取分母的最小公倍数。",
           "stepByStep": "分子 3 + 6 = 9，相当于乘 3，分母也乘 3，7 × 3 = 21。",
@@ -3454,10 +3456,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "18",
-          "28",
-          "21",
-          "14"
+          "A. 18",
+          "B. 28",
+          "C. 21",
+          "D. 14"
         ]
       },
       {
@@ -3639,7 +3641,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "一个图形绕一点旋转 90° 后，对应点到旋转中心的距离会怎样变化？",
-        "answer": "不变",
+        "answer": "D. 不变",
         "explanation": {
           "keyPointHint": "旋转前后图形形状、大小不变，对应点到旋转中心距离相等。",
           "stepByStep": "旋转不改变点到旋转中心的距离。",
@@ -3650,10 +3652,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "变为一半",
-          "变为两倍",
-          "一定增大",
-          "不变"
+          "A. 变为一半",
+          "B. 变为两倍",
+          "C. 一定增大",
+          "D. 不变"
         ]
       },
       {
@@ -3680,7 +3682,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个长方形绕中心旋转多少度能与原图形重合？",
-        "answer": "180",
+        "answer": "B. 180",
         "explanation": {
           "keyPointHint": "旋转前后图形形状、大小不变，对应点到旋转中心距离相等。",
           "stepByStep": "长方形旋转 180° 后，长和宽的位置互换但与自身重合。",
@@ -3691,10 +3693,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "360",
-          "180",
-          "90",
-          "45"
+          "A. 360",
+          "B. 180",
+          "C. 90",
+          "D. 45"
         ]
       },
       {
@@ -4002,7 +4004,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "计算 1/3 + 1/4，结果是多少？",
-        "answer": "7/12",
+        "answer": "C. 7/12",
         "explanation": {
           "keyPointHint": "异分母分数相加减先通分，化成同分母后再计算。",
           "stepByStep": "通分为 4/12 + 3/12 = 7/12。",
@@ -4013,10 +4015,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "1/7",
-          "5/12",
-          "7/12",
-          "2/7"
+          "A. 1/7",
+          "B. 5/12",
+          "C. 7/12",
+          "D. 2/7"
         ]
       },
       {
@@ -4043,7 +4045,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一桶油先用去 1/5，又用去 1/4，一共用去这桶油的几分之几？",
-        "answer": "9/20",
+        "answer": "A. 9/20",
         "explanation": {
           "keyPointHint": "异分母分数相加减先通分，化成同分母后再计算。",
           "stepByStep": "1/5 + 1/4 = 4/20 + 5/20 = 9/20。",
@@ -4054,10 +4056,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "9/20",
-          "2/9",
-          "1/20",
-          "7/20"
+          "A. 9/20",
+          "B. 2/9",
+          "C. 1/20",
+          "D. 7/20"
         ]
       },
       {
@@ -4239,7 +4241,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "某地周一到周五气温为 18、21、20、24、27℃，哪天升温最快？",
-        "answer": "周四",
+        "answer": "B. 周四",
         "explanation": {
           "keyPointHint": "折线统计图既能看数量多少，也能看数量的增减变化趋势。",
           "stepByStep": "相邻两天温差依次为 3、-1、4、3℃，周四比周三升高 4℃，升温最快。",
@@ -4250,10 +4252,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "周五",
-          "周四",
-          "周二",
-          "周三"
+          "A. 周五",
+          "B. 周四",
+          "C. 周二",
+          "D. 周三"
         ]
       },
       {
@@ -4280,7 +4282,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "某产品 1～4 月销量为 80、120、100、160 件，哪两个月之间销量下降？",
-        "answer": "2月到3月",
+        "answer": "D. 2月到3月",
         "explanation": {
           "keyPointHint": "折线统计图既能看数量多少，也能看数量的增减变化趋势。",
           "stepByStep": "1～2 月增加，2～3 月从 120 降到 100，3～4 月又增加。",
@@ -4291,10 +4293,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "1月到2月",
-          "3月到4月",
-          "没有下降",
-          "2月到3月"
+          "A. 1月到2月",
+          "B. 3月到4月",
+          "C. 没有下降",
+          "D. 2月到3月"
         ]
       },
       {
@@ -4476,7 +4478,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "9 盒饼干中有一盒较轻，用天平至少称几次一定能找到？",
-        "answer": "2",
+        "answer": "A. 2",
         "explanation": {
           "keyPointHint": "找次品用天平称，尽量把物品分成 3 份，能使最坏次数最少。",
           "stepByStep": "分成 3 份各 3 盒，第一次找出较轻的一份；再分成 3 份各 1 盒，第二次找出次品。",
@@ -4487,10 +4489,10 @@
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
         "options": [
-          "2",
-          "1",
-          "3",
-          "4"
+          "A. 2",
+          "B. 1",
+          "C. 3",
+          "D. 4"
         ]
       },
       {

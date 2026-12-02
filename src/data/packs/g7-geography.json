@@ -221,11 +221,11 @@
         "id": "original-batch-geography-g7-upper-geography-u1-q008",
         "type": "single",
         "difficulty": "standard",
-        "stem": "北半球夏至日时，太阳直射在哪条纬线上？",
+        "stem": "图中赤道以北的绿色虚线标为23.5°N。北半球夏至日，太阳直射这条纬线。它是哪一条？",
         "answer": "B. 北回归线",
         "explanation": {
           "keyPointHint": "本题重点考查太阳直射点移动。",
-          "stepByStep": "夏至日太阳直射北回归线，北半球各地白昼达到一年中最长。",
+          "stepByStep": "N表示北纬，约23.5°N的纬线是北回归线，位于赤道以北。",
           "dailyExample": "夏至日正午树影较短，与太阳高度较大有关。"
         },
         "knowledgeTag": "GE-EARTH-MAP",
@@ -237,7 +237,9 @@
           "B. 北回归线",
           "C. 南回归线",
           "D. 赤道"
-        ]
+        ],
+        "svgPreset": "geo-latitude-zones",
+        "imageCaption": "地球上的重要纬线"
       },
       {
         "id": "original-batch-geography-g7-upper-geography-u1-q009",

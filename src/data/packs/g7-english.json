@@ -1754,12 +1754,12 @@
       },
       {
         "id": "original-batch-english-g7-lower-english-u1-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "standard",
-        "stem": "补全句子：Pandas are in danger. We should ____ (protect) them.",
-        "answer": "protect",
+        "stem": "补全句子：Pandas are in danger. We should ____ them.",
+        "answer": "B. protect",
         "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。动物话题要用 why 和 because 表达原因。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "should 后接动词原形 protect。",
           "dailyExample": "观察动物习性，用英语解释喜欢它们的原因。"
         },
@@ -1767,8 +1767,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=2-9",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "acceptedAnswers": [
-          "protect"
+        "options": [
+          "A. protecting",
+          "B. protect",
+          "C. protects"
         ]
       },
       {
@@ -1913,12 +1915,12 @@
       },
       {
         "id": "original-batch-english-g7-lower-english-u2-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "standard",
-        "stem": "补全句子：We have to ____ (wear) uniforms on Mondays.",
-        "answer": "wear",
+        "stem": "补全句子：We have to ____ uniforms on Mondays.",
+        "answer": "C. wear",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。规则话题要正确使用祈使句、must 和 have to。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "have to 后接动词原形 wear。",
           "dailyExample": "和同学制定自习课规则，练习提出要求。"
         },
@@ -1926,8 +1928,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=10-17",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "acceptedAnswers": [
-          "wear"
+        "options": [
+          "A. wearing",
+          "B. wears",
+          "C. wear"
         ]
       },
       {
@@ -2262,12 +2266,12 @@
       },
       {
         "id": "original-batch-english-g7-lower-english-u4-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "basic",
-        "stem": "补全句子：Do you want to eat here or ____ (take) it away?",
-        "answer": "take",
+        "stem": "补全句子：Do you want to eat here or ____ it away?",
+        "answer": "A. take",
         "explanation": {
-          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。选择疑问句要用 or 连接选项，并直接回答所选内容。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "or 连接两个并列的动词原形，前面是 eat，所以填 take。",
           "dailyExample": "设计健康菜单，练习选择疑问句。"
         },
@@ -2275,8 +2279,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 英语 七年级下册.pdf#page=26-33",
         "freePepBookId": "1312001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001102241/",
-        "acceptedAnswers": [
-          "take"
+        "options": [
+          "A. take",
+          "B. taking",
+          "C. takes"
         ]
       },
       {

@@ -111,9 +111,9 @@
         "stem": "完成反射的结构基础是____。",
         "answer": "反射弧",
         "explanation": {
-          "keyPointHint": "反射是神经调节的基本方式。",
-          "stepByStep": "缩手反射、膝跳反射等都是反射。",
-          "dailyExample": "手碰到烫物会迅速缩回，无需先思考。"
+          "keyPointHint": "反射需要一条完整的神经传导路径。",
+          "stepByStep": "从感受器到效应器的完整结构称为反射弧，任何环节受损都会影响相应反射。",
+          "dailyExample": "沿缩手反射图追踪信号进入和离开脊髓的路径。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -130,9 +130,9 @@
         "stem": "反射弧由感受器、传入神经、神经中枢、传出神经和____组成。",
         "answer": "效应器",
         "explanation": {
-          "keyPointHint": "反射弧完整性是反射发生的必要条件。",
-          "stepByStep": "任一环节受损，兴奋无法按正常路径传导。",
-          "dailyExample": "电线一处断开，用电器不能正常工作。"
+          "keyPointHint": "按神经冲动的传导方向列出五个环节。",
+          "stepByStep": "传出神经把信息送到效应器，肌肉或腺体产生相应活动。",
+          "dailyExample": "膝跳反射中，肌肉收缩带动小腿运动。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -168,9 +168,9 @@
         "stem": "吃酸梅分泌唾液中，酸梅的酸味属于____。",
         "answer": "刺激",
         "explanation": {
-          "keyPointHint": "条件反射在生活过程中逐渐建立。",
-          "stepByStep": "铃声原本无特殊意义，与上课情境反复结合后引起行为反应。",
-          "dailyExample": "听到特定提示音就准备打卡。"
+          "keyPointHint": "区分引起反应的因素和身体作出的反应。",
+          "stepByStep": "酸味是引起反射的刺激，分泌唾液是随后发生的反应。",
+          "dailyExample": "尝一口柠檬，酸味和口中唾液增多分别对应两个环节。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -206,9 +206,9 @@
         "stem": "缩手反射中，手部皮肤中的感觉神经末梢属于____。",
         "answer": "感受器",
         "explanation": {
-          "keyPointHint": "效应器由传出神经末梢及肌肉等组成。",
-          "stepByStep": "神经中枢发出的指令经传出神经到达肌肉。",
-          "dailyExample": "控制器发出指令，执行器完成动作。"
+          "keyPointHint": "找到首先接收外界信息的部位。",
+          "stepByStep": "皮肤中的感受器接受刺激，兴奋沿传入神经传向神经中枢。",
+          "dailyExample": "画缩手反射路线时，从手部皮肤开始。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -241,19 +241,19 @@
         "id": "original-batch-biology-g8-upper-biology-u1-q010",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "眼球壁中层富含血管和色素，称为____膜。",
-        "answer": "血管",
+        "stem": "眼球壁中，位于巩膜与视网膜之间、富含血管和色素的结构是____。",
+        "answer": "脉络膜",
         "explanation": {
-          "keyPointHint": "角膜是光线进入眼内的通道。",
-          "stepByStep": "角膜透明并保护眼球，受伤时疼痛明显。",
-          "dailyExample": "相机镜头透明，眼睛角膜也有透光作用。"
+          "keyPointHint": "注意眼球壁外膜、中膜和内膜的区别。",
+          "stepByStep": "中膜的后部为脉络膜，其中有丰富的血管和色素。",
+          "dailyExample": "在眼球剖面图中，脉络膜位于巩膜与视网膜之间。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
         "freePepBookId": "1343001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1343001201251/",
         "acceptedAnswers": [
-          "血管"
+          "脉络膜"
         ]
       },
       {
@@ -282,9 +282,9 @@
         "stem": "光线进入眼球前首先通过无色透明的____。",
         "answer": "角膜",
         "explanation": {
-          "keyPointHint": "晶状体曲折光线并参与成像。",
-          "stepByStep": "通过改变曲度使物像准确落在视网膜上。",
-          "dailyExample": "相机镜头需调焦，眼睛通过晶状体调节。"
+          "keyPointHint": "顺着光线从外向内经过的路线判断。",
+          "stepByStep": "角膜位于眼球前部，无色透明，光线先经过角膜才到达瞳孔和晶状体。",
+          "dailyExample": "在眼球剖面图上，角膜像最前面一扇透明的小窗。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -320,9 +320,9 @@
         "stem": "眼内容物中透明有弹性、相当于双凸透镜的是____。",
         "answer": "晶状体",
         "explanation": {
-          "keyPointHint": "近视需用凹透镜矫正。",
-          "stepByStep": "配戴适宜凹透镜可使物像后移到视网膜。",
-          "dailyExample": "镜头聚焦位置偏移，需要相应光学矫正。"
+          "keyPointHint": "寻找既能透光又能改变曲度的结构。",
+          "stepByStep": "晶状体形似双凸透镜，可以通过改变曲度帮助光线聚焦到视网膜上。",
+          "dailyExample": "看远处树枝再看近处书页时，眼睛需要调节焦距。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -336,12 +336,12 @@
         "id": "original-batch-biology-g8-upper-biology-u1-q015",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "物像最终形成于大脑皮层的____中枢。",
+        "stem": "视网膜产生的神经冲动经视神经传入大脑皮层，在____中枢形成视觉。",
         "answer": "视觉",
         "explanation": {
-          "keyPointHint": "物像最终形成于大脑皮层的视觉中枢。",
-          "stepByStep": "视网膜将光信号转化为神经冲动，经视神经传到大脑皮层视觉中枢形成视觉。",
-          "dailyExample": "摄像头采集图像，显示和识别则由处理设备完成。"
+          "keyPointHint": "区分物像形成的位置与视觉产生的位置。",
+          "stepByStep": "光线在视网膜上成像，神经冲动传到大脑皮层的视觉中枢才形成视觉。",
+          "dailyExample": "相机感光元件接收光，眼球中与这一功能相近的是视网膜。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -358,9 +358,9 @@
         "stem": "近视可配戴适宜的____透镜矫正。",
         "answer": "凹",
         "explanation": {
-          "keyPointHint": "耳是听觉器官。",
-          "stepByStep": "声波经外耳道、鼓膜和听小骨传到内耳。",
-          "dailyExample": "麦克风把声音转换成电信号。"
+          "keyPointHint": "近视眼看远处时，物像落在视网膜前。",
+          "stepByStep": "凹透镜使入射光适当发散，让远处物体的像后移到视网膜上。",
+          "dailyExample": "在成像示意图上比较戴镜前后的焦点位置。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -396,9 +396,9 @@
         "stem": "声波经过外耳道后引起____振动，再经听小骨传递。",
         "answer": "鼓膜",
         "explanation": {
-          "keyPointHint": "听觉最终在大脑皮层形成。",
-          "stepByStep": "耳蜗转换信号，听觉神经传导，中枢形成听觉。",
-          "dailyExample": "声音先被采集，再传输到处理中心。"
+          "keyPointHint": "沿外耳到中耳的顺序追踪声音。",
+          "stepByStep": "声波经过外耳道先引起鼓膜振动，振动再经听小骨传向内耳。",
+          "dailyExample": "鼓面受振会带动周围空气，鼓膜也能随声波振动。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -434,9 +434,9 @@
         "stem": "内耳中与维持身体平衡有关的结构是____和半规管。",
         "answer": "前庭",
         "explanation": {
-          "keyPointHint": "过强声音可损伤听觉结构。",
-          "stepByStep": "应控制音量并安排休息，出现耳鸣及时就医。",
-          "dailyExample": "机器长期超负荷运转也容易损坏。"
+          "keyPointHint": "区分感受声音和感受位置变化的结构。",
+          "stepByStep": "前庭与半规管中的感受器能感知头部位置或运动变化，参与维持平衡。",
+          "dailyExample": "乘电梯起步或转动头部时，内耳能感受到运动的变化。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -472,9 +472,9 @@
         "stem": "甲状腺激素由____分泌，能促进新陈代谢和生长发育。",
         "answer": "甲状腺",
         "explanation": {
-          "keyPointHint": "胰岛素由胰岛分泌。",
-          "stepByStep": "促进血糖合成糖原并加速分解利用。",
-          "dailyExample": "血糖如仓库库存，需要合理调度。"
+          "keyPointHint": "区分甲状腺和胰岛所分泌的激素。",
+          "stepByStep": "甲状腺分泌甲状腺激素，参与调节新陈代谢和生长发育。",
+          "dailyExample": "在人体内分泌腺示意图中，甲状腺位于颈部。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=2-29",
@@ -1107,9 +1107,9 @@
         "stem": "食物链的起点通常是绿色____。",
         "answer": "植物",
         "explanation": {
-          "keyPointHint": "食物链表示捕食关系中的能量流动。",
-          "stepByStep": "箭头由被食者指向取食者。",
-          "dailyExample": "“草→兔→鹰”表示草被兔吃、兔被鹰吃。"
+          "keyPointHint": "找能利用光能合成有机物的生物。",
+          "stepByStep": "绿色植物是生产者。常见的捕食食物链从生产者开始，再连向取食它的动物。",
+          "dailyExample": "画草原食物链时，可从青草开始。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
@@ -1126,9 +1126,9 @@
         "stem": "食物链中的箭头由____指向捕食者。",
         "answer": "被食者",
         "explanation": {
-          "keyPointHint": "食物网中生物关系复杂，但并非每种都处于多条链。",
-          "stepByStep": "有些生物只占据一个营养级或一条链，需具体分析。",
-          "dailyExample": "同一路口并非所有道路都通向每个方向。"
+          "keyPointHint": "箭头表示物质和能量的流向。",
+          "stepByStep": "被食者的物质和能量进入捕食者体内，所以箭头从被食者指向捕食者。",
+          "dailyExample": "在草与兔之间，箭头由草指向兔。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=56-79",
@@ -1734,9 +1734,9 @@
         "stem": "生物多样性的三个层次是物种多样性、遗传多样性和____多样性。",
         "answer": "生态系统",
         "explanation": {
-          "keyPointHint": "三个层次共同构成生物多样性。",
-          "stepByStep": "不仅保护物种，还要保护变异和生态系统。",
-          "dailyExample": "保护城市既保护居民，也保护文化和基础设施。"
+          "keyPointHint": "从同种个体、不同物种到不同生境逐级考虑。",
+          "stepByStep": "森林、草原、湿地等组成不同的生态系统，体现生态系统多样性。",
+          "dailyExample": "华南的红树林和山地森林是两类生态系统。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
@@ -1753,9 +1753,9 @@
         "stem": "威胁生物生存的主要原因是栖息地____和丧失。",
         "answer": "破坏",
         "explanation": {
-          "keyPointHint": "三个层次共同构成生物多样性。",
-          "stepByStep": "不仅保护物种，还要保护变异和生态系统。",
-          "dailyExample": "保护城市既保护居民，也保护文化和基础设施。"
+          "keyPointHint": "生物需要适宜的生存空间。",
+          "stepByStep": "栖息地遭到破坏或完全消失后，生物可能找不到食物、隐蔽处或繁殖场所。",
+          "dailyExample": "湿地被填埋会使水鸟失去觅食地点。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",
@@ -1791,9 +1791,9 @@
         "stem": "迁地保护常把濒危物种移到动物园、____或繁育中心。",
         "answer": "植物园",
         "explanation": {
-          "keyPointHint": "农业活动需兼顾产量与环境。",
-          "stepByStep": "过量养分流失可造成水体富营养化。",
-          "dailyExample": "肥料像调味品，适量有益，过量可能有害。"
+          "keyPointHint": "植物在迁地保护时需要合适的保存场所。",
+          "stepByStep": "将濒危植物移出原生境，送到植物园栽培保存，是迁地保护的一种。",
+          "dailyExample": "植物园的保育区可以保存来自其他地区的珍稀植物。"
         },
         "knowledgeTag": "BI-HUMAN-HEREDITY",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书生物学八年级上册.pdf#page=80-98",

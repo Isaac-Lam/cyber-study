@@ -955,12 +955,12 @@
       },
       {
         "id": "original-batch-english-g9-upper-english-u6-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "standard",
-        "stem": "补全句子：Astronauts ____ (must) wear special suits in space.",
-        "answer": "must",
+        "stem": "要表达“按照安全规定，宇航员必须穿航天服”，应选哪个词？ Astronauts ____ wear spacesuits.",
+        "answer": "A. must",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。太空探索要区分 must、may、might 和 can 表示的可能性。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "must 表示必须，是情态动词，后接动词原形 wear。",
           "dailyExample": "讨论火星探索，用英语表达推测与限制。"
         },
@@ -968,8 +968,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 英语 九年级 上册.pdf#page=42-49",
         "freePepBookId": "1312001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001301261/",
-        "acceptedAnswers": [
-          "must"
+        "options": [
+          "A. must",
+          "B. might",
+          "C. could"
         ]
       },
       {
@@ -1785,12 +1787,12 @@
       },
       {
         "id": "original-batch-english-g9-lower-english-u3-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "advanced",
-        "stem": "补全句子：The teacher made us ____ (finish) the work before five.",
-        "answer": "finish",
+        "stem": "补全句子：The teacher made us ____ the work before five.",
+        "answer": "A. finish",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。使役动词 make 要区分 make sb. do 和 be made to do。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "主动语态 make sb. do 中 do 用原形，所以填 finish。",
           "dailyExample": "讨论情绪和影视作品的影响，练习使役结构。"
         },
@@ -1798,8 +1800,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=22-31",
         "freePepBookId": "1312001303141",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
-        "acceptedAnswers": [
-          "finish"
+        "options": [
+          "A. finish",
+          "B. finished",
+          "C. finishing"
         ]
       },
       {
@@ -2131,12 +2135,12 @@
       },
       {
         "id": "original-batch-english-g9-lower-english-u5-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "basic",
-        "stem": "补全句子：If we use less plastic, we will ____ (reduce) waste.",
-        "answer": "reduce",
+        "stem": "补全句子：If we use less plastic, we will ____ waste.",
+        "answer": "C. reduce",
         "explanation": {
-          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。环保话题要综合使用时态、被动语态和情态动词。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "if 从句用一般现在时，主句 will 后接动词原形 reduce。",
           "dailyExample": "制定班级环保计划，用英语说明问题与措施。"
         },
@@ -2144,8 +2148,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书英语九年级全一册.pdf#page=42-51",
         "freePepBookId": "1312001303141",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001303141/",
-        "acceptedAnswers": [
-          "reduce"
+        "options": [
+          "A. reduces",
+          "B. reduced",
+          "C. reduce"
         ]
       },
       {

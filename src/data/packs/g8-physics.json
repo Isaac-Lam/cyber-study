@@ -4095,20 +4095,20 @@
         "id": "original-batch-physics-g8-lower-physics-u2-q013",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "质量为4 kg的物体受到20 N水平拉力，在光滑水平面上产生的加速度为____m/s²。",
-        "answer": "5",
+        "stem": "用弹簧测力计水平拉木块，木块在桌面上做匀速直线运动，测力计示数为3.2 N。木块受到的滑动摩擦力大小为____ N。",
+        "answer": "3.2",
         "explanation": {
-          "keyPointHint": "本题考查运动和力。用F=ma。",
-          "stepByStep": "a=F/m=20÷4=5 m/s²；验算5×4=20。",
-          "dailyExample": "同样推力下，空购物车比装满购物车加速更快。"
+          "keyPointHint": "先判断水平拉力和摩擦力是否平衡。",
+          "stepByStep": "木块匀速直线运动，水平方向二力平衡，滑动摩擦力和拉力大小相等，均为3.2 N。",
+          "dailyExample": "用测力计匀速水平拉动笔袋，可以估计桌面对它的滑动摩擦力。"
         },
         "knowledgeTag": "PH-MECH-OPTICS",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=20-41",
         "freePepBookId": "1341001202241",
         "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
         "acceptedAnswers": [
-          "5",
-          "5m/s²"
+          "3.2",
+          "3.2 N"
         ]
       },
       {
@@ -4175,20 +4175,20 @@
         "id": "original-batch-physics-g8-lower-physics-u2-q017",
         "type": "fill",
         "difficulty": "advanced",
-        "stem": "一物体质量为3 kg，受12 N合力作用，速度由2 m/s增至6 m/s，经历时间为____s。",
-        "answer": "1",
+        "stem": "向右用8 N的力水平拉箱子，箱子在地面上匀速直线运动。随后拉力增至11 N，接触面和压力不变，滑动摩擦力大小不变。此时箱子所受水平合力大小为____ N。",
+        "answer": "3",
         "explanation": {
-          "keyPointHint": "本题考查运动和力。用动量变化与合力关系FΔt=mΔv。",
-          "stepByStep": "Δv=4 m/s，FΔt=3×4=12 N·s，t=12÷12=1 s；验算a=(6-2)/1=4，ma=12 N。",
-          "dailyExample": "安全气囊延长速度变化时间，从而减小冲击力。"
+          "keyPointHint": "先从匀速运动时的二力平衡求摩擦力。",
+          "stepByStep": "最初摩擦力是8 N，方向向左。拉力增大后，两力反向，合力为11－8＝3 N，方向向右。",
+          "dailyExample": "水平推正在滑动的箱子时，加大推力会改变它的运动状态。"
         },
         "knowledgeTag": "PH-MECH-OPTICS",
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 物理 八年级下册.pdf#page=20-41",
         "freePepBookId": "1341001202241",
         "freePepReaderUrl": "https://book.pep.com.cn/1341001202241/",
         "acceptedAnswers": [
-          "1",
-          "1s"
+          "3",
+          "3 N"
         ]
       },
       {

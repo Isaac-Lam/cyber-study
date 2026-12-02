@@ -68,7 +68,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "方程 x² - 5x + 6 = 0 的两个根是多少？",
-        "answer": "2和3",
+        "answer": "B. 2和3",
         "explanation": {
           "keyPointHint": "一元二次方程要先化为一般式，解方程可用因式分解、公式法，注意判别式。",
           "stepByStep": "x² - 5x + 6 = (x - 2)(x - 3) = 0，所以 x = 2 或 3。",
@@ -79,10 +79,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "-1和6",
-          "2和3",
-          "-2和-3",
-          "1和6"
+          "A. -1和6",
+          "B. 2和3",
+          "C. -2和-3",
+          "D. 1和6"
         ]
       },
       {
@@ -109,7 +109,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个长方形长比宽多 2，面积为 24，它的宽是多少？",
-        "answer": "4",
+        "answer": "D. 4",
         "explanation": {
           "keyPointHint": "一元二次方程要先化为一般式，解方程可用因式分解、公式法，注意判别式。",
           "stepByStep": "设宽 x，则 x(x + 2) = 24，x² + 2x - 24 = 0，(x + 6)(x - 4) = 0，舍去负根，x = 4。",
@@ -120,10 +120,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "3",
-          "5",
-          "6",
-          "4"
+          "A. 3",
+          "B. 5",
+          "C. 6",
+          "D. 4"
         ]
       },
       {
@@ -211,7 +211,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "二次函数 y = (x - 2)² + 3 的对称轴和顶点分别是什么？",
-        "answer": "x=2，(2，3)",
+        "answer": "A. x=2，(2，3)",
         "explanation": {
           "keyPointHint": "二次函数顶点式为 y = a(x - h)² + k，对称轴为 x = h，最值与 a 的符号有关。",
           "stepByStep": "对照顶点式 y = a(x - h)² + k，h = 2、k = 3，所以对称轴 x = 2，顶点 (2，3)。",
@@ -222,10 +222,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "x=2，(2，3)",
-          "x=-2，(-2，3)",
-          "x=3，(3，2)",
-          "x=2，(2，-3)"
+          "A. x=2，(2，3)",
+          "B. x=-2，(-2，3)",
+          "C. x=3，(3，2)",
+          "D. x=2，(2，-3)"
         ]
       },
       {
@@ -253,7 +253,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "抛物线 y = -2x² + 8x - 3 的开口方向和对称轴分别是什么？",
-        "answer": "向下，x=2",
+        "answer": "C. 向下，x=2",
         "explanation": {
           "keyPointHint": "二次函数顶点式为 y = a(x - h)² + k，对称轴为 x = h，最值与 a 的符号有关。",
           "stepByStep": "a = -2 < 0，开口向下；对称轴 x = -b/(2a) = -8/(-4) = 2。",
@@ -264,10 +264,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "向下，x=-2",
-          "向上，x=-2",
-          "向下，x=2",
-          "向上，x=2"
+          "A. 向下，x=-2",
+          "B. 向上，x=-2",
+          "C. 向下，x=2",
+          "D. 向上，x=2"
         ]
       },
       {
@@ -355,7 +355,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "点 A 绕点 O 顺时针旋转 90° 到点 B，OA 与 OB 的长度有什么关系？",
-        "answer": "OA = OB",
+        "answer": "D. OA = OB",
         "explanation": {
           "keyPointHint": "旋转保持线段长度和角的大小不变，中心对称对应点连线经过对称中心。",
           "stepByStep": "旋转不改变点到旋转中心的距离，所以 OA = OB。",
@@ -366,10 +366,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "OA = 2OB",
-          "OB = 0",
-          "OA + OB = 90",
-          "OA = OB"
+          "A. OA = 2OB",
+          "B. OB = 0",
+          "C. OA + OB = 90",
+          "D. OA = OB"
         ]
       },
       {
@@ -396,7 +396,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "点 P(3，2) 绕原点逆时针旋转 90°，新点坐标是多少？",
-        "answer": "(-2，3)",
+        "answer": "B. (-2，3)",
         "explanation": {
           "keyPointHint": "旋转保持线段长度和角的大小不变，中心对称对应点连线经过对称中心。",
           "stepByStep": "绕原点逆时针旋转 90°，坐标 (x，y) 变为 (-y，x)，所以是 (-2，3)。",
@@ -407,10 +407,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "(2，3)",
-          "(-2，3)",
-          "(2，-3)",
-          "(-3，-2)"
+          "A. (2，3)",
+          "B. (-2，3)",
+          "C. (2，-3)",
+          "D. (-3，-2)"
         ]
       },
       {
@@ -498,7 +498,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "圆中一条弦的弦心距为 3，半径为 5，这条弦长是多少？",
-        "answer": "8",
+        "answer": "C. 8",
         "explanation": {
           "keyPointHint": "圆的垂径定理、圆心角定理和弧长公式要结合图形运用。",
           "stepByStep": "半径、弦心距和半弦构成直角三角形，半弦 = √(5² - 3²) = 4，所以弦长为 8。",
@@ -509,10 +509,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "6",
-          "10",
-          "8",
-          "4"
+          "A. 6",
+          "B. 10",
+          "C. 8",
+          "D. 4"
         ]
       },
       {
@@ -656,7 +656,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "同时掷两枚均匀硬币，至少出现一次正面的概率是多少？",
-        "answer": "3/4",
+        "answer": "B. 3/4",
         "explanation": {
           "keyPointHint": "随机事件发生的概率在 0 到 1 之间，列举法要不重不漏。",
           "stepByStep": "四种等可能结果为正正、正反、反正、反反，前三种至少一次正面，所以概率为 3/4。",
@@ -667,10 +667,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "2/3",
-          "3/4",
-          "1/2",
-          "1/4"
+          "A. 2/3",
+          "B. 3/4",
+          "C. 1/2",
+          "D. 1/4"
         ]
       },
       {
@@ -697,7 +697,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "掷一枚均匀骰子，点数大于 4 的概率是多少？",
-        "answer": "1/3",
+        "answer": "D. 1/3",
         "explanation": {
           "keyPointHint": "随机事件发生的概率在 0 到 1 之间，列举法要不重不漏。",
           "stepByStep": "大于 4 的点数为 5、6，共 2 种，总结果 6 种，概率为 2/6 = 1/3。",
@@ -708,10 +708,10 @@
         "freePepBookId": "1321001301261",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
         "options": [
-          "1/2",
-          "2/3",
-          "1/6",
-          "1/3"
+          "A. 1/2",
+          "B. 2/3",
+          "C. 1/6",
+          "D. 1/3"
         ]
       },
       {
@@ -799,7 +799,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "反比例函数 y = 6/x 的图像经过哪个点？",
-        "answer": "(2，3)",
+        "answer": "A. (2，3)",
         "explanation": {
           "keyPointHint": "反比例函数 y = k/x 中 k ≠ 0，图像是双曲线，k 的符号决定所在象限。",
           "stepByStep": "x = 2 时 y = 6/2 = 3，所以经过 (2，3)。",
@@ -810,10 +810,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "(2，3)",
-          "(2，-3)",
-          "(3，4)",
-          "(-2，3)"
+          "A. (2，3)",
+          "B. (2，-3)",
+          "C. (3，4)",
+          "D. (-2，3)"
         ]
       },
       {
@@ -841,7 +841,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "反比例函数 y = -4/x 的图像位于哪些象限？",
-        "answer": "第二、四象限",
+        "answer": "C. 第二、四象限",
         "explanation": {
           "keyPointHint": "反比例函数 y = k/x 中 k ≠ 0，图像是双曲线，k 的符号决定所在象限。",
           "stepByStep": "k = -4 < 0，所以图像在第二、四象限。",
@@ -852,10 +852,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "第一、二象限",
-          "第三、四象限",
-          "第二、四象限",
-          "第一、三象限"
+          "A. 第一、二象限",
+          "B. 第三、四象限",
+          "C. 第二、四象限",
+          "D. 第一、三象限"
         ]
       },
       {
@@ -943,7 +943,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "两个相似三角形对应边分别为 3 和 6，较小三角形面积 12，较大三角形面积是多少？",
-        "answer": "48",
+        "answer": "D. 48",
         "explanation": {
           "keyPointHint": "相似三角形对应边成比例、对应角相等，位似中心在对应点连线上。",
           "stepByStep": "相似比为 1:2，面积比为 1:4，所以较大三角形面积为 12 × 4 = 48。",
@@ -954,10 +954,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "24",
-          "36",
-          "144",
-          "48"
+          "A. 24",
+          "B. 36",
+          "C. 144",
+          "D. 48"
         ]
       },
       {
@@ -984,7 +984,7 @@
         "type": "single",
         "difficulty": "basic",
         "stem": "一个直角三角形斜边 5，一条直角边 3，斜边上的高与另一条直角边的比是多少？",
-        "answer": "3:5",
+        "answer": "C. 3:5",
         "explanation": {
           "keyPointHint": "相似三角形对应边成比例、对应角相等，位似中心在对应点连线上。",
           "stepByStep": "另一直角边为 4，面积 = 3 × 4 ÷ 2 = 6，斜边上的高 h = 2×6/5 = 12/5，h:4 = 12/5:4 = 3:5。",
@@ -995,10 +995,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "3:4",
-          "4:5",
-          "3:5",
-          "5:4"
+          "A. 3:4",
+          "B. 4:5",
+          "C. 3:5",
+          "D. 5:4"
         ]
       },
       {
@@ -1086,7 +1086,7 @@
         "type": "single",
         "difficulty": "advanced",
         "stem": "直角三角形中，一个锐角为 30°，斜边长 10，它的对边是多少？",
-        "answer": "5",
+        "answer": "C. 5",
         "explanation": {
           "keyPointHint": "锐角三角函数要找准斜边与直角边，解直角三角形要善用勾股定理。",
           "stepByStep": "对边 = 斜边 × sin30° = 10 × 1/2 = 5。",
@@ -1097,10 +1097,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "10",
-          "20",
-          "5",
-          "5√3"
+          "A. 10",
+          "B. 20",
+          "C. 5",
+          "D. 5√3"
         ]
       },
       {
@@ -1127,7 +1127,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "一个斜坡与水平面成 20° 角，沿斜坡走 50 米，上升高度约是多少米？",
-        "answer": "17.1",
+        "answer": "A. 17.1",
         "explanation": {
           "keyPointHint": "锐角三角函数要找准斜边与直角边，解直角三角形要善用勾股定理。",
           "stepByStep": "上升高度 = 50 × sin20° ≈ 50 × 0.342 = 17.1（米）。",
@@ -1138,10 +1138,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "17.1",
-          "47.0",
-          "42.5",
-          "25.0"
+          "A. 17.1",
+          "B. 47.0",
+          "C. 42.5",
+          "D. 25.0"
         ]
       },
       {
@@ -1229,7 +1229,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "太阳光可近似看作平行光，同一时刻直立的两根等高标杆在水平地面上的影长有什么关系？",
-        "answer": "影长相等",
+        "answer": "B. 影长相等",
         "explanation": {
           "keyPointHint": "投影分平行投影与中心投影，三视图要区分主视图、左视图和俯视图。",
           "stepByStep": "平行光照射且地面水平、标杆都直立时，等高物体的影长相等。",
@@ -1240,10 +1240,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "矮者影长一定为0",
-          "影长相等",
-          "影长之和等于身高",
-          "高者影长一定更短"
+          "A. 矮者影长一定为0",
+          "B. 影长相等",
+          "C. 影长之和等于身高",
+          "D. 高者影长一定更短"
         ]
       },
       {
@@ -1270,7 +1270,7 @@
         "type": "single",
         "difficulty": "standard",
         "stem": "点光源下，一个物体离点光源越近，它的影子通常会怎样变化？",
-        "answer": "影子通常变大",
+        "answer": "D. 影子通常变大",
         "explanation": {
           "keyPointHint": "投影分平行投影与中心投影，三视图要区分主视图、左视图和俯视图。",
           "stepByStep": "中心投影中，物体靠近光源时，投影容易被放大。",
@@ -1281,10 +1281,10 @@
         "freePepBookId": "1321001302141",
         "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
         "options": [
-          "影子一定变小",
-          "影子一定消失",
-          "影子长度不变",
-          "影子通常变大"
+          "A. 影子一定变小",
+          "B. 影子一定消失",
+          "C. 影子长度不变",
+          "D. 影子通常变大"
         ]
       },
       {

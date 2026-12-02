@@ -272,12 +272,12 @@
       },
       {
         "id": "original-batch-english-g8-upper-english-u2-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "basic",
-        "stem": "补全句子：Could I ____ (borrow) your ruler, please?",
-        "answer": "borrow",
+        "stem": "补全句子：Could I ____ your ruler, please?",
+        "answer": "C. borrow",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。礼貌请求要用 could、Could you 和 could not。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "Could I...? 中 could 是情态动词，后接动词原形 borrow。",
           "dailyExample": "在家中和家人协商家务或借用物品。"
         },
@@ -285,8 +285,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书英语八年级上册.pdf#page=10-17",
         "freePepBookId": "1312001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001201251/",
-        "acceptedAnswers": [
-          "borrow"
+        "options": [
+          "A. borrows",
+          "B. borrowing",
+          "C. borrow"
         ]
       },
       {
@@ -1586,12 +1588,12 @@
       },
       {
         "id": "original-batch-english-g8-lower-english-u2-q003",
-        "type": "fill",
+        "type": "single",
         "difficulty": "standard",
-        "stem": "补全建议：Why don’t you ____ (take) a walk after dinner?",
-        "answer": "take",
+        "stem": "补全建议：Why don’t you ____ a walk after dinner?",
+        "answer": "B. take",
         "explanation": {
-          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。健康建议要用 should、shouldn’t 和 Why don’t you 等句型。",
+          "keyPointHint": "结合句意和空格前的词，选出正确形式。",
           "stepByStep": "Why don’t you + 动词原形，用于提出建议。",
           "dailyExample": "给朋友提出健康生活建议，注意语气得体。"
         },
@@ -1599,8 +1601,10 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 英语 八年级下册.pdf#page=10-17",
         "freePepBookId": "1312001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1312001202251/",
-        "acceptedAnswers": [
-          "take"
+        "options": [
+          "A. taking",
+          "B. take",
+          "C. takes"
         ]
       },
       {
