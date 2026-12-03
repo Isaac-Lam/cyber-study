@@ -15,6 +15,7 @@ import type {
   QuizSession,
   UserAccount,
 } from '../../types/study';
+import { DAILY_CHALLENGE_UNIT_MARKER } from '../../utils/stampLedger';
 import { rotateWeeklyTrend } from './storage';
 
 export function createQuizSession(input: {
@@ -84,6 +85,11 @@ export function gradeQuizSession(
     )
   );
 
+  const resolvedUnitTitles =
+    unitTitles.length > 0
+      ? unitTitles
+      : Array.from(new Set(quiz.questions.map((q) => q.unitTitle)));
+
   const record: ExamRecord = {
     id: `rec-${Date.now()}`,
     createdAt: nowIso,
@@ -92,13 +98,13 @@ export function gradeQuizSession(
     subject: quiz.config.subject,
     editionName: getSubjectEditionForGrade(quiz.config.subject, quiz.config.grade),
     volumeLabel: getVolumeLabel(quiz.config.grade, quiz.config.semester),
-    unitTitles:
-      unitTitles.length > 0
-        ? unitTitles
-        : Array.from(new Set(quiz.questions.map((q) => q.unitTitle))),
+    unitTitles: quiz.config.isDailyChallenge
+      ? [DAILY_CHALLENGE_UNIT_MARKER, ...resolvedUnitTitles]
+      : resolvedUnitTitles,
     difficulty: quiz.config.difficulty,
     mode: quiz.config.mode,
     practiceMode: quiz.practiceMode ?? quiz.config.practiceMode ?? 'instant',
+    ...(quiz.config.isDailyChallenge ? { isDailyChallenge: true } : {}),
     totalCount,
     correctCount,
     score,

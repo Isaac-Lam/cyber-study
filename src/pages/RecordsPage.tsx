@@ -15,6 +15,7 @@ import {
 } from '../components/AccuracyTrendChart';
 import { KnowledgeTagAnalytics } from '../components/KnowledgeTagAnalytics';
 import { RecordReviewModal } from '../components/RecordReviewModal';
+import { StampLedgerSheet } from '../components/StampLedgerSheet';
 import type { ExamRecord, SubjectId } from '../types/study';
 
 export interface RecordsPageProps {
@@ -140,6 +141,13 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
           </p>
         </div>
       </section>
+
+      {/* 28-Day Hanko Stamp Ledger */}
+      <StampLedgerSheet
+        id="stamp-ledger"
+        records={currentAccount.records}
+        dailyGoal={currentAccount.parentSettings.dailyGoalCount}
+      />
 
       {/* 7-Day Accuracy Trend Chart */}
       <section className="stationery-sheet p-5 md:p-6">
@@ -279,6 +287,11 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
                         {rec.mode === 'mistake-retry' && (
                           <span className="rounded-sm border border-warning/40 bg-warning-container dark:bg-dark-warning-container px-1.5 py-0.5 text-[11px] font-semibold text-warning">
                             错题订正
+                          </span>
+                        )}
+                        {rec.isDailyChallenge && (
+                          <span className="rounded-sm border border-success/40 bg-success-container dark:bg-dark-success-container px-1.5 py-0.5 text-[11px] font-semibold text-success dark:text-dark-success">
+                            今日 5 题
                           </span>
                         )}
                       </div>
