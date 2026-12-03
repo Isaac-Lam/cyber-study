@@ -46,6 +46,90 @@ const VALID_SVG_PRESETS = new Set([
 const FORBIDDEN_LEGACY_RE =
   /ChinaTextbook|TapXWorld|广州教科版|Module 1 Hobbies|Dim Sum|Where are you from\? Guangzhou|Dr Sun Yatsen|Where did you go on vacation\?/;
 
+const CHOICE_PREFIX_RE = /^[A-D](?:\.\s+|[．、]\s*)(?=\S)/u;
+const OPEN_ENDED_FILL_PROMPT_RE =
+  /(?:写一个完整的句子|写一句(?:表达体会|完整|通顺)?的话|写一句话|写一段话|写几句话|仿写(?:一个|一句)?句子|用[“"「].+?[”"」]造句|谈谈你的(?:感受|体会|看法)|说说你的(?:感受|体会|看法))/u;
+
+/**
+ * Strip a leading A-D choice label without mangling abbreviations such as "A.M." or "B.C.".
+ */
+export function stripChoicePrefix(option) {
+  if (typeof option !== 'string') return option;
+  return option.trim().replace(CHOICE_PREFIX_RE, '').trim();
+}
+
+export function isOpenEndedFillPrompt(stem) {
+  return typeof stem === 'string' && OPEN_ENDED_FILL_PROMPT_RE.test(stem);
+}
+
+export function validateChoiceOptions(
+  q,
+  {
+    loc,
+    pushError,
+    optionLabel = 'options',
+    duplicateLabel = 'duplicate options',
+    answerLabel = 'answer',
+  }
+) {
+  if (q.options.some((o) => typeof o !== 'string' || !o.trim())) {
+    pushError(`${loc}: empty option in ${optionLabel}`);
+  }
+  const optionTexts = q.options.map((option) => stripChoicePrefix(option));
+  if (new Set(optionTexts).size !== q.options.length) {
+    pushError(`${loc}: ${duplicateLabel}`);
+  }
+  if (!q.options.includes(q.answer)) {
+    pushError(`${loc}: ${answerLabel} "${q.answer}" not in options`);
+  }
+}
+
+export function validateQuestionTypeFields(q, { loc, pushError }) {
+  if (q.type === 'single' || q.type === 'boolean' || q.type === 'judge') {
+    if (!Array.isArray(q.options) || q.options.length === 0) {
+      pushError(`${loc}: missing/empty options for type "${q.type}"`);
+    } else {
+      validateChoiceOptions(q, { loc, pushError });
+    }
+    if ((q.type === 'boolean' || q.type === 'judge') && q.answer !== '正确' && q.answer !== '错误') {
+      pushError(`${loc}: unexpected boolean/judge answer "${q.answer}"`);
+    }
+  } else if (q.type === 'fill') {
+    if (isOpenEndedFillPrompt(q.stem)) {
+      pushError(`${loc}: open-ended writing prompt cannot be graded as an exact-match blank`);
+    }
+    if (typeof q.answer !== 'string' || !q.answer.trim()) {
+      pushError(`${loc}: empty fill answer`);
+    }
+  } else if (q.type === 'listening') {
+    const hasListeningText = typeof q.listeningText === 'string' && q.listeningText.trim().length > 0;
+    const hasAudioUrl = typeof q.audioUrl === 'string' && q.audioUrl.trim().length > 0;
+    if (!hasListeningText && !hasAudioUrl) {
+      pushError(`${loc}: listening question requires non-empty listeningText or audioUrl`);
+    }
+    if (Array.isArray(q.options) && q.options.length > 0) {
+      validateChoiceOptions(q, {
+        loc,
+        pushError,
+        optionLabel: 'listening options',
+        duplicateLabel: 'duplicate listening options',
+        answerLabel: 'listening answer',
+      });
+    } else if (typeof q.answer !== 'string' || !q.answer.trim()) {
+      pushError(`${loc}: empty listening answer`);
+    }
+  } else if (q.type === 'speaking') {
+    if (typeof q.speakingTarget !== 'string' || !q.speakingTarget.trim()) {
+      pushError(`${loc}: speaking question requires non-empty speakingTarget`);
+    } else if (q.answer !== q.speakingTarget) {
+      pushError(`${loc}: speaking answer "${q.answer}" must match speakingTarget "${q.speakingTarget}"`);
+    }
+  } else {
+    pushError(`${loc}: unknown question type "${q.type}"`);
+  }
+}
+
+export function runDataCheck() {
 const textbookTree = JSON.parse(fs.readFileSync(path.join(dataDir, 'textbookTree.json'), 'utf8'));
 const taxonomy = JSON.parse(fs.readFileSync(path.join(dataDir, 'taxonomy.json'), 'utf8'));
 const freepepCatalog = JSON.parse(fs.readFileSync(path.join(dataDir, 'freepepCatalog.json'), 'utf8'));
@@ -197,61 +281,7 @@ for (const file of packFiles) {
         }
       }
 
-      if (q.type === 'single' || q.type === 'boolean' || q.type === 'judge') {
-        if (!Array.isArray(q.options) || q.options.length === 0) {
-          pushError(`${loc}: missing/empty options for type "${q.type}"`);
-        } else {
-          if (q.options.some((o) => typeof o !== 'string' || !o.trim())) {
-            pushError(`${loc}: empty option in options`);
-          }
-          const optionTexts = q.options.map((option) =>
-            typeof option === 'string' ? option.trim().replace(/^[A-D][.．、]\s*/u, '').trim() : option
-          );
-          if (new Set(optionTexts).size !== q.options.length) {
-            pushError(`${loc}: duplicate options`);
-          }
-          if (!q.options.includes(q.answer)) {
-            pushError(`${loc}: answer "${q.answer}" not in options`);
-          }
-        }
-        if ((q.type === 'boolean' || q.type === 'judge') && q.answer !== '正确' && q.answer !== '错误') {
-          pushError(`${loc}: unexpected boolean/judge answer "${q.answer}"`);
-        }
-      } else if (q.type === 'fill') {
-        if (pack.subject === 'chinese' && /写一个完整的句子|写一句表达体会的话/u.test(q.stem)) {
-          pushError(`${loc}: open-ended writing prompt cannot be graded as an exact-match blank`);
-        }
-        if (typeof q.answer !== 'string' || !q.answer.trim()) {
-          pushError(`${loc}: empty fill answer`);
-        }
-      } else if (q.type === 'listening') {
-        const hasListeningText = typeof q.listeningText === 'string' && q.listeningText.trim().length > 0;
-        const hasAudioUrl = typeof q.audioUrl === 'string' && q.audioUrl.trim().length > 0;
-        if (!hasListeningText && !hasAudioUrl) {
-          pushError(`${loc}: listening question requires non-empty listeningText or audioUrl`);
-        }
-        if (Array.isArray(q.options) && q.options.length > 0) {
-          if (q.options.some((o) => typeof o !== 'string' || !o.trim())) {
-            pushError(`${loc}: empty option in listening options`);
-          }
-          if (new Set(q.options).size !== q.options.length) {
-            pushError(`${loc}: duplicate listening options`);
-          }
-          if (!q.options.includes(q.answer)) {
-            pushError(`${loc}: listening answer "${q.answer}" not in options`);
-          }
-        } else if (typeof q.answer !== 'string' || !q.answer.trim()) {
-          pushError(`${loc}: empty listening answer`);
-        }
-      } else if (q.type === 'speaking') {
-        if (typeof q.speakingTarget !== 'string' || !q.speakingTarget.trim()) {
-          pushError(`${loc}: speaking question requires non-empty speakingTarget`);
-        } else if (q.answer !== q.speakingTarget) {
-          pushError(`${loc}: speaking answer "${q.answer}" must match speakingTarget "${q.speakingTarget}"`);
-        }
-      } else {
-        pushError(`${loc}: unknown question type "${q.type}"`);
-      }
+      validateQuestionTypeFields(q, { loc, pushError });
 
       const tagMeta = taxonomyTags[q.knowledgeTag];
       if (!tagMeta) {
@@ -368,4 +398,15 @@ if (errors.length > 0) {
     console.error(`  - ${err}`);
   }
   process.exit(1);
+}
+}
+
+const isMainModule =
+  typeof process !== 'undefined' &&
+  Array.isArray(process.argv) &&
+  Boolean(process.argv[1]) &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMainModule) {
+  runDataCheck();
 }

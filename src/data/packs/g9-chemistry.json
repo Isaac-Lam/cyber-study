@@ -1585,7 +1585,13 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "acceptedAnswers": [
           "2P₂O₅；P₂O₅",
-          "2P2O5；P2O5"
+          "2P₂O₅,P₂O₅",
+          "2P₂O₅，P₂O₅",
+          "2P₂O₅ P₂O₅",
+          "2P2O5；P2O5",
+          "2P2O5,P2O5",
+          "2P2O5，P2O5",
+          "2P2O5 P2O5"
         ]
       },
       {
@@ -1633,7 +1639,7 @@
         "id": "original-batch-chemistry-g9-upper-chemistry-u2-q026",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "过氧化氢分解的化学方程式为2H₂O₂____2H₂O+O₂↑，横线处为____。",
+        "stem": "过氧化氢分解制取氧气（2H₂O₂ → 2H₂O + O₂↑，箭头上方条件略），常用的催化剂名称是____，化学式为____。",
         "answer": "二氧化锰；MnO₂",
         "explanation": {
           "keyPointHint": "过氧化氢分解",
@@ -1646,8 +1652,18 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1342001301241/",
         "acceptedAnswers": [
           "二氧化锰；MnO₂",
+          "二氧化锰,MnO₂",
+          "二氧化锰，MnO₂",
+          "二氧化锰 MnO₂",
+          "二氧化锰；MnO2",
+          "二氧化锰,MnO2",
+          "二氧化锰，MnO2",
+          "二氧化锰 MnO2",
+          "MnO₂；二氧化锰",
           "MnO2；二氧化锰",
-          "催化剂；二氧化锰"
+          "MnO2,二氧化锰",
+          "MnO2，二氧化锰",
+          "MnO2 二氧化锰"
         ]
       },
       {
