@@ -250,7 +250,7 @@ export const StampLedgerSheet: React.FC<StampLedgerSheetProps> = ({
                       key={s.id}
                       className="inline-flex items-center gap-1 rounded-sm border border-surface-border dark:border-dark-surface-border bg-background/70 dark:bg-dark-surface-muted/70 px-1.5 py-0.5 text-on-surface dark:text-dark-on-surface shrink-0"
                     >
-                      <span>{SUBJECT_EDITIONS[s.subject]?.name ?? s.subject}</span>
+                      <span>{s.isDailyChallenge ? '今日微挑战' : SUBJECT_EDITIONS[s.subject].name}</span>
                       <span className="text-on-surface-variant dark:text-dark-on-surface-variant">
                         ·{formatModeLabel(s.mode, s.isDailyChallenge)}
                       </span>

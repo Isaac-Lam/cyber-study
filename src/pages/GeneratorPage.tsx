@@ -184,7 +184,7 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
   );
 
   const handleStartDailyChallenge = () => {
-    if (dailySelection.questions.length === 0) return;
+    if (isGradePoolLoading || dailySelection.questions.length === 0) return;
     const session = startDailyChallengeQuiz(
       dailySelection.questions,
       grade,
@@ -245,7 +245,7 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
 
       <DailyPocketCard
         selection={dailySelection}
-        isLoading={isGradePoolLoading && dailySelection.questions.length === 0}
+        isLoading={isGradePoolLoading}
         completedToday={completedDailyToday}
         todayStampCell={todayStampCell}
         onStartDailyChallenge={handleStartDailyChallenge}
@@ -281,7 +281,7 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
               <p className="font-serif text-sm md:text-base font-bold text-on-surface dark:text-dark-on-surface">
                 {getGradeLabel(unfinishedQuiz.config.grade)}
                 {getSemesterLabel(unfinishedQuiz.config.semester)} ·{' '}
-                {SUBJECT_EDITIONS[unfinishedQuiz.config.subject].name}同步练习卷
+                {unfinishedQuiz.config.isDailyChallenge ? '今日微挑战' : `${SUBJECT_EDITIONS[unfinishedQuiz.config.subject].name}同步练习卷`}
               </p>
               <div className="flex flex-wrap items-center gap-3 font-mono text-xs text-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
                 <span>

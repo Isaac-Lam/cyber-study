@@ -1,3 +1,4 @@
+import { SUBJECT_EDITIONS } from '../data/curriculumData';
 import type { ExamRecord, SubjectId } from '../types/study';
 
 export type StampGrade =
@@ -182,12 +183,27 @@ export function computeStampTiltDeg(dateKey: string): number {
   return TILT_STEPS[index];
 }
 
-function isDailyChallengeRecord(record: ExamRecord): boolean {
+export function isDailyChallengeRecord(record: ExamRecord): boolean {
   if (record.isDailyChallenge === true) return true;
   return (
     Array.isArray(record.unitTitles) &&
     record.unitTitles.includes(DAILY_CHALLENGE_UNIT_MARKER)
   );
+}
+
+export function getRecordSubjects(record: ExamRecord): SubjectId[] {
+  if (isDailyChallengeRecord(record) && record.items.length > 0) {
+    return [...new Set(record.items.map((item) => item.question.subject))];
+  }
+  return [record.subject];
+}
+
+export function getRecordSubjectLabel(record: ExamRecord): string {
+  if (isDailyChallengeRecord(record)) {
+    const names = getRecordSubjects(record).map((subject) => SUBJECT_EDITIONS[subject].name);
+    return `今日微挑战 · ${names.join('、')}`;
+  }
+  return `${SUBJECT_EDITIONS[record.subject].name}（${record.editionName}）`;
 }
 
 function getRecordAccuracy(record: ExamRecord): number {

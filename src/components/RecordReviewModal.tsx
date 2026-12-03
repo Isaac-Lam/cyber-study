@@ -1,6 +1,7 @@
 import React from 'react';
 import { Clock, Printer, X } from 'lucide-react';
-import { DIFFICULTIES, SUBJECT_EDITIONS } from '../data/curriculumData';
+import { getRecordSubjectLabel } from '../utils/stampLedger';
+import { DIFFICULTIES } from '../data/curriculumData';
 import { useModalA11y } from '../hooks/useModalA11y';
 import { formatDuration } from '../hooks/useQuizTimer';
 import { QuestionCard } from './QuestionCard';
@@ -37,8 +38,7 @@ export const RecordReviewModal: React.FC<RecordReviewModalProps> = ({
           <div className="space-y-1">
             <div className="flex flex-wrap items-center gap-2">
               <h2 className="font-serif text-lg font-bold text-on-surface dark:text-dark-on-surface">
-                原卷回看 · {SUBJECT_EDITIONS[record.subject].name}（
-                {record.editionName}）
+                原卷回看 · {getRecordSubjectLabel(record)}
               </h2>
               <span className="rounded-sm border border-primary/35 bg-primary-container dark:bg-dark-primary-container px-2 py-0.5 text-xs font-medium text-primary dark:text-on-primary">
                 {record.volumeLabel} · {diffLabel}

@@ -15,7 +15,7 @@ import type {
   QuizSession,
   UserAccount,
 } from '../../types/study';
-import { DAILY_CHALLENGE_UNIT_MARKER } from '../../utils/stampLedger';
+import { DAILY_CHALLENGE_UNIT_MARKER, getRecordSubjects } from '../../utils/stampLedger';
 import { rotateWeeklyTrend } from './storage';
 
 export function createQuizSession(input: {
@@ -157,17 +157,19 @@ export function applyGradedQuizToAccount(
   );
   const updatedTrend = rotatedTrend.map((point, idx) => {
     if (idx !== rotatedTrend.length - 1) return point;
-    const subjectKey = quiz.config.subject;
-    const prevVal = point[subjectKey] ?? 0;
-    const nextSubjectVal = prevVal > 0 ? Math.round((prevVal + score) / 2) : score;
-    const nextPoint = {
-      ...point,
-      [subjectKey]: nextSubjectVal,
-      count: point.count + totalCount,
-    };
-    const activeVals = ALL_SUBJECT_IDS.map((id) => nextPoint[id]).filter(
-      (v): v is number => typeof v === 'number' && v > 0
-    );
+    const nextPoint = { ...point, count: point.count + totalCount };
+    const subjects = getRecordSubjects(record);
+    for (const subject of subjects) {
+      const items = quiz.config.isDailyChallenge
+        ? gradedItems.filter((item) => item.question.subject === subject)
+        : gradedItems;
+      const accuracy = Math.round(100 * items.filter((item) => item.isCorrect).length / items.length);
+      const previous = point[subject] ?? 0;
+      nextPoint[subject] = previous > 0 ? Math.round((previous + accuracy) / 2) : accuracy;
+    }
+    const activeVals = ALL_SUBJECT_IDS.filter((id) =>
+      (nextPoint[id] ?? 0) > 0 || (quiz.config.isDailyChallenge && subjects.includes(id))
+    ).map((id) => nextPoint[id] ?? 0);
     const overall =
       activeVals.length > 0
         ? Math.round(activeVals.reduce((s, v) => s + v, 0) / activeVals.length)

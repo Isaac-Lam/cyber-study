@@ -1,5 +1,7 @@
+import { INITIAL_DEMO_ACCOUNTS, getTodayKey } from '../data/mockData';
 import { describe, expect, it } from 'vitest';
 import {
+  applyGradedQuizToAccount,
   createQuizSession,
   gradeQuizSession,
 } from '../hooks/studyStore/quizSession';
@@ -8,6 +10,7 @@ import {
   buildStampLedger,
   computeStampTiltDeg,
   extractRecordDateKey,
+  getRecordSubjects,
   resolveStampGradeForDay,
 } from './stampLedger';
 
@@ -293,7 +296,7 @@ describe('buildStampLedger', () => {
       id: `dc-q-${n}`,
       grade: 2,
       semester: 'upper',
-      subject: 'math',
+      subject: n === 5 ? 'science' : 'math',
       unitId: 'g2-upper-math-u1',
       unitTitle: '第1单元',
       editionName: '人教版',
@@ -346,6 +349,14 @@ describe('buildStampLedger', () => {
 
     expect(graded.record.isDailyChallenge).toBe(true);
     expect(graded.score).toBe(80);
+    expect(getRecordSubjects({ ...graded.record, isDailyChallenge: undefined })).toEqual(['math', 'science']);
+    const account = applyGradedQuizToAccount({
+      ...INITIAL_DEMO_ACCOUNTS[0],
+      lastPracticeDate: getTodayKey(),
+      weeklyTrend: [{ dateLabel: '', dayLabel: '', overall: 0, count: 0 }],
+    }, session, graded);
+    expect(account.weeklyTrend[0]).toMatchObject({ math: 100, science: 0, count: 5 });
+
 
     const recordDateKey = extractRecordDateKey(graded.record.createdAt);
     expect(recordDateKey).not.toBeNull();
