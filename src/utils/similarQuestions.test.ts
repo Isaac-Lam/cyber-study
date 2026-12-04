@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { QuestionItem } from '../types/study';
-import { createSimilarQuestionLookup } from './similarQuestions';
+import { buildQuestionHistoryRank, toQuestionHistoryEntries } from './questionSelection';
+import { createSimilarQuestionLookup, pickSimilarQuestion } from './similarQuestions';
 
 const source: QuestionItem = {
   id: 'original', grade: 3, semester: 'upper', subject: 'math',
@@ -44,5 +45,24 @@ describe('similar question lookup', () => {
       const lookup = createSimilarQuestionLookup([{ ...alternative, ...missing }], new Set());
       expect(lookup({ ...source, ...missing })).toEqual([]);
     }
+  });
+
+  it('deduplicates repeated candidate stems and prioritizes least-recently-seen when all are attempted', () => {
+    const dupAlt: QuestionItem = { ...alternative, id: 'other-dup', stem: '【变式】21 × 3 = ____' };
+    const third: QuestionItem = { ...source, id: 'third', stem: '31 × 3 = ?', answer: '93' };
+    const historyRank = buildQuestionHistoryRank({
+      recentHistory: toQuestionHistoryEntries([third, alternative]),
+    });
+
+    const lookup = createSimilarQuestionLookup(
+      [alternative, dupAlt, third],
+      new Set([alternative.id, third.id]),
+      historyRank
+    );
+    const result = lookup(source);
+    expect(result).toHaveLength(2);
+    // `alternative` was seen longer ago than `third`, so it comes first
+    expect(result[0].id).toBe(alternative.id);
+    expect(pickSimilarQuestion(result, historyRank)?.id).toBe(alternative.id);
   });
 });

@@ -1,6 +1,26 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Eraser, Grid3x3, Grip, Pencil, PenTool, Trash2, Undo2, X } from 'lucide-react';
+import {
+  Eraser,
+  Grid3x3,
+  Grip,
+  Maximize2,
+  Minimize2,
+  Pencil,
+  PenTool,
+  Trash2,
+  Undo2,
+  X,
+} from 'lucide-react';
 import type { ScratchPaper, ScratchStroke, ScratchTool } from './quizStudioConfig';
+import {
+  computeCanvasMetrics,
+  computeEffectiveStrokeWidth,
+  computeStrokeFitScale,
+  mapClientToWorldPoint,
+  mapWorldToCanvasPoint,
+  normalizeDpr,
+  type ScratchpadWidthMode,
+} from './scratchpadGeometry';
 
 export interface ScratchpadCanvasProps {
   readonly strokes: readonly ScratchStroke[];
@@ -8,6 +28,8 @@ export interface ScratchpadCanvasProps {
   readonly title: string;
   readonly onClose: () => void;
   readonly variant?: 'side' | 'drawer';
+  readonly widthMode?: ScratchpadWidthMode;
+  readonly onToggleWidthMode?: () => void;
   readonly className?: string;
 }
 
@@ -37,34 +59,39 @@ const TOOL_DEFS: readonly {
 function drawStroke(
   ctx: CanvasRenderingContext2D,
   stroke: ScratchStroke,
-  width: number,
+  fitScale: number,
   colors: InkColors
 ): void {
   const pts = stroke.points;
   if (pts.length === 0) return;
   const color = stroke.tool === 'red' ? colors.red : colors.pencil;
+  const lineWidth = computeEffectiveStrokeWidth(STROKE_WIDTH[stroke.tool], fitScale);
   ctx.save();
   ctx.lineCap = 'round';
   ctx.lineJoin = 'round';
-  ctx.lineWidth = STROKE_WIDTH[stroke.tool];
+  ctx.lineWidth = lineWidth;
   ctx.strokeStyle = color;
   ctx.fillStyle = color;
   ctx.globalCompositeOperation = stroke.tool === 'eraser' ? 'destination-out' : 'source-over';
 
   if (pts.length === 1) {
+    const [x, y] = mapWorldToCanvasPoint(pts[0], fitScale);
     ctx.beginPath();
-    ctx.arc(pts[0][0] * width, pts[0][1] * width, STROKE_WIDTH[stroke.tool] / 2, 0, Math.PI * 2);
+    ctx.arc(x, y, lineWidth / 2, 0, Math.PI * 2);
     ctx.fill();
   } else {
+    const [startX, startY] = mapWorldToCanvasPoint(pts[0], fitScale);
     ctx.beginPath();
-    ctx.moveTo(pts[0][0] * width, pts[0][1] * width);
+    ctx.moveTo(startX, startY);
     for (let i = 1; i < pts.length - 1; i++) {
-      const midX = ((pts[i][0] + pts[i + 1][0]) / 2) * width;
-      const midY = ((pts[i][1] + pts[i + 1][1]) / 2) * width;
-      ctx.quadraticCurveTo(pts[i][0] * width, pts[i][1] * width, midX, midY);
+      const [currX, currY] = mapWorldToCanvasPoint(pts[i], fitScale);
+      const [nextX, nextY] = mapWorldToCanvasPoint(pts[i + 1], fitScale);
+      const midX = (currX + nextX) / 2;
+      const midY = (currY + nextY) / 2;
+      ctx.quadraticCurveTo(currX, currY, midX, midY);
     }
-    const last = pts[pts.length - 1];
-    ctx.lineTo(last[0] * width, last[1] * width);
+    const [lastX, lastY] = mapWorldToCanvasPoint(pts[pts.length - 1], fitScale);
+    ctx.lineTo(lastX, lastY);
     ctx.stroke();
   }
   ctx.restore();
@@ -76,6 +103,8 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
   title,
   onClose,
   variant = 'side',
+  widthMode = 'wide',
+  onToggleWidthMode,
   className = '',
 }) => {
   const wrapRef = useRef<HTMLDivElement | null>(null);
@@ -90,11 +119,15 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
   const redProbeRef = useRef<HTMLSpanElement | null>(null);
   const draftRef = useRef<ScratchStroke | null>(null);
   const activePointerRef = useRef<number | null>(null);
+  const activeFitScaleRef = useRef<number>(1);
   const strokesRef = useRef<readonly ScratchStroke[]>(strokes);
 
   const [tool, setTool] = useState<ScratchTool>('pencil');
   const [paper, setPaper] = useState<ScratchPaper>('grid');
   const [size, setSize] = useState<{ readonly w: number; readonly h: number }>({ w: 0, h: 0 });
+  const [dpr, setDpr] = useState<number>(() =>
+    normalizeDpr(typeof window !== 'undefined' ? window.devicePixelRatio : 1)
+  );
   const [themeTick, setThemeTick] = useState(0);
 
   useEffect(() => {
@@ -105,18 +138,48 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
   useEffect(() => {
     bgDirtyRef.current = true;
     inkDirtyRef.current = true;
-  }, [size, paper, themeTick]);
+  }, [size, dpr, paper, themeTick]);
 
-  // Track container size
+  // Track container size smoothly via ResizeObserver
   useEffect(() => {
     const el = wrapRef.current;
     if (!el) return;
-    const apply = () => setSize({ w: el.clientWidth, h: el.clientHeight });
+    const apply = () => {
+      const rect = el.getBoundingClientRect();
+      const nextW = Math.max(0, Math.round(rect.width || el.clientWidth));
+      const nextH = Math.max(0, Math.round(rect.height || el.clientHeight));
+      setSize((prev) =>
+        prev.w === nextW && prev.h === nextH ? prev : { w: nextW, h: nextH }
+      );
+    };
     apply();
     const observer = new ResizeObserver(apply);
     observer.observe(el);
     return () => observer.disconnect();
   }, []);
+
+  // Track devicePixelRatio changes (browser zoom or moving between monitors)
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const syncDpr = () => {
+      const next = normalizeDpr(window.devicePixelRatio);
+      setDpr((prev) => (prev === next ? prev : next));
+    };
+    window.addEventListener('resize', syncDpr);
+    const mq =
+      typeof window.matchMedia === 'function'
+        ? window.matchMedia(`(resolution: ${dpr}dppx)`)
+        : null;
+    if (mq && typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', syncDpr);
+    }
+    return () => {
+      window.removeEventListener('resize', syncDpr);
+      if (mq && typeof mq.removeEventListener === 'function') {
+        mq.removeEventListener('change', syncDpr);
+      }
+    };
+  }, [dpr]);
 
   // Re-resolve ink colors when the light/dark theme class flips
   useEffect(() => {
@@ -143,39 +206,45 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
 
   const redraw = useCallback(() => {
     const canvas = canvasRef.current;
-    if (!canvas || size.w === 0 || size.h === 0) return;
-    const dpr = window.devicePixelRatio || 1;
-    const pxW = Math.round(size.w * dpr);
-    const pxH = Math.round(size.h * dpr);
-    if (canvas.width !== pxW || canvas.height !== pxH) {
-      canvas.width = pxW;
-      canvas.height = pxH;
+    const metrics = computeCanvasMetrics(size.w, size.h, dpr);
+    if (!canvas || metrics.pixelWidth === 0 || metrics.pixelHeight === 0) return;
+
+    const { cssWidth, cssHeight, pixelWidth, pixelHeight, scaleX, scaleY } = metrics;
+    const fitScale =
+      activePointerRef.current !== null
+        ? activeFitScaleRef.current
+        : computeStrokeFitScale(strokesRef.current, cssWidth, cssHeight);
+
+    if (canvas.width !== pixelWidth || canvas.height !== pixelHeight) {
+      canvas.width = pixelWidth;
+      canvas.height = pixelHeight;
       bgDirtyRef.current = true;
       inkDirtyRef.current = true;
     }
+
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     const colors = readColors();
 
-    // Cached paper + grid/dot layer (only redrawn on resize, paper toggle, or theme flip)
+    // Cached paper + grid/dot layer (only redrawn on resize, DPR change, paper toggle, or theme flip)
     let bg = bgLayerRef.current;
     if (!bg) {
       bg = document.createElement('canvas');
       bgLayerRef.current = bg;
       bgDirtyRef.current = true;
     }
-    if (bg.width !== pxW || bg.height !== pxH) {
-      bg.width = pxW;
-      bg.height = pxH;
+    if (bg.width !== pixelWidth || bg.height !== pixelHeight) {
+      bg.width = pixelWidth;
+      bg.height = pixelHeight;
       bgDirtyRef.current = true;
     }
     if (bgDirtyRef.current) {
       const bgCtx = bg.getContext('2d');
       if (bgCtx) {
-        bgCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        bgCtx.clearRect(0, 0, size.w, size.h);
+        bgCtx.setTransform(scaleX, 0, 0, scaleY, 0, 0);
+        bgCtx.clearRect(0, 0, cssWidth, cssHeight);
         bgCtx.fillStyle = colors.paper;
-        bgCtx.fillRect(0, 0, size.w, size.h);
+        bgCtx.fillRect(0, 0, cssWidth, cssHeight);
 
         bgCtx.save();
         bgCtx.strokeStyle = colors.grid;
@@ -183,18 +252,18 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
         bgCtx.lineWidth = 1;
         if (paper === 'grid') {
           bgCtx.beginPath();
-          for (let x = GRID_STEP; x < size.w; x += GRID_STEP) {
+          for (let x = GRID_STEP; x < cssWidth; x += GRID_STEP) {
             bgCtx.moveTo(Math.round(x) + 0.5, 0);
-            bgCtx.lineTo(Math.round(x) + 0.5, size.h);
+            bgCtx.lineTo(Math.round(x) + 0.5, cssHeight);
           }
-          for (let y = GRID_STEP; y < size.h; y += GRID_STEP) {
+          for (let y = GRID_STEP; y < cssHeight; y += GRID_STEP) {
             bgCtx.moveTo(0, Math.round(y) + 0.5);
-            bgCtx.lineTo(size.w, Math.round(y) + 0.5);
+            bgCtx.lineTo(cssWidth, Math.round(y) + 0.5);
           }
           bgCtx.stroke();
         } else {
-          for (let x = GRID_STEP; x < size.w; x += GRID_STEP) {
-            for (let y = GRID_STEP; y < size.h; y += GRID_STEP) {
+          for (let x = GRID_STEP; x < cssWidth; x += GRID_STEP) {
+            for (let y = GRID_STEP; y < cssHeight; y += GRID_STEP) {
               bgCtx.fillRect(Math.round(x) - 1, Math.round(y) - 1, 2, 2);
             }
           }
@@ -204,56 +273,64 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
       bgDirtyRef.current = false;
     }
 
-    // Cached committed ink layer (only redrawn when strokes, size, or theme changes)
+    // Cached committed ink layer (redrawn when strokes, size, DPR, or theme changes)
     let ink = inkLayerRef.current;
     if (!ink) {
       ink = document.createElement('canvas');
       inkLayerRef.current = ink;
       inkDirtyRef.current = true;
     }
-    if (ink.width !== pxW || ink.height !== pxH) {
-      ink.width = pxW;
-      ink.height = pxH;
+    if (ink.width !== pixelWidth || ink.height !== pixelHeight) {
+      ink.width = pixelWidth;
+      ink.height = pixelHeight;
       inkDirtyRef.current = true;
     }
     const inkCtx = ink.getContext('2d');
     if (!inkCtx) return;
     if (inkDirtyRef.current) {
-      inkCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      inkCtx.clearRect(0, 0, size.w, size.h);
+      inkCtx.setTransform(scaleX, 0, 0, scaleY, 0, 0);
+      inkCtx.clearRect(0, 0, cssWidth, cssHeight);
       for (const stroke of strokesRef.current) {
-        drawStroke(inkCtx, stroke, size.w, colors);
+        drawStroke(inkCtx, stroke, fitScale, colors);
       }
       inkDirtyRef.current = false;
     }
 
-    // Composite cached paper + committed ink, then draw only the active draft stroke
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, size.w, size.h);
-    ctx.drawImage(bg, 0, 0, size.w, size.h);
+    // Exact 1:1 backing-pixel blit for cached layers (zero fractional DPR resampling blur)
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, pixelWidth, pixelHeight);
+    ctx.drawImage(bg, 0, 0);
+
     if (draftRef.current) {
       if (draftRef.current.tool === 'eraser') {
-        // Eraser draft must punch through ink without punching through paper
-        drawStroke(inkCtx, draftRef.current, size.w, colors);
+        // Eraser draft punches through ink without punching through paper
+        inkCtx.setTransform(scaleX, 0, 0, scaleY, 0, 0);
+        drawStroke(inkCtx, draftRef.current, fitScale, colors);
         inkDirtyRef.current = true;
-        ctx.drawImage(ink, 0, 0, size.w, size.h);
+        ctx.drawImage(ink, 0, 0);
       } else {
-        ctx.drawImage(ink, 0, 0, size.w, size.h);
-        drawStroke(ctx, draftRef.current, size.w, colors);
+        ctx.drawImage(ink, 0, 0);
+        ctx.setTransform(scaleX, 0, 0, scaleY, 0, 0);
+        drawStroke(ctx, draftRef.current, fitScale, colors);
       }
     } else {
-      ctx.drawImage(ink, 0, 0, size.w, size.h);
+      ctx.drawImage(ink, 0, 0);
     }
-  }, [size, paper, readColors]);
+  }, [size, dpr, paper, readColors]);
 
   useEffect(() => {
     redraw();
   }, [redraw, strokes, themeTick]);
 
-  const toPoint = (e: React.PointerEvent<HTMLCanvasElement>): readonly [number, number] => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    const width = Math.max(1, rect.width);
-    return [(e.clientX - rect.left) / width, (e.clientY - rect.top) / width];
+  const mapPointer = (
+    clientX: number,
+    clientY: number,
+    rect: DOMRect,
+    fitScale: number
+  ): readonly [number, number] => {
+    const cssW = size.w > 0 ? size.w : rect.width;
+    const cssH = size.h > 0 ? size.h : rect.height;
+    return mapClientToWorldPoint(clientX, clientY, rect, cssW, cssH, fitScale);
   };
 
   const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
@@ -262,7 +339,15 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
     e.preventDefault();
     e.currentTarget.setPointerCapture(e.pointerId);
     activePointerRef.current = e.pointerId;
-    draftRef.current = { tool, points: [toPoint(e)] };
+    const rect = e.currentTarget.getBoundingClientRect();
+    const cssW = size.w > 0 ? size.w : rect.width;
+    const cssH = size.h > 0 ? size.h : rect.height;
+    const fitScale = computeStrokeFitScale(strokesRef.current, cssW, cssH);
+    activeFitScaleRef.current = fitScale;
+    draftRef.current = {
+      tool,
+      points: [mapPointer(e.clientX, e.clientY, rect, fitScale)],
+    };
     redraw();
   };
 
@@ -272,13 +357,10 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
     const batch =
       typeof native.getCoalescedEvents === 'function' ? native.getCoalescedEvents() : [];
     const rect = e.currentTarget.getBoundingClientRect();
-    const width = Math.max(1, rect.width);
+    const fitScale = activeFitScaleRef.current;
     const source: readonly { clientX: number; clientY: number }[] =
       batch.length > 0 ? batch : [e];
-    const added = source.map(
-      (p) =>
-        [(p.clientX - rect.left) / width, (p.clientY - rect.top) / width] as const
-    );
+    const added = source.map((p) => mapPointer(p.clientX, p.clientY, rect, fitScale));
     draftRef.current = {
       tool: draftRef.current.tool,
       points: [...draftRef.current.points, ...added],
@@ -296,6 +378,8 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
     draftRef.current = null;
     if (draft) {
       onStrokesChange([...strokesRef.current, draft]);
+    } else {
+      redraw();
     }
   };
 
@@ -326,25 +410,50 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
     return <Eraser className="h-3.5 w-3.5" strokeWidth={1.5} />;
   };
 
+  const isExpanded = widthMode === 'expanded';
+
   return (
     <section
       aria-label="演草纸"
-      className={`stationery-sheet flex min-h-0 flex-col overflow-hidden no-print ${
+      className={`stationery-sheet flex min-h-0 min-w-0 max-w-full flex-col overflow-hidden no-print ${
         variant === 'drawer' ? 'rounded-b-none border-b-0' : ''
       } ${className}`}
     >
       <div className="flex items-center justify-between gap-2 border-b border-rule-divider dark:border-dark-rule-divider px-3 py-2">
-        <h2 className="font-serif text-sm font-bold text-primary dark:text-highlighter">
+        <h2 className="truncate font-serif text-sm font-bold text-primary dark:text-highlighter">
           {title}
         </h2>
-        <button
-          type="button"
-          onClick={onClose}
-          aria-label="收起演草纸"
-          className="flex h-7 w-7 items-center justify-center rounded-md border border-surface-border dark:border-dark-surface-border text-on-surface dark:text-dark-on-surface hover:border-primary"
-        >
-          <X className="h-4 w-4" strokeWidth={1.5} />
-        </button>
+        <div className="flex items-center gap-1.5 shrink-0">
+          {variant === 'side' && onToggleWidthMode && (
+            <button
+              type="button"
+              onClick={onToggleWidthMode}
+              aria-pressed={isExpanded}
+              aria-label={isExpanded ? '恢复标准宽幅演草纸' : '切换超宽演草纸'}
+              title={isExpanded ? '恢复标准宽幅' : '切换超宽演算区'}
+              className={`inline-flex h-7 items-center gap-1 rounded-md border px-2 text-xs font-semibold transition-colors ${
+                isExpanded
+                  ? 'border-primary bg-highlighter-soft dark:bg-dark-highlighter-soft text-primary dark:text-highlighter'
+                  : 'border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface hover:border-primary'
+              }`}
+            >
+              {isExpanded ? (
+                <Minimize2 className="h-3.5 w-3.5" strokeWidth={1.5} />
+              ) : (
+                <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.5} />
+              )}
+              <span>{isExpanded ? '标准宽' : '超宽'}</span>
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="收起演草纸"
+            className="flex h-7 w-7 items-center justify-center rounded-md border border-surface-border dark:border-dark-surface-border text-on-surface dark:text-dark-on-surface hover:border-primary"
+          >
+            <X className="h-4 w-4" strokeWidth={1.5} />
+          </button>
+        </div>
       </div>
 
       <div className="flex flex-wrap items-center gap-1.5 border-b border-rule-divider dark:border-dark-rule-divider px-3 py-2">
@@ -394,7 +503,7 @@ export const ScratchpadCanvas: React.FC<ScratchpadCanvasProps> = ({
         </button>
       </div>
 
-      <div ref={wrapRef} className="relative min-h-[240px] flex-1">
+      <div ref={wrapRef} className="relative min-h-[260px] flex-1 w-full overflow-hidden">
         <canvas
           ref={canvasRef}
           role="img"

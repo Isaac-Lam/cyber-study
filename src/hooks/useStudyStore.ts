@@ -51,12 +51,23 @@ import {
   ACTIVE_ACCOUNT_KEY,
   ACTIVE_QUIZ_KEY,
   CUSTOM_QUESTIONS_KEY,
+  RECENT_QUESTIONS_KEY,
   loadActiveQuizDraft,
   loadInitialAccountsState,
   loadLocalCustomQuestions,
+  loadRecentQuestionHistoryMap,
   type StoredAccountsState,
   type StoredQuizDraft,
+  type StoredRecentQuestionHistoryMap,
 } from './studyStore/storage';
+import {
+  dedupeQuestionsById,
+  mergeQuestionHistory,
+  toQuestionHistoryEntries,
+  type QuestionHistoryEntry,
+} from '../utils/questionSelection';
+
+const EMPTY_QUESTION_HISTORY: readonly QuestionHistoryEntry[] = [];
 
 export function useStudyStore() {
   const [state, setState] = useState<StoredAccountsState>(() =>
@@ -81,6 +92,8 @@ export function useStudyStore() {
   const [activeQuiz, setActiveQuiz] = useState<QuizSession | null>(() =>
     loadActiveQuizDraft(state.activeAccountId)
   );
+  const [recentHistoryByAccount, setRecentHistoryByAccount] =
+    useState<StoredRecentQuestionHistoryMap>(() => loadRecentQuestionHistoryMap());
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const submittedQuizIdRef = useRef<string | null>(null);
@@ -92,10 +105,15 @@ export function useStudyStore() {
   const pendingSyncRef = useRef<{ readonly account: UserAccount; readonly gen: number } | null>(null);
   const syncLoopActiveRef = useRef<boolean>(false);
   const activeQuizRef = useRef<QuizSession | null>(activeQuiz);
+  const recentHistoryRef = useRef<StoredRecentQuestionHistoryMap>(recentHistoryByAccount);
 
   useEffect(() => {
     activeQuizRef.current = activeQuiz;
   }, [activeQuiz]);
+
+  useEffect(() => {
+    recentHistoryRef.current = recentHistoryByAccount;
+  }, [recentHistoryByAccount]);
 
   useEffect(() => {
     authTokenRef.current = authToken;
@@ -161,6 +179,46 @@ export function useStudyStore() {
   );
 
   const currentAccount = cloudAccount ?? localCurrentAccount;
+  const currentAccountRef = useRef<UserAccount>(currentAccount);
+
+  useEffect(() => {
+    currentAccountRef.current = currentAccount;
+  }, [currentAccount]);
+
+  const recentQuestionHistory = useMemo(
+    () => recentHistoryByAccount[currentAccount.id] ?? EMPTY_QUESTION_HISTORY,
+    [recentHistoryByAccount, currentAccount.id]
+  );
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(
+        RECENT_QUESTIONS_KEY,
+        JSON.stringify(recentHistoryByAccount)
+      );
+    } catch {
+      // Ignore storage quota errors gracefully
+    }
+  }, [recentHistoryByAccount]);
+
+  const recordDrawnQuestions = useCallback(
+    (questions: readonly QuestionItem[]) => {
+      if (questions.length === 0) return;
+      const accountId = currentAccountRef.current.id;
+      const drawnEntries = toQuestionHistoryEntries(questions);
+      const nextForAccount = mergeQuestionHistory(
+        drawnEntries,
+        recentHistoryRef.current[accountId] ?? EMPTY_QUESTION_HISTORY
+      );
+      const nextMap: StoredRecentQuestionHistoryMap = {
+        ...recentHistoryRef.current,
+        [accountId]: nextForAccount,
+      };
+      recentHistoryRef.current = nextMap;
+      setRecentHistoryByAccount(nextMap);
+    },
+    []
+  );
 
   useEffect(() => {
     try {
@@ -871,11 +929,23 @@ export function useStudyStore() {
     async (config: QuizConfig): Promise<QuizSession | null> => {
       const practiceMode: PracticeMode = config.practiceMode ?? 'instant';
       const normalizedConfig: QuizConfig = { ...config, practiceMode };
-      const questions = await generateQuizQuestionsAsync(normalizedConfig, customQuestions);
+      const account = currentAccountRef.current;
+      const recentHistory =
+        recentHistoryRef.current[account.id] ?? EMPTY_QUESTION_HISTORY;
+      const questions = await generateQuizQuestionsAsync(
+        normalizedConfig,
+        customQuestions,
+        {
+          recentHistory,
+          records: account.records,
+          activeQuestions: activeQuizRef.current?.questions,
+        }
+      );
       if (questions.length === 0) {
         showToast('当前所选章节暂无可用题目，请重新选择章节或导入自定义题目');
         return null;
       }
+      recordDrawnQuestions(questions);
       const session = createQuizSession({
         id: `quiz-${Date.now()}`,
         config: normalizedConfig,
@@ -887,59 +957,65 @@ export function useStudyStore() {
       setActiveQuiz(session);
       return session;
     },
-    [customQuestions, showToast]
+    [customQuestions, recordDrawnQuestions, showToast]
   );
 
   const startMistakeRetryQuiz = useCallback(
     (questions: readonly QuestionItem[], practiceMode: PracticeMode = 'instant') => {
-      if (questions.length === 0) return null;
-      const first = questions[0];
+      const deduped = dedupeQuestionsById(questions);
+      if (deduped.length === 0) return null;
+      const first = deduped[0];
+      recordDrawnQuestions(deduped);
       const session = createQuizSession({
         id: `retry-${Date.now()}`,
         config: {
           grade: first.grade,
           semester: first.semester,
           subject: first.subject,
-          unitIds: Array.from(new Set(questions.map((q) => q.unitId))),
+          unitIds: Array.from(new Set(deduped.map((q) => q.unitId))),
           difficulty: first.difficulty,
-          count: pickQuizCount(questions.length),
+          count: pickQuizCount(deduped.length),
           mode: 'mistake-retry',
           practiceMode,
         },
-        questions,
+        questions: deduped,
         practiceMode,
       });
       submittedQuizIdRef.current = null;
+      activeQuizRef.current = session;
       setActiveQuiz(session);
       return session;
     },
-    []
+    [recordDrawnQuestions]
   );
 
   const startCustomQuiz = useCallback(
     (questions: readonly QuestionItem[], practiceMode: PracticeMode = 'instant') => {
-      if (questions.length === 0) return null;
-      const first = questions[0];
+      const deduped = dedupeQuestionsById(questions);
+      if (deduped.length === 0) return null;
+      const first = deduped[0];
+      recordDrawnQuestions(deduped);
       const session = createQuizSession({
         id: `custom-quiz-${Date.now()}`,
         config: {
           grade: first.grade,
           semester: first.semester,
           subject: first.subject,
-          unitIds: Array.from(new Set(questions.map((q) => q.unitId))),
+          unitIds: Array.from(new Set(deduped.map((q) => q.unitId))),
           difficulty: first.difficulty,
-          count: pickQuizCount(questions.length),
+          count: pickQuizCount(deduped.length),
           mode: 'custom',
           practiceMode,
         },
-        questions,
+        questions: deduped,
         practiceMode,
       });
       submittedQuizIdRef.current = null;
+      activeQuizRef.current = session;
       setActiveQuiz(session);
       return session;
     },
-    []
+    [recordDrawnQuestions]
   );
 
   const setQuizAnswer = useCallback((questionId: string, answer: string) => {
@@ -1066,6 +1142,7 @@ export function useStudyStore() {
     accounts: state.accounts,
     currentAccount,
     customQuestions,
+    recentQuestionHistory,
     activeQuiz,
     toastMessage,
     authToken,

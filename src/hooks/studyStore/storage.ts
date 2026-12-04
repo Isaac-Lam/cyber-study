@@ -6,11 +6,20 @@ import type {
   QuizSession,
   UserAccount,
 } from '../../types/study';
+import {
+  MAX_RECENT_QUESTION_HISTORY,
+  type QuestionHistoryEntry,
+} from '../../utils/questionSelection';
 
 export const ACCOUNTS_KEY = 'gz_study_accounts_v3';
 export const ACTIVE_ACCOUNT_KEY = 'gz_study_active_account_v3';
 export const CUSTOM_QUESTIONS_KEY = 'gz_study_custom_questions_v2';
 export const ACTIVE_QUIZ_KEY = 'gz_study_active_quiz_v1';
+export const RECENT_QUESTIONS_KEY = 'gz_study_recent_questions_v1';
+
+export type StoredRecentQuestionHistoryMap = Readonly<
+  Record<string, readonly QuestionHistoryEntry[]>
+>;
 
 export interface StoredAccountsState {
   readonly accounts: readonly UserAccount[];
@@ -103,6 +112,44 @@ export function loadLocalCustomQuestions(): readonly QuestionItem[] {
     // Ignore parse errors
   }
   return [];
+}
+
+export function loadRecentQuestionHistoryMap(): StoredRecentQuestionHistoryMap {
+  try {
+    const raw = window.localStorage.getItem(RECENT_QUESTIONS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, unknown>;
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      return {};
+    }
+    const clean: Record<string, QuestionHistoryEntry[]> = {};
+    for (const [accountId, list] of Object.entries(parsed)) {
+      if (!Array.isArray(list)) continue;
+      const entries: QuestionHistoryEntry[] = [];
+      for (const item of list) {
+        if (
+          item &&
+          typeof item === 'object' &&
+          typeof (item as { id?: unknown }).id === 'string' &&
+          (item as { id: string }).id.trim().length > 0
+        ) {
+          const id = (item as { id: string }).id;
+          const dedupeKey =
+            typeof (item as { dedupeKey?: unknown }).dedupeKey === 'string'
+              ? (item as { dedupeKey: string }).dedupeKey
+              : undefined;
+          entries.push(dedupeKey ? { id, dedupeKey } : { id });
+        }
+        if (entries.length >= MAX_RECENT_QUESTION_HISTORY) break;
+      }
+      if (entries.length > 0) {
+        clean[accountId] = entries;
+      }
+    }
+    return clean;
+  } catch {
+    return {};
+  }
 }
 
 export const WEEKDAY_LABELS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'] as const;

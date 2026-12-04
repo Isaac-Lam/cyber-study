@@ -6,13 +6,14 @@ export type QuizReviewFilter = 'all' | 'wrong' | 'flagged';
 export type ScratchTool = 'pencil' | 'red' | 'eraser';
 export type ScratchPaper = 'grid' | 'dot';
 
-/** A scratchpad stroke. Points are normalised by canvas width so layouts can resize. */
+/** A scratchpad stroke. Points are stored in logical CSS pixels and scaled isotropically if the viewport shrinks. */
 export interface ScratchStroke {
   readonly tool: ScratchTool;
   readonly points: readonly (readonly [number, number])[];
 }
 
 export const FONT_SCALE_STORAGE_KEY = 'gz_quiz_font_scale_v1';
+export const SCRATCH_WIDTH_STORAGE_KEY = 'gz_quiz_scratch_width_v1';
 
 export const FONT_SCALE_OPTIONS: readonly {
   readonly id: QuizFontScale;
@@ -68,6 +69,16 @@ export function readStoredFontScale(): QuizFontScale {
     // Ignore storage errors
   }
   return 'standard';
+}
+
+export function readStoredScratchWidthMode(): 'wide' | 'expanded' {
+  try {
+    const raw = window.localStorage.getItem(SCRATCH_WIDTH_STORAGE_KEY);
+    if (raw === 'wide' || raw === 'expanded') return raw;
+  } catch {
+    // Ignore storage errors
+  }
+  return 'wide';
 }
 
 export function getSpeechLang(subject: SubjectId): string {

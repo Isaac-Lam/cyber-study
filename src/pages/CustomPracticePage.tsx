@@ -27,8 +27,8 @@ import {
   filterCustomQuestions,
   hasActiveCustomFilters,
   INITIAL_CUSTOM_FILTERS,
-  shuffleQuestions,
 } from '../components/custom/customPracticeUtils';
+import { selectQuestionsWithHistory } from '../utils/questionSelection';
 import type { PracticeMode } from '../types/study';
 
 export interface CustomPracticePageProps {
@@ -40,7 +40,10 @@ export const CustomPracticePage: React.FC<CustomPracticePageProps> = ({
 }) => {
   const navigate = useNavigate();
   const {
+    currentAccount,
     customQuestions,
+    recentQuestionHistory,
+    activeQuiz,
     backendOnline,
     refreshCustomQuestions,
     startCustomQuiz,
@@ -178,7 +181,11 @@ export const CustomPracticePage: React.FC<CustomPracticePageProps> = ({
 
   const handleLaunchRandom = () => {
     if (filteredQuestions.length === 0) return;
-    const pool = shuffleQuestions(filteredQuestions).slice(0, randomCount);
+    const pool = selectQuestionsWithHistory(filteredQuestions, randomCount, {
+      recentHistory: recentQuestionHistory,
+      records: currentAccount.records,
+      activeQuestions: activeQuiz?.questions,
+    });
     const session = startCustomQuiz(pool, randomPracticeMode);
     if (session) navigate('/quiz');
   };
