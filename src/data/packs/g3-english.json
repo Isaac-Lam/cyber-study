@@ -300,6 +300,134 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "课间看到新同学，想礼貌地问“你好吗？”，应选哪句？",
+        "answer": "C. How are you?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。结交朋友时，问候、自我介绍和礼貌回应要符合场合。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“How are you?”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "在新学期第一天，用英语向新同桌介绍自己的名字并问好。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. How old are you?",
+          "B. What is this?",
+          "C. How are you?",
+          "D. Where are you from?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "班级迎新时，哪句自我介绍最完整？",
+        "answer": "A. Hello! I am Lily. Nice to meet you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。结交朋友时，问候、自我介绍和礼貌回应要符合场合。",
+          "stepByStep": "先有 Hello 打招呼，再用 I am + 姓名介绍自己；Nice to meet you 是固定表达，不能漏掉 to。",
+          "dailyExample": "在新学期第一天，用英语向新同桌介绍自己的名字并问好。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. Hello! I am Lily. Nice to meet you.",
+          "B. Hello! Am Lily. Nice to meet you.",
+          "C. Hello! I am Lily. Nice meet you.",
+          "D. Hello! I Lily. Nice to meet you."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全介绍用语：Nice ____ meet you.",
+        "answer": "to",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。结交朋友时，问候、自我介绍和礼貌回应要符合场合。",
+          "stepByStep": "Nice to meet you 是交际固定搭配，to 表示“很、非常”的含义，不能用 too 或 two。",
+          "dailyExample": "在新学期第一天，用英语向新同桌介绍自己的名字并问好。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "acceptedAnswers": [
+          "to"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "初次见面说 “Nice to meet you!” 后，通常可以回应 “Nice to meet you too!”。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。结交朋友时，问候、自我介绍和礼貌回应要符合场合。",
+          "stepByStep": "这是对称的礼貌回应，too 表示“也”，句意是“我也很高兴认识你”。",
+          "dailyExample": "在新学期第一天，用英语向新同桌介绍自己的名字并问好。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u1-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Emma 和 Jack 第一次见面时，Jack 最可能说什么？",
+        "answer": "A. Nice to meet you.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。结交朋友时，问候、自我介绍和礼貌回应要符合场合。",
+          "stepByStep": "录音中 Jack 先问好并自报姓名，随后正是 Nice to meet you；too 是对方先说之后的回应。",
+          "dailyExample": "在新学期第一天，用英语向新同桌介绍自己的名字并问好。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "listeningText": "Emma: Good morning! I am Emma.\nJack: Good morning! I am Jack. Nice to meet you.",
+        "options": [
+          "A. Nice to meet you.",
+          "B. Goodbye!",
+          "C. Nice to meet you, too.",
+          "D. Good night!"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u1-q006",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "朋友问你来自哪里，哪句回答自然且语法正确？",
+        "answer": "D. I am from China.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。结交朋友时，问候、自我介绍和礼貌回应要符合场合。",
+          "stepByStep": "be from 表示“来自”，主语 I 后用 am；国家名称前不需要不定冠词。",
+          "dailyExample": "在新学期第一天，用英语向新同桌介绍自己的名字并问好。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=2-13",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. I from China.",
+          "B. I am China.",
+          "C. I is from China.",
+          "D. I am from China."
+        ]
       }
     ],
     "g3-upper-english-u2": [
@@ -521,6 +649,112 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=14-25",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "照片里和你妈妈同龄、但姓你爸爸姓氏的女性，通常是你的 ____。",
+        "answer": "C. mother",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。家庭称谓要区分祖辈、父母、同辈与称呼场合。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“mother”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "晚饭时向家人介绍一张全家福，指认照片中的成员。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. brother",
+          "B. sister",
+          "C. mother",
+          "D. father"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "介绍家庭时，哪句表达正确？",
+        "answer": "B. This is my family.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。家庭称谓要区分祖辈、父母、同辈与称呼场合。",
+          "stepByStep": "This is 用来介绍单数的人或事物；family 在这里作为一个整体，用 This is my family。",
+          "dailyExample": "晚饭时向家人介绍一张全家福，指认照片中的成员。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. This are my family.",
+          "B. This is my family.",
+          "C. This my family.",
+          "D. These is my family."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全家庭称谓：My father’s mother is my ____.",
+        "answer": "grandmother",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。家庭称谓要区分祖辈、父母、同辈与称呼场合。",
+          "stepByStep": "father 的妈妈是祖母，英语为 grandmother；grandfather 指祖父。",
+          "dailyExample": "晚饭时向家人介绍一张全家福，指认照片中的成员。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "acceptedAnswers": [
+          "grandmother"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“My uncle’s son” 一定是我的哥哥。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。家庭称谓要区分祖辈、父母、同辈与称呼场合。",
+          "stepByStep": "uncle’s son 是叔叔或舅舅的儿子，应称 cousin（堂/表兄弟），不是哥哥。",
+          "dailyExample": "晚饭时向家人介绍一张全家福，指认照片中的成员。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u2-q005",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：录音中的 she 是谁？",
+        "answer": "C. May’s grandmother.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。家庭称谓要区分祖辈、父母、同辈与称呼场合。",
+          "stepByStep": "关键信息 father’s mother 对应 grandmother，不要与 mother 混淆。",
+          "dailyExample": "晚饭时向家人介绍一张全家福，指认照片中的成员。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=14-25",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "listeningText": "Dad: Look at this photo. Who is she?\nMay: She is my father’s mother.",
+        "options": [
+          "A. May’s sister.",
+          "B. Dad’s sister.",
+          "C. May’s grandmother.",
+          "D. May’s mother."
+        ]
       }
     ],
     "g3-upper-english-u3": [
@@ -734,6 +968,134 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "动物园里，脖子很长、喜欢吃叶子的动物是 ____。",
+        "answer": "D. giraffe",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。动物名称与典型特征要建立词义联系。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“giraffe”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察小区里的动物，用英语说出它们的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. tiger",
+          "B. elephant",
+          "C. monkey",
+          "D. giraffe"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述动物时，哪句语法正确？",
+        "answer": "D. It has a long nose.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。动物名称与典型特征要建立词义联系。",
+          "stepByStep": "主语 It 是第三人称单数，动词 have 要变为 has。",
+          "dailyExample": "观察小区里的动物，用英语说出它们的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. It having a long nose.",
+          "B. It has a long nose? yes.",
+          "C. It have a long nose.",
+          "D. It has a long nose."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全动物名称：An ____ has a long trunk.",
+        "answer": "elephant",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。动物名称与典型特征要建立词义联系。",
+          "stepByStep": "大象的长鼻子叫 trunk，句首 An 后接元音音素开头的 elephant。",
+          "dailyExample": "观察小区里的动物，用英语说出它们的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "acceptedAnswers": [
+          "elephant"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“A rabbit has two long ears.” 描述的是兔子的外形。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。动物名称与典型特征要建立词义联系。",
+          "stepByStep": "rabbit 是兔子，two long ears 是两只长耳朵，与兔子的典型特征相符。",
+          "dailyExample": "观察小区里的动物，用英语说出它们的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u3-q005",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：这种动物是什么？",
+        "answer": "B. A panda.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。动物名称与典型特征要建立词义联系。",
+          "stepByStep": "black and white 与 likes bamboo 两个线索共同指向 panda。",
+          "dailyExample": "观察小区里的动物，用英语说出它们的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "listeningText": "Guide: Look at that animal. It is black and white. It likes bamboo.\nAnn: How lovely!",
+        "options": [
+          "A. A horse.",
+          "B. A panda.",
+          "C. A rabbit.",
+          "D. A tiger."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u3-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "想表达“那只猴子很小”，哪句正确？",
+        "answer": "C. The monkey is small.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。动物名称与典型特征要建立词义联系。",
+          "stepByStep": "small 是形容词，作表语时用 is 连接，不需要复数-s，也不能把 is 放在形容词后。",
+          "dailyExample": "观察小区里的动物，用英语说出它们的名字。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=26-37",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. The monkey is smalls.",
+          "B. The monkey are small.",
+          "C. The monkey is small.",
+          "D. The monkey small is."
+        ]
       }
     ],
     "g3-upper-english-u4": [
@@ -931,6 +1293,106 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=38-49",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一种黄色、弯弯的水果，猴子很喜欢吃，它是 ____。",
+        "answer": "C. banana",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。植物、水果词汇要结合食用部位和生长场景记忆。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“banana”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "在水果店或阳台上观察植物，说出它们的英文名称。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. pear",
+          "B. apple",
+          "C. banana",
+          "D. orange"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述水果时，哪句表达正确？",
+        "answer": "A. These are apples.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。植物、水果词汇要结合食用部位和生长场景记忆。",
+          "stepByStep": "apples 是复数，指示词和 be 动词都要用复数形式 These are。",
+          "dailyExample": "在水果店或阳台上观察植物，说出它们的英文名称。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. These are apples.",
+          "B. This apples.",
+          "C. This are apples.",
+          "D. These is apples."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u4-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全句子：A ____ is long and yellow.",
+        "answer": "banana",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。植物、水果词汇要结合食用部位和生长场景记忆。",
+          "stepByStep": "空格前有 A，名词用单数；long and yellow 是香蕉的典型特征。",
+          "dailyExample": "在水果店或阳台上观察植物，说出它们的英文名称。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "acceptedAnswers": [
+          "banana"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u4-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“Carrots grow under the ground.” 说的是苹果长在土里。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。植物、水果词汇要结合食用部位和生长场景记忆。",
+          "stepByStep": "carrot 是胡萝卜，不是苹果；under the ground 表示在地下。",
+          "dailyExample": "在水果店或阳台上观察植物，说出它们的英文名称。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：向家人介绍你喜欢的一种水果，并说明颜色或味道。",
+        "answer": "I like oranges. They are sweet and orange.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。植物、水果词汇要结合食用部位和生长场景记忆。",
+          "stepByStep": "用 I like... 表达喜好，再用颜色或味觉形容词补充，注意 orange 可作形容词表示橙色。",
+          "dailyExample": "在水果店或阳台上观察植物，说出它们的英文名称。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=38-49",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "speakingTarget": "I like oranges. They are sweet and orange."
       }
     ],
     "g3-upper-english-u5": [
@@ -1210,6 +1672,123 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看到成熟的橘子，应说 “It is ____”。",
+        "answer": "A. orange",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。颜色词要能指物，并注意颜色形容词的位置。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“orange”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "整理彩色画笔时，用英语说出每支笔的颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. orange",
+          "B. black",
+          "C. brown",
+          "D. purple"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述物品颜色时，哪句正确？",
+        "answer": "C. The bag is blue.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。颜色词要能指物，并注意颜色形容词的位置。",
+          "stepByStep": "颜色形容词放在 be 动词后作表语，不能重复名词 bag。",
+          "dailyExample": "整理彩色画笔时，用英语说出每支笔的颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. The bag are blue.",
+          "B. The bag blue.",
+          "C. The bag is blue.",
+          "D. The bag is blue bag."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全颜色词：The sky is ____（蓝色）。",
+        "answer": "blue",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。颜色词要能指物，并注意颜色形容词的位置。",
+          "stepByStep": "“蓝色”的英文是 blue，拼写为 b-l-u-e。",
+          "dailyExample": "整理彩色画笔时，用英语说出每支笔的颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "acceptedAnswers": [
+          "blue"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "“Red + yellow = orange.” 可以表示红色与黄色混合成橙色。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。颜色词要能指物，并注意颜色形容词的位置。",
+          "stepByStep": "红色和黄色混合得到橙色，orange 在这里是表示颜色的名词。",
+          "dailyExample": "整理彩色画笔时，用英语说出每支笔的颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：向同学展示你的文具，说出颜色和数量。",
+        "answer": "I have two red pens and a blue ruler.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。颜色词要能指物，并注意颜色形容词的位置。",
+          "stepByStep": "数量 two 后接复数 pens，a 后接单数 ruler，颜色词都放在名词前。",
+          "dailyExample": "整理彩色画笔时，用英语说出每支笔的颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "speakingTarget": "I have two red pens and a blue ruler."
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u5-q006",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语迁移任务：你刚画完一幅画，向同学介绍画中的颜色和物品。",
+        "answer": "I drew a green tree and a red house. The sky is blue.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。颜色词要能指物，并注意颜色形容词的位置。",
+          "stepByStep": "用一般过去时说明刚完成的画，draw 的过去式是 drew；颜色词分别放在名词前。",
+          "dailyExample": "整理彩色画笔时，用英语说出每支笔的颜色。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=50-61",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "speakingTarget": "I drew a green tree and a red house. The sky is blue."
       }
     ],
     "g3-upper-english-u6": [
@@ -1468,6 +2047,106 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
         "freePepBookId": "1212001301245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/"
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "桌上有八支蜡烛，应该说 “There are ____ candles.”",
+        "answer": "A. eight",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 1—10 要能进行听说读写并对应数量。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“eight”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "数一数书包里的书本或餐桌上的水果，用英语报数。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. eight",
+          "B. nine",
+          "C. seven",
+          "D. six"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u6-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "表达数量时，哪句正确？",
+        "answer": "D. I have six books.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 1—10 要能进行听说读写并对应数量。",
+          "stepByStep": "six 后接可数名词复数 books；主语 I 用 have。",
+          "dailyExample": "数一数书包里的书本或餐桌上的水果，用英语报数。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "A. I six books.",
+          "B. I has six books.",
+          "C. I have six book.",
+          "D. I have six books."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u6-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全数字：seven + three = ____.",
+        "answer": "ten",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 1—10 要能进行听说读写并对应数量。",
+          "stepByStep": "七加三等于十，ten 是 10 的英文。",
+          "dailyExample": "数一数书包里的书本或餐桌上的水果，用英语报数。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "acceptedAnswers": [
+          "ten"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“nine” 比 “ten” 多一。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 1—10 要能进行听说读写并对应数量。",
+          "stepByStep": "nine 是 9，ten 是 10，所以 nine 比 ten 少一，而不是多一。",
+          "dailyExample": "数一数书包里的书本或餐桌上的水果，用英语报数。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-upper-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍你拥有的学习用品数量，至少使用两个数字。",
+        "answer": "I have three pencils and two erasers.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 1—10 要能进行听说读写并对应数量。",
+          "stepByStep": "pencils 和 erasers 都用复数，前面的数字分别对应实际数量。",
+          "dailyExample": "数一数书包里的书本或餐桌上的水果，用英语报数。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书英语（PEP）（三年级起点）三年级上册.pdf#page=62-75",
+        "freePepBookId": "1212001301245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001301245/",
+        "speakingTarget": "I have three pencils and two erasers."
       }
     ],
     "g3-lower-english-u1": [
@@ -1642,6 +2321,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=2-13",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "你来自英国，介绍自己时应说 “I am ____ the UK.”",
+        "answer": "D. from",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。介绍国籍和人物时，要区分 be from 与 come from。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“from”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "在国际日活动中认识来自不同地方的朋友。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. to",
+          "B. in",
+          "C. on",
+          "D. from"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "询问对方来自哪里，哪句正确？",
+        "answer": "D. Where are you from?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。介绍国籍和人物时，要区分 be from 与 come from。",
+          "stepByStep": "Where are you from? 是固定句型，be from 表示来自某地。",
+          "dailyExample": "在国际日活动中认识来自不同地方的朋友。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. Where you from?",
+          "B. Where do you from?",
+          "C. Where is you from?",
+          "D. Where are you from?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u1-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全疑问词：____ are you from?",
+        "answer": "Where",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。介绍国籍和人物时，要区分 be from 与 come from。",
+          "stepByStep": "答语通常是国家或城市，提问地点用 Where。",
+          "dailyExample": "在国际日活动中认识来自不同地方的朋友。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "acceptedAnswers": [
+          "Where"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u1-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Amy 来自哪里？",
+        "answer": "B. The USA.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。介绍国籍和人物时，要区分 be from 与 come from。",
+          "stepByStep": "录音中 Amy 明确说 I am from the USA。",
+          "dailyExample": "在国际日活动中认识来自不同地方的朋友。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Amy: Hi, I am Amy. I am from the USA.\nSam: Nice to meet you, Amy. I am from China.",
+        "options": [
+          "A. The UK.",
+          "B. The USA.",
+          "C. Canada.",
+          "D. China."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u1-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：向新朋友介绍你的国籍和名字。",
+        "answer": "My name is Li Hua. I am from China.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。介绍国籍和人物时，要区分 be from 与 come from。",
+          "stepByStep": "先用 My name is... 介绍姓名，再用 I am from... 说明来自哪里。",
+          "dailyExample": "在国际日活动中认识来自不同地方的朋友。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=2-13",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "speakingTarget": "My name is Li Hua. I am from China."
       }
     ],
     "g3-lower-english-u2": [
@@ -1816,6 +2598,132 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "今天很开心，可以说 “I am ____”。",
+        "answer": "D. happy",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。表达外貌和情绪时，要保持主谓一致和自然语气。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“happy”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "心情不同时，用英语向家人或老师表达感受。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. sad",
+          "B. tired",
+          "C. angry",
+          "D. happy"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "描述情绪时，哪句正确？",
+        "answer": "C. She is happy today.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。表达外貌和情绪时，要保持主谓一致和自然语气。",
+          "stepByStep": "主语 She 后用 is；happy 是形容词，不需要加-s。",
+          "dailyExample": "心情不同时，用英语向家人或老师表达感受。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. She is happies today.",
+          "B. She happy today.",
+          "C. She is happy today.",
+          "D. She are happy today."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u2-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：He looks ____（难过的）.",
+        "answer": "sad",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。表达外貌和情绪时，要保持主谓一致和自然语气。",
+          "stepByStep": "“难过的”是 sad；happy 和 glad 都表示高兴，angry 表示生气。",
+          "dailyExample": "心情不同时，用英语向家人或老师表达感受。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "acceptedAnswers": [
+          "sad"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u2-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Ben 为什么看起来累？",
+        "answer": "B. He stayed up late.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。表达外貌和情绪时，要保持主谓一致和自然语气。",
+          "stepByStep": "录音直接给出原因 stayed up late，即熬夜。",
+          "dailyExample": "心情不同时，用英语向家人或老师表达感受。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Lily: You look tired. What is wrong?\nBen: I stayed up late to read a story.\nLily: You should go to bed early.",
+        "options": [
+          "A. He played football.",
+          "B. He stayed up late.",
+          "C. He lost his bag.",
+          "D. He had a big lunch."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u2-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：向朋友描述你今天的心情，并说明一个简单原因。",
+        "answer": "I am excited because we are going to the park.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。表达外貌和情绪时，要保持主谓一致和自然语气。",
+          "stepByStep": "用 be + 情绪形容词表达状态，because 引出原因，句意完整。",
+          "dailyExample": "心情不同时，用英语向家人或老师表达感受。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "speakingTarget": "I am excited because we are going to the park."
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u2-q006",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听新录音选择答案：Ella 为什么微笑？",
+        "answer": "B. She got a new storybook.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【日常问候与情景交际】。表达外貌和情绪时，要保持主谓一致和自然语气。",
+          "stepByStep": "录音中的积极事件是 got a new storybook，因此她微笑。",
+          "dailyExample": "心情不同时，用英语向家人或老师表达感受。"
+        },
+        "knowledgeTag": "EN-ORAL-GREETING",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=14-25",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Mum: Why are you smiling, Ella?\nElla: I got a new storybook from Dad.",
+        "options": [
+          "A. She failed a test.",
+          "B. She got a new storybook.",
+          "C. She lost her ruler.",
+          "D. She is going to bed."
+        ]
       }
     ],
     "g3-lower-english-u3": [
@@ -1990,6 +2898,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=26-37",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "写字时最常用的文具是 ____。",
+        "answer": "B. pen",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。文具和感官动词要能服务于具体学习行为。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“pen”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "整理书包并描述自己用哪些文具学习。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. book",
+          "B. pen",
+          "C. desk",
+          "D. chair"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u3-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "表达“我看见一只鸟”，哪句正确？",
+        "answer": "C. I can see a bird.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。文具和感官动词要能服务于具体学习行为。",
+          "stepByStep": "情态动词 can 后接动词原形 see；单数可数名词 bird 前需加 a。",
+          "dailyExample": "整理书包并描述自己用哪些文具学习。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. I can see bird.",
+          "B. I see can a bird.",
+          "C. I can see a bird.",
+          "D. I can sees a bird."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：I use my ____ to write.（尺子/笔，选择“笔”）",
+        "answer": "pen",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。文具和感官动词要能服务于具体学习行为。",
+          "stepByStep": "“笔”是 pen，write 提示书写工具；ruler 是尺子，book 是书。",
+          "dailyExample": "整理书包并描述自己用哪些文具学习。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "acceptedAnswers": [
+          "pen"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u3-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Anna 闻到了什么味道？",
+        "answer": "C. Something sweet.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。文具和感官动词要能服务于具体学习行为。",
+          "stepByStep": "录音第一句就是 I can smell something sweet，sweet 是甜的。",
+          "dailyExample": "整理书包并描述自己用哪些文具学习。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Anna: I can smell something sweet. Look, there are grapes on the table.\nPaul: Yes, and they are purple.",
+        "options": [
+          "A. Nothing.",
+          "B. Something bad.",
+          "C. Something sweet.",
+          "D. Something salty."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u3-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍你学习时使用的两件文具和一个感官动作。",
+        "answer": "I use a pencil and a ruler. I can see the words clearly.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。文具和感官动词要能服务于具体学习行为。",
+          "stepByStep": "先列文具，再说感官动作；情态动词 can 后用动词原形。",
+          "dailyExample": "整理书包并描述自己用哪些文具学习。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=26-37",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "speakingTarget": "I use a pencil and a ruler. I can see the words clearly."
       }
     ],
     "g3-lower-english-u4": [
@@ -2290,6 +3301,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "早餐想喝牛奶、吃鸡蛋，应选择 ____。",
+        "answer": "B. milk and eggs",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。健康食物词汇要能区分食物类别和简单营养描述。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“milk and eggs”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "设计一份健康早餐，并用英语说出食物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. noodles and ice cream",
+          "B. milk and eggs",
+          "C. Coke and candy",
+          "D. chips and chocolate"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "表达喜好时，哪句正确？",
+        "answer": "D. I like apples.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。健康食物词汇要能区分食物类别和简单营养描述。",
+          "stepByStep": "主语 I 后 like 不变；表示类别时 apples 用复数。",
+          "dailyExample": "设计一份健康早餐，并用英语说出食物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. I am like apples.",
+          "B. I like apple.",
+          "C. I likes apples.",
+          "D. I like apples."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全食物名称：We drink ____（牛奶）in the morning.",
+        "answer": "milk",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。健康食物词汇要能区分食物类别和简单营养描述。",
+          "stepByStep": "milk 是不可数名词，不能加-s；milky 是形容词“奶白的”。",
+          "dailyExample": "设计一份健康早餐，并用英语说出食物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "acceptedAnswers": [
+          "milk"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u4-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 想吃什么主菜？",
+        "answer": "B. Fish.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。健康食物词汇要能区分食物类别和简单营养描述。",
+          "stepByStep": "May 回答 Fish, please，明确选择鱼而不是鸡肉。",
+          "dailyExample": "设计一份健康早餐，并用英语说出食物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Waiter: Would you like some fish or chicken?\nMay: Fish, please. And some rice.\nWaiter: OK.",
+        "options": [
+          "A. Beef.",
+          "B. Fish.",
+          "C. Chicken.",
+          "D. Noodles."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：说出两种你喜欢的健康食物，并说明原因。",
+        "answer": "I like fish and vegetables because they are healthy.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。健康食物词汇要能区分食物类别和简单营养描述。",
+          "stepByStep": "用 because 说明原因，healthy 表示健康的，符合健康食物话题。",
+          "dailyExample": "设计一份健康早餐，并用英语说出食物。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=38-49",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "speakingTarget": "I like fish and vegetables because they are healthy."
       }
     ],
     "g3-lower-english-u5": [
@@ -2464,6 +3578,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=50-61",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书在书包里面，应说 “The book is ____ the schoolbag.”",
+        "answer": "B. in",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。方位介词要结合参照物和位置准确选择。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“in”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "收拾旧玩具时，描述它们在家中的位置。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. under",
+          "B. in",
+          "C. behind",
+          "D. on"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u5-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "描述位置时，哪句正确？",
+        "answer": "A. The ball is under the chair.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。方位介词要结合参照物和位置准确选择。",
+          "stepByStep": "under the chair 表示在椅子下面，介词短语放在 be 动词后。",
+          "dailyExample": "收拾旧玩具时，描述它们在家中的位置。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. The ball is under the chair.",
+          "B. The ball is under the chair?",
+          "C. The ball is in the chair under.",
+          "D. The ball under is the chair."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u5-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全方位介词：The cat is ____（在……上面）the box.",
+        "answer": "on",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。方位介词要结合参照物和位置准确选择。",
+          "stepByStep": "“在……上面”用 on；in 是在里面，under 是在下面。",
+          "dailyExample": "收拾旧玩具时，描述它们在家中的位置。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "acceptedAnswers": [
+          "on"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u5-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：玩具车在哪里？",
+        "answer": "A. Under the bed.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。方位介词要结合参照物和位置准确选择。",
+          "stepByStep": "Dad 明确说 under your bed，因此选床底下。",
+          "dailyExample": "收拾旧玩具时，描述它们在家中的位置。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Tom: Where is my toy car?\nDad: It is under your bed, next to the sock.\nTom: Thanks, Dad.",
+        "options": [
+          "A. Under the bed.",
+          "B. In the box.",
+          "C. On the desk.",
+          "D. Behind the door."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：描述你的一件旧物现在的位置。",
+        "answer": "My old teddy bear is on the shelf.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【be动词、There be 与方位介词】。方位介词要结合参照物和位置准确选择。",
+          "stepByStep": "用 The... is + 方位介词 + 地点描述单件物品的位置。",
+          "dailyExample": "收拾旧玩具时，描述它们在家中的位置。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-BE-PREP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=50-61",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "speakingTarget": "My old teddy bear is on the shelf."
       }
     ],
     "g3-lower-english-u6": [
@@ -2659,6 +3876,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
         "freePepBookId": "1212001302245",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/"
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u6-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "篮子里有十五个苹果，应填 “There are ____ apples.”",
+        "answer": "A. fifteen",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 11—20 要关注拼写、顺序和数量搭配。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“fifteen”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "在商店或班级活动中数数量较多的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. fifteen",
+          "B. fourteen",
+          "C. thirteen",
+          "D. sixteen"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "用英语表达十二支蜡笔的数量，哪句正确？",
+        "answer": "B. I have twelve crayons.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 11—20 要关注拼写、顺序和数量搭配。",
+          "stepByStep": "twelve 后接复数 crayons；主语 I 用 have。",
+          "dailyExample": "在商店或班级活动中数数量较多的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "options": [
+          "A. I has twelve crayons.",
+          "B. I have twelve crayons.",
+          "C. I have twelve crayon.",
+          "D. I twelve have crayons."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u6-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全数字：thirteen + two = ____.",
+        "answer": "fifteen",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 11—20 要关注拼写、顺序和数量搭配。",
+          "stepByStep": "十三加二等于十五，fifteen 的拼写是 f-i-f-t-e-e-n。",
+          "dailyExample": "在商店或班级活动中数数量较多的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "acceptedAnswers": [
+          "fifteen"
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u6-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Ben 有多少张贴纸？",
+        "answer": "D. Twelve.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 11—20 要关注拼写、顺序和数量搭配。",
+          "stepByStep": " sixteen 减 four 等于 twelve，Amy 最后也复述了 twelve。",
+          "dailyExample": "在商店或班级活动中数数量较多的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "listeningText": "Amy: I have sixteen stickers.\nBen: I have four fewer than you.\nAmy: Then you have twelve.",
+        "options": [
+          "A. Twenty.",
+          "B. Four.",
+          "C. Sixteen.",
+          "D. Twelve."
+        ]
+      },
+      {
+        "id": "original-batch-english-g3-lower-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语介绍你收藏的物品数量，数字要在 11 到 20 之间。",
+        "answer": "I have seventeen picture books.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。数字 11—20 要关注拼写、顺序和数量搭配。",
+          "stepByStep": "数字十七用 seventeen，可数名词 picture books 用复数。",
+          "dailyExample": "在商店或班级活动中数数量较多的物品。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/三年级/义务教育教科书 英语 （PEP）（三年级起点）三年级下册.pdf#page=62-75",
+        "freePepBookId": "1212001302245",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001302245/",
+        "speakingTarget": "I have seventeen picture books."
       }
     ]
   }

@@ -62,6 +62,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "炒菜时铁锅能较快把热传给食物，主要靠？",
+        "options": [
+          "A. 声音传递",
+          "B. 热传导",
+          "C. 热对流",
+          "D. 热辐射"
+        ],
+        "answer": "B. 热传导",
+        "explanation": {
+          "keyPointHint": "固体内部热传递常以传导为主。",
+          "stepByStep": "锅体受热后将热量传给接触食物。",
+          "dailyExample": "金属汤勺放在热汤里，勺柄也会变热。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "烧水时，水上下翻动使热分散，主要属于？",
+        "options": [
+          "A. 热对流",
+          "B. 热传导",
+          "C. 热辐射",
+          "D. 磁力"
+        ],
+        "answer": "A. 热对流",
+        "explanation": {
+          "keyPointHint": "液体和气体可通过流动传热。",
+          "stepByStep": "受热水上升、较冷水下沉形成循环。",
+          "dailyExample": "暖气片加热室内空气也会形成对流。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "坐在火炉旁感到脸发热，即使没接触火，主要靠？",
+        "options": [
+          "A. 热传导",
+          "B. 热对流",
+          "C. 声音",
+          "D. 热辐射"
+        ],
+        "answer": "D. 热辐射",
+        "explanation": {
+          "keyPointHint": "热辐射不需要直接接触介质。",
+          "stepByStep": "红外辐射把能量传向人体。",
+          "dailyExample": "晒太阳感到暖和也是热辐射。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "保温杯通过抽真空和反射层减少热量散失，主要是阻碍热____和热辐射。",
+        "answer": "传导",
+        "acceptedAnswers": [
+          "传导"
+        ],
+        "explanation": {
+          "keyPointHint": "真空可减弱传导和对流。",
+          "stepByStep": "夹层真空减少介质传热。",
+          "dailyExample": "双层玻璃杯夹层也能保温。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "冰箱冷冻室通常设在箱体上方，有利于冷空气自然____。",
+        "answer": "下沉",
+        "acceptedAnswers": [
+          "下沉"
+        ],
+        "explanation": {
+          "keyPointHint": "冷空气密度较大，会向下流动。",
+          "stepByStep": "合理布置可促进内部循环。",
+          "dailyExample": "空调常装在高处，让冷风自然下降。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "热总是自发地从____温度物体传向低温物体。",
+        "answer": "高",
+        "acceptedAnswers": [
+          "高"
+        ],
+        "explanation": {
+          "keyPointHint": "热传递具有方向性。",
+          "stepByStep": "热量最终使温度趋近平衡。",
+          "dailyExample": "热水放入冷水杯，冷水会变温。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "保温杯只要盖紧盖子，里面的热汤就永远不会降温。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "保温只能减缓散热，不能完全阻止。",
+          "stepByStep": "时间足够长仍会接近环境温度。",
+          "dailyExample": "暖水瓶里的水放久也会凉。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "黑色表面通常比浅色表面更容易吸收太阳辐射热。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "表面颜色影响辐射吸收。",
+          "stepByStep": "深色物体吸收较多可见光和红外辐射。",
+          "dailyExample": "夏天深色衣服穿起来更热。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "设计保温杯时，下列组合最有效的是？",
+        "options": [
+          "A. 大量开孔促进对流",
+          "B. 外壁涂成高反射亮色但夹层充满水",
+          "C. 真空夹层、密封盖和低辐射内胆",
+          "D. 薄金属单层且不盖盖"
+        ],
+        "answer": "C. 真空夹层、密封盖和低辐射内胆",
+        "explanation": {
+          "keyPointHint": "保温需减少传导、对流和辐射。",
+          "stepByStep": "多种措施共同作用效果更好。",
+          "dailyExample": "露营时双层帐篷也利用空气层隔热。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
       }
     ],
     "g5-upper-science-u2": [
@@ -122,6 +307,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "孩子与父母眼睛颜色可能相同，主要因为？",
+        "options": [
+          "A. 因为生活在同一屋檐下，眼睛颜色就会变得一样",
+          "B. 遗传信息来自父母",
+          "C. 孩子每天模仿父母",
+          "D. 颜色由当天天气决定"
+        ],
+        "answer": "B. 遗传信息来自父母",
+        "explanation": {
+          "keyPointHint": "遗传信息决定许多性状。",
+          "stepByStep": "基因通过生殖细胞传递。",
+          "dailyExample": "同窝小狗也会有不同毛色组合。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "同品种豌豆有的高有的矮，若遗传组成相同，差异可能来自？",
+        "options": [
+          "A. 光照、水分等条件",
+          "B. 父母姓名",
+          "C. 因为高度不同，所以它们一定属于不同的物种",
+          "D. 地球自转一天一次"
+        ],
+        "answer": "A. 光照、水分等条件",
+        "explanation": {
+          "keyPointHint": "性状表现受遗传和环境共同影响。",
+          "stepByStep": "环境可影响生长表现。",
+          "dailyExample": "同种植物在阳台和室内长势不同。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "研究远古动物，最直接的证据是？",
+        "options": [
+          "A. 今天的天气预报",
+          "B. 现代宠物照片",
+          "C. 神话故事",
+          "D. 化石"
+        ],
+        "answer": "D. 化石",
+        "explanation": {
+          "keyPointHint": "化石保存古代生物遗存或活动痕迹。",
+          "stepByStep": "化石层位可帮助推断年代。",
+          "dailyExample": "恐龙蛋化石能提供繁殖和年代信息。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "子女与父母相似的现象称为____，性状差异称为变异。",
+        "answer": "遗传",
+        "acceptedAnswers": [
+          "遗传"
+        ],
+        "explanation": {
+          "keyPointHint": "遗传和变异是生物普遍现象。",
+          "stepByStep": "遗传信息在后代中传递。",
+          "dailyExample": "一家人常有相似脸型，但又不完全一样。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "化石可以为研究生物____提供证据。",
+        "answer": "演化",
+        "acceptedAnswers": [
+          "演化"
+        ],
+        "explanation": {
+          "keyPointHint": "不同年代化石显示生物变化。",
+          "stepByStep": "比较地层中的化石可推测演变。",
+          "dailyExample": "始祖鸟化石兼具鸟类和爬行动物特征。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "同卵双胞胎来自同一个____，遗传信息通常非常相似。",
+        "answer": "受精卵",
+        "acceptedAnswers": [
+          "受精卵"
+        ],
+        "explanation": {
+          "keyPointHint": "同卵双胞胎遗传背景基本相同。",
+          "stepByStep": "成长环境仍可能造成差异。",
+          "dailyExample": "他们身高和性格也可能不完全相同。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "一种生物的所有性状都不会随环境变化。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "许多性状受环境影响。",
+          "stepByStep": "植物高度会随光照和养分变化。",
+          "dailyExample": "人的肤色也会受日晒影响。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "化石只能存在于岩石中，不会出现在其他沉积物里。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "化石也可保存在琥珀、冻土等环境中。",
+          "stepByStep": "不同保存条件形成不同化石类型。",
+          "dailyExample": "琥珀中可保存古代昆虫。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要研究“环境是否影响某植物株高”，最合理的是？",
+        "options": [
+          "A. 只记录一次目测",
+          "B. 把两种不同的植物分别种在不同土壤里，并同时更改温度",
+          "C. 选相近植株，只改变光照",
+          "D. 只比较两个不同物种"
+        ],
+        "answer": "C. 选相近植株，只改变光照",
+        "explanation": {
+          "keyPointHint": "研究环境影响需尽量控制遗传差异。",
+          "stepByStep": "相同或相近遗传背景突出环境作用。",
+          "dailyExample": "比较同品种番茄在不同光照下的长势更清楚。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
       }
     ],
     "g5-upper-science-u3": [
@@ -182,6 +552,194 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "显微镜下观察洋葱表皮，看到的一个个小格通常是？",
+        "options": [
+          "A. 生态系统",
+          "B. 细胞",
+          "C. 器官",
+          "D. 个体"
+        ],
+        "answer": "B. 细胞",
+        "explanation": {
+          "keyPointHint": "洋葱表皮由细胞构成。",
+          "stepByStep": "细胞是生物结构基本单位。",
+          "dailyExample": "番茄果肉也由许多细胞组成。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "制作洋葱表皮装片时，主要目的是？",
+        "options": [
+          "A. 使观察材料薄而透光",
+          "B. 把多层表皮紧紧叠在一起，好让细胞轮廓全部重合",
+          "C. 让材料沸腾",
+          "D. 增加材料厚度"
+        ],
+        "answer": "A. 使观察材料薄而透光",
+        "explanation": {
+          "keyPointHint": "显微镜观察需要薄而透明标本。",
+          "stepByStep": "薄材料便于光线透过。",
+          "dailyExample": "看报纸上的字时，纸太厚或重叠就难看清。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "细菌和真菌在自然界的重要作用是？",
+        "options": [
+          "A. 把所有有机物永久封存在土里，使它们无法再参与循环",
+          "B. 完全不参与生态",
+          "C. 把氧气变成石头",
+          "D. 分解有机物，参与物质循环"
+        ],
+        "answer": "D. 分解有机物，参与物质循环",
+        "explanation": {
+          "keyPointHint": "微生物是分解者的重要组成。",
+          "stepByStep": "它们分解遗体废物，释放养分。",
+          "dailyExample": "落叶腐烂与微生物和真菌有关。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "显微镜的____镜靠近眼睛，物镜靠近被观察物体。",
+        "answer": "目",
+        "acceptedAnswers": [
+          "目"
+        ],
+        "explanation": {
+          "keyPointHint": "目镜和物镜共同放大物像。",
+          "stepByStep": "先低倍找到物像，再换高倍观察。",
+          "dailyExample": "使用双筒望远镜也有类似的目镜结构。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "有些微生物能引起传染病，因此饭前便后要____。",
+        "answer": "洗手",
+        "acceptedAnswers": [
+          "洗手"
+        ],
+        "explanation": {
+          "keyPointHint": "手部清洁可减少病原传播。",
+          "stepByStep": "流动水和肥皂可去除污物和部分微生物。",
+          "dailyExample": "咳嗽时用纸巾遮口鼻也能减少传播。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列关于微生物的说法，正确的是？",
+        "options": [
+          "A. 有些参与酸奶发酵",
+          "B. 微生物的种类虽然很多，但在食品中起的作用完全相同",
+          "C. 微生物完全没有细胞结构",
+          "D. 只有动物体内才有微生物"
+        ],
+        "answer": "A. 有些参与酸奶发酵",
+        "explanation": {
+          "keyPointHint": "微生物种类多样，既有有害的也有有益的。",
+          "stepByStep": "乳酸菌等参与发酵，许多微生物无害。",
+          "dailyExample": "酸奶和泡菜的制作都利用了微生物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "用显微镜观察时，应先低倍找到清晰物像再转高倍。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "低倍视野大，易定位目标。",
+          "stepByStep": "高倍视野小，直接寻找较困难。",
+          "dailyExample": "拍照时先用广角找目标再变焦特写。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "培养微生物时，不应打开培养皿长时间暴露在空气中。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "开放操作可能增加杂菌污染。",
+          "stepByStep": "规范操作可减少污染和接触风险。",
+          "dailyExample": "发酵食品也要注意容器和工具清洁。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "同样放大倍数下，酵母菌细胞和洋葱表皮细胞相比，通常？",
+        "options": [
+          "A. 洋葱表皮没有细胞",
+          "B. 两者都是动物细胞",
+          "C. 两者都是细胞，形态有别",
+          "D. 酵母菌个体很小，因此放大后也不可能观察到细胞结构"
+        ],
+        "answer": "C. 两者都是细胞，形态有别",
+        "explanation": {
+          "keyPointHint": "微生物也有细胞结构。",
+          "stepByStep": "细胞壁等特征可帮助区分。",
+          "dailyExample": "蘑菇虽大，也由真菌细胞构成。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=38-57",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
       }
     ],
     "g5-upper-science-u4": [
@@ -242,6 +800,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "光在均匀介质中通常怎样传播？",
+        "options": [
+          "A. 沿声音路径传播",
+          "B. 沿直线传播",
+          "C. 沿曲线传播",
+          "D. 沿圆周传播"
+        ],
+        "answer": "B. 沿直线传播",
+        "explanation": {
+          "keyPointHint": "光的直线传播是光学基础。",
+          "stepByStep": "影子、日食等现象可说明。",
+          "dailyExample": "激光笔发出的细光束近似直线。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "平面镜中像的主要特点是？",
+        "options": [
+          "A. 像与物大小相同、左右相反",
+          "B. 像比物一定大",
+          "C. 像会变成声音",
+          "D. 像没有边界"
+        ],
+        "answer": "A. 像与物大小相同、左右相反",
+        "explanation": {
+          "keyPointHint": "平面镜成像遵循反射规律。",
+          "stepByStep": "镜面反射形成与物对应的虚像。",
+          "dailyExample": "照镜子时举左手，镜中像举右手。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "雨后天空出现彩虹，主要涉及光的？",
+        "options": [
+          "A. 磁化和导电",
+          "B. 热胀冷缩",
+          "C. 声音反射",
+          "D. 折射、反射和色散"
+        ],
+        "answer": "D. 折射、反射和色散",
+        "explanation": {
+          "keyPointHint": "白光含不同颜色成分。",
+          "stepByStep": "小水滴使光折射反射并分散成彩色光。",
+          "dailyExample": "用三棱镜也能把白光分成彩色光带。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "光从一种介质斜射入另一种介质时，传播方向通常会____。",
+        "answer": "改变",
+        "acceptedAnswers": [
+          "改变"
+        ],
+        "explanation": {
+          "keyPointHint": "折射是光路改变的现象。",
+          "stepByStep": "不同介质中光速不同。",
+          "dailyExample": "插进水里的筷子看起来像折断。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "白光通过三棱镜可分解成多种颜色，这种现象叫光的____。",
+        "answer": "色散",
+        "acceptedAnswers": [
+          "色散"
+        ],
+        "explanation": {
+          "keyPointHint": "不同色光折射程度不同。",
+          "stepByStep": "分解后的光带称为光谱。",
+          "dailyExample": "光盘表面出现彩色反光也与色散有关。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "光在真空中的传播速度约为每秒30万千米。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "真空光速约为3×10^8米/秒。",
+          "stepByStep": "光速极快。",
+          "dailyExample": "太阳光到达地球约需8分多钟。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "影子能用来说明光沿直线传播。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "不透明物体挡住光形成影子。",
+          "stepByStep": "光路被遮挡处较暗。",
+          "dailyExample": "手影游戏利用的就是这一原理。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "红色的物体只反射红光而吸收其他色光。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "物体颜色与选择性反射、吸收有关。",
+          "stepByStep": "白光照射下呈现某色是反射结果。",
+          "dailyExample": "绿叶反射绿光，所以看起来绿。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "潜水员在水中看岸上物体，物像位置可能偏移，主要因为？",
+        "options": [
+          "A. 物体真的移动了",
+          "B. 水中没有光",
+          "C. 光从空气进入水中发生折射",
+          "D. 光在水面上完全反射而不折射"
+        ],
+        "answer": "C. 光从空气进入水中发生折射",
+        "explanation": {
+          "keyPointHint": "不同介质界面会使光路改变。",
+          "stepByStep": "折射导致视觉位置变化。",
+          "dailyExample": "游泳池水看起来比实际浅也是折射。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=58-73",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
       }
     ],
     "g5-upper-science-u5": [
@@ -302,6 +1046,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "太阳能热水器集热面通常做成深色，主要为了？",
+        "options": [
+          "A. 让水结冰",
+          "B. 吸收更多太阳辐射能",
+          "C. 反射全部太阳光",
+          "D. 产生更多电"
+        ],
+        "answer": "B. 吸收更多太阳辐射能",
+        "explanation": {
+          "keyPointHint": "深色表面吸热能力较强。",
+          "stepByStep": "吸收辐射后加热内部水。",
+          "dailyExample": "夏天深色屋顶比浅色屋顶更热。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "太阳能热水器储水箱放在集热器上方，有利于？",
+        "options": [
+          "A. 利用热水密度小上升形成自然循环",
+          "B. 让热水下沉加快",
+          "C. 完全不需要管道",
+          "D. 产生核能"
+        ],
+        "answer": "A. 利用热水密度小上升形成自然循环",
+        "explanation": {
+          "keyPointHint": "冷热水密度差可驱动循环。",
+          "stepByStep": "热水上升进入水箱，冷水下沉补充。",
+          "dailyExample": "暖气片也常利用热空气上升原理。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阴雨天太阳能热水器效果下降，主要因为？",
+        "options": [
+          "A. 太阳停止发光",
+          "B. 集热器自动关闭",
+          "C. 水温升高使吸热停止",
+          "D. 到达集热面的太阳辐射减少"
+        ],
+        "answer": "D. 到达集热面的太阳辐射减少",
+        "explanation": {
+          "keyPointHint": "太阳能利用受天气影响。",
+          "stepByStep": "云层削弱和散射辐射。",
+          "dailyExample": "太阳能路灯在连续阴雨时可能电量不足。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "太阳能热水器把太阳辐射能转化为水的____能。",
+        "answer": "内",
+        "acceptedAnswers": [
+          "内"
+        ],
+        "explanation": {
+          "keyPointHint": "能量形式发生转化。",
+          "stepByStep": "水吸热后温度升高。",
+          "dailyExample": "晒太阳后背变暖也是辐射能转内能。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "为了提高保温效果，水箱外部常包____材料。",
+        "answer": "保温",
+        "acceptedAnswers": [
+          "保温"
+        ],
+        "explanation": {
+          "keyPointHint": "保温材料减少散热。",
+          "stepByStep": "多层结构可阻碍传导和对流。",
+          "dailyExample": "保温杯和冰箱都使用隔热材料。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "太阳能热水器不需要燃料，因此任何天气都能稳定加热。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "太阳能仍受昼夜和天气影响。",
+          "stepByStep": "需考虑辅助加热和储能。",
+          "dailyExample": "连续阴天时热水供应可能不足。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "集热器受光面积越大，通常获得的太阳能越多。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "面积影响接收辐射总量。",
+          "stepByStep": "在光照相同条件下面积越大接收越多。",
+          "dailyExample": "同样阳光下展开的太阳能板比折叠时发电多。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "太阳能热水器不需要定期清理集热面灰尘。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "灰尘会削弱透光和吸热。",
+          "stepByStep": "清洁表面可保持效率。",
+          "dailyExample": "太阳能电池板积灰也会影响发电。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
+      },
+      {
+        "id": "original-batch-science-g5-upper-science-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较两种保温层材料，最合理的是？",
+        "options": [
+          "A. 一种加盖一种不加盖",
+          "B. 只摸材料厚度",
+          "C. 在相同水量、初温和环境下测量降温速度",
+          "D. 只比较颜色"
+        ],
+        "answer": "C. 在相同水量、初温和环境下测量降温速度",
+        "explanation": {
+          "keyPointHint": "保温比较需统一条件。",
+          "stepByStep": "降温速度可反映保温性能。",
+          "dailyExample": "比较保温杯也应在相同室温下装等量热水。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书科学五年级上册.pdf#page=74-89",
+        "freePepBookId": "1244001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001501261/"
       }
     ],
     "g5-lower-science-u1": [
@@ -362,6 +1292,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "昼夜交替的主要原因是？",
+        "options": [
+          "A. 太阳自转",
+          "B. 地球自转",
+          "C. 地球公转",
+          "D. 月球公转"
+        ],
+        "answer": "B. 地球自转",
+        "explanation": {
+          "keyPointHint": "地球自转造成昼夜交替。",
+          "stepByStep": "各地轮流面向太阳。",
+          "dailyExample": "地球仪转动时，城市会进出光照区。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地球上不同地方日出先后不同，主要因为？",
+        "options": [
+          "A. 地球是球体且不断自转",
+          "B. 所有地方同时朝向太阳",
+          "C. 太阳每天绕地球一圈",
+          "D. 月球遮住了所有阳光"
+        ],
+        "answer": "A. 地球是球体且不断自转",
+        "explanation": {
+          "keyPointHint": "球面与自转使太阳照射先后不同。",
+          "stepByStep": "东边通常先迎来日出。",
+          "dailyExample": "北京比乌鲁木齐更早看到日出。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "四季形成的主要原因是？",
+        "options": [
+          "A. 地球每天自转",
+          "B. 月球形状变化",
+          "C. 太阳每天大小变化",
+          "D. 地球公转且地轴倾斜"
+        ],
+        "answer": "D. 地球公转且地轴倾斜",
+        "explanation": {
+          "keyPointHint": "地轴倾斜使季节太阳高度和昼长变化。",
+          "stepByStep": "公转中不同半球倾向太阳。",
+          "dailyExample": "南北半球季节相反。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地球绕太阳公转一周大约需要____年。",
+        "answer": "1",
+        "acceptedAnswers": [
+          "1"
+        ],
+        "explanation": {
+          "keyPointHint": "公转周期定义一年。",
+          "stepByStep": "同时地球自转形成昼夜。",
+          "dailyExample": "地球公转轨道是椭圆。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地球自转的方向是自西向东，因此太阳看起来东升西____。",
+        "answer": "落",
+        "acceptedAnswers": [
+          "落"
+        ],
+        "explanation": {
+          "keyPointHint": "视运动方向与地球自转相反。",
+          "stepByStep": "太阳相对地平线位置变化。",
+          "dailyExample": "影子早晨朝西、傍晚朝东。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "四季变化是由于地球离太阳远近发生显著季节变化造成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "季节主要与地轴倾斜和公转有关。",
+          "stepByStep": "近日点、远日点不是季节主因。",
+          "dailyExample": "北半球冬季时地球反而接近近日点。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "南极和北极地区会出现极昼、极夜现象。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "地轴倾斜和公转使极区长期背向太阳。",
+          "stepByStep": "极昼极夜与纬度和季节有关。",
+          "dailyExample": "极夜时太阳能设备难以工作。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "地球自转一周大约是一天，公转一周大约是一年。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "自转和公转周期不同。",
+          "stepByStep": "两个运动共同影响许多自然现象。",
+          "dailyExample": "钟表的一天与日历的一年对应不同运动。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用地球仪和台灯演示四季，正确做法是？",
+        "options": [
+          "A. 关闭台灯观察温度",
+          "B. 把月球放在地球仪上",
+          "C. 保持地轴倾斜，让地球仪绕台灯公转",
+          "D. 把地轴竖直并只自转"
+        ],
+        "answer": "C. 保持地轴倾斜，让地球仪绕台灯公转",
+        "explanation": {
+          "keyPointHint": "演示需突出地轴倾斜和公转。",
+          "stepByStep": "观察不同位置受光情况。",
+          "dailyExample": "模型实验要保留关键条件，省略无关细节。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=2-21",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
       }
     ],
     "g5-lower-science-u2": [
@@ -422,6 +1538,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小电动机转动时，主要把电能转化为？",
+        "options": [
+          "A. 核能",
+          "B. 机械能",
+          "C. 光能",
+          "D. 化学能"
+        ],
+        "answer": "B. 机械能",
+        "explanation": {
+          "keyPointHint": "电动机是用电器。",
+          "stepByStep": "电流在磁场中产生转动。",
+          "dailyExample": "电风扇就是把电能转为风的机械能。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "手摇发电装置摇动时，主要把机械能转化为？",
+        "options": [
+          "A. 电能",
+          "B. 声能",
+          "C. 光能",
+          "D. 核能"
+        ],
+        "answer": "A. 电能",
+        "explanation": {
+          "keyPointHint": "电磁感应可发电。",
+          "stepByStep": "线圈在磁场中转动产生电流。",
+          "dailyExample": "自行车发电灯靠车轮带动发电机。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "给手机电池充电，能量转化主要是？",
+        "options": [
+          "A. 化学能直接变成核能",
+          "B. 光能变成声音",
+          "C. 机械能变成光能",
+          "D. 电能转化为化学能储存"
+        ],
+        "answer": "D. 电能转化为化学能储存",
+        "explanation": {
+          "keyPointHint": "电池储能涉及化学变化。",
+          "stepByStep": "充电把电能储存在化学体系中。",
+          "dailyExample": "充电宝也是储存电能供设备使用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "电灯发光时，主要把电能转化为____能和光能。",
+        "answer": "内",
+        "acceptedAnswers": [
+          "内"
+        ],
+        "explanation": {
+          "keyPointHint": "电流通过灯丝会发热发光。",
+          "stepByStep": "不同灯具能量分配不同。",
+          "dailyExample": "白炽灯泡摸起来很烫。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "燃料燃烧时，储存在燃料中的____能转化为内能和光能。",
+        "answer": "化学",
+        "acceptedAnswers": [
+          "化学"
+        ],
+        "explanation": {
+          "keyPointHint": "燃烧是化学能释放的过程。",
+          "stepByStep": "燃料与氧反应并放热。",
+          "dailyExample": "天然气灶把化学能用于加热食物。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "能量可以从一种形式转化为另一种形式。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "能量转化普遍存在。",
+          "stepByStep": "转化前后总量守恒。",
+          "dailyExample": "太阳能电池把光能转为电能。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "电动机工作时只会产生机械能，不会发热。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "实际电动机也会因电阻等发热。",
+          "stepByStep": "能量通常分配为多种形式。",
+          "dailyExample": "电脑和风扇用久了外壳会温热。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "发电厂可以把其他形式能量转化为电能。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "发电是能量转化过程。",
+          "stepByStep": "风能、水能、太阳能均可用于发电。",
+          "dailyExample": "水电站利用水流机械能驱动轮机。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "设计手摇发电灯时，摇动越快灯越亮，主要因为？",
+        "options": [
+          "A. 灯泡电阻消失",
+          "B. 磁场完全消失",
+          "C. 线圈切割磁感线更快，产生电流更大",
+          "D. 线圈变成燃料"
+        ],
+        "answer": "C. 线圈切割磁感线更快，产生电流更大",
+        "explanation": {
+          "keyPointHint": "感应电流与运动速度等因素有关。",
+          "stepByStep": "运动越快，磁通变化率通常越大。",
+          "dailyExample": "骑行发电灯骑得越快越容易保持明亮。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=22-37",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
       }
     ],
     "g5-lower-science-u3": [
@@ -482,6 +1784,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "听到哨声后迅速转身，主要涉及？",
+        "options": [
+          "A. 地球公转",
+          "B. 神经系统和运动系统配合",
+          "C. 植物光合作用",
+          "D. 声音变成食物"
+        ],
+        "answer": "B. 神经系统和运动系统配合",
+        "explanation": {
+          "keyPointHint": "人体各系统协调完成反应。",
+          "stepByStep": "感受器接收刺激，神经传递信息，肌肉执行动作。",
+          "dailyExample": "接球时眼睛、脑和手要协同。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "脑被称为“指挥中心”，主要因为它能？",
+        "options": [
+          "A. 接收、处理信息并调节活动",
+          "B. 直接消化全部食物",
+          "C. 产生血液中的氧气",
+          "D. 让骨骼停止生长"
+        ],
+        "answer": "A. 接收、处理信息并调节活动",
+        "explanation": {
+          "keyPointHint": "脑是神经系统重要部分。",
+          "stepByStep": "脑协调感觉、运动和思维。",
+          "dailyExample": "骑自行车时脑要持续处理平衡和路况。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "为了保护视力，最合理的做法是？",
+        "options": [
+          "A. 在黑暗中长时间看手机",
+          "B. 把书贴到眼睛前",
+          "C. 在摇晃车上看书",
+          "D. 保持适当距离并在用眼后远眺休息"
+        ],
+        "answer": "D. 保持适当距离并在用眼后远眺休息",
+        "explanation": {
+          "keyPointHint": "良好用眼习惯可减轻视疲劳。",
+          "stepByStep": "合理光照和休息有助于保护眼睛。",
+          "dailyExample": "学习20多分钟后看看窗外绿色景物。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "人体接收外界刺激并传递信息的结构基础是____系统。",
+        "answer": "神经",
+        "acceptedAnswers": [
+          "神经"
+        ],
+        "explanation": {
+          "keyPointHint": "神经系统负责信息传递和调节。",
+          "stepByStep": "脑、脊髓和神经共同参与。",
+          "dailyExample": "手碰到烫水会迅速缩回。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "合理作息、均衡饮食和适量运动有利于____健康。",
+        "answer": "身体",
+        "acceptedAnswers": [
+          "身体"
+        ],
+        "explanation": {
+          "keyPointHint": "健康生活方式可增强体质。",
+          "stepByStep": "多种习惯共同作用。",
+          "dailyExample": "每天户外活动有助于身心状态。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "反射活动中，脊髓也能参与一些快速反应。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "脊髓具有反射功能。",
+          "stepByStep": "缩手反射可在脑参与前快速完成。",
+          "dailyExample": "手指碰到尖锐物会立即缩回。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "长时间盯着屏幕不会影响眼睛健康。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "持续近距离用眼可能导致视疲劳。",
+          "stepByStep": "应定时休息并保持适当距离。",
+          "dailyExample": "眼睛干涩、酸胀是在提醒需要休息。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "睡眠充足有助于记忆和身体恢复。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "睡眠是健康生活的重要部分。",
+          "stepByStep": "规律作息可提高学习效率。",
+          "dailyExample": "熬夜后第二天注意力常下降。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较听到哨声后的反应快慢，最规范的是？",
+        "options": [
+          "A. 只测一次就排名",
+          "B. 改变每个人距离",
+          "C. 在相同距离和条件下多次测试并取平均",
+          "D. 有人闭眼有人睁眼随意测"
+        ],
+        "answer": "C. 在相同距离和条件下多次测试并取平均",
+        "explanation": {
+          "keyPointHint": "反应测试需控制条件并重复。",
+          "stepByStep": "平均数据可减少偶然误差。",
+          "dailyExample": "比较跑步成绩也要在相同距离下进行。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
       }
     ],
     "g5-lower-science-u4": [
@@ -542,6 +2030,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "用撬棒撬石头，支点在靠近石头处，说明？",
+        "options": [
+          "A. 石头没有重力",
+          "B. 动力臂和阻力臂决定是否省力",
+          "C. 支点颜色影响省力",
+          "D. 撬棒越短一定越省力"
+        ],
+        "answer": "B. 动力臂和阻力臂决定是否省力",
+        "explanation": {
+          "keyPointHint": "杠杆省力与两臂长度有关。",
+          "stepByStep": "动力臂大于阻力臂时可省力。",
+          "dailyExample": "开瓶器也是杠杆的应用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "定滑轮的主要作用是？",
+        "options": [
+          "A. 改变用力方向",
+          "B. 一定省一半力",
+          "C. 让物体不受重力",
+          "D. 消除摩擦造成的能量损耗"
+        ],
+        "answer": "A. 改变用力方向",
+        "explanation": {
+          "keyPointHint": "定滑轮轴固定。",
+          "stepByStep": "可向下拉绳使物体上升。",
+          "dailyExample": "升旗时向下拉绳，旗向上运动。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "动滑轮的主要优点是？",
+        "options": [
+          "A. 一定不省力",
+          "B. 让物体变轻",
+          "C. 完全消除重力",
+          "D. 能省力，但通常不改变用力方向"
+        ],
+        "answer": "D. 能省力，但通常不改变用力方向",
+        "explanation": {
+          "keyPointHint": "动滑轮随物体移动。",
+          "stepByStep": "两段绳承担负载时可省力。",
+          "dailyExample": "用动滑轮提升重物更轻松。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "杠杆上起支撑作用的固定点叫做____。",
+        "answer": "支点",
+        "acceptedAnswers": [
+          "支点"
+        ],
+        "explanation": {
+          "keyPointHint": "支点是杠杆转动中心。",
+          "stepByStep": "改变支点位置会影响力臂。",
+          "dailyExample": "跷跷板中间横杆就是支点。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "滑轮实质上是杠杆的变形，定滑轮可看成等臂____。",
+        "answer": "杠杆",
+        "acceptedAnswers": [
+          "杠杆"
+        ],
+        "explanation": {
+          "keyPointHint": "简单机械之间有联系。",
+          "stepByStep": "定滑轮不省力但可改变方向。",
+          "dailyExample": "天平等也利用了杠杆原理。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "使用任何机械都不能省功。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "机械可省力或改变方向，但不能省功。",
+          "stepByStep": "实际机械还会因摩擦耗能。",
+          "dailyExample": "斜面省力但通常要走更远距离。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "动滑轮和定滑轮的作用完全相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "动滑轮主要省力，定滑轮主要改变方向。",
+          "stepByStep": "两者轴的运动状态不同。",
+          "dailyExample": "旗杆用定滑轮，吊装重物常用动滑轮。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "斜面越长越平缓，通常越省力。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "斜面可看作变形的杠杆。",
+          "stepByStep": "相同高度下，斜面越长所需力越小。",
+          "dailyExample": "盘山公路修得蜿蜒可省力爬坡。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用杠杆撬重物，若想更省力，可以？",
+        "options": [
+          "A. 缩短动力臂",
+          "B. 增加重物质量",
+          "C. 增加动力臂或减小阻力臂",
+          "D. 把支点移到重物正上方"
+        ],
+        "answer": "C. 增加动力臂或减小阻力臂",
+        "explanation": {
+          "keyPointHint": "省力程度取决于力臂比例。",
+          "stepByStep": "动力臂越大，所需动力越小。",
+          "dailyExample": "用长柄扳手更容易拧动螺母。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
       }
     ],
     "g5-lower-science-u5": [
@@ -602,6 +2276,192 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "设计省力装置前，最先明确？",
+        "options": [
+          "A. 音乐音量",
+          "B. 要提升的负载和允许空间",
+          "C. 装置颜色",
+          "D. 参加人数"
+        ],
+        "answer": "B. 要提升的负载和允许空间",
+        "explanation": {
+          "keyPointHint": "设计从实际需求出发。",
+          "stepByStep": "负载和空间决定机械形式。",
+          "dailyExample": "买千斤顶前要确认车辆重量和底盘高度。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "比较不同斜面提升同一重物，最合理的是？",
+        "options": [
+          "A. 保持高度相同，改变斜面长度并测拉力",
+          "B. 同时改变重物和长度",
+          "C. 只测装置外观",
+          "D. 用手随便提一次"
+        ],
+        "answer": "A. 保持高度相同，改变斜面长度并测拉力",
+        "explanation": {
+          "keyPointHint": "斜面实验要控制高度和负载。",
+          "stepByStep": "只改变长度才能比较省力程度。",
+          "dailyExample": "搬货时用不同坡度的跳板，可感受省力差异。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "装置测试中，发现绳子磨损，应该？",
+        "options": [
+          "A. 继续使用到断裂",
+          "B. 把绳子涂色遮盖",
+          "C. 增加负载测试",
+          "D. 暂停使用并更换合适绳子"
+        ],
+        "answer": "D. 暂停使用并更换合适绳子",
+        "explanation": {
+          "keyPointHint": "安全是装置改进的前提。",
+          "stepByStep": "磨损会降低承载可靠性。",
+          "dailyExample": "登山绳有损伤必须停止使用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "制作省力装置时，滑轮和斜面都属于简单____。",
+        "answer": "机械",
+        "acceptedAnswers": [
+          "机械"
+        ],
+        "explanation": {
+          "keyPointHint": "简单机械可实现省力或改变方向。",
+          "stepByStep": "可组合成复杂机械。",
+          "dailyExample": "起重机常组合多种滑轮。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "测试装置时，用弹簧测力计测量拉力，读数前应检查____是否回零。",
+        "answer": "指针",
+        "acceptedAnswers": [
+          "指针"
+        ],
+        "explanation": {
+          "keyPointHint": "测量前调零可减少系统误差。",
+          "stepByStep": "还需确认量程合适。",
+          "dailyExample": "电子秤使用前也常需要归零。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q006",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "装置越复杂，就一定越省力。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "省力取决于结构和力臂等，与复杂程度无必然关系。",
+          "stepByStep": "多余结构还可能增加摩擦。",
+          "dailyExample": "简单斜面有时比复杂机械更实用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "改进装置后，应重新进行安全测试和性能测试。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "改进可能带来新问题。",
+          "stepByStep": "结构变化后原测试结论未必适用。",
+          "dailyExample": "汽车改装后也要重新检查制动。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "斜面虽然省力，但提升相同高度通常需要移动更长距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "省力与费距离相联系。",
+          "stepByStep": "功的原理决定不能既省力又省距离。",
+          "dailyExample": "盘山公路比直上陡坡更长，但更省力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
+      },
+      {
+        "id": "original-batch-science-g5-lower-science-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "为搬书设计斜面，最应优先保证？",
+        "options": [
+          "A. 斜面最薄最光滑",
+          "B. 没有任何固定措施",
+          "C. 斜面稳固、防滑并有足够承载能力",
+          "D. 斜面最花哨"
+        ],
+        "answer": "C. 斜面稳固、防滑并有足够承载能力",
+        "explanation": {
+          "keyPointHint": "安全稳固是机械使用前提。",
+          "stepByStep": "防滑和支撑可减少滑落风险。",
+          "dailyExample": "货车装卸坡板必须稳固并固定。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 科学 五年级下册.pdf#page=74-89",
+        "freePepBookId": "1244001502201",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001502201/"
       }
     ]
   }

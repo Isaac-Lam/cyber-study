@@ -140,7 +140,7 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
   const flaggedSet = useMemo(() => new Set(flaggedIds), [flaggedIds]);
 
   const title =
-    quiz.config.mode === 'mistake-retry'
+    quiz.config.isDailyChallenge ? '今日微挑战' : quiz.config.mode === 'mistake-retry'
       ? '错题专项订正卷'
       : `${SUBJECT_EDITIONS[quiz.config.subject].name}同步练习卷`;
 

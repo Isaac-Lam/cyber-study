@@ -1,5 +1,6 @@
-import React from 'react';
-import { Lock } from 'lucide-react';
+import React, { useMemo } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Lock } from 'lucide-react';
 import { getGradeLabel } from '../data/curriculumData';
 import { TOTAL_BUILTIN_QUESTIONS } from '../data/questionBank';
 import {
@@ -7,6 +8,8 @@ import {
   getDisplayTodayAnsweredCount,
 } from '../utils/studyStats';
 import type { UserAccount } from '../types/study';
+import { buildStampLedger } from '../utils/stampLedger';
+import { HankoStamp } from './HankoStamp';
 
 export interface WelcomeGoalBannerProps {
   readonly account: UserAccount;
@@ -22,6 +25,15 @@ export const WelcomeGoalBanner: React.FC<WelcomeGoalBannerProps> = ({
   const streakDays = getDisplayStreakDays(account);
   const percent = Math.min(100, Math.round((done / Math.max(1, goal)) * 100));
   const latestScore = account.records[0]?.score;
+
+  const weeklyLedger = useMemo(
+    () =>
+      buildStampLedger(account.records, {
+        days: 7,
+        dailyGoal: goal,
+      }),
+    [account.records, goal]
+  );
 
   return (
     <section className="border-b border-rule-divider dark:border-dark-rule-divider pb-5 pt-1">
@@ -71,7 +83,7 @@ export const WelcomeGoalBanner: React.FC<WelcomeGoalBannerProps> = ({
             </div>
             <div className="h-2 w-full border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface">
               <div
-                className="h-full bg-primary transition-all duration-300"
+                className="h-full bg-primary transition-[width] duration-300"
                 style={{ width: `${percent}%` }}
               />
             </div>
@@ -88,6 +100,54 @@ export const WelcomeGoalBanner: React.FC<WelcomeGoalBannerProps> = ({
             </div>
           )}
         </div>
+      </div>
+
+      {/* Compact 7-Day Mini Hanko Stamp Strip */}
+      <div className="mt-4 flex flex-col gap-2.5 border-t border-rule-divider/75 dark:border-dark-rule-divider/75 pt-3.5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <span className="text-xs font-semibold text-on-surface-variant dark:text-dark-on-surface-variant">
+            近 7 天集章
+          </span>
+          <div
+            role="list"
+            aria-label="近 7 天迷你印章槽"
+            className="flex items-center gap-1.5 sm:gap-2"
+          >
+            {weeklyLedger.cells.map((cell) => (
+              <div
+                key={cell.dateKey}
+                role="listitem"
+                title={cell.ariaLabel}
+                aria-label={cell.ariaLabel}
+                className="flex flex-col items-center gap-1"
+              >
+                <HankoStamp
+                  stamp={cell.stamp}
+                  tiltDeg={cell.tiltDeg}
+                  size="sm"
+                  animateDrop={cell.isToday && cell.stamp !== 'empty'}
+                />
+                <span
+                  className={`font-mono text-[10px] leading-none tabular-nums ${
+                    cell.isToday
+                      ? 'font-bold text-primary dark:text-dark-success'
+                      : 'text-on-surface-variant dark:text-dark-on-surface-variant'
+                  }`}
+                >
+                  {cell.isToday ? '今日' : cell.weekdayLabel.replace('周', '')}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <Link
+          to="/records#stamp-ledger"
+          className="inline-flex items-center gap-1 self-start sm:self-center text-xs font-semibold text-primary dark:text-dark-success hover:underline"
+        >
+          <span>查看 28 天集章册 ({weeklyLedger.stampedDays}/7)</span>
+          <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.5} />
+        </Link>
       </div>
     </section>
   );

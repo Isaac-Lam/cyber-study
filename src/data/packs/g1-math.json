@@ -158,6 +158,115 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看数线，从绿色圆点出发，向右跳到红色圆点。如果从红点再向右跳同样远，会落在哪个数上？",
+        "answer": "B. 8",
+        "explanation": {
+          "keyPointHint": "先读出两个点之间隔着几格。",
+          "stepByStep": "绿点在2，红点在5，这一跳是3格。从5再向右跳3格，落在8。",
+          "dailyExample": "跳格子时，可以从上一次落脚的地方继续数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 6",
+          "B. 8",
+          "C. 9",
+          "D. 7"
+        ],
+        "svgPreset": "math-numberline-0-10",
+        "imageCaption": "数线上两个彩色圆点"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "教室图书角原有 4 本绘本，老师又放入 3 本，现在有多少本，填“____”。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
+          "stepByStep": "4 + 3 = 7（本），也可以从 4 接着数 3 个数。",
+          "dailyExample": "整理玩具时先按颜色分类，清点数量就是在练习数感。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "7"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "科学角放着 6 片落叶，取走 2 片后，还剩多少片？",
+        "answer": "C. 4",
+        "explanation": {
+          "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
+          "stepByStep": "6 - 2 = 4（片），取走用减法。",
+          "dailyExample": "整理玩具时先按颜色分类，清点数量就是在练习数感。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 5",
+          "B. 8",
+          "C. 4",
+          "D. 3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u1-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小安把 8 颗彩珠串成两条手链，一条用了 3 颗，另一条用了多少颗？",
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
+          "stepByStep": "从总数 8 中去掉 3：8 - 3 = 5（颗）。",
+          "dailyExample": "整理玩具时先按颜色分类，清点数量就是在练习数感。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 11",
+          "B. 5",
+          "C. 4",
+          "D. 6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u1-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "做早操时，第一排 5 人，第二排 4 人，共多少人？",
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "先数清楚每一类物体，再用数词或算式表示数量。",
+          "stepByStep": "5 + 4 = 9（人）。",
+          "dailyExample": "整理玩具时先按颜色分类，清点数量就是在练习数感。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 9",
+          "B. 8",
+          "C. 10",
+          "D. 1"
+        ]
       }
     ],
     "g1-upper-math-u2": [
@@ -335,6 +444,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "盘子里有 2 颗草莓和 1 颗蓝莓，合起来共有几颗水果？",
+        "answer": "D. 3",
+        "explanation": {
+          "keyPointHint": "5 以内加减要联系分与合，理解“合起来”与“去掉”。",
+          "stepByStep": "2 + 1 = 3（颗）。",
+          "dailyExample": "分水果时，知道总数和其中一份，就能用减法求另一份。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 2",
+          "B. 4",
+          "C. 5",
+          "D. 3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "树上有 4 只小鸟，飞走 1 只后，树上还剩几只，填“____”。",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "5 以内加减要联系分与合，理解“合起来”与“去掉”。",
+          "stepByStep": "4 - 1 = 3（只）。",
+          "dailyExample": "分水果时，知道总数和其中一份，就能用减法求另一份。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小鹿有 5 根胡萝卜，送给同学 2 根，自己还剩几根？",
+        "answer": "B. 3",
+        "explanation": {
+          "keyPointHint": "5 以内加减要联系分与合，理解“合起来”与“去掉”。",
+          "stepByStep": "5 - 2 = 3（根）。",
+          "dailyExample": "分水果时，知道总数和其中一份，就能用减法求另一份。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 7",
+          "B. 3",
+          "C. 2",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：从 5 个积木中拿走 5 个，可以用 5 - 5 = 0 表示。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "5 以内加减要联系分与合，理解“合起来”与“去掉”。",
+          "stepByStep": "5 - 5 = 0，表示一个也没有剩下。",
+          "dailyExample": "分水果时，知道总数和其中一份，就能用减法求另一份。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=12-33",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-upper-math-u3": [
@@ -620,6 +812,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "先来了 3 名同学，又来 2 名，最后又来 4 名，现在共有多少名？",
+        "answer": "C. 9",
+        "explanation": {
+          "keyPointHint": "10 以内连加、连减要按从左到右的顺序计算。",
+          "stepByStep": "3 + 2 + 4 = 9（名）。",
+          "dailyExample": "排队做游戏时，先来几人、再来几人，可以用连加求总人数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 10",
+          "B. 7",
+          "C. 9",
+          "D. 8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "草地上有 9 只鸭子，游走 3 只后又游走 2 只，还剩几只，填“____”。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "10 以内连加、连减要按从左到右的顺序计算。",
+          "stepByStep": "9 - 3 - 2 = 4（只）。",
+          "dailyExample": "排队做游戏时，先来几人、再来几人，可以用连加求总人数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "鸟窝里原有 8 颗蛋，打破 2 颗，又孵出 3 只小鸟，现在按“剩下的蛋和小鸟”合算共有几个？",
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "10 以内连加、连减要按从左到右的顺序计算。",
+          "stepByStep": "8 - 2 + 3 = 9（个）。",
+          "dailyExample": "排队做游戏时，先来几人、再来几人，可以用连加求总人数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 9",
+          "B. 7",
+          "C. 10",
+          "D. 13"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：计算 7 - 3 + 2 时，应先算 7 - 3，再算加 2。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "10 以内连加、连减要按从左到右的顺序计算。",
+          "stepByStep": "加减混合运算按从左到右的顺序进行。",
+          "dailyExample": "排队做游戏时，先来几人、再来几人，可以用连加求总人数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=34-61",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-upper-math-u4": [
@@ -800,6 +1075,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=62-69",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "积木盒里有 3 个正方体和 2 个长方体，一共有多少块积木？",
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "辨认立体图形时，可以看面的形状，再试着滚一滚、堆一堆。",
+          "stepByStep": "3 + 2 = 5（块）。",
+          "dailyExample": "整理积木桶时，按形状分格收纳能帮助辨认长方体、正方体、圆柱和球。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=62-69",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 2",
+          "B. 5",
+          "C. 4",
+          "D. 6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "桌上共有 7 个立体图形，其中圆柱有 4 个，其余都是球，球有多少个，填“____”。",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "辨认立体图形时，可以看面的形状，再试着滚一滚、堆一堆。",
+          "stepByStep": "7 - 4 = 3（个）。",
+          "dailyExample": "整理积木桶时，按形状分格收纳能帮助辨认长方体、正方体、圆柱和球。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=62-69",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小仓把 2 个圆柱和 3 个球装进袋子，袋中共有多少个立体图形？",
+        "answer": "D. 5",
+        "explanation": {
+          "keyPointHint": "辨认立体图形时，可以看面的形状，再试着滚一滚、堆一堆。",
+          "stepByStep": "2 + 3 = 5（个）。",
+          "dailyExample": "整理积木桶时，按形状分格收纳能帮助辨认长方体、正方体、圆柱和球。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=62-69",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 4",
+          "B. 6",
+          "C. 3",
+          "D. 5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：圆柱的上下两个底面都是圆，这个说法正确。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "辨认立体图形时，可以看面的形状，再试着滚一滚、堆一堆。",
+          "stepByStep": "圆柱有两个相等的圆形底面和一个曲面。",
+          "dailyExample": "整理积木桶时，按形状分格收纳能帮助辨认长方体、正方体、圆柱和球。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=62-69",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-upper-math-u5": [
@@ -956,6 +1314,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=70-85",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一盒彩笔有 10 支，旁边还有 4 支，一共有多少支？",
+        "answer": "A. 14",
+        "explanation": {
+          "keyPointHint": "十几由一个十和几个一组成，数位顺序是个位、十位。",
+          "stepByStep": "10 + 4 = 14（支），14 里面有 1 个十和 4 个一。",
+          "dailyExample": "装鸡蛋时，一盒 10 枚，再加几枚，就是十几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=70-85",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 14",
+          "B. 13",
+          "C. 15",
+          "D. 104"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "15 张邮票送给同学 3 张后，还剩多少张，填“____”。",
+        "answer": "12",
+        "explanation": {
+          "keyPointHint": "十几由一个十和几个一组成，数位顺序是个位、十位。",
+          "stepByStep": "15 - 3 = 12（张）。",
+          "dailyExample": "装鸡蛋时，一盒 10 枚，再加几枚，就是十几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=70-85",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "17 个灯笼挂上 2 个后共有多少个？",
+        "answer": "C. 19",
+        "explanation": {
+          "keyPointHint": "十几由一个十和几个一组成，数位顺序是个位、十位。",
+          "stepByStep": "17 + 2 = 19（个）。",
+          "dailyExample": "装鸡蛋时，一盒 10 枚，再加几枚，就是十几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=70-85",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 20",
+          "B. 15",
+          "C. 19",
+          "D. 18"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：16 这个数中的“6”在个位，表示 6 个一。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "十几由一个十和几个一组成，数位顺序是个位、十位。",
+          "stepByStep": "16 由 1 个十和 6 个一组成。",
+          "dailyExample": "装鸡蛋时，一盒 10 枚，再加几枚，就是十几枚。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=70-85",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-upper-math-u6": [
@@ -1112,6 +1553,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=86-103",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小鹿摘了 8 个苹果，又摘了 5 个，一共摘了多少个？",
+        "answer": "D. 13",
+        "explanation": {
+          "keyPointHint": "进位加法可以用凑十法，先把一个加数凑成 10。",
+          "stepByStep": "把 5 分成 2 和 3：8 + 2 = 10，10 + 3 = 13（个）。",
+          "dailyExample": "买早餐凑满 10 元时，先看还差几元，就是凑十法的思路。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=86-103",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 12",
+          "B. 14",
+          "C. 15",
+          "D. 13"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "合唱队有 9 名女生和 6 名男生，一共有多少名队员，填“____”。",
+        "answer": "15",
+        "explanation": {
+          "keyPointHint": "进位加法可以用凑十法，先把一个加数凑成 10。",
+          "stepByStep": "9 + 1 = 10，6 分成 1 和 5，所以 9 + 6 = 15（名）。",
+          "dailyExample": "买早餐凑满 10 元时，先看还差几元，就是凑十法的思路。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=86-103",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "15"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "7 位客人入座，又来了 8 位，餐桌共接待多少位？",
+        "answer": "B. 15",
+        "explanation": {
+          "keyPointHint": "进位加法可以用凑十法，先把一个加数凑成 10。",
+          "stepByStep": "把 8 分成 3 和 5：7 + 3 = 10，10 + 5 = 15（位）。",
+          "dailyExample": "买早餐凑满 10 元时，先看还差几元，就是凑十法的思路。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=86-103",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 13",
+          "B. 15",
+          "C. 14",
+          "D. 16"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：计算 8 + 5 时，把 5 分成 2 和 3，可以先算 8 + 2 = 10。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "进位加法可以用凑十法，先把一个加数凑成 10。",
+          "stepByStep": "这是凑十法，最后还要加上剩下的 3。",
+          "dailyExample": "买早餐凑满 10 元时，先看还差几元，就是凑十法的思路。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=86-103",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-upper-math-u7": [
@@ -1422,6 +1946,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=104-114",
         "freePepBookId": "1221001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/"
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "周一读了 6 页，周二读了 8 页，两天一共读了多少页？",
+        "answer": "C. 14",
+        "explanation": {
+          "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
+          "stepByStep": "6 + 8 = 14（页）。",
+          "dailyExample": "记录一周阅读的绘本数量，可以用加减法比较哪天读得多。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=104-114",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 13",
+          "B. 16",
+          "C. 14",
+          "D. 12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u7-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "小英有 16 张贴纸，送给弟弟 7 张，自己还剩多少张，填“____”。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
+          "stepByStep": "16 - 7 = 9（张）。",
+          "dailyExample": "记录一周阅读的绘本数量，可以用加减法比较哪天读得多。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=104-114",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "acceptedAnswers": [
+          "9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u7-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "先摆出 9 根小棒，拿走 5 根，又摆上 4 根，现在有多少根？",
+        "answer": "A. 8",
+        "explanation": {
+          "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
+          "stepByStep": "9 - 5 + 4 = 8（根）。",
+          "dailyExample": "记录一周阅读的绘本数量，可以用加减法比较哪天读得多。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=104-114",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 8",
+          "B. 7",
+          "C. 9",
+          "D. 10"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u7-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "停车场有 12 辆车，开走 5 辆又开来 6 辆，现在有多少辆？",
+        "answer": "D. 13",
+        "explanation": {
+          "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
+          "stepByStep": "12 - 5 + 6 = 13（辆）。",
+          "dailyExample": "记录一周阅读的绘本数量，可以用加减法比较哪天读得多。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=104-114",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 11",
+          "B. 14",
+          "C. 17",
+          "D. 13"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-upper-math-u7-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "文具盒里原有 10 支铅笔，用了 3 支又放入 5 支，现在有多少支？",
+        "answer": "C. 12",
+        "explanation": {
+          "keyPointHint": "复习时先判断用加法还是减法，再选择合适的方法计算。",
+          "stepByStep": "10 - 3 + 5 = 12（支）。",
+          "dailyExample": "记录一周阅读的绘本数量，可以用加减法比较哪天读得多。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书数学一年级上册.pdf#page=104-114",
+        "freePepBookId": "1221001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001101241/",
+        "options": [
+          "A. 13",
+          "B. 18",
+          "C. 12",
+          "D. 11"
+        ]
       }
     ],
     "g1-lower-math-u1": [
@@ -1578,6 +2209,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=2-9",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "手工课做了 4 个圆和 3 个三角形，一共做了多少个图形？",
+        "answer": "B. 7",
+        "explanation": {
+          "keyPointHint": "按边数和角的特征区分长方形、正方形、三角形和圆。",
+          "stepByStep": "4 + 3 = 7（个）。",
+          "dailyExample": "拼图时先观察每块拼图的边，再找合适的位置。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=2-9",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 5",
+          "B. 7",
+          "C. 6",
+          "D. 8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "9 张图形卡片中有 5 张是正方形，其余是长方形，长方形有几张，填“____”。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "按边数和角的特征区分长方形、正方形、三角形和圆。",
+          "stepByStep": "9 - 5 = 4（张）。",
+          "dailyExample": "拼图时先观察每块拼图的边，再找合适的位置。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=2-9",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小明沿正方形手帕的边走一圈，经过了 4 条边，每条边都一样长。这句话中的正方形有几条边？",
+        "answer": "D. 4",
+        "explanation": {
+          "keyPointHint": "按边数和角的特征区分长方形、正方形、三角形和圆。",
+          "stepByStep": "正方形有 4 条边。",
+          "dailyExample": "拼图时先观察每块拼图的边，再找合适的位置。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=2-9",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 3",
+          "B. 5",
+          "C. 6",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：圆没有直直的边，而正方形有 4 条边。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "按边数和角的特征区分长方形、正方形、三角形和圆。",
+          "stepByStep": "圆是曲线图形，正方形是四边形。",
+          "dailyExample": "拼图时先观察每块拼图的边，再找合适的位置。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=2-9",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-lower-math-u2": [
@@ -1818,6 +2532,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小明有 13 元，买笔记本花了 5 元，还剩多少元？",
+        "answer": "A. 8",
+        "explanation": {
+          "keyPointHint": "20 以内退位减法可以用破十法，也可以想加法算减法。",
+          "stepByStep": "13 - 5 = 8（元）。",
+          "dailyExample": "取钱买文具后算余额，就是用减法求剩下的钱。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 8",
+          "B. 7",
+          "C. 9",
+          "D. 18"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "书架上有 15 本书，借出 7 本后，还剩多少本，填“____”。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "20 以内退位减法可以用破十法，也可以想加法算减法。",
+          "stepByStep": "15 - 7 = 8（本）。",
+          "dailyExample": "取钱买文具后算余额，就是用减法求剩下的钱。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "树上有 11 个柿子，摘下 6 个，还剩多少个？",
+        "answer": "C. 5",
+        "explanation": {
+          "keyPointHint": "20 以内退位减法可以用破十法，也可以想加法算减法。",
+          "stepByStep": "11 - 6 = 5（个）。",
+          "dailyExample": "取钱买文具后算余额，就是用减法求剩下的钱。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 6",
+          "B. 17",
+          "C. 5",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：因为 7 + 6 = 13，所以 13 - 6 = 7。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "20 以内退位减法可以用破十法，也可以想加法算减法。",
+          "stepByStep": "加减法互为逆运算，可以用想加算减。",
+          "dailyExample": "取钱买文具后算余额，就是用减法求剩下的钱。"
+        },
+        "knowledgeTag": "MA-NUM-CALC20",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=10-27",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-lower-math-u3": [
@@ -1974,6 +2771,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=28-45",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一捆小棒有 10 根，4 捆又加 6 根，一共有多少根？",
+        "answer": "D. 46",
+        "explanation": {
+          "keyPointHint": "百以内数由几个十和几个一组成，要按数位读数、写数。",
+          "stepByStep": "4 个十是 40，再加 6：40 + 6 = 46（根）。",
+          "dailyExample": "给收藏册编页码时，能练习数位和数的顺序。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=28-45",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 45",
+          "B. 47",
+          "C. 40",
+          "D. 46"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "72 个小方块中，十位上是 7，表示有多少个十，填“____”。",
+        "answer": "7",
+        "explanation": {
+          "keyPointHint": "百以内数由几个十和几个一组成，要按数位读数、写数。",
+          "stepByStep": "十位上的 7 表示 7 个十，也就是 70。",
+          "dailyExample": "给收藏册编页码时，能练习数位和数的顺序。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=28-45",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "7"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "数到 58 后面紧接着的两个数是多少？请按顺序填“____，____”。",
+        "answer": "B. 59，60",
+        "explanation": {
+          "keyPointHint": "百以内数由几个十和几个一组成，要按数位读数、写数。",
+          "stepByStep": "58 的个位 8 再加 1 满十，向十位进 1，得到 59；再往后是 60。",
+          "dailyExample": "给收藏册编页码时，能练习数位和数的顺序。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=28-45",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 59，61",
+          "B. 59，60",
+          "C. 57，59",
+          "D. 60，61"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：89 后面的一个数是 90。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "百以内数由几个十和几个一组成，要按数位读数、写数。",
+          "stepByStep": "89 再数 1 个就是 90。",
+          "dailyExample": "给收藏册编页码时，能练习数位和数的顺序。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=28-45",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-lower-math-u4": [
@@ -2130,6 +3010,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=46-63",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "操场上有 24 名同学，又来 15 名，现在有多少名？",
+        "answer": "C. 39",
+        "explanation": {
+          "keyPointHint": "100 以内口算可以先算整十数，再算个位数。",
+          "stepByStep": "24 + 15 = 39（名），先算 20 + 10 = 30，再算 4 + 5 = 9。",
+          "dailyExample": "购物找零时先估算整十数，能更快判断钱是否够。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=46-63",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 40",
+          "B. 29",
+          "C. 39",
+          "D. 38"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "图书角有 52 本书，借走 18 本，还剩多少本，填“____”。",
+        "answer": "34",
+        "explanation": {
+          "keyPointHint": "100 以内口算可以先算整十数，再算个位数。",
+          "stepByStep": "52 - 18 = 34（本）。",
+          "dailyExample": "购物找零时先估算整十数，能更快判断钱是否够。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=46-63",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "34"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "水果店上午卖出 36 千克，下午卖出 27 千克，共卖出多少千克？",
+        "answer": "A. 63",
+        "explanation": {
+          "keyPointHint": "100 以内口算可以先算整十数，再算个位数。",
+          "stepByStep": "36 + 27 = 63（千克）。",
+          "dailyExample": "购物找零时先估算整十数，能更快判断钱是否够。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=46-63",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 63",
+          "B. 62",
+          "C. 64",
+          "D. 53"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：口算 36 + 27 时，把 36 看成 30 + 6、27 看成 20 + 7，分别相加同样能得到 63。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "100 以内口算可以先算整十数，再算个位数。",
+          "stepByStep": "整十数相加、个位数相加后再合并，结果不变。",
+          "dailyExample": "购物找零时先估算整十数，能更快判断钱是否够。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=46-63",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-lower-math-u5": [
@@ -2286,6 +3249,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=64-79",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用竖式计算 47 + 26，结果是多少？",
+        "answer": "B. 73",
+        "explanation": {
+          "keyPointHint": "笔算加减法要相同数位对齐，从个位算起。",
+          "stepByStep": "个位 7 + 6 = 13，写 3 进 1；十位 4 + 2 + 1 = 7，得 73。",
+          "dailyExample": "核对家庭购物小票时，竖式能帮助检查是否算错。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=64-79",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 83",
+          "B. 73",
+          "C. 63",
+          "D. 72"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用竖式计算 82 - 37，结果是多少，填“____”。",
+        "answer": "45",
+        "explanation": {
+          "keyPointHint": "笔算加减法要相同数位对齐，从个位算起。",
+          "stepByStep": "个位 2 减 7 不够，借 1 当 10：12 - 7 = 5；十位 8 借走 1 后减 3 得 4。",
+          "dailyExample": "核对家庭购物小票时，竖式能帮助检查是否算错。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=64-79",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "45"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "仓库有 68 箱饮料，运来 25 箱后，共有多少箱？",
+        "answer": "D. 93",
+        "explanation": {
+          "keyPointHint": "笔算加减法要相同数位对齐，从个位算起。",
+          "stepByStep": "68 + 25 = 93（箱）。",
+          "dailyExample": "核对家庭购物小票时，竖式能帮助检查是否算错。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=64-79",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 83",
+          "B. 92",
+          "C. 103",
+          "D. 93"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：竖式计算 58 + 27 时，个位相加满十要向十位进 1。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "笔算加减法要相同数位对齐，从个位算起。",
+          "stepByStep": "8 + 7 = 15，个位写 5，向十位进 1。",
+          "dailyExample": "核对家庭购物小票时，竖式能帮助检查是否算错。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=64-79",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g1-lower-math-u6": [
@@ -2442,6 +3488,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=80-91",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "盒子里有 28 朵干花，其中红花 9 朵，其余是黄花，黄花有多少朵？",
+        "answer": "A. 19",
+        "explanation": {
+          "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
+          "stepByStep": "28 - 9 = 19（朵）。",
+          "dailyExample": "分装礼物时，知道总数和已装数量，就能求未装数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=80-91",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 19",
+          "B. 18",
+          "C. 20",
+          "D. 37"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "图书角故事书有 16 本，科技书比它多 12 本，科技书有多少本，填“____”。",
+        "answer": "28",
+        "explanation": {
+          "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
+          "stepByStep": "16 + 12 = 28（本）。",
+          "dailyExample": "分装礼物时，知道总数和已装数量，就能求未装数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=80-91",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "28"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小红有 35 颗星星，小军比她少 8 颗，小军有多少颗？",
+        "answer": "C. 27",
+        "explanation": {
+          "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
+          "stepByStep": "35 - 8 = 27（颗）。",
+          "dailyExample": "分装礼物时，知道总数和已装数量，就能求未装数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=80-91",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 43",
+          "B. 26",
+          "C. 27",
+          "D. 28"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "班级买来 50 个本子，发给男生 21 个、女生 19 个，还剩多少个？",
+        "answer": "B. 10",
+        "explanation": {
+          "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
+          "stepByStep": "50 - 21 - 19 = 10（个）。",
+          "dailyExample": "分装礼物时，知道总数和已装数量，就能求未装数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=80-91",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 29",
+          "B. 10",
+          "C. 9",
+          "D. 11"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u6-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "买一副手套 12 元，一顶帽子 8 元，一共多少元？",
+        "answer": "A. 20",
+        "explanation": {
+          "keyPointHint": "求总数用加法，求其中一部分用减法，要先找数量关系。",
+          "stepByStep": "12 + 8 = 20（元）。",
+          "dailyExample": "分装礼物时，知道总数和已装数量，就能求未装数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=80-91",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 20",
+          "B. 18",
+          "C. 21",
+          "D. 4"
+        ]
       }
     ],
     "g1-lower-math-u7": [
@@ -2724,6 +3877,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
         "freePepBookId": "1221001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/"
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一支铅笔 2 元 5 角，一块橡皮 1 元 5 角，一共要付多少元多少角？",
+        "answer": "B. 4元0角",
+        "explanation": {
+          "keyPointHint": "人民币单位有元、角、分，付款时要注意币值。",
+          "stepByStep": "2 元 5 角 + 1 元 5 角 = 4 元（5 角 + 5 角 = 1 元）。",
+          "dailyExample": "模拟购物付款并核对找零，是练习人民币单位换算的好方法。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 3元",
+          "B. 4元0角",
+          "C. 5元",
+          "D. 4元5角"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u7-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "小乐付给店员 10 元，买笔记本花了 6 元，应找回多少元，填“____”。",
+        "answer": "4",
+        "explanation": {
+          "keyPointHint": "人民币单位有元、角、分，付款时要注意币值。",
+          "stepByStep": "10 - 6 = 4（元）。",
+          "dailyExample": "模拟购物付款并核对找零，是练习人民币单位换算的好方法。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "acceptedAnswers": [
+          "4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u7-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一瓶饮料 3 元，一个面包 2 元，带 5 元够不够？",
+        "answer": "B. 够",
+        "explanation": {
+          "keyPointHint": "人民币单位有元、角、分，付款时要注意币值。",
+          "stepByStep": "3 + 2 = 5（元），带的钱正好够。",
+          "dailyExample": "模拟购物付款并核对找零，是练习人民币单位换算的好方法。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "A. 少1元",
+          "B. 够",
+          "C. 不够",
+          "D. 多1元"
+        ]
+      },
+      {
+        "id": "original-batch-math-g1-lower-math-u7-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：1 枚 1 元硬币等于 2 枚 5 角硬币。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "人民币单位有元、角、分，付款时要注意币值。",
+          "stepByStep": "1 元 = 10 角，10 角里面有 2 个 5 角。",
+          "dailyExample": "模拟购物付款并核对找零，是练习人民币单位换算的好方法。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 数学 一年级下册.pdf#page=92-108",
+        "freePepBookId": "1221001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

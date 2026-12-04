@@ -12,6 +12,7 @@ import {
 import { DIFFICULTIES } from '../data/curriculumData';
 import { checkQuestionAnswer } from '../data/questionBank';
 import { getKnowledgeTagLabel } from '../data/taxonomy';
+import { isBooleanQuestionType, stripOptionPrefix } from '../utils/questionOptions';
 import { QuestionIllustration } from './QuestionIllustration';
 import { TextbookMetaBadge } from './TextbookMetaBadge';
 import { ThreeStepExplanation } from './ThreeStepExplanation';
@@ -24,7 +25,6 @@ import {
   getSpeechLang,
   type QuizFontScale,
 } from './quiz/quizStudioConfig';
-import { stripOptionPrefix } from '../utils/optionText';
 import type { QuestionItem } from '../types/study';
 
 export interface QuestionCardProps {
@@ -74,6 +74,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   feedbackNote,
   enableReadAloud = false,
 }) => {
+  const isBooleanQuestion = isBooleanQuestionType(question.type);
   const revealed = showResult || (instantMode && isChecked);
   const isCorrect = revealed ? checkQuestionAnswer(question, userAnswer) : false;
   const difficultyLabel =
@@ -139,7 +140,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               {String(index + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
             </span>
             <span className="rounded-sm border border-surface-border dark:border-dark-surface-border bg-surface-muted/60 dark:bg-dark-surface-muted px-2 py-0.5 text-xs font-medium text-on-surface dark:text-dark-on-surface">
-              {TYPE_LABEL_MAP[question.type]}
+              {isBooleanQuestion ? '判断题' : TYPE_LABEL_MAP[question.type]}
             </span>
             <span className="rounded-sm border border-primary/35 bg-primary-container dark:bg-dark-primary-container px-2 py-0.5 text-xs font-medium text-primary dark:text-on-primary">
               {difficultyLabel}
@@ -292,7 +293,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
       ) : (
         <div
           className={`grid gap-3 ${
-            question.type === 'boolean'
+            isBooleanQuestion
               ? 'grid-cols-1 sm:grid-cols-2'
               : 'grid-cols-1 md:grid-cols-2'
           }`}
@@ -300,7 +301,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           {(question.options ?? []).map((opt, optIdx) => {
             const selected = userAnswer === opt;
             const isStandardAnswer = opt === question.answer;
-            const isBooleanOption = question.type === 'boolean';
+            const isBooleanOption = isBooleanQuestion;
             const letterBadge = String.fromCharCode(65 + optIdx);
             const displayOption = isBooleanOption ? opt : stripOptionPrefix(opt);
 

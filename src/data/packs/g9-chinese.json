@@ -62,6 +62,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "读诗句：“车窗上的一盏渔灯，随我亮过一夜乡愁。”\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 意象",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“意象”和“韵脚”。",
+          "stepByStep": "灯是可见的事物，乡愁是内心感受，渔灯与乡愁相连就成了诗中的意象。",
+          "dailyExample": "对照这段材料：诗里反复出现旧渡口的石阶，每一次都带出离别时的不舍。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 意象",
+          "B. 韵脚",
+          "C. 叙述顺序"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "读诗句：“车窗上的一盏渔灯，随我亮过一夜乡愁。”\n灯光的描写和哪种感情相连？",
+        "answer": "C. 旅人对故乡的思念",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“意象”和“韵脚”。",
+          "stepByStep": "灯是可见的事物，乡愁是内心感受，渔灯与乡愁相连就成了诗中的意象。",
+          "dailyExample": "对照这段材料：诗里反复出现旧渡口的石阶，每一次都带出离别时的不舍。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "A. 司机对路线的犹豫",
+          "B. 渔人对天气的担心",
+          "C. 旅人对故乡的思念"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "诗里反复出现旧渡口的石阶，每一次都带出离别时的不舍。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 意象",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“意象”和“韵脚”。",
+          "stepByStep": "旧渡口的石阶带出离别的不舍，是寄托情意的具体形象。",
+          "dailyExample": "诗句“车窗上的一盏渔灯，随我亮过一夜乡愁”里，渔灯承载了思乡之情。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 意象",
+          "B. 韵脚",
+          "C. 叙述顺序"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "读诗句：“车窗上的一盏渔灯，随我亮过一夜乡愁。”\n判断下面的理解是否正确：换成毫无关联的物品，也一定能保持原来的情感意味。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“意象”和“韵脚”。",
+          "stepByStep": "错误。灯是可见的事物，乡愁是内心感受，渔灯与乡愁相连就成了诗中的意象。",
+          "dailyExample": "诗里反复出现旧渡口的石阶，每一次都带出离别时的不舍。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-chinese-u2": [
@@ -122,6 +205,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "文章先写“校内应设旧书交换角”，再列出问卷数据和别校做法。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 论点",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论点”和“论据”。",
+          "stepByStep": "“应设旧书交换角”表达作者要证明的看法，问卷和其他学校的做法用来支持它。",
+          "dailyExample": "对照这段材料：作者说“午休应给学生留出阅读时间”，随后举例说明理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 论点",
+          "B. 反例",
+          "C. 论据"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "文章先写“校内应设旧书交换角”，再列出问卷数据和别校做法。\n问卷数据在文章中承担什么任务？",
+        "answer": "B. 支持设立交换角的主张",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论点”和“论据”。",
+          "stepByStep": "“应设旧书交换角”表达作者要证明的看法，问卷和其他学校的做法用来支持它。",
+          "dailyExample": "对照这段材料：作者说“午休应给学生留出阅读时间”，随后举例说明理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 说明这篇文章的写作日期",
+          "B. 支持设立交换角的主张",
+          "C. 替换作者提出的主张"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "作者说“午休应给学生留出阅读时间”，随后举例说明理由。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 论点",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论点”和“论据”。",
+          "stepByStep": "“应给学生留出阅读时间”是作者提出并准备证明的主张。",
+          "dailyExample": "文章先写“校内应设旧书交换角”，再列出问卷数据和别校做法。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 论据",
+          "B. 反例",
+          "C. 论点"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "文章先写“校内应设旧书交换角”，再列出问卷数据和别校做法。\n判断下面的理解是否正确：一个可供讨论的主张和支持它的材料作用不同。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论点”和“论据”。",
+          "stepByStep": "正确。“应设旧书交换角”表达作者要证明的看法，问卷和其他学校的做法用来支持它。",
+          "dailyExample": "作者说“午休应给学生留出阅读时间”，随后举例说明理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-chinese-u3": [
@@ -182,6 +348,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“山高月小，水落石出。我们在石头上坐了很久，听水声从脚边绕过去。”\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 骈散结合",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“骈散结合”和“通篇对偶”。",
+          "stepByStep": "开头两组四字短句结构整齐，后面改用自然舒展的散句，读来有节奏变化。",
+          "dailyExample": "对照这段材料：先写“风清，云淡”，接着用长短不齐的句子写一路见闻。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 通篇排比",
+          "B. 通篇对偶",
+          "C. 骈散结合"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“山高月小，水落石出。我们在石头上坐了很久，听水声从脚边绕过去。”\n前后句式怎样变化？",
+        "answer": "A. 前面短句整齐，后面舒展",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“骈散结合”和“通篇对偶”。",
+          "stepByStep": "开头两组四字短句结构整齐，后面改用自然舒展的散句，读来有节奏变化。",
+          "dailyExample": "对照这段材料：先写“风清，云淡”，接着用长短不齐的句子写一路见闻。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "A. 前面短句整齐，后面舒展",
+          "B. 前面都是设问，后面作答",
+          "C. 前面交代数据，后面分类"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "先写“风清，云淡”，接着用长短不齐的句子写一路见闻。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 骈散结合",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“骈散结合”和“通篇对偶”。",
+          "stepByStep": "先用结构相称的短句，再用自由的长短句，两类句式交替。",
+          "dailyExample": "“山高月小，水落石出。我们在石头上坐了很久，听水声从脚边绕过去。”"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 骈散结合",
+          "B. 通篇对偶",
+          "C. 通篇排比"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“山高月小，水落石出。我们在石头上坐了很久，听水声从脚边绕过去。”\n判断下面的理解是否正确：整段中每一句的字数都要相等才能形成这样的节奏。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“骈散结合”和“通篇对偶”。",
+          "stepByStep": "错误。开头两组四字短句结构整齐，后面改用自然舒展的散句，读来有节奏变化。",
+          "dailyExample": "先写“风清，云淡”，接着用长短不齐的句子写一路见闻。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=42-65",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-chinese-u4": [
@@ -242,6 +491,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阿禾握着缴费单，伸手敲门，又把手轻轻放下。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 动作描写",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“动作描写”和“环境描写”。",
+          "stepByStep": "从打算敲门到把手放下，动作的中断让人感觉到阿禾的犹豫。",
+          "dailyExample": "对照这段材料：她把信折好，塞进口袋，又取出抚平折角。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 景物衬托",
+          "B. 环境描写",
+          "C. 动作描写"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阿禾握着缴费单，伸手敲门，又把手轻轻放下。\n“敲门”前后的动作透露了什么？",
+        "answer": "A. 他有些犹豫",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“动作描写”和“环境描写”。",
+          "stepByStep": "从打算敲门到把手放下，动作的中断让人感觉到阿禾的犹豫。",
+          "dailyExample": "对照这段材料：她把信折好，塞进口袋，又取出抚平折角。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 他有些犹豫",
+          "B. 他已经离开",
+          "C. 他已经熟睡"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "她把信折好，塞进口袋，又取出抚平折角。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 动作描写",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“动作描写”和“环境描写”。",
+          "stepByStep": "折信、塞入口袋、又取出，人物的心理通过连续动作表现出来。",
+          "dailyExample": "阿禾握着缴费单，伸手敲门，又把手轻轻放下。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 景物衬托",
+          "B. 环境描写",
+          "C. 动作描写"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阿禾握着缴费单，伸手敲门，又把手轻轻放下。\n判断下面的理解是否正确：通过观察动作，读者可以推测人物此刻的心理。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“动作描写”和“环境描写”。",
+          "stepByStep": "错误。从打算敲门到把手放下，动作的中断让人感觉到阿禾的犹豫。",
+          "dailyExample": "她把信折好，塞进口袋，又取出抚平折角。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=66-91",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-chinese-u5": [
@@ -302,6 +634,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "为证明“错题值得回看”，作者写小周重做三道旧题，找到了同一个审题失误。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 举例论证",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“举例论证”和“比喻论证”。",
+          "stepByStep": "小周的具体经历说明重做错题能发现问题，事例直接支撑了主张。",
+          "dailyExample": "对照这段材料：论述耐心倾听的作用时，作者列举一次通过倾听化解争执的经历。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "A. 比喻论证",
+          "B. 举例论证",
+          "C. 引用论证"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "为证明“错题值得回看”，作者写小周重做三道旧题，找到了同一个审题失误。\n小周的经历为何能作为论据？",
+        "answer": "C. 它具体显示了回看错题的收获",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“举例论证”和“比喻论证”。",
+          "stepByStep": "小周的具体经历说明重做错题能发现问题，事例直接支撑了主张。",
+          "dailyExample": "对照这段材料：论述耐心倾听的作用时，作者列举一次通过倾听化解争执的经历。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 它交代了小周就读的学校",
+          "B. 它说明所有学生犯同一种错",
+          "C. 它具体显示了回看错题的收获"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "论述耐心倾听的作用时，作者列举一次通过倾听化解争执的经历。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 举例论证",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“举例论证”和“比喻论证”。",
+          "stepByStep": "用一次化解争执的具体经历支持倾听有用，是举例论证。",
+          "dailyExample": "为证明“错题值得回看”，作者写小周重做三道旧题，找到了同一个审题失误。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "A. 引用论证",
+          "B. 比喻论证",
+          "C. 举例论证"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "为证明“错题值得回看”，作者写小周重做三道旧题，找到了同一个审题失误。\n判断下面的理解是否正确：文章只要列举了真实事件，就一定能证明任意论点。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“举例论证”和“比喻论证”。",
+          "stepByStep": "错误。小周的具体经历说明重做错题能发现问题，事例直接支撑了主张。",
+          "dailyExample": "论述耐心倾听的作用时，作者列举一次通过倾听化解争执的经历。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=92-111",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
       }
     ],
     "g9-upper-chinese-u6": [
@@ -362,6 +777,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "开头写外婆总留一把蓝伞在门边，结尾写“我”又把一把新蓝伞挂回原处。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 照应",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“照应”和“插叙”。",
+          "stepByStep": "蓝伞在开头和结尾都出现，后一次动作回应了原先外婆留伞的行动。",
+          "dailyExample": "对照这段材料：开篇写少年许下修桥的愿望，末段写他亲手装好新桥的最后一颗螺栓。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 照应",
+          "B. 插叙",
+          "C. 夸张"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "开头写外婆总留一把蓝伞在门边，结尾写“我”又把一把新蓝伞挂回原处。\n结尾再次出现蓝伞有什么作用？",
+        "answer": "A. 把如今的行动和过去连起来",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“照应”和“插叙”。",
+          "stepByStep": "蓝伞在开头和结尾都出现，后一次动作回应了原先外婆留伞的行动。",
+          "dailyExample": "对照这段材料：开篇写少年许下修桥的愿望，末段写他亲手装好新桥的最后一颗螺栓。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 把如今的行动和过去连起来",
+          "B. 暗示外婆没有用过这把伞",
+          "C. 说明全篇事情发生在雨天"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "开篇写少年许下修桥的愿望，末段写他亲手装好新桥的最后一颗螺栓。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 照应",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“照应”和“插叙”。",
+          "stepByStep": "开篇许下修桥愿望，末段写完成最后一步，两处内容前后照应。",
+          "dailyExample": "开头写外婆总留一把蓝伞在门边，结尾写“我”又把一把新蓝伞挂回原处。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 插叙",
+          "B. 照应",
+          "C. 夸张"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/"
+      },
+      {
+        "id": "original-batch-chinese-g9-upper-chinese-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "开头写外婆总留一把蓝伞在门边，结尾写“我”又把一把新蓝伞挂回原处。\n判断下面的理解是否正确：如果去掉开篇留伞的细节，结尾的呼应会减弱。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“照应”和“插叙”。",
+          "stepByStep": "正确。蓝伞在开头和结尾都出现，后一次动作回应了原先外婆留伞的行动。",
+          "dailyExample": "开篇写少年许下修桥的愿望，末段写他亲手装好新桥的最后一颗螺栓。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书语文九年级上册.pdf#page=112-138",
+        "freePepBookId": "1311001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-chinese-u1": [
@@ -422,6 +920,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "文章多次描写雪地挺立的红梅，结尾又写一群在困难中依然坚守的人。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 象征",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反问”。",
+          "stepByStep": "红梅在严寒中挺立和人在困难中坚守具有共同点，反复写梅因而有象征意味。",
+          "dailyExample": "对照这段材料：作者借逆风飞行的海燕表现迎接风暴的勇气。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 说明",
+          "B. 象征",
+          "C. 反问"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "文章多次描写雪地挺立的红梅，结尾又写一群在困难中依然坚守的人。\n红梅与坚守者之间有什么共同之处？",
+        "answer": "B. 在艰难环境中仍然挺立",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反问”。",
+          "stepByStep": "红梅在严寒中挺立和人在困难中坚守具有共同点，反复写梅因而有象征意味。",
+          "dailyExample": "对照这段材料：作者借逆风飞行的海燕表现迎接风暴的勇气。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 都在同一季节来到此地",
+          "B. 在艰难环境中仍然挺立",
+          "C. 拥有相同的身高体重"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "作者借逆风飞行的海燕表现迎接风暴的勇气。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 象征",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反问”。",
+          "stepByStep": "海燕迎着风暴的形象被用来表现无畏的勇气，属于象征。",
+          "dailyExample": "文章多次描写雪地挺立的红梅，结尾又写一群在困难中依然坚守的人。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "A. 象征",
+          "B. 反问",
+          "C. 说明"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u1-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "文章多次描写雪地挺立的红梅，结尾又写一群在困难中依然坚守的人。\n判断下面的理解是否正确：结合全文的反复描写，有助于理解梅花所寄托的意义。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反问”。",
+          "stepByStep": "正确。红梅在严寒中挺立和人在困难中坚守具有共同点，反复写梅因而有象征意味。",
+          "dailyExample": "作者借逆风飞行的海燕表现迎接风暴的勇气。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=2-21",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u2": [
@@ -482,6 +1063,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "店主把“童叟无欺”挂得很高，却趁客人转身，把砝码悄悄换小了。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 讽刺",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“讽刺”和“赞颂”。",
+          "stepByStep": "招牌声称诚信，换小砝码却是欺骗，两者形成的反差揭露了店主的虚伪。",
+          "dailyExample": "对照这段材料：主任刚宣布要节约纸张，便让大家人手领一本空白的纪念册。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "A. 讽刺",
+          "B. 赞颂",
+          "C. 怀念"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "店主把“童叟无欺”挂得很高，却趁客人转身，把砝码悄悄换小了。\n招牌和动作放在一起有何效果？",
+        "answer": "C. 揭露店主言行相反",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“讽刺”和“赞颂”。",
+          "stepByStep": "招牌声称诚信，换小砝码却是欺骗，两者形成的反差揭露了店主的虚伪。",
+          "dailyExample": "对照这段材料：主任刚宣布要节约纸张，便让大家人手领一本空白的纪念册。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 告诉读者店铺方位",
+          "B. 证明店主一向诚信",
+          "C. 揭露店主言行相反"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "主任刚宣布要节约纸张，便让大家人手领一本空白的纪念册。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 讽刺",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“讽刺”和“赞颂”。",
+          "stepByStep": "主张节纸却大量发空白纪念册，说与做的矛盾产生了讽刺效果。",
+          "dailyExample": "店主把“童叟无欺”挂得很高，却趁客人转身，把砝码悄悄换小了。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 怀念",
+          "B. 赞颂",
+          "C. 讽刺"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "店主把“童叟无欺”挂得很高，却趁客人转身，把砝码悄悄换小了。\n判断下面的理解是否正确：店主的招牌已经足以证明他的为人。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“讽刺”和“赞颂”。",
+          "stepByStep": "错误。招牌声称诚信，换小砝码却是欺骗，两者形成的反差揭露了店主的虚伪。",
+          "dailyExample": "主任刚宣布要节约纸张，便让大家人手领一本空白的纪念册。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=22-47",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-chinese-u3": [
@@ -542,6 +1206,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "为说明“守信使合作更持久”，小南先解释失信为何伤害信任，再分析小组合作的例子。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 论证",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论证”和“抒情”。",
+          "stepByStep": "从失信损害信任说到合作实例，作者用理由和事实说明自己的主张。",
+          "dailyExample": "对照这段材料：作者从共同前提一步步推出结论，并说明每一步的理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "A. 写景",
+          "B. 抒情",
+          "C. 论证"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "为说明“守信使合作更持久”，小南先解释失信为何伤害信任，再分析小组合作的例子。\n如果删掉关于信任的分析，会少了什么？",
+        "answer": "B. 把事例与主张相连的理由",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论证”和“抒情”。",
+          "stepByStep": "从失信损害信任说到合作实例，作者用理由和事实说明自己的主张。",
+          "dailyExample": "对照这段材料：作者从共同前提一步步推出结论，并说明每一步的理由。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "A. 交代教室方位的信息",
+          "B. 把事例与主张相连的理由",
+          "C. 描述同学外貌的语句"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "作者从共同前提一步步推出结论，并说明每一步的理由。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 论证",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论证”和“抒情”。",
+          "stepByStep": "从前提推出结论并说明推理依据，展现的是论证过程。",
+          "dailyExample": "为说明“守信使合作更持久”，小南先解释失信为何伤害信任，再分析小组合作的例子。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 抒情",
+          "B. 写景",
+          "C. 论证"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "为说明“守信使合作更持久”，小南先解释失信为何伤害信任，再分析小组合作的例子。\n判断下面的理解是否正确：只重复主张本身就已经说明了主张为何成立。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“论证”和“抒情”。",
+          "stepByStep": "错误。从失信损害信任说到合作实例，作者用理由和事实说明自己的主张。",
+          "dailyExample": "作者从共同前提一步步推出结论，并说明每一步的理由。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=48-71",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-chinese-u4": [
@@ -602,6 +1349,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两位同学讨论午读，一位说“应让学生自己选书”，另一位提供了借阅册的统计。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 观点",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观点”和“数据”。",
+          "stepByStep": "“应让学生自己选书”表达看法，借阅数字只记录情况，本身没有提出建议。",
+          "dailyExample": "对照这段材料：读者来信提出“校园广播应增加学生访谈”，然后说明了理由。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 数据",
+          "B. 观点",
+          "C. 事例"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两位同学讨论午读，一位说“应让学生自己选书”，另一位提供了借阅册的统计。\n哪一句表达的是可供讨论的主张？",
+        "answer": "B. 学生应当自己选择午读书目",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观点”和“数据”。",
+          "stepByStep": "“应让学生自己选书”表达看法，借阅数字只记录情况，本身没有提出建议。",
+          "dailyExample": "对照这段材料：读者来信提出“校园广播应增加学生访谈”，然后说明了理由。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "A. 阅览室共有六排书架",
+          "B. 学生应当自己选择午读书目",
+          "C. 本周借出图书一百二十册"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "读者来信提出“校园广播应增加学生访谈”，然后说明了理由。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 观点",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观点”和“数据”。",
+          "stepByStep": "“广播应增加学生访谈”是来信者的观点，后面的理由是对观点的支撑。",
+          "dailyExample": "两位同学讨论午读，一位说“应让学生自己选书”，另一位提供了借阅册的统计。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 观点",
+          "B. 事例",
+          "C. 数据"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "两位同学讨论午读，一位说“应让学生自己选书”，另一位提供了借阅册的统计。\n判断下面的理解是否正确：列出借阅数量等于明确表明了赞成或反对。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观点”和“数据”。",
+          "stepByStep": "错误。“应让学生自己选书”表达看法，借阅数字只记录情况，本身没有提出建议。",
+          "dailyExample": "读者来信提出“校园广播应增加学生访谈”，然后说明了理由。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=72-91",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ],
     "g9-lower-chinese-u5": [
@@ -662,6 +1492,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "舞台上，掌柜坚持关门盘账，送药人却急着借道，两人都握住了门闩。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 戏剧冲突",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“戏剧冲突”和“环境介绍”。",
+          "stepByStep": "掌柜要关门，送药人要借道，两种意图在门闩上正面相遇，推动情节。",
+          "dailyExample": "对照这段材料：暴雨来临，一人要开闸保村，一人要关闸护田，两人争执不下。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 戏剧冲突",
+          "B. 人物独白",
+          "C. 环境介绍"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "舞台上，掌柜坚持关门盘账，送药人却急着借道，两人都握住了门闩。\n是什么推动了这一幕的发展？",
+        "answer": "C. 两人此刻的目标无法同时实现",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“戏剧冲突”和“环境介绍”。",
+          "stepByStep": "掌柜要关门，送药人要借道，两种意图在门闩上正面相遇，推动情节。",
+          "dailyExample": "对照这段材料：暴雨来临，一人要开闸保村，一人要关闸护田，两人争执不下。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 两人看见完全相同的布景",
+          "B. 舞台上摆放的道具很多",
+          "C. 两人此刻的目标无法同时实现"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "暴雨来临，一人要开闸保村，一人要关闸护田，两人争执不下。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 戏剧冲突",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“戏剧冲突”和“环境介绍”。",
+          "stepByStep": "一人要开闸、一人要关闸，双方意图对立，构成戏剧冲突。",
+          "dailyExample": "舞台上，掌柜坚持关门盘账，送药人却急着借道，两人都握住了门闩。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 人物独白",
+          "B. 环境介绍",
+          "C. 戏剧冲突"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "舞台上，掌柜坚持关门盘账，送药人却急着借道，两人都握住了门闩。\n判断下面的理解是否正确：两个角色没有大声争吵，剧情中也可能存在冲突。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“戏剧冲突”和“环境介绍”。",
+          "stepByStep": "正确。掌柜要关门，送药人要借道，两种意图在门闩上正面相遇，推动情节。",
+          "dailyExample": "暴雨来临，一人要开闸保村，一人要关闸护田，两人争执不下。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=92-113",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-chinese-u6": [
@@ -722,6 +1635,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "古文中的“交通”有时指交错相通，今天说“城市交通”通常指运输和通行。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 古今异义",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“古今异义”和“通假”。",
+          "stepByStep": "这里的“交通”写田间道路交错相通，不能用今天的运输行业去解释。",
+          "dailyExample": "对照这段材料：“率妻子邑人来此绝境”里的“妻子”包含妻子和儿女，与现代常用义不同。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 通假",
+          "B. 词类活用",
+          "C. 古今异义"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "古文中的“交通”有时指交错相通，今天说“城市交通”通常指运输和通行。\n翻译“阡陌交通”时，哪一种处理恰当？",
+        "answer": "A. 结合田间小路的语境译成交错相通",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“古今异义”和“通假”。",
+          "stepByStep": "这里的“交通”写田间道路交错相通，不能用今天的运输行业去解释。",
+          "dailyExample": "对照这段材料：“率妻子邑人来此绝境”里的“妻子”包含妻子和儿女，与现代常用义不同。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/",
+        "options": [
+          "A. 结合田间小路的语境译成交错相通",
+          "B. 按现代词义译成车流繁忙",
+          "C. 直接解释成现代运输行业"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“率妻子邑人来此绝境”里的“妻子”包含妻子和儿女，与现代常用义不同。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 古今异义",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“古今异义”和“通假”。",
+          "stepByStep": "古文中的“妻子”包括儿女，现代常用义则专指配偶，需分辨古今词义。",
+          "dailyExample": "古文中的“交通”有时指交错相通，今天说“城市交通”通常指运输和通行。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 通假",
+          "B. 词类活用",
+          "C. 古今异义"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
+      },
+      {
+        "id": "original-batch-chinese-g9-lower-chinese-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "古文中的“交通”有时指交错相通，今天说“城市交通”通常指运输和通行。\n判断下面的理解是否正确：可以把所有古文词语都按今天最常见的意义解释。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“古今异义”和“通假”。",
+          "stepByStep": "错误。这里的“交通”写田间道路交错相通，不能用今天的运输行业去解释。",
+          "dailyExample": "“率妻子邑人来此绝境”里的“妻子”包含妻子和儿女，与现代常用义不同。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 语文 九年级下册.pdf#page=114-136",
+        "freePepBookId": "1311001302181",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001302181/"
       }
     ]
   }

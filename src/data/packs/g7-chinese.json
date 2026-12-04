@@ -62,6 +62,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "窗外的木棉开了，红花跳进我的眼里，连灰墙也亮堂起来。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 情景交融",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“情景交融”和“列数字”。",
+          "stepByStep": "“跳进”“亮堂”写出了赏花人的喜悦，花色和心情融在一起。",
+          "dailyExample": "对照这段材料：离别时，她觉得雨巷格外长，檐下的水也滴得格外慢。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 欲扬先抑",
+          "B. 列数字",
+          "C. 情景交融"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "窗外的木棉开了，红花跳进我的眼里，连灰墙也亮堂起来。\n“灰墙也亮堂起来”透露了怎样的心情？",
+        "answer": "A. 欣喜",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“情景交融”和“列数字”。",
+          "stepByStep": "“跳进”“亮堂”写出了赏花人的喜悦，花色和心情融在一起。",
+          "dailyExample": "对照这段材料：离别时，她觉得雨巷格外长，檐下的水也滴得格外慢。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 欣喜",
+          "B. 惶恐",
+          "C. 惋惜"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "离别时，她觉得雨巷格外长，檐下的水也滴得格外慢。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 情景交融",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“情景交融”和“列数字”。",
+          "stepByStep": "雨巷在分别时显得格外长，檐下水声也显得缓慢；景物带上了离人的不舍。",
+          "dailyExample": "窗外的木棉开了，红花跳进我的眼里，连灰墙也亮堂起来。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 情景交融",
+          "B. 列数字",
+          "C. 欲扬先抑"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "窗外的木棉开了，红花跳进我的眼里，连灰墙也亮堂起来。\n判断下面的理解是否正确：灰墙的颜色变化是这段文字要说明的自然现象。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“情景交融”和“列数字”。",
+          "stepByStep": "错误。“跳进”“亮堂”写出了赏花人的喜悦，花色和心情融在一起。",
+          "dailyExample": "离别时，她觉得雨巷格外长，檐下的水也滴得格外慢。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=2-21",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-chinese-u2": [
@@ -122,6 +205,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "父亲嘴上催我快走，手却停在我松开的鞋带上，轻轻打了个结。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 细节描写",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“细节描写”和“景物描写”。",
+          "stepByStep": "催促的话和系鞋带的细小动作放在一起，让人看到父亲的关切。",
+          "dailyExample": "对照这段材料：奶奶收起车票，指尖沿着折痕来回抹了三次。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 心理独白",
+          "B. 景物描写",
+          "C. 细节描写"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "父亲嘴上催我快走，手却停在我松开的鞋带上，轻轻打了个结。\n哪个动作最能看出父亲的体贴？",
+        "answer": "B. 俯身系好鞋带",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“细节描写”和“景物描写”。",
+          "stepByStep": "催促的话和系鞋带的细小动作放在一起，让人看到父亲的关切。",
+          "dailyExample": "对照这段材料：奶奶收起车票，指尖沿着折痕来回抹了三次。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 站在门口等候",
+          "B. 俯身系好鞋带",
+          "C. 开口催我快走"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "奶奶收起车票，指尖沿着折痕来回抹了三次。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 细节描写",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“细节描写”和“景物描写”。",
+          "stepByStep": "指尖反复抹车票折痕是一个具体细微的动作，能让人揣摩奶奶的心情。",
+          "dailyExample": "父亲嘴上催我快走，手却停在我松开的鞋带上，轻轻打了个结。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 细节描写",
+          "B. 景物描写",
+          "C. 心理独白"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "父亲嘴上催我快走，手却停在我松开的鞋带上，轻轻打了个结。\n判断下面的理解是否正确：从父亲说的话就能断定他对孩子不耐烦。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“细节描写”和“景物描写”。",
+          "stepByStep": "错误。催促的话和系鞋带的细小动作放在一起，让人看到父亲的关切。",
+          "dailyExample": "奶奶收起车票，指尖沿着折痕来回抹了三次。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=22-41",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-chinese-u3": [
@@ -182,6 +348,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阿宁重读去年注过音的诗，这次从相同的韵脚中听出诗人的语气。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 温故知新",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“温故知新”和“不耻下问”。",
+          "stepByStep": "诗还是那首诗，重读时却注意到了韵脚和语气，这是温习后的新理解。",
+          "dailyExample": "对照这段材料：重做旧错题时，小文发现了两种解法的联系。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 见贤思齐",
+          "B. 不耻下问",
+          "C. 温故知新"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "阿宁重读去年注过音的诗，这次从相同的韵脚中听出诗人的语气。\n阿宁这次新获得的认识是什么？",
+        "answer": "B. 韵脚也能传递语气",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“温故知新”和“不耻下问”。",
+          "stepByStep": "诗还是那首诗，重读时却注意到了韵脚和语气，这是温习后的新理解。",
+          "dailyExample": "对照这段材料：重做旧错题时，小文发现了两种解法的联系。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 这首诗的作者姓名",
+          "B. 韵脚也能传递语气",
+          "C. 生字在字典的位置"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "重做旧错题时，小文发现了两种解法的联系。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 温故知新",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“温故知新”和“不耻下问”。",
+          "stepByStep": "旧题已经做过，后来才看出的两种解法之间的联系，就是“新知”。",
+          "dailyExample": "阿宁重读去年注过音的诗，这次从相同的韵脚中听出诗人的语气。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 不耻下问",
+          "B. 见贤思齐",
+          "C. 温故知新"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "阿宁重读去年注过音的诗，这次从相同的韵脚中听出诗人的语气。\n判断下面的理解是否正确：把旧的注音原样抄一遍就体现了这里的“新”。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“温故知新”和“不耻下问”。",
+          "stepByStep": "错误。诗还是那首诗，重读时却注意到了韵脚和语气，这是温习后的新理解。",
+          "dailyExample": "重做旧错题时，小文发现了两种解法的联系。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=42-63",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u4": [
@@ -242,6 +491,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小舟放下手机，坐在窗前回想今天说过的话，记下明天想改的一点。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 静以修身",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“静以修身”和“舍生取义”。",
+          "stepByStep": "小舟静下心来反省言行，把这段安静用来修养自身。",
+          "dailyExample": "对照这段材料：讨论结束后，阿朗找了个安静角落，重新审视自己的态度。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 舍生取义",
+          "B. 学而不厌",
+          "C. 静以修身"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小舟放下手机，坐在窗前回想今天说过的话，记下明天想改的一点。\n小舟关掉手机的目的是什么？",
+        "answer": "A. 专心反省自己的言行",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“静以修身”和“舍生取义”。",
+          "stepByStep": "小舟静下心来反省言行，把这段安静用来修养自身。",
+          "dailyExample": "对照这段材料：讨论结束后，阿朗找了个安静角落，重新审视自己的态度。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 专心反省自己的言行",
+          "B. 躲开明天要做的事",
+          "C. 记录屋外声音的变化"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "讨论结束后，阿朗找了个安静角落，重新审视自己的态度。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 静以修身",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“静以修身”和“舍生取义”。",
+          "stepByStep": "安静下来重新审视自己的态度，是把“静”用在自我修养上。",
+          "dailyExample": "小舟放下手机，坐在窗前回想今天说过的话，记下明天想改的一点。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 学而不厌",
+          "B. 静以修身",
+          "C. 舍生取义"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "小舟放下手机，坐在窗前回想今天说过的话，记下明天想改的一点。\n判断下面的理解是否正确：文中的“静”只要求四周没有声音。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“静以修身”和“舍生取义”。",
+          "stepByStep": "错误。小舟静下心来反省言行，把这段安静用来修养自身。",
+          "dailyExample": "讨论结束后，阿朗找了个安静角落，重新审视自己的态度。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=64-83",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u5": [
@@ -302,6 +634,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "大雁飞回来时，河湾的芦芽刚破土；一场寒潮后，雁群在背风处紧紧靠在一起。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 生命与环境",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“生命与环境”和“人物与冲突”。",
+          "stepByStep": "芦芽和雁群的变化与季节、寒潮相连，写出了生命对环境的响应。",
+          "dailyExample": "对照这段材料：雨季第一场雨落下，干涸池塘旁的蛙鸣一声接一声。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 生命与环境",
+          "B. 艺术与想象",
+          "C. 人物与冲突"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "大雁飞回来时，河湾的芦芽刚破土；一场寒潮后，雁群在背风处紧紧靠在一起。\n寒潮后聚在一起的动作写出了什么？",
+        "answer": "B. 雁群对天气变化的反应",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“生命与环境”和“人物与冲突”。",
+          "stepByStep": "芦芽和雁群的变化与季节、寒潮相连，写出了生命对环境的响应。",
+          "dailyExample": "对照这段材料：雨季第一场雨落下，干涸池塘旁的蛙鸣一声接一声。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 河湾地形形成的过程",
+          "B. 雁群对天气变化的反应",
+          "C. 作者对旧时故友的思念"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "雨季第一场雨落下，干涸池塘旁的蛙鸣一声接一声。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 生命与环境",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“生命与环境”和“人物与冲突”。",
+          "stepByStep": "干涸的池塘迎来雨水，蛙鸣随之响起；文字把动物活动和环境变化联系起来。",
+          "dailyExample": "大雁飞回来时，河湾的芦芽刚破土；一场寒潮后，雁群在背风处紧紧靠在一起。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 艺术与想象",
+          "B. 生命与环境",
+          "C. 人物与冲突"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "大雁飞回来时，河湾的芦芽刚破土；一场寒潮后，雁群在背风处紧紧靠在一起。\n判断下面的理解是否正确：删去天气变化的交代，对理解雁群行为毫无影响。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“生命与环境”和“人物与冲突”。",
+          "stepByStep": "错误。芦芽和雁群的变化与季节、寒潮相连，写出了生命对环境的响应。",
+          "dailyExample": "雨季第一场雨落下，干涸池塘旁的蛙鸣一声接一声。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=84-103",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
       }
     ],
     "g7-upper-chinese-u6": [
@@ -362,6 +777,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小鼓手敲了一下，仿佛半座城都在他脚底下颤。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 夸张",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“夸张”和“排比”。",
+          "stepByStep": "把鼓声写成让半座城颤动，有意放大声音的效果，不能当作实测结果。",
+          "dailyExample": "对照这段材料：肚子饿得咕咕叫，他笑说自己能吞下一整座面包山。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "A. 排比",
+          "B. 夸张",
+          "C. 反问"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小鼓手敲了一下，仿佛半座城都在他脚底下颤。\n“半座城”在此突出了什么？",
+        "answer": "B. 鼓声的震撼力",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“夸张”和“排比”。",
+          "stepByStep": "把鼓声写成让半座城颤动，有意放大声音的效果，不能当作实测结果。",
+          "dailyExample": "对照这段材料：肚子饿得咕咕叫，他笑说自己能吞下一整座面包山。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 演奏的准确地点",
+          "B. 鼓声的震撼力",
+          "C. 城市的真实面积"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "肚子饿得咕咕叫，他笑说自己能吞下一整座面包山。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 夸张",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“夸张”和“排比”。",
+          "stepByStep": "“吞下一整座面包山”夸大了饭量，突出饥饿感。",
+          "dailyExample": "小鼓手敲了一下，仿佛半座城都在他脚底下颤。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 排比",
+          "B. 反问",
+          "C. 夸张"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-upper-chinese-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小鼓手敲了一下，仿佛半座城都在他脚底下颤。\n判断下面的理解是否正确：可以据此推断敲鼓导致当地发生了地震。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“夸张”和“排比”。",
+          "stepByStep": "错误。把鼓声写成让半座城颤动，有意放大声音的效果，不能当作实测结果。",
+          "dailyExample": "肚子饿得咕咕叫，他笑说自己能吞下一整座面包山。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书语文七年级上册.pdf#page=104-126",
+        "freePepBookId": "1311001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-chinese-u1": [
@@ -422,6 +920,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "面对记录本上的小小偏差，队员们都走了，他仍留下来，把整页数据复核了一遍。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 人物精神",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“人物精神”和“山川风貌”。",
+          "stepByStep": "别人走了，他仍逐个核对数据，读者能从行为看出他对工作的责任心。",
+          "dailyExample": "对照这段材料：修桥的师傅在大雨来前又检查了一遍每根护栏。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "A. 山川风貌",
+          "B. 人物精神",
+          "C. 情节巧合"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "面对记录本上的小小偏差，队员们都走了，他仍留下来，把整页数据复核了一遍。\n“仍留下来”最能表现人物的哪种品质？",
+        "answer": "A. 对工作认真负责",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“人物精神”和“山川风貌”。",
+          "stepByStep": "别人走了，他仍逐个核对数据，读者能从行为看出他对工作的责任心。",
+          "dailyExample": "对照这段材料：修桥的师傅在大雨来前又检查了一遍每根护栏。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 对工作认真负责",
+          "B. 对结果毫不关心",
+          "C. 对伙伴有所戒备"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "修桥的师傅在大雨来前又检查了一遍每根护栏。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 人物精神",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“人物精神”和“山川风貌”。",
+          "stepByStep": "师傅赶在大雨前复查每根护栏，细致的行动表现了他的责任心。",
+          "dailyExample": "面对记录本上的小小偏差，队员们都走了，他仍留下来，把整页数据复核了一遍。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 情节巧合",
+          "B. 山川风貌",
+          "C. 人物精神"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "面对记录本上的小小偏差，队员们都走了，他仍留下来，把整页数据复核了一遍。\n判断下面的理解是否正确：记录偏差虽小，仍坚持复核，能让读者从行动认识人物。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“人物精神”和“山川风貌”。",
+          "stepByStep": "正确。别人走了，他仍逐个核对数据，读者能从行为看出他对工作的责任心。",
+          "dailyExample": "修桥的师傅在大雨来前又检查了一遍每根护栏。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=2-23",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u2": [
@@ -482,6 +1063,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "诗中反复写一棵屹立在海边的树，结尾又写到守护家乡的人。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 象征",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反语”。",
+          "stepByStep": "把屹立的树和守乡人的坚守连起来，树就有了超出本身的含义。",
+          "dailyExample": "对照这段材料：作者一直写风雨中不灭的灯，结尾说人心里也有这样的光。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 反语",
+          "B. 列数字",
+          "C. 象征"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "诗中反复写一棵屹立在海边的树，结尾又写到守护家乡的人。\n树和守护家乡的人之间有什么联系？",
+        "answer": "A. 都给人坚定挺立之感",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反语”。",
+          "stepByStep": "把屹立的树和守乡人的坚守连起来，树就有了超出本身的含义。",
+          "dailyExample": "对照这段材料：作者一直写风雨中不灭的灯，结尾说人心里也有这样的光。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 都给人坚定挺立之感",
+          "B. 两者具有相同的外貌",
+          "C. 两者出现在同一季节"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "作者一直写风雨中不灭的灯，结尾说人心里也有这样的光。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 象征",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反语”。",
+          "stepByStep": "由风雨中的灯写到人心里的光，具体可见的灯被用来表现内在信念。",
+          "dailyExample": "诗中反复写一棵屹立在海边的树，结尾又写到守护家乡的人。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 列数字",
+          "B. 象征",
+          "C. 反语"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "诗中反复写一棵屹立在海边的树，结尾又写到守护家乡的人。\n判断下面的理解是否正确：作者反复写树只为介绍沿海树木的品种。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“象征”和“反语”。",
+          "stepByStep": "错误。把屹立的树和守乡人的坚守连起来，树就有了超出本身的含义。",
+          "dailyExample": "作者一直写风雨中不灭的灯，结尾说人心里也有这样的光。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=24-47",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-chinese-u3": [
@@ -542,6 +1206,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "他掀帘，拎起水桶，沿石阶下去。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 白描",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“白描”和“抒情议论”。",
+          "stepByStep": "“掀、拎、沿石阶下去”只抓动作，几乎不用修饰，几笔便写出人物。",
+          "dailyExample": "对照这段材料：老王摘下草帽，拧了拧衣角，在门槛上坐下。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 白描",
+          "B. 抒情议论",
+          "C. 铺陈渲染"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "他掀帘，拎起水桶，沿石阶下去。\n这些动词连用有什么效果？",
+        "answer": "A. 几笔勾出人物的动作",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“白描”和“抒情议论”。",
+          "stepByStep": "“掀、拎、沿石阶下去”只抓动作，几乎不用修饰，几笔便写出人物。",
+          "dailyExample": "对照这段材料：老王摘下草帽，拧了拧衣角，在门槛上坐下。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "A. 几笔勾出人物的动作",
+          "B. 层层展开人物的回忆",
+          "C. 反复渲染周围的气氛"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "老王摘下草帽，拧了拧衣角，在门槛上坐下。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 白描",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“白描”和“抒情议论”。",
+          "stepByStep": "摘帽、拧衣、坐下，几个简练动词就勾勒出老王的形象，符合白描的特点。",
+          "dailyExample": "他掀帘，拎起水桶，沿石阶下去。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "A. 白描",
+          "B. 铺陈渲染",
+          "C. 抒情议论"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "他掀帘，拎起水桶，沿石阶下去。\n判断下面的理解是否正确：这句话主要靠华丽的形容词塑造人物。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“白描”和“抒情议论”。",
+          "stepByStep": "错误。“掀、拎、沿石阶下去”只抓动作，几乎不用修饰，几笔便写出人物。",
+          "dailyExample": "老王摘下草帽，拧了拧衣角，在门槛上坐下。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=48-69",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
       }
     ],
     "g7-lower-chinese-u4": [
@@ -602,6 +1349,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我把一盆石竹放在案头。风来它弯一弯，却从不伏倒；我也愿如此。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 托物言志",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“托物言志”和“借古讽今”。",
+          "stepByStep": "“我也愿如此”由石竹受风不倒转入自我期许，点明了作者的志向。",
+          "dailyExample": "对照这段材料：写一方砚台虽经研磨仍端正，末尾寄托自己为人方正的愿望。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 托物言志",
+          "B. 欲扬先抑",
+          "C. 借古讽今"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "我把一盆石竹放在案头。风来它弯一弯，却从不伏倒；我也愿如此。\n最后一句把石竹和什么连在一起？",
+        "answer": "B. 作者对自身品格的期许",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“托物言志”和“借古讽今”。",
+          "stepByStep": "“我也愿如此”由石竹受风不倒转入自我期许，点明了作者的志向。",
+          "dailyExample": "对照这段材料：写一方砚台虽经研磨仍端正，末尾寄托自己为人方正的愿望。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 作者对养护方法的总结",
+          "B. 作者对自身品格的期许",
+          "C. 作者对季节变化的猜测"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "写一方砚台虽经研磨仍端正，末尾寄托自己为人方正的愿望。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 托物言志",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“托物言志”和“借古讽今”。",
+          "stepByStep": "砚台的方正既是外形，又寄托作者为人方正的愿望。",
+          "dailyExample": "我把一盆石竹放在案头。风来它弯一弯，却从不伏倒；我也愿如此。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 托物言志",
+          "B. 欲扬先抑",
+          "C. 借古讽今"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "我把一盆石竹放在案头。风来它弯一弯，却从不伏倒；我也愿如此。\n判断下面的理解是否正确：文中写石竹的目的只在传授养花知识。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“托物言志”和“借古讽今”。",
+          "stepByStep": "错误。“我也愿如此”由石竹受风不倒转入自我期许，点明了作者的志向。",
+          "dailyExample": "写一方砚台虽经研磨仍端正，末尾寄托自己为人方正的愿望。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=70-91",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-chinese-u5": [
@@ -662,6 +1492,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "夜市的喧声越近，巷尾独坐的老人越显孤单。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 衬托",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“衬托”和“顺叙”。",
+          "stepByStep": "夜市的热闹与老人独坐形成反差，使孤单更突出。",
+          "dailyExample": "对照这段材料：舞台四周一片暗，中央那束光显得格外明亮。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "A. 设问",
+          "B. 衬托",
+          "C. 顺叙"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "夜市的喧声越近，巷尾独坐的老人越显孤单。\n夜市的喧声在句中有什么作用？",
+        "answer": "C. 突出老人的孤单",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“衬托”和“顺叙”。",
+          "stepByStep": "夜市的热闹与老人独坐形成反差，使孤单更突出。",
+          "dailyExample": "对照这段材料：舞台四周一片暗，中央那束光显得格外明亮。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "A. 解释夜市的来历",
+          "B. 说明老人听力好",
+          "C. 突出老人的孤单"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "舞台四周一片暗，中央那束光显得格外明亮。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 衬托",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“衬托”和“顺叙”。",
+          "stepByStep": "四周暗、中央亮，暗处的描写让那束光更加醒目。",
+          "dailyExample": "夜市的喧声越近，巷尾独坐的老人越显孤单。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 设问",
+          "B. 顺叙",
+          "C. 衬托"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "夜市的喧声越近，巷尾独坐的老人越显孤单。\n判断下面的理解是否正确：把喧声删掉，原句的对比效果会减弱。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“衬托”和“顺叙”。",
+          "stepByStep": "正确。夜市的热闹与老人独坐形成反差，使孤单更突出。",
+          "dailyExample": "舞台四周一片暗，中央那束光显得格外明亮。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=92-111",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-chinese-u6": [
@@ -722,6 +1635,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小岚连续测了三天水温，发现记录不一致，便在结论后注明测量条件。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 严谨",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“严谨”和“果断”。",
+          "stepByStep": "记录出现差异时，她保留测量条件，让读者能检验结论的依据。",
+          "dailyExample": "对照这段材料：发表调查结果前，她把没有找到出处的数字逐一删去。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 热情",
+          "B. 果断",
+          "C. 严谨"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小岚连续测了三天水温，发现记录不一致，便在结论后注明测量条件。\n记录不同条件主要为了什么？",
+        "answer": "B. 让他人判断数据能否相比",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“严谨”和“果断”。",
+          "stepByStep": "记录出现差异时，她保留测量条件，让读者能检验结论的依据。",
+          "dailyExample": "对照这段材料：发表调查结果前，她把没有找到出处的数字逐一删去。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "A. 让结论看起来更新颖",
+          "B. 让他人判断数据能否相比",
+          "C. 让记录本的版面更整齐"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "发表调查结果前，她把没有找到出处的数字逐一删去。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 严谨",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“严谨”和“果断”。",
+          "stepByStep": "逐一删去没有出处的数据，说明写作者对证据认真核实。",
+          "dailyExample": "小岚连续测了三天水温，发现记录不一致，便在结论后注明测量条件。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 果断",
+          "B. 热情",
+          "C. 严谨"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g7-lower-chinese-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "小岚连续测了三天水温，发现记录不一致，便在结论后注明测量条件。\n判断下面的理解是否正确：只保留最符合预期的一次测量，也能体现这里的研究态度。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“严谨”和“果断”。",
+          "stepByStep": "错误。记录出现差异时，她保留测量条件，让读者能检验结论的依据。",
+          "dailyExample": "发表调查结果前，她把没有找到出处的数字逐一删去。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 语文 七年级下册.pdf#page=112-132",
+        "freePepBookId": "1311001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

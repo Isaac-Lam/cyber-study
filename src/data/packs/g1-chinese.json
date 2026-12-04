@@ -190,6 +190,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=2-17",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "太阳出来了，小雨拉开窗帘，屋里一下子亮了。\n屋里的光线怎样了？",
+        "answer": "B. 变亮了",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“太阳出来了，小雨拉开窗帘，屋里一下子亮了。”答案是“变亮了”。",
+          "dailyExample": "明亮的教室里，书上的字看得很清楚。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 变暗了",
+          "B. 变亮了",
+          "C. 没变化"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=2-17",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "太阳出来了，小雨拉开窗帘，屋里一下子亮了。\n和“暗”意思相反的是哪个字？",
+        "answer": "A. 明",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“明”。",
+          "dailyExample": "明亮的教室里，书上的字看得很清楚。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=2-17",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. 明",
+          "B. 晚",
+          "C. 早"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u1-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "太阳出来了，小雨拉开窗帘，屋里一下子亮了。\n这句话说得对吗？小雨拉开了窗帘。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“太阳出来了，小雨拉开窗帘，屋里一下子亮了。”",
+          "dailyExample": "明亮的教室里，书上的字看得很清楚。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=2-17",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "太阳照进屋里，哪个词能补在“屋里十分____”中？",
+        "answer": "B. 明亮",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“明亮”。",
+          "dailyExample": "明亮的教室里，书上的字看得很清楚。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 阴暗",
+          "B. 明亮",
+          "C. 吵闹"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=2-17",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
       }
     ],
     "g1-upper-chinese-u2": [
@@ -438,6 +521,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小可把写着 b 和 a 的卡片拼在一起。\n小可拼出了哪个音节？",
+        "answer": "C. ba",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小可把写着 b 和 a 的卡片拼在一起。”答案是“ba”。",
+          "dailyExample": "把 b 换成 m，和 a 又能拼成 ma。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. pa",
+          "B. da",
+          "C. ba"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小可把写着 b 和 a 的卡片拼在一起。\n这个音节里的声母是什么？",
+        "answer": "A. b",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“b”。",
+          "dailyExample": "把 b 换成 m，和 a 又能拼成 ma。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "A. b",
+          "B. ba",
+          "C. a"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "小可把写着 b 和 a 的卡片拼在一起。\n这句话说得对吗？卡片上的 a 是声母。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小可把写着 b 和 a 的卡片拼在一起。”",
+          "dailyExample": "把 b 换成 m，和 a 又能拼成 ma。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "bái 这个音节开头的声母是哪一个？",
+        "answer": "C. b",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“b”。",
+          "dailyExample": "把 b 换成 m，和 a 又能拼成 ma。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. i",
+          "B. ái",
+          "C. b"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=18-33",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
       }
     ],
     "g1-upper-chinese-u3": [
@@ -627,6 +793,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "哥哥先读 g，再读 u，接着把两个音连起来。\n连起来读是什么？",
+        "answer": "C. gu",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“哥哥先读 g，再读 u，接着把两个音连起来。”答案是“gu”。",
+          "dailyExample": "先分开读，再试着一口气拼出音节。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. ku",
+          "B. hu",
+          "C. gu"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "哥哥先读 g，再读 u，接着把两个音连起来。\n换成声母 k，韵母不变，读什么？",
+        "answer": "A. ku",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“ku”。",
+          "dailyExample": "先分开读，再试着一口气拼出音节。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. ku",
+          "B. ke",
+          "C. gu"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "哥哥先读 g，再读 u，接着把两个音连起来。\n这句话说得对吗？哥哥先读的是 g。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“哥哥先读 g，再读 u，接着把两个音连起来。”",
+          "dailyExample": "先分开读，再试着一口气拼出音节。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 gā 的韵母换成 ū，声母不变，得到哪个音节？",
+        "answer": "B. gū",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“gū”。",
+          "dailyExample": "先分开读，再试着一口气拼出音节。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=34-51",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. kū",
+          "B. gū",
+          "C. gā"
+        ]
       }
     ],
     "g1-upper-chinese-u4": [
@@ -852,6 +1101,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小文把 ai、a 和 i 写在三张卡片上。\n哪张是复韵母卡片？",
+        "answer": "C. ai",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小文把 ai、a 和 i 写在三张卡片上。”答案是“ai”。",
+          "dailyExample": "读“海”的拼音 hǎi，也能听到 ai。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. a",
+          "B. i",
+          "C. ai"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小文把 ai、a 和 i 写在三张卡片上。\n给“白”的拼音 bái 找韵母，该选哪张？",
+        "answer": "A. ai",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“ai”。",
+          "dailyExample": "读“海”的拼音 hǎi，也能听到 ai。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. ai",
+          "B. i",
+          "C. a"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u4-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小文把 ai、a 和 i 写在三张卡片上。\n这句话说得对吗？ai 要读成两个分开的音。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小文把 ai、a 和 i 写在三张卡片上。”",
+          "dailyExample": "读“海”的拼音 hǎi，也能听到 ai。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "读“排队”的“排”时，嘴形从 a 向哪个音滑动？",
+        "answer": "B. i",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“i”。",
+          "dailyExample": "读“海”的拼音 hǎi，也能听到 ai。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=52-69",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. u",
+          "B. i",
+          "C. o"
+        ]
       }
     ],
     "g1-upper-chinese-u5": [
@@ -1020,6 +1352,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=70-83",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一片黄叶轻轻地落下来了。小果在朗读这句话。\n哪个词告诉我们叶子落下时很轻？",
+        "answer": "B. 轻轻地",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“一片黄叶轻轻地落下来了。小果在朗读这句话。”答案是“轻轻地”。",
+          "dailyExample": "试着边读边用手比画叶子飘落的样子。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 一片",
+          "B. 轻轻地",
+          "C. 黄叶"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=70-83",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一片黄叶轻轻地落下来了。小果在朗读这句话。\n怎样读更能让人想到叶子慢慢落下？",
+        "answer": "C. 轻些，慢些",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“轻些，慢些”。",
+          "dailyExample": "试着边读边用手比画叶子飘落的样子。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 快些，喊出来",
+          "B. 每个字都抢着读",
+          "C. 轻些，慢些"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=70-83",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u5-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "一片黄叶轻轻地落下来了。小果在朗读这句话。\n这句话说得对吗？这句话写的是黄叶向上飞。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“一片黄叶轻轻地落下来了。小果在朗读这句话。”",
+          "dailyExample": "试着边读边用手比画叶子飘落的样子。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=70-83",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "读“风停了，叶子静静地躺在地上”，怎样读“静静地”更贴合画面？",
+        "answer": "B. 轻轻读",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“轻轻读”。",
+          "dailyExample": "试着边读边用手比画叶子飘落的样子。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 用力跺着脚读",
+          "B. 轻轻读",
+          "C. 大声喊"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=70-83",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
       }
     ],
     "g1-upper-chinese-u6": [
@@ -1181,6 +1596,89 @@
           "dailyExample": "读课外书遇到不认识的生字时，打开新华字典先找偏旁或拼音首字母，自己就能当小老师查出读音！"
         },
         "knowledgeTag": "CH-DICT-LOOKUP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=84-97",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小青把两张字卡“日”和“月”并排放好，拼成一个新字。\n拼出的是哪个字？",
+        "answer": "B. 明",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小青把两张字卡“日”和“月”并排放好，拼成一个新字。”答案是“明”。",
+          "dailyExample": "看字的两边，能帮助我们记住“林”和“朋”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 林",
+          "B. 明",
+          "C. 朋"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=84-97",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小青把两张字卡“日”和“月”并排放好，拼成一个新字。\n两张“木”字卡并排可以拼成什么字？",
+        "answer": "C. 林",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“林”。",
+          "dailyExample": "看字的两边，能帮助我们记住“林”和“朋”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 休",
+          "B. 本",
+          "C. 林"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=84-97",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u6-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "小青把两张字卡“日”和“月”并排放好，拼成一个新字。\n这句话说得对吗？“明”的右边是“日”。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "“明”字左边是“日”，右边是“月”，所以说法错误。",
+          "dailyExample": "看字的两边，能帮助我们记住“林”和“朋”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=84-97",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两个人一前一后跟着走，“从”字里能找到几个“人”？",
+        "answer": "C. 两个",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“两个”。",
+          "dailyExample": "看字的两边，能帮助我们记住“林”和“朋”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 一个",
+          "B. 三个",
+          "C. 两个"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=84-97",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
@@ -1370,6 +1868,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=98-109",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "乐乐走近路灯，发现脚边的影子变短了。\n乐乐看到什么变短了？",
+        "answer": "C. 影子",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“乐乐走近路灯，发现脚边的影子变短了。”答案是“影子”。",
+          "dailyExample": "下午再看看树影，和中午的树影比一比。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 树枝",
+          "B. 鞋带",
+          "C. 影子"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=98-109",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u7-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "乐乐走近路灯，发现脚边的影子变短了。\n想知道影子怎样变，可以怎么做？",
+        "answer": "A. 边走边看地面",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“边走边看地面”。",
+          "dailyExample": "下午再看看树影，和中午的树影比一比。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=98-109",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. 边走边看地面",
+          "B. 低头看看鞋带",
+          "C. 闭上眼睛数数"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u7-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "乐乐走近路灯，发现脚边的影子变短了。\n这句话说得对吗？乐乐是通过观察发现影子变化的。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“乐乐走近路灯，发现脚边的影子变短了。”",
+          "dailyExample": "下午再看看树影，和中午的树影比一比。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=98-109",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u7-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "想画同一棵树一天中影子的变化，要看什么？",
+        "answer": "B. 影子的长短和方向",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“影子的长短和方向”。",
+          "dailyExample": "下午再看看树影，和中午的树影比一比。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 树的名字有几个字",
+          "B. 影子的长短和方向",
+          "C. 画纸背面的颜色"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=98-109",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
       }
     ],
     "g1-upper-chinese-u8": [
@@ -1538,6 +2119,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=110-122",
         "freePepBookId": "1211001101241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小兔抱不动南瓜，把它立起来，慢慢滚回了家。\n小兔用了什么办法？",
+        "answer": "A. 滚着走",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小兔抱不动南瓜，把它立起来，慢慢滚回了家。”答案是“滚着走”。",
+          "dailyExample": "讲小兔的故事时，可以先说困难，再说办法。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 滚着走",
+          "B. 背着走",
+          "C. 拉着走"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=110-122",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u8-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小兔抱不动南瓜，把它立起来，慢慢滚回了家。\n小兔先遇到了什么困难？",
+        "answer": "B. 南瓜太重",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“南瓜太重”。",
+          "dailyExample": "讲小兔的故事时，可以先说困难，再说办法。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=110-122",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. 路上有水",
+          "B. 南瓜太重",
+          "C. 家门太小"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u8-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小兔抱不动南瓜，把它立起来，慢慢滚回了家。\n这句话说得对吗？小兔最后把南瓜留在了地里。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小兔抱不动南瓜，把它立起来，慢慢滚回了家。”",
+          "dailyExample": "讲小兔的故事时，可以先说困难，再说办法。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=110-122",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-upper-chinese-u8-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "听完“小兔滚南瓜”，哪一句最适合放在故事最后？",
+        "answer": "B. 南瓜终于到了家",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“南瓜终于到了家”。",
+          "dailyExample": "讲小兔的故事时，可以先说困难，再说办法。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书语文一年级上册.pdf#page=110-122",
+        "freePepBookId": "1211001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001101241/",
+        "options": [
+          "A. 小兔试着抱起南瓜",
+          "B. 南瓜终于到了家",
+          "C. 小兔出门看到了南瓜"
+        ]
       }
     ],
     "g1-lower-chinese-u1": [
@@ -1699,6 +2363,89 @@
           "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
         },
         "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "读“河、湖、海”，小豆发现三个字的左边一样。\n这三个字相同的部分是什么？",
+        "answer": "B. 三点水",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“读“河、湖、海”，小豆发现三个字的左边一样。”答案是“三点水”。",
+          "dailyExample": "给“池塘”的“池”找部首，可以先看左边。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 提手旁",
+          "B. 三点水",
+          "C. 单人旁"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "读“河、湖、海”，小豆发现三个字的左边一样。\n哪个字也有这个部首？",
+        "answer": "B. 池",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“池”。",
+          "dailyExample": "给“池塘”的“池”找部首，可以先看左边。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "options": [
+          "A. 地",
+          "B. 池",
+          "C. 他"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u1-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "读“河、湖、海”，小豆发现三个字的左边一样。\n这句话说得对吗？“河”和“湖”都与水有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“读“河、湖、海”，小豆发现三个字的左边一样。”",
+          "dailyExample": "给“池塘”的“池”找部首，可以先看左边。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "按部首找朋友，“海”应和哪个字站一队？",
+        "answer": "C. 河",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“河”。",
+          "dailyExample": "给“池塘”的“池”找部首，可以先看左边。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 每",
+          "B. 梅",
+          "C. 河"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=2-15",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
@@ -1870,6 +2617,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=16-27",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小兰在老照片里看到从前教过自己的老师，很想念她。\n小兰心里想的是谁？",
+        "answer": "B. 老师",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小兰在老照片里看到从前教过自己的老师，很想念她。”答案是“老师”。",
+          "dailyExample": "看到旧书包，想起以前的同学，也是想念。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 同桌",
+          "B. 老师",
+          "C. 奶奶"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小兰在老照片里看到从前教过自己的老师，很想念她。\n哪个词能说出她的心情？",
+        "answer": "A. 怀念",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“怀念”。",
+          "dailyExample": "看到旧书包，想起以前的同学，也是想念。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 怀念",
+          "B. 害怕",
+          "C. 着急"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小兰在老照片里看到从前教过自己的老师，很想念她。\n这句话说得对吗？小兰把老师忘记了。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小兰在老照片里看到从前教过自己的老师，很想念她。”",
+          "dailyExample": "看到旧书包，想起以前的同学，也是想念。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u2-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小苗说“我真想再见到以前的同桌”，这里的“想”指什么？",
+        "answer": "B. 想念",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“想念”。",
+          "dailyExample": "看到旧书包，想起以前的同学，也是想念。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 猜想",
+          "B. 想念",
+          "C. 打算"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
       }
     ],
     "g1-lower-chinese-u3": [
@@ -2038,6 +2868,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=28-39",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "折纸时，小红扶住纸角，小林沿着折线压平。两人做成了一只纸船。\n谁扶住了纸角？",
+        "answer": "B. 小红",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“折纸时，小红扶住纸角，小林沿着折线压平。两人做成了一只纸船。”答案是“小红”。",
+          "dailyExample": "搬长凳时，一人抬一头，也是合作。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 小林",
+          "B. 小红",
+          "C. 老师"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=28-39",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "折纸时，小红扶住纸角，小林沿着折线压平。两人做成了一只纸船。\n哪个词可以说出两人的做法？",
+        "answer": "B. 合作",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“合作”。",
+          "dailyExample": "搬长凳时，一人抬一头，也是合作。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 追赶",
+          "B. 合作",
+          "C. 争吵"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=28-39",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "折纸时，小红扶住纸角，小林沿着折线压平。两人做成了一只纸船。\n这句话说得对吗？纸船是两人一起做成的。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“折纸时，小红扶住纸角，小林沿着折线压平。两人做成了一只纸船。”",
+          "dailyExample": "搬长凳时，一人抬一头，也是合作。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=28-39",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "做手工时哪句话是邀请别人合作？",
+        "answer": "B. 我扶着，你来剪，好吗",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“我扶着，你来剪，好吗”。",
+          "dailyExample": "搬长凳时，一人抬一头，也是合作。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 今天是星期几呢",
+          "B. 我扶着，你来剪，好吗",
+          "C. 这张纸是什么颜色"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=28-39",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
       }
     ],
     "g1-lower-chinese-u4": [
@@ -2197,6 +3110,89 @@
           "dailyExample": "周末去白云山赏秋或珠江边散步时，试着把眼前的枫叶、江水配上学过的古诗念出来，背得特别牢！"
         },
         "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=40-51",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "晚上，阿良望着月亮，想起了住在远方的奶奶。\n阿良想起了谁？",
+        "answer": "B. 奶奶",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“晚上，阿良望着月亮，想起了住在远方的奶奶。”答案是“奶奶”。",
+          "dailyExample": "家人出远门时，可以给想念的人打个电话。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=40-51",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 妹妹",
+          "B. 奶奶",
+          "C. 妈妈"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "晚上，阿良望着月亮，想起了住在远方的奶奶。\n哪个词能说出阿良此刻的心情？",
+        "answer": "C. 思念",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“思念”。",
+          "dailyExample": "家人出远门时，可以给想念的人打个电话。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 生气",
+          "B. 吃惊",
+          "C. 思念"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=40-51",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u4-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "晚上，阿良望着月亮，想起了住在远方的奶奶。\n这句话说得对吗？奶奶就在阿良身旁。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“晚上，阿良望着月亮，想起了住在远方的奶奶。”",
+          "dailyExample": "家人出远门时，可以给想念的人打个电话。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=40-51",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "爸爸出门后，小羽每天盼他回来。哪个字能补在“想____爸爸”里？",
+        "answer": "C. 念",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“念”。",
+          "dailyExample": "家人出远门时，可以给想念的人打个电话。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 读",
+          "B. 写",
+          "C. 念"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=40-51",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
@@ -2361,6 +3357,68 @@
           "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
         },
         "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=52-65",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小英读到“清水”，她指着“清”字左边的三点水。\n哪部分提示“清”和水有关？",
+        "answer": "C. 氵",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小英读到“清水”，她指着“清”字左边的三点水。”答案是“氵”。",
+          "dailyExample": "“晴”是日字旁，“清”是三点水，可以对照着记。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=52-65",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 青",
+          "B. 月",
+          "C. 氵"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小英读到“清水”，她指着“清”字左边的三点水。\n“清”和哪个字的读音最接近？",
+        "answer": "C. 青",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“青”。",
+          "dailyExample": "“晴”是日字旁，“清”是三点水，可以对照着记。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 河",
+          "B. 白",
+          "C. 青"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=52-65",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u5-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小英读到“清水”，她指着“清”字左边的三点水。\n这句话说得对吗？“清”字右边是“青”。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“小英读到“清水”，她指着“清”字左边的三点水。”",
+          "dailyExample": "“晴”是日字旁，“清”是三点水，可以对照着记。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "options": [
+          "正确",
+          "错误"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=52-65",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
@@ -2570,6 +3628,68 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "刚才天空还很亮，现在乌云遮住了太阳，风也凉了。\n从刚才到现在，天空怎样了？",
+        "answer": "C. 变暗了",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“刚才天空还很亮，现在乌云遮住了太阳，风也凉了。”答案是“变暗了”。",
+          "dailyExample": "观察天气，可以看看天色，也可以感受风。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 下雪了",
+          "B. 变蓝了",
+          "C. 变暗了"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "刚才天空还很亮，现在乌云遮住了太阳，风也凉了。\n哪个词写的是身体感觉到的变化？",
+        "answer": "B. 凉了",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“凉了”。",
+          "dailyExample": "观察天气，可以看看天色，也可以感受风。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 天空",
+          "B. 凉了",
+          "C. 乌云"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u6-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "刚才天空还很亮，现在乌云遮住了太阳，风也凉了。\n这句话说得对吗？太阳一直没有被挡住。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“刚才天空还很亮，现在乌云遮住了太阳，风也凉了。”",
+          "dailyExample": "观察天气，可以看看天色，也可以感受风。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=66-79",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
       }
     ],
     "g1-lower-chinese-u7": [
@@ -2738,6 +3858,68 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=80-95",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u7-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "阿力每晚都把铅笔放进笔盒，第二天一下就找到了。\n阿力把铅笔放在哪里？",
+        "answer": "A. 笔盒里",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“阿力每晚都把铅笔放进笔盒，第二天一下就找到了。”答案是“笔盒里”。",
+          "dailyExample": "用完剪刀放回抽屉，下次就容易找了。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=80-95",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 笔盒里",
+          "B. 书页间",
+          "C. 窗台上"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u7-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阿力每晚都把铅笔放进笔盒，第二天一下就找到了。\n他很快找到铅笔，是因为什么？",
+        "answer": "C. 总放在固定地方",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“总放在固定地方”。",
+          "dailyExample": "用完剪刀放回抽屉，下次就容易找了。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 总换个地方放",
+          "B. 每天买新铅笔",
+          "C. 总放在固定地方"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=80-95",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u7-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "阿力每晚都把铅笔放进笔盒，第二天一下就找到了。\n这句话说得对吗？“每晚都”说明这件事他常常做。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“阿力每晚都把铅笔放进笔盒，第二天一下就找到了。”",
+          "dailyExample": "用完剪刀放回抽屉，下次就容易找了。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=80-95",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
       }
     ],
     "g1-lower-chinese-u8": [
@@ -2903,6 +4085,68 @@
           "dailyExample": "走在广州街头看店牌时，看到带“氵”的字大多和水有关，带“木”的字大多和树木有关，一下就能猜出意思！"
         },
         "knowledgeTag": "CH-CHAR-BASIC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=96-112",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u8-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "棉花叶上挤着许多蚜虫，它们吸走叶子的汁液。叶子慢慢卷起来了。\n文中是谁吸走了汁液？",
+        "answer": "A. 蚜虫",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“棉花叶上挤着许多蚜虫，它们吸走叶子的汁液。叶子慢慢卷起来了。”答案是“蚜虫”。",
+          "dailyExample": "读一件事时，可以问一问“为什么会这样”。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=96-112",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/",
+        "options": [
+          "A. 蚜虫",
+          "B. 蜻蜓",
+          "C. 蜜蜂"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u8-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "棉花叶上挤着许多蚜虫，它们吸走叶子的汁液。叶子慢慢卷起来了。\n哪件事在文中先发生？",
+        "answer": "C. 蚜虫吸汁液",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“蚜虫吸汁液”。",
+          "dailyExample": "读一件事时，可以问一问“为什么会这样”。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 叶子掉下来",
+          "B. 叶子卷起来",
+          "C. 蚜虫吸汁液"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=96-112",
+        "freePepBookId": "1211001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"
+      },
+      {
+        "id": "original-batch-chinese-g1-lower-chinese-u8-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "棉花叶上挤着许多蚜虫，它们吸走叶子的汁液。叶子慢慢卷起来了。\n这句话说得对吗？这段话把叶子卷起的原因说清楚了。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“棉花叶上挤着许多蚜虫，它们吸走叶子的汁液。叶子慢慢卷起来了。”",
+          "dailyExample": "读一件事时，可以问一问“为什么会这样”。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "正确",
+          "错误"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 语文 一年级下册.pdf#page=96-112",
         "freePepBookId": "1211001102241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001102241/"

@@ -62,6 +62,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "校报写道：“昨日，三所学校在市图书馆合办了儿童书展。”下文才分述各校展品。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 导语",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“导语”和“标题”。",
+          "stepByStep": "第一句就交代了谁、何时、何地、做了什么，是报道的导语。",
+          "dailyExample": "对照这段材料：广播开头用一句话交代比赛结果，随后才采访队员。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=2-23",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 标题",
+          "B. 背景材料",
+          "C. 导语"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "校报写道：“昨日，三所学校在市图书馆合办了儿童书展。”下文才分述各校展品。\n把各校展品挪到最前面，有什么不足？",
+        "answer": "B. 主要事件不能一眼看清",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“导语”和“标题”。",
+          "stepByStep": "第一句就交代了谁、何时、何地、做了什么，是报道的导语。",
+          "dailyExample": "对照这段材料：广播开头用一句话交代比赛结果，随后才采访队员。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 事件发生的时间会改变",
+          "B. 主要事件不能一眼看清",
+          "C. 报道会失去全部细节"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=2-23",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "广播开头用一句话交代比赛结果，随后才采访队员。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 导语",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“导语”和“标题”。",
+          "stepByStep": "先概括比赛结果，再播采访，开头的概括承担导语作用。",
+          "dailyExample": "校报写道：“昨日，三所学校在市图书馆合办了儿童书展。”下文才分述各校展品。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 背景材料",
+          "B. 导语",
+          "C. 标题"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=2-23",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u1-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "校报写道：“昨日，三所学校在市图书馆合办了儿童书展。”下文才分述各校展品。\n判断下面的理解是否正确：读者只读开头也能知道书展已经举办。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“导语”和“标题”。",
+          "stepByStep": "正确。第一句就交代了谁、何时、何地、做了什么，是报道的导语。",
+          "dailyExample": "广播开头用一句话交代比赛结果，随后才采访队员。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=2-23",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
       }
     ],
     "g8-upper-chinese-u2": [
@@ -122,6 +205,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "要介绍维修师傅的认真，小记者从十件琐事中选了他冒雨逐个检查螺栓这一件。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 典型事例",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“典型事例”和“环境烘托”。",
+          "stepByStep": "众多日常事件中，逐个检查螺栓最能突出认真这一特点。",
+          "dailyExample": "对照这段材料：写班长守信，作者选取她绕路归还一本借书的经历。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 典型事例",
+          "B. 外貌描写",
+          "C. 环境烘托"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要介绍维修师傅的认真，小记者从十件琐事中选了他冒雨逐个检查螺栓这一件。\n为何选取检查螺栓这件事？",
+        "answer": "B. 行为直接体现人物特点",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“典型事例”和“环境烘托”。",
+          "stepByStep": "众多日常事件中，逐个检查螺栓最能突出认真这一特点。",
+          "dailyExample": "对照这段材料：写班长守信，作者选取她绕路归还一本借书的经历。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 雨天本身罕见而离奇",
+          "B. 行为直接体现人物特点",
+          "C. 螺栓的名称便于记忆"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "写班长守信，作者选取她绕路归还一本借书的经历。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 典型事例",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“典型事例”和“环境烘托”。",
+          "stepByStep": "绕路也要还书这个具体选择，正能代表班长守信的品质。",
+          "dailyExample": "要介绍维修师傅的认真，小记者从十件琐事中选了他冒雨逐个检查螺栓这一件。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 典型事例",
+          "B. 外貌描写",
+          "C. 环境烘托"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "要介绍维修师傅的认真，小记者从十件琐事中选了他冒雨逐个检查螺栓这一件。\n判断下面的理解是否正确：人物传记中事情越多，人物形象就一定越鲜明。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“典型事例”和“环境烘托”。",
+          "stepByStep": "错误。众多日常事件中，逐个检查螺栓最能突出认真这一特点。",
+          "dailyExample": "写班长守信，作者选取她绕路归还一本借书的经历。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=24-49",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-upper-chinese-u3": [
@@ -182,6 +348,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“客至，主人迎之，遂入坐。”若上下文说明入坐的是客人，翻译最后一句要补出“客人”。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 省略",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“省略”和“倒装”。",
+          "stepByStep": "最后一句省去了动作的发出者，要根据前后文确定，而不能凭空添加。",
+          "dailyExample": "对照这段材料：翻译“见渔人，乃大惊”时，联系上文补出见到渔人的村人。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 省略",
+          "B. 通假",
+          "C. 倒装"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“客至，主人迎之，遂入坐。”若上下文说明入坐的是客人，翻译最后一句要补出“客人”。\n补出“客人”依据什么？",
+        "answer": "C. 前后文的动作关系",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“省略”和“倒装”。",
+          "stepByStep": "最后一句省去了动作的发出者，要根据前后文确定，而不能凭空添加。",
+          "dailyExample": "对照这段材料：翻译“见渔人，乃大惊”时，联系上文补出见到渔人的村人。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "A. 最后一字的读音",
+          "B. 原句字数的多少",
+          "C. 前后文的动作关系"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "翻译“见渔人，乃大惊”时，联系上文补出见到渔人的村人。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 省略",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“省略”和“倒装”。",
+          "stepByStep": "结合语境补出见到渔人的村人，体现了翻译省略成分的方法。",
+          "dailyExample": "“客至，主人迎之，遂入坐。”若上下文说明入坐的是客人，翻译最后一句要补出“客人”。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 通假",
+          "B. 省略",
+          "C. 倒装"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“客至，主人迎之，遂入坐。”若上下文说明入坐的是客人，翻译最后一句要补出“客人”。\n判断下面的理解是否正确：翻译补出的主语可以由译者任意指定。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“省略”和“倒装”。",
+          "stepByStep": "错误。最后一句省去了动作的发出者，要根据前后文确定，而不能凭空添加。",
+          "dailyExample": "翻译“见渔人，乃大惊”时，联系上文补出见到渔人的村人。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=50-73",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
       }
     ],
     "g8-upper-chinese-u4": [
@@ -242,6 +491,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一篇散文写替我修车、送饭、留灯三件小事，结尾都落在父亲的牵挂上。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 形散神聚",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“形散神聚”和“开门见山”。",
+          "stepByStep": "修车、送饭、留灯是各自独立的事件，父亲的牵挂把三者串在一起。",
+          "dailyExample": "对照这段材料：一篇随笔从旧车票写到茶杯和雨伞，处处流露对故乡的眷恋。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 形散神聚",
+          "B. 开门见山",
+          "C. 层层设悬"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一篇散文写替我修车、送饭、留灯三件小事，结尾都落在父亲的牵挂上。\n三件小事用什么串在一起？",
+        "answer": "A. 父亲对孩子的牵挂",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“形散神聚”和“开门见山”。",
+          "stepByStep": "修车、送饭、留灯是各自独立的事件，父亲的牵挂把三者串在一起。",
+          "dailyExample": "对照这段材料：一篇随笔从旧车票写到茶杯和雨伞，处处流露对故乡的眷恋。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 父亲对孩子的牵挂",
+          "B. 修车铺的位置变化",
+          "C. 同一天的时间顺序"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一篇随笔从旧车票写到茶杯和雨伞，处处流露对故乡的眷恋。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 形散神聚",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“形散神聚”和“开门见山”。",
+          "stepByStep": "车票、茶杯、雨伞彼此不同，却都引向对家乡的眷恋。",
+          "dailyExample": "一篇散文写替我修车、送饭、留灯三件小事，结尾都落在父亲的牵挂上。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 形散神聚",
+          "B. 开门见山",
+          "C. 层层设悬"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "一篇散文写替我修车、送饭、留灯三件小事，结尾都落在父亲的牵挂上。\n判断下面的理解是否正确：题材可以多样，文中情感仍可集中。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“形散神聚”和“开门见山”。",
+          "stepByStep": "正确。修车、送饭、留灯是各自独立的事件，父亲的牵挂把三者串在一起。",
+          "dailyExample": "一篇随笔从旧车票写到茶杯和雨伞，处处流露对故乡的眷恋。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=74-95",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
       }
     ],
     "g8-upper-chinese-u5": [
@@ -302,6 +634,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "介绍拱桥时，小讲解员说桥洞像一弯新月，听众立即想到了它的轮廓。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 打比方",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“打比方”和“列数字”。",
+          "stepByStep": "把桥洞的形状比作新月，借读者熟悉的轮廓说明桥洞的样子。",
+          "dailyExample": "对照这段材料：说明叶脉分布时，讲解员把它比作纵横交错的道路网。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 列数字",
+          "B. 下定义",
+          "C. 打比方"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "介绍拱桥时，小讲解员说桥洞像一弯新月，听众立即想到了它的轮廓。\n借“新月”主要说明了桥洞的什么？",
+        "answer": "B. 弧形轮廓",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“打比方”和“列数字”。",
+          "stepByStep": "把桥洞的形状比作新月，借读者熟悉的轮廓说明桥洞的样子。",
+          "dailyExample": "对照这段材料：说明叶脉分布时，讲解员把它比作纵横交错的道路网。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 建筑材料",
+          "B. 弧形轮廓",
+          "C. 跨度数值"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "说明叶脉分布时，讲解员把它比作纵横交错的道路网。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 打比方",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“打比方”和“列数字”。",
+          "stepByStep": "道路网和叶脉在分布形态上相似，用前者说明后者就是打比方。",
+          "dailyExample": "介绍拱桥时，小讲解员说桥洞像一弯新月，听众立即想到了它的轮廓。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 列数字",
+          "B. 下定义",
+          "C. 打比方"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "介绍拱桥时，小讲解员说桥洞像一弯新月，听众立即想到了它的轮廓。\n判断下面的理解是否正确：这里作比较的两者必须属于同一类事物。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“打比方”和“列数字”。",
+          "stepByStep": "错误。把桥洞的形状比作新月，借读者熟悉的轮廓说明桥洞的样子。",
+          "dailyExample": "说明叶脉分布时，讲解员把它比作纵横交错的道路网。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=96-117",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
       }
     ],
     "g8-upper-chinese-u6": [
@@ -362,6 +777,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“送孟浩然之广陵”中的“之”意为往，“学而时习之”中的“之”代指所学内容。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 一词多义",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“一词多义”和“古今异义”。",
+          "stepByStep": "第一个“之”表示往某地去，第二个代指所学内容，须在句子中辨义。",
+          "dailyExample": "对照这段材料：“去国怀乡”的“国”指国都，“国恒亡”的“国”指国家。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 古今异义",
+          "B. 通假",
+          "C. 一词多义"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“送孟浩然之广陵”中的“之”意为往，“学而时习之”中的“之”代指所学内容。\n判断两处“之”的意义最可靠的依据是什么？",
+        "answer": "A. 它在句中连接或代指什么",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“一词多义”和“古今异义”。",
+          "stepByStep": "第一个“之”表示往某地去，第二个代指所学内容，须在句子中辨义。",
+          "dailyExample": "对照这段材料：“去国怀乡”的“国”指国都，“国恒亡”的“国”指国家。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "A. 它在句中连接或代指什么",
+          "B. 两个例句各有几个字",
+          "C. 它在课本第几页出现"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“去国怀乡”的“国”指国都，“国恒亡”的“国”指国家。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 一词多义",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“一词多义”和“古今异义”。",
+          "stepByStep": "一个“国”指国都，一个指国家，比较的是同一个词在两处的不同意思。",
+          "dailyExample": "“送孟浩然之广陵”中的“之”意为往，“学而时习之”中的“之”代指所学内容。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "A. 古今异义",
+          "B. 一词多义",
+          "C. 通假"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g8-upper-chinese-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“送孟浩然之广陵”中的“之”意为往，“学而时习之”中的“之”代指所学内容。\n判断下面的理解是否正确：字形相同足以证明两个“之”的意义相同。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“一词多义”和“古今异义”。",
+          "stepByStep": "错误。第一个“之”表示往某地去，第二个代指所学内容，须在句子中辨义。",
+          "dailyExample": "“去国怀乡”的“国”指国都，“国恒亡”的“国”指国家。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书语文八年级上册.pdf#page=118-138",
+        "freePepBookId": "1311001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001201241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-chinese-u1": [
@@ -422,6 +920,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "锣一响，台上的孩子翻了个跟头，台下有人踮脚，有人拍手，后排还传来喝彩声。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 场面描写",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“场面描写”和“肖像描写”。",
+          "stepByStep": "台上的表演与台下不同观众的反应合在一起，构成一幅热闹场景。",
+          "dailyExample": "对照这段材料：龙舟冲线时，桨手齐喊，岸边观众挥旗，鼓手加快了节奏。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 心理独白",
+          "B. 场面描写",
+          "C. 肖像描写"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "锣一响，台上的孩子翻了个跟头，台下有人踮脚，有人拍手，后排还传来喝彩声。\n台上台下切换描写有什么效果？",
+        "answer": "B. 写出表演现场的热闹",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“场面描写”和“肖像描写”。",
+          "stepByStep": "台上的表演与台下不同观众的反应合在一起，构成一幅热闹场景。",
+          "dailyExample": "对照这段材料：龙舟冲线时，桨手齐喊，岸边观众挥旗，鼓手加快了节奏。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 说明比赛评分规则",
+          "B. 写出表演现场的热闹",
+          "C. 只突出一个人的外貌"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "龙舟冲线时，桨手齐喊，岸边观众挥旗，鼓手加快了节奏。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 场面描写",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“场面描写”和“肖像描写”。",
+          "stepByStep": "桨手、观众、鼓手在同一时刻的活动组成了比赛现场。",
+          "dailyExample": "锣一响，台上的孩子翻了个跟头，台下有人踮脚，有人拍手，后排还传来喝彩声。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 肖像描写",
+          "B. 心理独白",
+          "C. 场面描写"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "锣一响，台上的孩子翻了个跟头，台下有人踮脚，有人拍手，后排还传来喝彩声。\n判断下面的理解是否正确：观众的反应也能参与构成场面。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“场面描写”和“肖像描写”。",
+          "stepByStep": "正确。台上的表演与台下不同观众的反应合在一起，构成一幅热闹场景。",
+          "dailyExample": "龙舟冲线时，桨手齐喊，岸边观众挥旗，鼓手加快了节奏。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=2-27",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
       }
     ],
     "g8-lower-chinese-u2": [
@@ -482,6 +1063,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "文章先介绍南飞雁群排成队形的现象，再解释这种排列为什么有助于飞行。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 逻辑顺序",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“逻辑顺序”和“空间顺序”。",
+          "stepByStep": "先让读者知道雁群如何列队，再解释这样做的原因，属于由现象到原因。",
+          "dailyExample": "对照这段材料：先写沿海昼夜风向不同，再分析地面和海水升温快慢的差别。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 逻辑顺序",
+          "B. 空间顺序",
+          "C. 游览顺序"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "文章先介绍南飞雁群排成队形的现象，再解释这种排列为什么有助于飞行。\n后半段回答的是哪类问题？",
+        "answer": "A. 现象为什么发生",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“逻辑顺序”和“空间顺序”。",
+          "stepByStep": "先让读者知道雁群如何列队，再解释这样做的原因，属于由现象到原因。",
+          "dailyExample": "对照这段材料：先写沿海昼夜风向不同，再分析地面和海水升温快慢的差别。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 现象为什么发生",
+          "B. 作者站在哪里",
+          "C. 当晚何时起飞"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "先写沿海昼夜风向不同，再分析地面和海水升温快慢的差别。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 逻辑顺序",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“逻辑顺序”和“空间顺序”。",
+          "stepByStep": "风向变化是现象，海陆升温差异是解释，二者按事理关系安排。",
+          "dailyExample": "文章先介绍南飞雁群排成队形的现象，再解释这种排列为什么有助于飞行。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 游览顺序",
+          "B. 空间顺序",
+          "C. 逻辑顺序"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u2-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "文章先介绍南飞雁群排成队形的现象，再解释这种排列为什么有助于飞行。\n判断下面的理解是否正确：两段的先后是根据观察地点远近决定的。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“逻辑顺序”和“空间顺序”。",
+          "stepByStep": "错误。先让读者知道雁群如何列队，再解释这样做的原因，属于由现象到原因。",
+          "dailyExample": "先写沿海昼夜风向不同，再分析地面和海水升温快慢的差别。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=28-51",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-chinese-u3": [
@@ -542,6 +1206,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "穿过竹门，先看见池中睡莲；绕到廊后，池子隐去，满眼都是石壁上的青苔。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "B. 移步换景",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“移步换景”和“定点观察”。",
+          "stepByStep": "“穿过”“绕到”交代脚步的变化，所见景物也由睡莲换成青苔。",
+          "dailyExample": "对照这段材料：登上小桥可见塔尖，下桥走进林间就只听到溪声。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 定点观察",
+          "B. 移步换景",
+          "C. 插叙往事"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "穿过竹门，先看见池中睡莲；绕到廊后，池子隐去，满眼都是石壁上的青苔。\n哪处文字标明观察地点改变？",
+        "answer": "B. 绕到廊后",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“移步换景”和“定点观察”。",
+          "stepByStep": "“穿过”“绕到”交代脚步的变化，所见景物也由睡莲换成青苔。",
+          "dailyExample": "对照这段材料：登上小桥可见塔尖，下桥走进林间就只听到溪声。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "A. 满眼都是",
+          "B. 绕到廊后",
+          "C. 池中睡莲"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u3-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "登上小桥可见塔尖，下桥走进林间就只听到溪声。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 移步换景",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“移步换景”和“定点观察”。",
+          "stepByStep": "登桥和下桥后见闻不同，行走路线组织了景物描写。",
+          "dailyExample": "穿过竹门，先看见池中睡莲；绕到廊后，池子隐去，满眼都是石壁上的青苔。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 移步换景",
+          "B. 定点观察",
+          "C. 插叙往事"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "穿过竹门，先看见池中睡莲；绕到廊后，池子隐去，满眼都是石壁上的青苔。\n判断下面的理解是否正确：先后出现的景物和游人的脚步有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“移步换景”和“定点观察”。",
+          "stepByStep": "正确。“穿过”“绕到”交代脚步的变化，所见景物也由睡莲换成青苔。",
+          "dailyExample": "登上小桥可见塔尖，下桥走进林间就只听到溪声。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=52-75",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g8-lower-chinese-u4": [
@@ -602,6 +1349,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“同学们，当我们为迟到找借口时，想过等在门口的队友吗？明天起，让我们提前五分钟出发！”\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 演讲词",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“演讲词”和“实验报告”。",
+          "stepByStep": "称呼和提问直接面向听众，最后用“让我们”发出共同的行动邀请。",
+          "dailyExample": "对照这段材料：在集会上，代表称呼听众、提出主张，并邀请全场共同参与。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 实验报告",
+          "B. 旅游日记",
+          "C. 演讲词"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "“同学们，当我们为迟到找借口时，想过等在门口的队友吗？明天起，让我们提前五分钟出发！”\n最后一句主要起什么作用？",
+        "answer": "C. 号召听众采取行动",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“演讲词”和“实验报告”。",
+          "stepByStep": "称呼和提问直接面向听众，最后用“让我们”发出共同的行动邀请。",
+          "dailyExample": "对照这段材料：在集会上，代表称呼听众、提出主张，并邀请全场共同参与。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 宣布实验所得数据",
+          "B. 解释队友迟到原因",
+          "C. 号召听众采取行动"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "在集会上，代表称呼听众、提出主张，并邀请全场共同参与。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "A. 演讲词",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“演讲词”和“实验报告”。",
+          "stepByStep": "集会上的称呼、主张和邀请都服务于当场和听众沟通。",
+          "dailyExample": "“同学们，当我们为迟到找借口时，想过等在门口的队友吗？明天起，让我们提前五分钟出发！”"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 演讲词",
+          "B. 实验报告",
+          "C. 旅游日记"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“同学们，当我们为迟到找借口时，想过等在门口的队友吗？明天起，让我们提前五分钟出发！”\n判断下面的理解是否正确：删掉称呼和号召后，面向现场听众的意味会减弱。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“演讲词”和“实验报告”。",
+          "stepByStep": "正确。称呼和提问直接面向听众，最后用“让我们”发出共同的行动邀请。",
+          "dailyExample": "在集会上，代表称呼听众、提出主张，并邀请全场共同参与。"
+        },
+        "knowledgeTag": "CH-CLASSICAL-TEXT",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=76-97",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
       }
     ],
     "g8-lower-chinese-u5": [
@@ -662,6 +1492,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "站在山脚，瀑布像一根银线；走到水潭边，飞起的水珠扑到脸上。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "C. 观察视角",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观察视角”和“叙事人称”。",
+          "stepByStep": "从山脚远望到潭边近看，瀑布的形貌与身体的感受随视角改变。",
+          "dailyExample": "对照这段材料：从楼顶看是整片花海，蹲到花丛边却看到花瓣上的小虫。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 叙事人称",
+          "B. 象征意义",
+          "C. 观察视角"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "站在山脚，瀑布像一根银线；走到水潭边，飞起的水珠扑到脸上。\n从“银线”到“扑到脸上”说明什么发生变化？",
+        "answer": "A. 观察者与瀑布的距离",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观察视角”和“叙事人称”。",
+          "stepByStep": "从山脚远望到潭边近看，瀑布的形貌与身体的感受随视角改变。",
+          "dailyExample": "对照这段材料：从楼顶看是整片花海，蹲到花丛边却看到花瓣上的小虫。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 观察者与瀑布的距离",
+          "B. 瀑布的实际高度",
+          "C. 作者叙述的人称"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "从楼顶看是整片花海，蹲到花丛边却看到花瓣上的小虫。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "C. 观察视角",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观察视角”和“叙事人称”。",
+          "stepByStep": "楼顶俯瞰花海与蹲下近看花瓣，观察的位置和距离都不同。",
+          "dailyExample": "站在山脚，瀑布像一根银线；走到水潭边，飞起的水珠扑到脸上。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 象征意义",
+          "B. 叙事人称",
+          "C. 观察视角"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "站在山脚，瀑布像一根银线；走到水潭边，飞起的水珠扑到脸上。\n判断下面的理解是否正确：后一句的感受说明作者离瀑布更远了。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“观察视角”和“叙事人称”。",
+          "stepByStep": "错误。从山脚远望到潭边近看，瀑布的形貌与身体的感受随视角改变。",
+          "dailyExample": "从楼顶看是整片花海，蹲到花丛边却看到花瓣上的小虫。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=98-119",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
       }
     ],
     "g8-lower-chinese-u6": [
@@ -722,6 +1635,89 @@
           "dailyExample": "学习新课后及时总结反思，正是“学思结合”的好方法。"
         },
         "knowledgeTag": "CH-CLASSICAL-TEXT"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一则故事写养马人只按毛色挑选马，结果让能跑远路的马拉磨。\n这段材料最适合用来学习下列哪一项？",
+        "answer": "A. 寓意",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“寓意”和“韵脚”。",
+          "stepByStep": "只看毛色便错用了好马，从选择与后果可以读出要按真本领识才的道理。",
+          "dailyExample": "对照这段材料：故事中守园人只爱花盆而忘了浇花，读者从中想到做事要分清主次。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 寓意",
+          "B. 对仗",
+          "C. 韵脚"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一则故事写养马人只按毛色挑选马，结果让能跑远路的马拉磨。\n这件事最能引人反思什么？",
+        "answer": "C. 用人应重视真正的本领",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“寓意”和“韵脚”。",
+          "stepByStep": "只看毛色便错用了好马，从选择与后果可以读出要按真本领识才的道理。",
+          "dailyExample": "对照这段材料：故事中守园人只爱花盆而忘了浇花，读者从中想到做事要分清主次。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 磨坊应更多设在城外",
+          "B. 饲养马匹只需统一饲料",
+          "C. 用人应重视真正的本领"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "故事中守园人只爱花盆而忘了浇花，读者从中想到做事要分清主次。\n下列概念中，哪一个最适合说明这个例子？",
+        "answer": "B. 寓意",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“寓意”和“韵脚”。",
+          "stepByStep": "守园人重花盆轻花，事情的后果寄寓了做事应抓住主要目标的道理。",
+          "dailyExample": "一则故事写养马人只按毛色挑选马，结果让能跑远路的马拉磨。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/",
+        "options": [
+          "A. 对仗",
+          "B. 寓意",
+          "C. 韵脚"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g8-lower-chinese-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "一则故事写养马人只按毛色挑选马，结果让能跑远路的马拉磨。\n判断下面的理解是否正确：判断故事的道理时，人物选择及其后果是重要线索。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "从文字中找出支持判断的依据，注意区分“寓意”和“韵脚”。",
+          "stepByStep": "正确。只看毛色便错用了好马，从选择与后果可以读出要按真本领识才的道理。",
+          "dailyExample": "故事中守园人只爱花盆而忘了浇花，读者从中想到做事要分清主次。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 语文 八年级下册.pdf#page=120-140",
+        "freePepBookId": "1311001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1311001202251/"
       }
     ]
   }

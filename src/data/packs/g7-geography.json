@@ -62,6 +62,468 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地球的平均半径约为多少千米？",
+        "answer": "A. 约6371千米",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球的大小。",
+          "stepByStep": "地球平均半径约6371千米，赤道周长约4万千米。",
+          "dailyExample": "用地球仪上的赤道周长可以帮助理解地球实际有多大。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 约6371千米",
+          "B. 约40000千米",
+          "C. 约12742千米",
+          "D. 约6371米"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "科学家经过长期测量发现，地球的形状最接近下列哪一种？",
+        "answer": "D. 两极稍扁、赤道略鼓的球体",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球的形状。",
+          "stepByStep": "地球不是正球体，而是两极稍扁、赤道略鼓的不规则球体。",
+          "dailyExample": "观察地球仪时留意它两极与赤道部分的形状差异。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 正方体",
+          "B. 圆柱体",
+          "C. 平面圆盘",
+          "D. 两极稍扁、赤道略鼓的球体"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地球上最长的纬线是？",
+        "answer": "C. 赤道",
+        "explanation": {
+          "keyPointHint": "本题重点考查纬线特点。",
+          "stepByStep": "赤道是0°纬线，也是地球上最长的纬线。",
+          "dailyExample": "查找地图上的0°纬线，就能迅速定位赤道。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 北回归线",
+          "B. 南极圈",
+          "C. 赤道",
+          "D. 本初子午线"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "0°经线又称作什么？",
+        "answer": "B. 本初子午线",
+        "explanation": {
+          "keyPointHint": "本题重点考查经线与经度。",
+          "stepByStep": "0°经线是本初子午线，是东西经度的起始线。",
+          "dailyExample": "地图上常以穿过英国格林尼治的经线作为0°经线。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 南回归线",
+          "B. 本初子午线",
+          "C. 赤道",
+          "D. 国际日期变更线"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "划分东、西半球的分界经线圈主要由哪两条经线组成？",
+        "answer": "A. 20°W和160°E",
+        "explanation": {
+          "keyPointHint": "本题重点考查半球划分。",
+          "stepByStep": "20°W和160°E组成的经线圈避免把欧洲、非洲大陆分到两个半球。",
+          "dailyExample": "看世界地图时可用这两条经线判断某地在东半球还是西半球。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 20°W和160°E",
+          "B. 0°和180°",
+          "C. 30°N和30°S",
+          "D. 20°E和160°W"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "地球上昼夜交替现象主要是由什么运动造成的？",
+        "answer": "D. 地球自转",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球自转。",
+          "stepByStep": "地球是不透明球体，自转使各地依次朝向太阳，形成昼夜交替。",
+          "dailyExample": "白天上课、晚上休息的节律就与地球自转有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 地球公转",
+          "B. 月球公转",
+          "C. 太阳自转",
+          "D. 地球自转"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一年中四季变化的主要原因是？",
+        "answer": "C. 地球公转且地轴倾斜",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球公转与四季。",
+          "stepByStep": "地轴倾斜且地球公转，使太阳直射点南北移动，各地正午太阳高度和昼夜长短随季节变化。",
+          "dailyExample": "夏天影子短、冬天影子长，可以用四季变化来解释。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 月球遮住太阳",
+          "B. 太阳与地球距离每天相同",
+          "C. 地球公转且地轴倾斜",
+          "D. 地球自转速度变化"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "图中赤道以北的绿色虚线标为23.5°N。北半球夏至日，太阳直射这条纬线。它是哪一条？",
+        "answer": "B. 北回归线",
+        "explanation": {
+          "keyPointHint": "本题重点考查太阳直射点移动。",
+          "stepByStep": "N表示北纬，约23.5°N的纬线是北回归线，位于赤道以北。",
+          "dailyExample": "夏至日正午树影较短，与太阳高度较大有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 南极圈",
+          "B. 北回归线",
+          "C. 南回归线",
+          "D. 赤道"
+        ],
+        "svgPreset": "geo-latitude-zones",
+        "imageCaption": "地球上的重要纬线"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "既没有太阳直射现象，又没有极昼极夜现象的温度带是？",
+        "answer": "A. 温带",
+        "explanation": {
+          "keyPointHint": "本题重点考查五带划分。",
+          "stepByStep": "热带有太阳直射，寒带有极昼极夜，温带两者都没有。",
+          "dailyExample": "我国大部分地区位于北温带，四季变化比较明显。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 温带",
+          "B. 热带",
+          "C. 北寒带",
+          "D. 南寒带"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "同一时刻，东边地点通常比西边地点更早迎来日出，这主要是因为？",
+        "answer": "D. 地球自西向东自转",
+        "explanation": {
+          "keyPointHint": "本题重点考查地方时差异。",
+          "stepByStep": "地球自西向东自转，东边先面向太阳，因此地方时较早。",
+          "dailyExample": "北京一般比乌鲁木齐更早看到日出。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 地球自东向西自转",
+          "B. 地球是球体",
+          "C. 月球绕地球公转",
+          "D. 地球自西向东自转"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "地球仪上，经线指示____方向。",
+        "answer": "南北",
+        "explanation": {
+          "keyPointHint": "本题重点考查经线特点。",
+          "stepByStep": "经线连接南北两极，指示南北方向。",
+          "dailyExample": "在地图上沿经线移动，通常是在向北或向南走。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "南北"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "0°纬线的名称是____。",
+        "answer": "赤道",
+        "explanation": {
+          "keyPointHint": "本题重点考查赤道。",
+          "stepByStep": "赤道是0°纬线，把地球分为南、北半球。",
+          "dailyExample": "赤道附近全年高温，是许多热带雨林分布区。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "赤道"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "地球自转一周的时间约为____。",
+        "answer": "一天",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球自转周期。",
+          "stepByStep": "地球自转一周约24小时，形成一次昼夜交替。",
+          "dailyExample": "手机上的昼夜变化提醒与地球自转周期相呼应。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "一天",
+          "24小时"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "地球公转一周的时间约为____。",
+        "answer": "一年",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球公转周期。",
+          "stepByStep": "地球绕太阳公转一周约一年，太阳直射点完成一次周年移动。",
+          "dailyExample": "日历上季节和节气的循环对应地球公转。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "一年",
+          "12个月",
+          "365天"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "北极点的纬度是____。",
+        "answer": "90°N",
+        "explanation": {
+          "keyPointHint": "本题重点考查极点纬度。",
+          "stepByStep": "北极点位于北极，纬度为90°N；南极点纬度为90°S。",
+          "dailyExample": "地球仪顶端通常标有北极点，便于确定纬度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "90°N",
+          "北纬90度",
+          "90°"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "从赤道向两极，纬线长度逐渐____。",
+        "answer": "缩短",
+        "explanation": {
+          "keyPointHint": "本题重点考查纬线长度变化。",
+          "stepByStep": "纬线圈由赤道向两极缩小，到极点收缩为点。",
+          "dailyExample": "比较地球仪上不同纬线圈的大小，可以看到这一规律。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "缩短",
+          "变短"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "所有经线的长度都相等，并且交汇于南北两极。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查经线特点。",
+          "stepByStep": "经线是连接两极的半圆，长度相等并在极点交汇。",
+          "dailyExample": "用地球仪上的经线网可以直观看清这一特点。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "纬线指示南北方向。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查经纬线方向。",
+          "stepByStep": "纬线指示东西方向，经线才指示南北方向。",
+          "dailyExample": "沿纬线旅行通常是向东或向西，而不是向南或向北。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "昼夜交替现象主要由地球公转造成。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查地球运动的地理意义。",
+          "stepByStep": "昼夜交替主要由地球自转造成，公转主要形成四季变化。",
+          "dailyExample": "每天有白天和黑夜，却不会每天换一个季节。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "东经度数自西向东逐渐增大。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查经度变化规律。",
+          "stepByStep": "东经从0°经线向东增大到180°。",
+          "dailyExample": "查世界地图时可沿本初子午线向东读东经度数。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "地球仪上，赤道是0°经线。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查经纬线概念。",
+          "stepByStep": "赤道是0°纬线，本初子午线才是0°经线。",
+          "dailyExample": "把经纬度写反，是读图时常见的错误。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u1-q022",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "北温带内每年都会出现极昼或极夜现象。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查五带现象。",
+          "stepByStep": "极昼极夜只出现在寒带，温带没有这类现象。",
+          "dailyExample": "我国北方冬季昼短夜长，但并不是极夜。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=2-25",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-geography-u2": [
@@ -122,6 +584,467 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "地图的基本要素不包括下列哪一项？",
+        "answer": "A. 人口数量",
+        "explanation": {
+          "keyPointHint": "本题重点考查地图三要素。",
+          "stepByStep": "地图三要素是方向、比例尺、图例和注记。",
+          "dailyExample": "用导航地图找路线时，方向、比例尺和图例都会用到。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 人口数量",
+          "B. 方向",
+          "C. 比例尺",
+          "D. 图例和注记"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "比例尺1∶100000表示图上1厘米相当于实地距离？",
+        "answer": "D. 1千米",
+        "explanation": {
+          "keyPointHint": "本题重点考查比例尺计算。",
+          "stepByStep": "1∶100000表示图上1厘米代表实地100000厘米，即1千米。",
+          "dailyExample": "用尺子量地图上两点距离，再换算就能估算实际路程。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 100米",
+          "B. 10千米",
+          "C. 1米",
+          "D. 1千米"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "在等高线地形图上，等高线越密集通常表示？",
+        "answer": "C. 坡度越陡",
+        "explanation": {
+          "keyPointHint": "本题重点考查等高线疏密。",
+          "stepByStep": "等高线密集说明单位水平距离内高差大，坡度陡。",
+          "dailyExample": "登山前看等高线密集处，可以预判陡坡。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 海拔一定越低",
+          "B. 一定是盆地",
+          "C. 坡度越陡",
+          "D. 坡度越缓"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "等高线地形图中，等高线向海拔低处凸出通常表示？",
+        "answer": "B. 山脊",
+        "explanation": {
+          "keyPointHint": "本题重点考查山脊判读。",
+          "stepByStep": "山脊处等高线向低处凸出，山谷处等高线向高处凸出。",
+          "dailyExample": "沿山脊行走视野较开阔，沿山谷则可能遇到溪流。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 陡崖",
+          "B. 山脊",
+          "C. 山谷",
+          "D. 鞍部"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "没有指向标和经纬网的普通地图，通常默认？",
+        "answer": "A. 上北下南、左西右东",
+        "explanation": {
+          "keyPointHint": "本题重点考查地图方向。",
+          "stepByStep": "普通地图在没有特殊方向标记时采用“上北下南、左西右东”。",
+          "dailyExample": "看校园平面图找操场位置时常用到这一规则。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 上北下南、左西右东",
+          "B. 上南下北、左东右西",
+          "C. 上东下西、左南右北",
+          "D. 上西下东、左北右南"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "图例的主要作用是？",
+        "answer": "D. 说明地图上各种符号的含义",
+        "explanation": {
+          "keyPointHint": "本题重点考查图例与注记。",
+          "stepByStep": "图例用符号和色块表示地理事物，注记用文字或数字补充说明。",
+          "dailyExample": "地铁线路图下方的颜色图例能帮助识别不同线路。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 表示实际距离",
+          "B. 确定海拔高度",
+          "C. 显示人口密度",
+          "D. 说明地图上各种符号的含义"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "在图幅相同的两幅地图中，比例尺较大的一幅通常？",
+        "answer": "C. 表示范围较小、内容较详细",
+        "explanation": {
+          "keyPointHint": "本题重点考查比例尺选择。",
+          "stepByStep": "图幅相同时，大比例尺地图范围小、内容详细。",
+          "dailyExample": "找校园内某栋楼适合大比例尺地图，看全国分布适合小比例尺地图。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 一定没有方向",
+          "B. 只能表示地形",
+          "C. 表示范围较小、内容较详细",
+          "D. 表示范围较大、内容较简略"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "分层设色地形图中，绿色通常表示？",
+        "answer": "B. 平原",
+        "explanation": {
+          "keyPointHint": "本题重点考查分层设色地形图。",
+          "stepByStep": "常见分层设色中，绿色多表示低平平原，褐色等表示较高地形。",
+          "dailyExample": "看地形图时可由颜色快速区分平原与山地。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 丘陵",
+          "B. 平原",
+          "C. 高原",
+          "D. 山地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "在等高线地形图上，等高线重合的地方通常是？",
+        "answer": "A. 陡崖",
+        "explanation": {
+          "keyPointHint": "本题重点考查陡崖判读。",
+          "stepByStep": "多条等高线重合说明坡度近于直立，常形成陡崖。",
+          "dailyExample": "景区栈道旁的陡崖在图上会表现为等高线重合。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 陡崖",
+          "B. 山顶",
+          "C. 山脊",
+          "D. 山谷"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q010",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "珠穆朗玛峰海拔8848.86米，若图上用注记标出该数字，这属于？",
+        "answer": "D. 注记",
+        "explanation": {
+          "keyPointHint": "本题重点考查注记。",
+          "stepByStep": "地图上用文字或数字说明地理事物名称或数量的内容是注记。",
+          "dailyExample": "地图上标注山峰高度、河流名称都是注记的应用。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 比例尺",
+          "B. 图例",
+          "C. 指向标",
+          "D. 注记"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "比例尺1∶50000表示图上1厘米相当于实地____米。",
+        "answer": "500",
+        "explanation": {
+          "keyPointHint": "本题重点考查比例尺换算。",
+          "stepByStep": "100000厘米中50000对应500米，所以1厘米代表500米。",
+          "dailyExample": "量一张公园导览图，可以据此估算步道长度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "500",
+          "0.5千米"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "等高线地形图上，相邻两条等高线的高度差称为____。",
+        "answer": "等高距",
+        "explanation": {
+          "keyPointHint": "本题重点考查等高距。",
+          "stepByStep": "等高距是相邻等高线之间的高度差，同图通常保持一致。",
+          "dailyExample": "读图前先看等高距，才能判断山顶大致高度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "等高距"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "等高线呈闭合曲线，数值中间高、四周低，通常表示____。",
+        "answer": "山顶",
+        "explanation": {
+          "keyPointHint": "本题重点考查山顶判读。",
+          "stepByStep": "闭合等高线内高外低，中心高值处为山顶或山峰。",
+          "dailyExample": "登山地图上的最高闭合等高线常围绕山顶。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "山顶",
+          "山峰",
+          "山岭"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "某地与海平面的垂直高度称为____高度。",
+        "answer": "海拔",
+        "explanation": {
+          "keyPointHint": "本题重点考查海拔与相对高度。",
+          "stepByStep": "海拔是地面某点高出海平面的垂直距离，也称绝对高度。",
+          "dailyExample": "天气预报中提到的城市海拔通常就是海拔高度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "海拔",
+          "绝对",
+          "绝对高度"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "在没有指向标和经纬网的地图上，地图上方通常表示____方。",
+        "answer": "北",
+        "explanation": {
+          "keyPointHint": "本题重点考查地图方向。",
+          "stepByStep": "普通地图默认上北下南、左西右东。",
+          "dailyExample": "看景区导览图找入口时，先确定北方有助于判断路线。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "北",
+          "北方"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "要查找从家到博物馆的最佳公交路线，应选择比例尺较____的城市交通图。",
+        "answer": "大",
+        "explanation": {
+          "keyPointHint": "本题重点考查地图选择。",
+          "stepByStep": "城市交通图范围较小，需要较大比例尺来显示详细道路和站点。",
+          "dailyExample": "全国地图适合看省份，街区图才方便找公交站。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "大",
+          "较大"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "在图幅相同的情况下，比例尺越大，表示的范围越小，内容越详细。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查比例尺与范围内容。",
+          "stepByStep": "大比例尺地图每单位图幅代表的实地范围小，因此能显示更多细节。",
+          "dailyExample": "比较校园图和全国图，校园图的比例尺更大。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "等高线越稀疏，通常表示坡度越陡。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查等高线疏密。",
+          "stepByStep": "等高线越稀疏，单位距离内高差越小，坡度越缓。",
+          "dailyExample": "平缓山坡的等高线间距通常比陡坡大。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "等高线重合处常表示陡崖。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查陡崖判读。",
+          "stepByStep": "陡崖坡度陡峭，多条等高线在图上挤在一起甚至重合。",
+          "dailyExample": "悬崖景区常用重合等高线提示危险地形。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "分层设色地形图上，绿色通常表示高原。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查分层设色。",
+          "stepByStep": "绿色通常表示平原，高原多用黄褐色表示。",
+          "dailyExample": "先看图例再判读颜色，避免把平原和高原混淆。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "所有地图都严格采用上北下南、左西右东的方向规则。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查地图方向。",
+          "stepByStep": "有指向标或经纬网的地图，应按指向标或经纬网判断方向。",
+          "dailyExample": "城市地铁示意图常不严格按真实方向绘制。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u2-q022",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "比例尺表示图上距离与实地距离的比。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查比例尺概念。",
+          "stepByStep": "比例尺是图上距离与实地距离的比值，常用线段式、数字式和文字式表示。",
+          "dailyExample": "用尺量导航地图时，需要结合比例尺换算实际距离。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=26-43",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-geography-u3": [
@@ -182,6 +1105,467 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界上面积最大的大洋是？",
+        "answer": "A. 太平洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查大洲大洋分布。",
+          "stepByStep": "太平洋面积约占世界海洋总面积的一半，是最大的大洋。",
+          "dailyExample": "从亚洲东海岸横渡太平洋可到达北美洲西海岸。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 太平洋",
+          "B. 大西洋",
+          "C. 印度洋",
+          "D. 北冰洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界上面积最小的大洋是？",
+        "answer": "D. 北冰洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查大洲大洋分布。",
+          "stepByStep": "北冰洋位于北极地区，面积和平均深度都较小。",
+          "dailyExample": "北冰洋大部分海域冬季结冰，航海条件较差。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 太平洋",
+          "B. 大西洋",
+          "C. 印度洋",
+          "D. 北冰洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界上面积最大的大洲是？",
+        "answer": "C. 亚洲",
+        "explanation": {
+          "keyPointHint": "本题重点考查大洲面积。",
+          "stepByStep": "亚洲面积约4400万平方千米，居七大洲之首。",
+          "dailyExample": "亚洲与欧洲陆地相连，组成世界最大的大陆。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 北美洲",
+          "B. 南极洲",
+          "C. 亚洲",
+          "D. 非洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲与欧洲的分界线不包括下列哪一项？",
+        "answer": "B. 苏伊士运河",
+        "explanation": {
+          "keyPointHint": "本题重点考查洲际分界线。",
+          "stepByStep": "亚洲与欧洲以乌拉尔山脉、乌拉尔河、里海、大高加索山脉、黑海和土耳其海峡为界。",
+          "dailyExample": "苏伊士运河是亚洲与非洲的分界。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 大高加索山脉",
+          "B. 苏伊士运河",
+          "C. 乌拉尔山脉",
+          "D. 乌拉尔河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界上最深的海沟是？",
+        "answer": "A. 马里亚纳海沟",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界地形。",
+          "stepByStep": "马里亚纳海沟位于西太平洋，最深处超过1万米。",
+          "dailyExample": "深海探测器的耐压设计要面对巨大水压。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 马里亚纳海沟",
+          "B. 日本海沟",
+          "C. 汤加海沟",
+          "D. 秘鲁海沟"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界最大的高原是？",
+        "answer": "D. 巴西高原",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界地形。",
+          "stepByStep": "巴西高原面积约500多万平方千米，是世界面积最大的高原。",
+          "dailyExample": "青藏高原以海拔高著称，巴西高原则以面积大著称。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 青藏高原",
+          "B. 东非高原",
+          "C. 德干高原",
+          "D. 巴西高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q007",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "连接太平洋与大西洋的巴拿马运河位于？",
+        "answer": "C. 南、北美洲之间",
+        "explanation": {
+          "keyPointHint": "本题重点考查运河与洲界。",
+          "stepByStep": "巴拿马运河开凿在中美洲地峡，是南、北美洲的分界。",
+          "dailyExample": "大型货轮经巴拿马运河可缩短太平洋与大西洋之间的航程。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 亚、欧之间",
+          "B. 非、欧之间",
+          "C. 南、北美洲之间",
+          "D. 亚、非之间"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "地球上陆地面积约占全球表面积的？",
+        "answer": "B. 29%",
+        "explanation": {
+          "keyPointHint": "本题重点考查海陆分布。",
+          "stepByStep": "地球表面约71%是海洋，约29%是陆地。",
+          "dailyExample": "从太空拍摄的地球照片常呈蓝色，就是因为海洋广阔。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 61%",
+          "B. 29%",
+          "C. 71%",
+          "D. 50%"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界海洋中，面积第二大的大洋是？",
+        "answer": "A. 大西洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查大洋面积排序。",
+          "stepByStep": "四大洋按面积大致为太平洋、大西洋、印度洋、北冰洋。",
+          "dailyExample": "大西洋两岸分布着许多经济发达国家和重要港口。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 大西洋",
+          "B. 印度洋",
+          "C. 北冰洋",
+          "D. 南冰洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "魏格纳提出大陆漂移学说，主要依据之一是？",
+        "answer": "D. 大西洋两岸大陆轮廓的吻合",
+        "explanation": {
+          "keyPointHint": "本题重点考查大陆漂移学说。",
+          "stepByStep": "大西洋两岸轮廓、古生物和岩层等证据支持大陆曾经相连。",
+          "dailyExample": "把南美洲和非洲轮廓拼在一起，可以直观理解这一观察。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 地球上有四季变化",
+          "B. 海水是咸的",
+          "C. 月球上有环形山",
+          "D. 大西洋两岸大陆轮廓的吻合"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "地球表面海洋面积约占____%。",
+        "answer": "71",
+        "explanation": {
+          "keyPointHint": "本题重点考查海陆分布比例。",
+          "stepByStep": "常用“七分海洋、三分陆地”概括地球海陆面积。",
+          "dailyExample": "地球常被称为蓝色星球，与海洋占比高有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "71",
+          "七十一",
+          "约71"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "世界上海洋与陆地的面积比大致为____∶29。",
+        "answer": "71",
+        "explanation": {
+          "keyPointHint": "本题重点考查海陆分布比例。",
+          "stepByStep": "海洋约占71%，陆地约占29%。",
+          "dailyExample": "计算面积时先记住“七分海洋”的大致比例。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "71",
+          "七十一"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "亚洲和非洲的分界线是____运河。",
+        "answer": "苏伊士",
+        "explanation": {
+          "keyPointHint": "本题重点考查洲际分界线。",
+          "stepByStep": "苏伊士运河沟通地中海与红海，是亚非分界。",
+          "dailyExample": "苏伊士运河也是印度洋通往大西洋的重要捷径。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "苏伊士",
+          "苏伊士运河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "南、北美洲的分界线是____运河。",
+        "answer": "巴拿马",
+        "explanation": {
+          "keyPointHint": "本题重点考查洲际分界线。",
+          "stepByStep": "巴拿马运河位于中美洲，是南北美洲分界。",
+          "dailyExample": "货轮通过它可以少绕行南美洲南端。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "巴拿马",
+          "巴拿马运河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "世界面积最大的热带沙漠是____。",
+        "answer": "撒哈拉沙漠",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界地形。",
+          "stepByStep": "撒哈拉沙漠位于非洲北部，是世界最大的热带沙漠。",
+          "dailyExample": "撒哈拉地区昼夜温差大，降水稀少。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "撒哈拉沙漠",
+          "撒哈拉"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "南极洲平均海拔在七大洲中最____。",
+        "answer": "高",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极洲地形。",
+          "stepByStep": "南极洲冰盖广布，平均海拔约2350米，居各大洲首位。",
+          "dailyExample": "南极冰盖储存了全球大部分淡水资源。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "高",
+          "最高"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "太平洋是世界上面积最大、平均深度最深的大洋。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查太平洋。",
+          "stepByStep": "太平洋面积最大、平均深度最大，马里亚纳海沟也位于其中。",
+          "dailyExample": "太平洋岛国众多，海上交通十分重要。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "非洲大陆全部位于北半球。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查非洲位置。",
+          "stepByStep": "赤道穿过非洲中部，非洲地跨南北半球。",
+          "dailyExample": "赤道附近的东非高原虽然纬度低，却因海拔高而较凉爽。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "澳大利亚是世界上面积最小的大洲。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查大洲面积。",
+          "stepByStep": "大洋洲面积最小；澳大利亚大陆是最小的大陆。",
+          "dailyExample": "澳大利亚常被称为“坐在矿车上的国家”。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "南极洲由于冰盖广布，平均海拔在七大洲中最高。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极洲。",
+          "stepByStep": "南极洲巨厚冰盖使其平均海拔居各大洲之首。",
+          "dailyExample": "南极科学考察需要应对低温和缺氧环境。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "海陆变迁只由地壳运动造成，与海平面变化无关。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查海陆变迁原因。",
+          "stepByStep": "地壳运动和海平面变化都能导致海陆变迁。",
+          "dailyExample": "沿海地区过度抽取地下水可能引起地面沉降。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u3-q022",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "大陆漂移学说认为大陆曾经连在一起，后来逐渐分离。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查大陆漂移学说。",
+          "stepByStep": "魏格纳根据大陆轮廓和相似化石等证据提出大陆漂移。",
+          "dailyExample": "南美洲东岸与非洲西岸的形状吻合是经典观察。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=44-63",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-geography-u4": [
@@ -242,6 +1626,468 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列描述中，属于天气的是？",
+        "answer": "A. 今天午后有雷阵雨",
+        "explanation": {
+          "keyPointHint": "本题重点考查天气与气候。",
+          "stepByStep": "天气是短时间内的大气状况，气候是一个地区多年的天气平均状况。",
+          "dailyExample": "出门前查看降雨预报，关注的是天气。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 今天午后有雷阵雨",
+          "B. 夏季高温多雨",
+          "C. 冬季寒冷干燥",
+          "D. 全年降水稀少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "气候的两大基本要素是？",
+        "answer": "D. 气温和降水",
+        "explanation": {
+          "keyPointHint": "本题重点考查气候要素。",
+          "stepByStep": "气温和降水是描述一个地区气候最基本、最常用的要素。",
+          "dailyExample": "比较北京与广州的气候时，常先看气温曲线和降水柱状图。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 风向和风力",
+          "B. 云量和日照",
+          "C. 湿度和气压",
+          "D. 气温和降水"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "测量降水量常用的单位是？",
+        "answer": "C. 毫米",
+        "explanation": {
+          "keyPointHint": "本题重点考查降水量。",
+          "stepByStep": "降水量是一定时段内降落到地面上的水层深度，单位为毫米。",
+          "dailyExample": "雨量筒收集雨水后，可读出降水量多少毫米。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 米/秒",
+          "B. 百帕",
+          "C. 毫米",
+          "D. 摄氏度"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "赤道附近地区最典型的气候特征是？",
+        "answer": "B. 全年高温多雨",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界气候。",
+          "stepByStep": "赤道附近太阳辐射强，盛行上升气流，多对流雨。",
+          "dailyExample": "亚马孙雨林和刚果盆地都分布在赤道附近。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 冬冷夏热，降水少",
+          "B. 全年高温多雨",
+          "C. 全年寒冷干燥",
+          "D. 夏季炎热干燥"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "地中海气候的典型特征是？",
+        "answer": "A. 夏季炎热干燥，冬季温和多雨",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界气候类型。",
+          "stepByStep": "地中海气候受气压带、风带季节移动影响，雨热不同期。",
+          "dailyExample": "地中海沿岸油橄榄适应当地夏季干旱、冬季湿润。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 夏季炎热干燥，冬季温和多雨",
+          "B. 全年高温多雨",
+          "C. 夏季高温多雨，冬季寒冷干燥",
+          "D. 全年寒冷少雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲东部和南部最显著的气候特征是？",
+        "answer": "D. 季风气候显著",
+        "explanation": {
+          "keyPointHint": "本题重点考查季风气候。",
+          "stepByStep": "海陆热力差异使亚洲东部、南部季风显著，夏季多雨。",
+          "dailyExample": "我国东部雨热同期，有利于水稻生长。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 海洋性显著",
+          "B. 全年干燥",
+          "C. 终年寒冷",
+          "D. 季风气候显著"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "在山地，气温通常随海拔升高而？",
+        "answer": "C. 降低",
+        "explanation": {
+          "keyPointHint": "本题重点考查地形对气温的影响。",
+          "stepByStep": "一般海拔每升高100米，气温约下降0.6℃。",
+          "dailyExample": "夏季去高山避暑，就是因为山顶气温较低。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 保持不变",
+          "B. 先升高后降低",
+          "C. 降低",
+          "D. 升高"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "同一条等温线在地图上连接的是？",
+        "answer": "B. 气温相同的地点",
+        "explanation": {
+          "keyPointHint": "本题重点考查等温线。",
+          "stepByStep": "等温线是气温相同的点连成的线，可反映气温分布规律。",
+          "dailyExample": "看等温线疏密可以判断气温变化快慢。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 纬度相同的地点",
+          "B. 气温相同的地点",
+          "C. 海拔相同的地点",
+          "D. 降水相同的地点"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "影响气候的主要因素不包括下列哪一项？",
+        "answer": "A. 地图比例尺",
+        "explanation": {
+          "keyPointHint": "本题重点考查气候影响因素。",
+          "stepByStep": "纬度、海陆、地形、洋流等都会影响气候，地图比例尺不影响实际气候。",
+          "dailyExample": "同样处于沿海，寒流经过地区可能更凉爽干燥。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 地图比例尺",
+          "B. 纬度位置",
+          "C. 海陆位置",
+          "D. 地形"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q010",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "温带海洋性气候在下列哪个地区分布最典型？",
+        "answer": "D. 欧洲西部",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界气候分布。",
+          "stepByStep": "欧洲西部受海洋和西风影响，温带海洋性气候典型。",
+          "dailyExample": "伦敦全年温和湿润，适合多汁牧草生长。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 撒哈拉地区",
+          "B. 亚洲内部",
+          "C. 南极洲",
+          "D. 欧洲西部"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个地区多年的天气平均状况称为____。",
+        "answer": "气候",
+        "explanation": {
+          "keyPointHint": "本题重点考查天气与气候。",
+          "stepByStep": "气候具有稳定性，天气则变化较快。",
+          "dailyExample": "说“昆明四季如春”描述的是气候。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "气候",
+          "气候状况"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "世界气候类型多样，主要受纬度位置、海陆位置和____等因素影响。",
+        "answer": "地形",
+        "explanation": {
+          "keyPointHint": "本题重点考查气候影响因素。",
+          "stepByStep": "地形起伏会改变气温和降水，洋流也会影响沿岸气候。",
+          "dailyExample": "山地迎风坡多雨、背风坡少雨就是地形影响。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "地形",
+          "地形因素",
+          "洋流"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "降水量的单位通常是____。",
+        "answer": "毫米",
+        "explanation": {
+          "keyPointHint": "本题重点考查降水量。",
+          "stepByStep": "降水量以毫米计量，表示降水在水层深度上的多少。",
+          "dailyExample": "气象站用雨量筒测量一段时间的降水。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "毫米",
+          "mm"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "亚洲东部夏季风主要从____吹向陆地。",
+        "answer": "海洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查夏季风。",
+          "stepByStep": "夏季陆地升温快，海洋升温慢，风从海洋吹向陆地。",
+          "dailyExample": "夏季来自海洋的湿润气流常带来丰富降水。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "海洋",
+          "大海",
+          "海洋吹向陆地"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "气温曲线图和降水柱状图常用来表示一个地区的____状况。",
+        "answer": "气候",
+        "explanation": {
+          "keyPointHint": "本题重点考查气候图判读。",
+          "stepByStep": "气温曲线表示气温变化，降水柱状图表示降水季节分配。",
+          "dailyExample": "读气候图时先看气温，再看降水是否同期。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "气候",
+          "气候特征"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一般海拔每升高100米，气温约下降____℃。",
+        "answer": "0.6",
+        "explanation": {
+          "keyPointHint": "本题重点考查气温垂直变化。",
+          "stepByStep": "对流层中气温随海拔升高而降低，垂直递减率约0.6℃/100米。",
+          "dailyExample": "计算山顶与山脚温差时，可用这一数值估算。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "0.6",
+          "0.6℃"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "天气是一个地方短时间内的大气状况。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查天气。",
+          "stepByStep": "天气常用阴晴、风雨、冷热等描述，时间短、变化快。",
+          "dailyExample": "今天的降雨预报就是天气预报。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "气候是一个地方多年的天气平均状况。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查气候。",
+          "stepByStep": "气候反映一个地区长期、较稳定的大气特征。",
+          "dailyExample": "“四季分明”通常是对气候的描述。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "海拔越高，气温通常越高。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查气温垂直变化。",
+          "stepByStep": "对流层内气温一般随海拔升高而降低。",
+          "dailyExample": "高山夏季比平原凉爽，就是这一规律的体现。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "同纬度地区的沿海和内陆，气温年较差通常完全相同。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查海陆热力性质差异。",
+          "stepByStep": "海陆热力性质不同，沿海升温慢、降温慢，年较差较小。",
+          "dailyExample": "沿海城市昼夜温差常小于内陆城市。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲东部和南部的季风气候具有雨热同期的特点。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查季风气候。",
+          "stepByStep": "夏季风带来降水时，气温也较高，有利于农作物生长。",
+          "dailyExample": "水稻种植需要较多热量和水分，常分布在季风区。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u4-q022",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "等温线越密集，表示气温变化越缓慢。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查等温线疏密。",
+          "stepByStep": "等温线密集表示单位距离内气温差异大，变化快。",
+          "dailyExample": "等温线稀疏地区气温变化通常较缓和。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=64-85",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-geography-u5": [
@@ -302,6 +2148,469 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "人口密度是指？",
+        "answer": "A. 平均每平方千米内居住的人口数",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口密度。",
+          "stepByStep": "人口密度=人口总数÷面积，单位是人/平方千米。",
+          "dailyExample": "比较两个城市拥挤程度时，人口密度比总人口更直观。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 平均每平方千米内居住的人口数",
+          "B. 一个国家的总人口",
+          "C. 城市人口占总人口比重",
+          "D. 人口自然增长率"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "世界人口主要集中分布在？",
+        "answer": "D. 中低纬度近海平原地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口分布。",
+          "stepByStep": "这些地区气候较适宜、交通便利、农业和城市发展条件较好。",
+          "dailyExample": "长江中下游平原人口密集，就与自然和经济条件有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 高纬度内陆地区",
+          "B. 高山高原地区",
+          "C. 热带沙漠地区",
+          "D. 中低纬度近海平原地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "衡量一个地区城镇化水平的重要标志是？",
+        "answer": "C. 城市人口占总人口的比重",
+        "explanation": {
+          "keyPointHint": "本题重点考查城镇化。",
+          "stepByStep": "城镇人口比重提高，通常意味着城镇化水平提高。",
+          "dailyExample": "一个地区高楼和道路增加，也常伴随城镇人口比重上升。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 国土面积",
+          "B. 人均耕地面积",
+          "C. 城市人口占总人口的比重",
+          "D. 人口自然增长率"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "目前世界人口增长的特点是？",
+        "answer": "B. 亚洲、非洲等发展中国家增长较快",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界人口增长。",
+          "stepByStep": "发展中国家医疗卫生条件改善，出生率较高，人口增长较快。",
+          "dailyExample": "学校、住房和交通规划都需要考虑人口增长。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 全球人口停止增长",
+          "B. 亚洲、非洲等发展中国家增长较快",
+          "C. 欧洲各国都快速增长",
+          "D. 发达国家增长最快"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "人口增长过快可能带来的问题是？",
+        "answer": "A. 就业、住房和交通压力增大",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口问题。",
+          "stepByStep": "人口增长过快会加大对资源、环境和公共服务的压力。",
+          "dailyExample": "快速扩张的城市可能出现通勤时间变长等问题。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 就业、住房和交通压力增大",
+          "B. 劳动力普遍不足",
+          "C. 人口老龄化必然加剧",
+          "D. 粮食一定过剩"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "聚落的主要形式包括？",
+        "answer": "D. 城市和乡村",
+        "explanation": {
+          "keyPointHint": "本题重点考查聚落形态。",
+          "stepByStep": "聚落是人们的聚居场所，分为城市聚落和乡村聚落。",
+          "dailyExample": "我们生活的村庄、社区和城市都属于聚落。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 山脉和河流",
+          "B. 气候和植被",
+          "C. 工业和农业",
+          "D. 城市和乡村"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q007",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列建筑特征与当地自然环境对应正确的是？",
+        "answer": "C. 东南亚高脚屋适应湿热环境",
+        "explanation": {
+          "keyPointHint": "本题重点考查聚落与环境。",
+          "stepByStep": "高脚屋可防潮、通风，适应东南亚湿热环境。",
+          "dailyExample": "传统民居的屋顶、墙体常能反映当地气候。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 极地地区广泛使用薄墙建筑",
+          "B. 湿润地区屋顶都太平",
+          "C. 东南亚高脚屋适应湿热环境",
+          "D. 沙漠地区普遍建高脚屋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界上使用人数最多的语言是？",
+        "answer": "B. 汉语",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界语言。",
+          "stepByStep": "汉语使用人数最多，英语则是使用范围较广的语言。",
+          "dailyExample": "学习汉语有助于与世界各地的人交流。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 阿拉伯语",
+          "B. 汉语",
+          "C. 英语",
+          "D. 法语"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界三大宗教中，起源于亚洲的是？",
+        "answer": "A. 佛教、伊斯兰教和基督教",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界宗教。",
+          "stepByStep": "三大宗教均起源于亚洲，传播范围广泛。",
+          "dailyExample": "参观不同风格的宗教建筑时，可以了解其文化背景。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 佛教、伊斯兰教和基督教",
+          "B. 只包括佛教",
+          "C. 只包括伊斯兰教",
+          "D. 只包括基督教"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "不同地区居民服饰差异主要反映了？",
+        "answer": "D. 自然环境和文化传统的差异",
+        "explanation": {
+          "keyPointHint": "本题重点考查文化多样性。",
+          "stepByStep": "气候、材料、习俗等共同影响服饰，形成多样的地方文化。",
+          "dailyExample": "青藏高原居民服饰常考虑保暖，热带地区服饰多强调凉爽。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 只与人口密度有关",
+          "B. 只与地形有关",
+          "C. 与气候无关",
+          "D. 自然环境和文化传统的差异"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "人口密度等于人口总数除以____。",
+        "answer": "面积",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口密度计算。",
+          "stepByStep": "人口密度是单位面积土地上居住的人口数。",
+          "dailyExample": "用人口总量除以城市面积，可得到该城市人口密度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "面积",
+          "陆地面积",
+          "区域面积"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "世界人口稠密区多分布在____纬度近海平原地区。",
+        "answer": "中低",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口分布。",
+          "stepByStep": "中低纬度气候较温暖，近海平原交通和农业条件较好。",
+          "dailyExample": "我国东部沿海人口密集，与这些条件相符。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "中低",
+          "中低纬度"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "乡村人口向城市迁移，城市人口比重上升的过程称为____。",
+        "answer": "城镇化",
+        "explanation": {
+          "keyPointHint": "本题重点考查城镇化。",
+          "stepByStep": "城镇化表现为城市人口增加和城市用地规模扩大。",
+          "dailyExample": "家乡新建商业综合体，可能反映当地城镇化发展。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "城镇化",
+          "城市化"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "世界三大人种通常指白色人种、黄色人种和____人种。",
+        "answer": "黑色",
+        "explanation": {
+          "keyPointHint": "本题重点考查人种与文化。",
+          "stepByStep": "人种是人类长期适应不同环境形成的体质特征差异，人人平等。",
+          "dailyExample": "欣赏不同文化时应尊重差异，避免歧视。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "黑色",
+          "黑种人"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "联合国确定的六种官方语言中，使用人数最多的是____语。",
+        "answer": "汉",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界语言。",
+          "stepByStep": "汉语是联合国官方语言之一，也是使用人数最多的语言。",
+          "dailyExample": "用中文标注路牌能方便更多旅客。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "汉",
+          "中文",
+          "汉语"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "不同国家和地区的建筑、饮食、服饰等共同构成丰富多彩的____文化。",
+        "answer": "地域",
+        "explanation": {
+          "keyPointHint": "本题重点考查文化多样性。",
+          "stepByStep": "文化多样性是人类社会的重要财富。",
+          "dailyExample": "旅行时品尝地方美食，也是了解地域文化的一种方式。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "地域",
+          "地方",
+          "民俗"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "人口密度越大的地区，经济一定越发达。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口密度与经济发展。",
+          "stepByStep": "人口密度受自然、历史和经济等多种因素影响，不能据此判断发达程度。",
+          "dailyExample": "一些人口稠密地区也可能面临较大资源压力。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "城市人口占总人口的比重是衡量城镇化水平的重要标志。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查城镇化标志。",
+          "stepByStep": "城镇人口比重提高，通常说明城镇化水平提高。",
+          "dailyExample": "统计公报中的常住人口城镇化率就采用这一指标。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "乡村人口向城市迁移可能促进城镇化，也可能带来城市问题。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查城镇化的影响。",
+          "stepByStep": "人口集聚带来劳动力和市场，也会增加住房、交通等压力。",
+          "dailyExample": "城市规划需要同步完善公共交通和公共服务。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "世界人口在各大洲均匀分布。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查人口分布。",
+          "stepByStep": "世界人口分布很不平衡，亚洲、非洲等人口较多。",
+          "dailyExample": "南极洲几乎无常住人口，就是分布不均的典型。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "保护文化多样性意味着尊重不同民族的传统和习俗。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查文化多样性。",
+          "stepByStep": "各民族文化都有价值，应相互尊重、交流互鉴。",
+          "dailyExample": "参观民族村寨时遵守当地习俗，就是尊重的表现。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u5-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "传统民居与当地自然环境没有关系。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查聚落与环境。",
+          "stepByStep": "传统民居常适应气候、地形和材料条件。",
+          "dailyExample": "北方厚墙、南方通风的民居差异就体现了环境适应。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=86-101",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-upper-geography-u6": [
@@ -362,6 +2671,466 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "目前世界上最大的国际组织是？",
+        "answer": "A. 联合国",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际组织。",
+          "stepByStep": "联合国是当代最具普遍性、代表性和权威性的政府间国际组织。",
+          "dailyExample": "联合国在维和、人道援助和气候合作中发挥重要作用。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 联合国",
+          "B. 世界贸易组织",
+          "C. 欧洲联盟",
+          "D. 国际奥委会"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "发达国家主要分布在？",
+        "answer": "D. 欧洲、北美洲和大洋洲",
+        "explanation": {
+          "keyPointHint": "本题重点考查发达国家分布。",
+          "stepByStep": "欧洲西部、北美和大洋洲的发达国家较集中。",
+          "dailyExample": "看世界地图可把发达国家分布与经济发展水平联系起来。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 亚洲内陆和非洲南部",
+          "B. 南美洲全部",
+          "C. 南极洲",
+          "D. 欧洲、北美洲和大洋洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "发展中国家之间的国际合作常称为？",
+        "answer": "C. 南南合作",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作。",
+          "stepByStep": "发展中国家多在南半球或南半球北部，常称“南方国家”。",
+          "dailyExample": "共建“一带一路”中的许多合作属于南南合作。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 北北合作",
+          "B. 东西合作",
+          "C. 南南合作",
+          "D. 南北对话"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "发达国家与发展中国家之间的政治、经济商谈常称为？",
+        "answer": "B. 南北对话",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作。",
+          "stepByStep": "发达国家多称“北方国家”，发展中国家多称“南方国家”。",
+          "dailyExample": "国际贸易谈判中常听到“南北对话”这一说法。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 北北对话",
+          "B. 南北对话",
+          "C. 南南合作",
+          "D. 东西对话"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "经济全球化的主要表现是？",
+        "answer": "A. 商品、资本和技术在全球流动",
+        "explanation": {
+          "keyPointHint": "本题重点考查经济全球化。",
+          "stepByStep": "生产、贸易、投资和交通通信发展推动经济全球化。",
+          "dailyExample": "一部手机可能由多国零部件组装，再销售到世界各地。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 商品、资本和技术在全球流动",
+          "B. 各国完全封闭",
+          "C. 所有国家发展水平相同",
+          "D. 国际贸易消失"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "人类发展不仅看经济收入，还应考虑？",
+        "answer": "D. 教育、健康和环境质量",
+        "explanation": {
+          "keyPointHint": "本题重点考查可持续发展。",
+          "stepByStep": "人类发展包括收入、教育、健康和综合生活质量。",
+          "dailyExample": "评价家乡发展时，也要看学校、医院和环境。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 只看出生率",
+          "B. 只看国土面积",
+          "C. 只看军事实力",
+          "D. 教育、健康和环境质量"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列行为最能体现可持续发展的是？",
+        "answer": "C. 在资源环境承载力范围内发展经济",
+        "explanation": {
+          "keyPointHint": "本题重点考查可持续发展。",
+          "stepByStep": "可持续发展既满足当代人需求，又不损害后代满足其需求的能力。",
+          "dailyExample": "节约用水、保护森林都是可持续发展的日常实践。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 过度开采资源",
+          "B. 牺牲后代发展机会",
+          "C. 在资源环境承载力范围内发展经济",
+          "D. 先污染后治理"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "世界贸易组织的主要职能之一是？",
+        "answer": "B. 促进国际贸易自由化",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际组织职能。",
+          "stepByStep": "世贸组织通过贸易规则和谈判推动成员间贸易。",
+          "dailyExample": "进出口贸易争端有时会提交世贸组织解决。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 发行统一货币",
+          "B. 促进国际贸易自由化",
+          "C. 管理各国国内教育",
+          "D. 决定各国首都"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "国际合作对解决全球性问题十分重要，主要因为？",
+        "answer": "A. 许多环境和发展问题具有跨国性",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作必要性。",
+          "stepByStep": "气候变化、传染病、海洋污染等超越国界，需要共同应对。",
+          "dailyExample": "减少塑料垃圾需要沿海国家和国际社会共同努力。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 许多环境和发展问题具有跨国性",
+          "B. 各国利益完全一致",
+          "C. 国际组织可代替所有国家",
+          "D. 问题只影响一个国家"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于国际经济合作，下列理解正确的是？",
+        "answer": "D. 合作中既有共同利益，也需要协调差异",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际经济合作。",
+          "stepByStep": "各国资源、产业和发展阶段不同，合作可以优势互补。",
+          "dailyExample": "旅游、贸易和教育交流都是常见的国际合作形式。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "A. 合作没有矛盾",
+          "B. 发达国家无需与发展中国家合作",
+          "C. 经济全球化使各国完全相同",
+          "D. 合作中既有共同利益，也需要协调差异"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "联合国的总部设在____。",
+        "answer": "纽约",
+        "explanation": {
+          "keyPointHint": "本题重点考查联合国。",
+          "stepByStep": "联合国总部位于美国纽约，1945年联合国成立。",
+          "dailyExample": "联合国旗帜和总部大厦是常见的国际新闻画面。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "纽约",
+          "美国纽约"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "世界贸易组织的英文缩写是____。",
+        "answer": "WTO",
+        "explanation": {
+          "keyPointHint": "本题重点考查世界贸易组织。",
+          "stepByStep": "WTO是World Trade Organization的缩写。",
+          "dailyExample": "阅读国际贸易新闻时，常会看到WTO这一缩写。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "WTO",
+          "W.T.O."
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "发展中国家之间的合作常称为“____合作”。",
+        "answer": "南南",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作。",
+          "stepByStep": "发展中国家多位于南半球及北半球南部，合称“南方国家”。",
+          "dailyExample": "农业技术交流是南南合作的重要内容。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "南南",
+          "南南合作"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "发达国家与发展中国家之间的经济商谈常称为“____对话”。",
+        "answer": "南北",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作。",
+          "stepByStep": "发达国家多称“北方国家”，发展中国家多称“南方国家”。",
+          "dailyExample": "气候变化谈判中常讨论南北合作与责任。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "南北",
+          "南北对话"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "经济全球化使各国经济联系日益____。",
+        "answer": "紧密",
+        "explanation": {
+          "keyPointHint": "本题重点考查经济全球化。",
+          "stepByStep": "贸易、投资、技术和人员流动加深了各国经济联系。",
+          "dailyExample": "超市中能看到来自不同国家的商品。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "紧密",
+          "密切"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "既满足当代人需求，又不损害后代发展能力的发展称为____发展。",
+        "answer": "可持续",
+        "explanation": {
+          "keyPointHint": "本题重点考查可持续发展。",
+          "stepByStep": "可持续发展强调经济、社会和环境协调。",
+          "dailyExample": "使用节能家电和公共交通，是对可持续生活的支持。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "acceptedAnswers": [
+          "可持续",
+          "可持续发展"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q017",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "国际合作有助于应对气候变化和海洋污染等全球性问题。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作必要性。",
+          "stepByStep": "这些问题跨越国界，任何国家都难以独自解决。",
+          "dailyExample": "各国共同保护海洋，就是国际合作的体现。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "南南合作是发展中国家之间的合作。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南南合作。",
+          "stepByStep": "“南南”指南半球和北半球南部的发展中国家。",
+          "dailyExample": "发展中国家之间分享农业技术属于南南合作。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "经济全球化使世界各国之间完全失去贸易摩擦。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查经济全球化。",
+          "stepByStep": "全球化加深联系，也可能带来竞争、依赖和贸易摩擦。",
+          "dailyExample": "国际经济合作需要规则和协商。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "衡量发展水平只需看国内生产总值总量。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查人类发展指标。",
+          "stepByStep": "发展还包括人均收入、教育、健康、环境和生活质量。",
+          "dailyExample": "比较地区发展时，应综合多项指标。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "发达国家与发展中国家在发展条件上存在差异，但可以优势互补。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查国际合作基础。",
+          "stepByStep": "不同国家资源、技术、市场和劳动力各有所长。",
+          "dailyExample": "跨国合作项目常能把技术、资源和市场结合起来。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-upper-geography-u6-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "可持续发展要求以牺牲环境为代价换取经济增长。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查可持续发展。",
+          "stepByStep": "可持续发展反对以牺牲环境为代价的短视增长。",
+          "dailyExample": "发展绿色产业可以提高竞争力并减少污染。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书地理七年级上册.pdf#page=102-110",
+        "freePepBookId": "1338001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001101241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-geography-u1": [
@@ -422,6 +3191,488 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲在世界上的位置可以概括为？",
+        "answer": "A. 主要位于东半球和北半球",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲位置。",
+          "stepByStep": "亚洲北部约达北纬81°，南部约达南纬11°，主要位于北半球和东半球。",
+          "dailyExample": "看亚洲地图时，可先定位亚欧大陆东部。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 主要位于东半球和北半球",
+          "B. 主要位于西半球和南半球",
+          "C. 全部位于南半球",
+          "D. 全部位于东半球"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲面积约占世界陆地面积的？",
+        "answer": "D. 三分之一",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲范围。",
+          "stepByStep": "亚洲面积约4400万平方千米，是世界第一大洲。",
+          "dailyExample": "亚洲也是人口最多的大洲。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 二分之一",
+          "B. 四分之一",
+          "C. 十分之一",
+          "D. 三分之一"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲地势的总体特征是？",
+        "answer": "C. 中部高、四周低",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形。",
+          "stepByStep": "亚洲中部有青藏高原、帕米尔高原，四周分布平原。",
+          "dailyExample": "大河多发源于中部高原山地，呈放射状入海。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 南高北低",
+          "B. 四周高、中部低",
+          "C. 中部高、四周低",
+          "D. 东高西低"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界最高的大高原是？",
+        "answer": "B. 青藏高原",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形。",
+          "stepByStep": "青藏高原平均海拔在4000米以上，有“世界屋脊”之称。",
+          "dailyExample": "初到高原的人可能出现高原反应。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 蒙古高原",
+          "B. 青藏高原",
+          "C. 巴西高原",
+          "D. 东非高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "世界最高峰珠穆朗玛峰位于？",
+        "answer": "A. 喜马拉雅山脉",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形。",
+          "stepByStep": "珠穆朗玛峰位于喜马拉雅山脉，海拔8848.86米。",
+          "dailyExample": "登山队挑战珠峰需要适应极低温和缺氧。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 喜马拉雅山脉",
+          "B. 阿尔卑斯山脉",
+          "C. 安第斯山脉",
+          "D. 落基山脉"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲气候的显著特点是？",
+        "answer": "D. 气候复杂多样、季风气候显著",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲气候。",
+          "stepByStep": "亚洲跨纬度广、地形复杂，东部和南部季风显著。",
+          "dailyExample": "同一天我国南北气温差异很大，就与气候复杂有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 只有热带雨林气候",
+          "B. 全年寒冷干燥",
+          "C. 海洋性气候唯一",
+          "D. 气候复杂多样、季风气候显著"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲东部和南部季风气候的成因主要是？",
+        "answer": "C. 海陆热力性质差异显著",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲季风。",
+          "stepByStep": "海洋和陆地升温、降温速度不同，造成季节性风向变化。",
+          "dailyExample": "夏季风从海洋带来水汽，冬季风从陆地吹向海洋。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 大陆轮廓相同",
+          "B. 南极冰盖融化",
+          "C. 海陆热力性质差异显著",
+          "D. 地球自转速度变化"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "亚洲内陆地区距海遥远，通常表现为？",
+        "answer": "B. 温带大陆性气候分布广",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲气候分布。",
+          "stepByStep": "深居内陆地区水汽难以到达，降水少、气温年较差大。",
+          "dailyExample": "我国西北干旱少雨，就与距海远、地形阻挡有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 热带雨林广布",
+          "B. 温带大陆性气候分布广",
+          "C. 全年高温多雨",
+          "D. 全年温和湿润"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "亚洲人口稠密区主要分布在？",
+        "answer": "A. 东部和南部",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲人口。",
+          "stepByStep": "亚洲东部、南部自然条件较好，农业和城市发展历史悠久。",
+          "dailyExample": "东亚、南亚人口密集，城市交通压力较大。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 东部和南部",
+          "B. 北部和西部",
+          "C. 中亚荒漠",
+          "D. 北冰洋沿岸"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q010",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "亚洲最长的河流是？",
+        "answer": "D. 长江",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲河流。",
+          "stepByStep": "长江全长约6300千米，是亚洲第一长河。",
+          "dailyExample": "长江航运和灌溉对沿岸地区十分重要。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 黄河",
+          "B. 湄公河",
+          "C. 印度河",
+          "D. 长江"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q011",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "亚洲与非洲、欧洲之间联系的重要海上通道是？",
+        "answer": "C. 苏伊士运河",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲位置。",
+          "stepByStep": "苏伊士运河沟通地中海与红海，缩短了印度洋到大西洋的航程。",
+          "dailyExample": "大型货轮经此运输亚洲货物可节省时间。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 基尔运河",
+          "B. 京杭大运河",
+          "C. 苏伊士运河",
+          "D. 巴拿马运河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "亚洲北部濒临____洋。",
+        "answer": "北冰",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲位置。",
+          "stepByStep": "亚洲北临北冰洋，东临太平洋，南临印度洋。",
+          "dailyExample": "看地图可按“北冰、太平、印度”记忆三面环海。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "北冰",
+          "北冰洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "亚洲中部以____高原为核心，形成“世界屋脊”。",
+        "answer": "青藏",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形。",
+          "stepByStep": "青藏高原和帕米尔高原构成亚洲中部高地。",
+          "dailyExample": "高原旅游需要注意预防高原反应。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "青藏",
+          "青藏高原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "亚洲面积最大的半岛是____半岛。",
+        "answer": "阿拉伯",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形。",
+          "stepByStep": "阿拉伯半岛位于亚洲西南部，面积居世界首位。",
+          "dailyExample": "阿拉伯半岛气候干旱，石油资源丰富。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "阿拉伯",
+          "阿拉伯半岛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "亚洲最大的岛屿是____岛。",
+        "answer": "加里曼丹",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形。",
+          "stepByStep": "加里曼丹岛位于东南亚，分属印度尼西亚、马来西亚和文莱。",
+          "dailyExample": "岛上热带雨林广布，生物多样性丰富。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "加里曼丹",
+          "加里曼丹岛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "世界上最深的湖泊是____湖。",
+        "answer": "贝加尔",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲河湖。",
+          "stepByStep": "贝加尔湖位于俄罗斯西伯利亚，最深处超过1600米。",
+          "dailyExample": "贝加尔湖储存了世界上大量淡水资源。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "贝加尔",
+          "贝加尔湖"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "亚洲东部季风气候最突出的特征是____同期。",
+        "answer": "雨热",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲季风。",
+          "stepByStep": "夏季高温期与多雨期重合，有利于水稻等作物生长。",
+          "dailyExample": "季风区水稻种植普遍，就得益于雨热同期。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "雨热",
+          "高温多雨"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲是世界上面积最大、人口最多的大洲。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲概况。",
+          "stepByStep": "亚洲面积和人口均居世界各大洲首位。",
+          "dailyExample": "亚洲城市众多，许多城市人口超过千万。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲地形中部高、四周低，大河多呈放射状流向周边海洋。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲地形与河流。",
+          "stepByStep": "中部高地向四周倾斜，河流顺地势分流入海。",
+          "dailyExample": "长江、黄河等大河都发源于中部山地。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲东部和南部季风气候显著。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲气候。",
+          "stepByStep": "海陆热力差异使这些地区冬夏季风交替明显。",
+          "dailyExample": "我国东部夏季多雨，与来自海洋的夏季风有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲内陆地区距海遥远，降水通常较少。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲内陆气候。",
+          "stepByStep": "深居内陆、水汽难以到达，形成大面积干旱、半干旱区。",
+          "dailyExample": "中亚草原和荒漠植被适应了少雨环境。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q022",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲全部位于北半球和东半球。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲位置。",
+          "stepByStep": "亚洲大部分位于北半球和东半球，但南端越过赤道进入南半球。",
+          "dailyExample": "马来群岛部分地区位于南半球。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u1-q023",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "亚洲气候类型单一，各地气温和降水完全相同。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查亚洲气候。",
+          "stepByStep": "亚洲跨纬度广、地形复杂，气候类型多样。",
+          "dailyExample": "西伯利亚严寒，阿拉伯半岛炎热干旱，差异明显。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=2-17",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-geography-u2": [
@@ -482,6 +3733,488 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "日本是一个由众多岛屿组成的国家，其四大岛中面积最大的是？",
+        "answer": "A. 本州岛",
+        "explanation": {
+          "keyPointHint": "本题重点考查日本概况。",
+          "stepByStep": "本州岛是日本最大岛屿，东京、大阪等城市位于本州。",
+          "dailyExample": "日本主要城市和人口集中在本州岛。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 本州岛",
+          "B. 北海道岛",
+          "C. 九州岛",
+          "D. 四国岛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "日本工业主要分布在？",
+        "answer": "D. 太平洋沿岸和濑户内海沿岸",
+        "explanation": {
+          "keyPointHint": "本题重点考查日本工业。",
+          "stepByStep": "沿海地区港口优良，便于进口原料、出口工业产品。",
+          "dailyExample": "汽车、电子等产业集聚在太平洋沿岸工业区。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北海道内陆",
+          "B. 日本海深山",
+          "C. 北极圈内",
+          "D. 太平洋沿岸和濑户内海沿岸"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "日本多火山、地震，主要因为位于？",
+        "answer": "C. 环太平洋火山地震带",
+        "explanation": {
+          "keyPointHint": "本题重点考查日本地质灾害。",
+          "stepByStep": "日本位于板块交界地带，地壳活动活跃。",
+          "dailyExample": "地震应急包是许多日本家庭的常备物品。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 大陆内部稳定地块",
+          "B. 南极大陆中心",
+          "C. 环太平洋火山地震带",
+          "D. 赤道附近"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "东南亚地处亚洲与大洋洲、印度洋与太平洋之间的“十字路口”，咽喉是？",
+        "answer": "B. 马六甲海峡",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚位置。",
+          "stepByStep": "马六甲海峡连接印度洋与太平洋，是重要海上通道。",
+          "dailyExample": "大量油轮和货轮经过马六甲海峡。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 土耳其海峡",
+          "B. 马六甲海峡",
+          "C. 白令海峡",
+          "D. 直布罗陀海峡"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "东南亚高温多雨，适合种植的主要粮食作物是？",
+        "answer": "A. 水稻",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚农业。",
+          "stepByStep": "湿热气候、稠密河水和人口劳动力有利于水稻种植。",
+          "dailyExample": "泰国、越南、缅甸都是重要稻米生产国。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 水稻",
+          "B. 小麦",
+          "C. 青稞",
+          "D. 甜菜"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "东南亚是世界上重要的热带经济作物基地，下列属于热带经济作物的是？",
+        "answer": "D. 天然橡胶",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚经济作物。",
+          "stepByStep": "天然橡胶、油棕、椰子、蕉麻等在这里广泛种植。",
+          "dailyExample": "马来西亚的棕榈油和泰国的天然橡胶远销海外。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 甜菜",
+          "B. 亚麻",
+          "C. 葡萄",
+          "D. 天然橡胶"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "印度被形象地称为“世界办公室”，主要得益于？",
+        "answer": "C. 服务外包产业发展迅速",
+        "explanation": {
+          "keyPointHint": "本题重点考查印度经济。",
+          "stepByStep": "印度英语普及、人力成本较低，软件和外包服务业发达。",
+          "dailyExample": "许多跨国公司的客服和技术支持由印度团队完成。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 水稻单产最高",
+          "B. 国土面积最大",
+          "C. 服务外包产业发展迅速",
+          "D. 石油资源最丰富"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "印度大部分地区属于？",
+        "answer": "B. 热带季风气候",
+        "explanation": {
+          "keyPointHint": "本题重点考查印度气候。",
+          "stepByStep": "印度半岛大部分位于热带，季风气候显著。",
+          "dailyExample": "西南季风带来印度全年主要降水。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 热带雨林气候",
+          "B. 热带季风气候",
+          "C. 温带海洋性气候",
+          "D. 极地气候"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "俄罗斯是世界上面积最大的国家，其工业主要分布在？",
+        "answer": "A. 欧洲部分及亚洲南部",
+        "explanation": {
+          "keyPointHint": "本题重点考查俄罗斯工业。",
+          "stepByStep": "俄罗斯人口、城市和工业在欧洲部分较集中，亚洲南部也有重要工业区。",
+          "dailyExample": "莫斯科工业区是俄罗斯重要的工业中心。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 欧洲部分及亚洲南部",
+          "B. 北冰洋沿岸",
+          "C. 太平洋小岛",
+          "D. 南极洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q010",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "俄罗斯交通以什么运输方式为主？",
+        "answer": "D. 铁路运输",
+        "explanation": {
+          "keyPointHint": "本题重点考查俄罗斯交通。",
+          "stepByStep": "铁路是俄罗斯最重要的交通运输方式，管道主要运输石油、天然气。",
+          "dailyExample": "西伯利亚大铁路横跨亚欧大陆，是重要干线。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 内河运输",
+          "B. 航空运输",
+          "C. 管道运输唯一",
+          "D. 铁路运输"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q011",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "俄罗斯农业主要分布在？",
+        "answer": "C. 纬度较低的南部地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查俄罗斯农业。",
+          "stepByStep": "俄罗斯气候寒冷，南部较温暖地区适合发展种植业。",
+          "dailyExample": "伏尔加河流域和顿河流域是重要农业区。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北极圈以内",
+          "B. 西伯利亚北部",
+          "C. 纬度较低的南部地区",
+          "D. 北冰洋沿岸"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "日本的首都是____。",
+        "answer": "东京",
+        "explanation": {
+          "keyPointHint": "本题重点考查日本概况。",
+          "stepByStep": "东京位于本州岛东部，是日本政治、经济、文化中心。",
+          "dailyExample": "东京都市圈交通网络密集，城市人口众多。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "东京",
+          "东京市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "马六甲海峡位于马来半岛和____岛之间。",
+        "answer": "苏门答腊",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚位置。",
+          "stepByStep": "马六甲海峡连接安达曼海与南海，是重要航道。",
+          "dailyExample": "油轮从印度洋进入太平洋多经过这里。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "苏门答腊",
+          "苏门答腊岛"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "印度著名的软件产业中心____位于印度南部。",
+        "answer": "班加罗尔",
+        "explanation": {
+          "keyPointHint": "本题重点考查印度经济。",
+          "stepByStep": "班加罗尔是印度著名的高科技产业中心。",
+          "dailyExample": "许多科技从业者选择在班加罗尔工作。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "班加罗尔",
+          "班加罗尔市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "印度的首都是____。",
+        "answer": "新德里",
+        "explanation": {
+          "keyPointHint": "本题重点考查印度概况。",
+          "stepByStep": "新德里位于印度北部，是印度首都。",
+          "dailyExample": "新德里有许多政府机构和文化设施。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "新德里",
+          "新德里市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "俄罗斯的首都是____。",
+        "answer": "莫斯科",
+        "explanation": {
+          "keyPointHint": "本题重点考查俄罗斯概况。",
+          "stepByStep": "莫斯科位于俄罗斯欧洲部分，是首都和最大城市。",
+          "dailyExample": "红场和克里姆林宫都位于莫斯科。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "莫斯科",
+          "莫斯科市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "泰国是世界上重要的____生产国。",
+        "answer": "天然橡胶",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚农业。",
+          "stepByStep": "泰国气候湿热，适合橡胶树生长。",
+          "dailyExample": "汽车轮胎等橡胶制品原料常来自热带种植园。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "天然橡胶",
+          "橡胶"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "日本矿产资源贫乏，工业原料和燃料主要依赖进口。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查日本经济。",
+          "stepByStep": "日本国土狭小、资源有限，工业高度依赖进口原料。",
+          "dailyExample": "日本工厂会从海外进口铁矿石、石油等原料。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "东南亚大部分地区全年高温，分旱季和雨季。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚气候。",
+          "stepByStep": "热带季风气候区降水季节分配不均，形成明显旱雨季。",
+          "dailyExample": "去东南亚旅行可根据旱雨季准备衣物。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "印度水旱灾害频繁，与西南季风进退和强弱不稳定有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查印度气候。",
+          "stepByStep": "季风过强或过弱都可能造成洪涝或干旱。",
+          "dailyExample": "印度农民会密切关注季风和降水预报。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "俄罗斯纬度较高，大部分地区冬季漫长寒冷。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查俄罗斯气候。",
+          "stepByStep": "俄罗斯位于中高纬度，获得太阳辐射较少。",
+          "dailyExample": "西伯利亚冬季气温可低至零下几十摄氏度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q022",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "俄罗斯人口和城市均匀分布在广大的西伯利亚地区。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查俄罗斯人口。",
+          "stepByStep": "俄罗斯人口主要集中在欧洲部分，西伯利亚地广人稀。",
+          "dailyExample": "西伯利亚大铁路沿线城市相距较远。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u2-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "马六甲海峡是连接印度洋和太平洋的重要海上通道。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查东南亚位置。",
+          "stepByStep": "海峡位于马来半岛与苏门答腊岛之间。",
+          "dailyExample": "东亚进口石油的航线常经过马六甲海峡。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=18-45",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-geography-u3": [
@@ -542,6 +4275,488 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "中东地区最突出的自然资源是？",
+        "answer": "A. 石油",
+        "explanation": {
+          "keyPointHint": "本题重点考查中东资源。",
+          "stepByStep": "中东波斯湾及其沿岸石油储量、产量和出口量均居世界前列。",
+          "dailyExample": "许多国家的汽车和工业生产依赖中东石油。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 石油",
+          "B. 森林",
+          "C. 淡水",
+          "D. 铁矿"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "中东地区水资源匮乏，主要原因是？",
+        "answer": "D. 大部分地区终年炎热干燥",
+        "explanation": {
+          "keyPointHint": "本题重点考查中东环境。",
+          "stepByStep": "北回归线穿过中东，沙漠广布，蒸发旺盛。",
+          "dailyExample": "海水淡化和节水技术在中东很重要。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 森林密布",
+          "B. 降雨全年过多",
+          "C. 位于寒带",
+          "D. 大部分地区终年炎热干燥"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "苏伊士运河沟通了？",
+        "answer": "C. 地中海和红海",
+        "explanation": {
+          "keyPointHint": "本题重点考查中东位置。",
+          "stepByStep": "苏伊士运河是亚洲与非洲分界，也是重要国际航道。",
+          "dailyExample": "货轮经此可避免绕行非洲南端。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北海和波罗的海",
+          "B. 红海和波斯湾",
+          "C. 地中海和红海",
+          "D. 黑海和里海"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "欧洲西部最典型的气候类型是？",
+        "answer": "B. 温带海洋性气候",
+        "explanation": {
+          "keyPointHint": "本题重点考查欧洲西部气候。",
+          "stepByStep": "欧洲西部受西风和北大西洋暖流影响，温和湿润。",
+          "dailyExample": "伦敦多阴雨天气，与温带海洋性气候有关。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 热带沙漠气候",
+          "B. 温带海洋性气候",
+          "C. 热带雨林气候",
+          "D. 温带季风气候"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "欧洲西部畜牧业发达，主要得益于？",
+        "answer": "A. 温带海洋性气候适合多汁牧草生长",
+        "explanation": {
+          "keyPointHint": "本题重点考查欧洲西部农业。",
+          "stepByStep": "温和湿润的气候有利于牧草生长。",
+          "dailyExample": "英国、荷兰等国乳畜业发达。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 温带海洋性气候适合多汁牧草生长",
+          "B. 全年炎热干燥",
+          "C. 热带雨林广布",
+          "D. 降水集中在冬季且夏季极热"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "撒哈拉以南非洲分布最广的自然植被是？",
+        "answer": "D. 热带草原",
+        "explanation": {
+          "keyPointHint": "本题重点考查非洲气候。",
+          "stepByStep": "撒哈拉以南非洲以热带草原和热带雨林气候为主。",
+          "dailyExample": "非洲热带草原上的动物会随降水季节迁移。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 热带雨林",
+          "B. 亚寒带针叶林",
+          "C. 苔原",
+          "D. 热带草原"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "撒哈拉以南非洲许多国家粮食不足，主要原因不包括？",
+        "answer": "C. 热带雨林面积过大",
+        "explanation": {
+          "keyPointHint": "本题重点考查非洲发展。",
+          "stepByStep": "粮食不足与人口、灾害、农业水平和国际贸易等有关。",
+          "dailyExample": "改进灌溉和农业技术能提高粮食产量。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 旱灾频繁",
+          "B. 农业生产技术较落后",
+          "C. 热带雨林面积过大",
+          "D. 人口增长较快"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "澳大利亚特有的动物是？",
+        "answer": "B. 袋鼠",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚生物。",
+          "stepByStep": "长期孤立使澳大利亚保存了许多古老特有动物。",
+          "dailyExample": "考拉、袋鼠和鸭嘴兽都是澳大利亚代表动物。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北极熊",
+          "B. 袋鼠",
+          "C. 长颈鹿",
+          "D. 企鹅"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q009",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "澳大利亚被称为“骑在羊背上的国家”，因为？",
+        "answer": "A. 绵羊养殖数量和羊毛出口量大",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚农业。",
+          "stepByStep": "澳大利亚羊毛生产与出口在世界占重要地位。",
+          "dailyExample": "牧场工人会剪羊毛并出口到纺织厂。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 绵羊养殖数量和羊毛出口量大",
+          "B. 沙漠面积最大",
+          "C. 人口最少",
+          "D. 冰川最广"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "澳大利亚人口和城市主要分布在？",
+        "answer": "D. 东南沿海地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚人口。",
+          "stepByStep": "东南沿海气候较温和、港口和开发历史较好。",
+          "dailyExample": "悉尼、墨尔本都位于东南沿海。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 中部内陆",
+          "B. 西部高原",
+          "C. 北冰洋沿岸",
+          "D. 东南沿海地区"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q011",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "欧洲西部是世界上发达国家最为集中的地区之一，其旅游业发达主要得益于？",
+        "answer": "C. 丰富的自然和人文景观",
+        "explanation": {
+          "keyPointHint": "本题重点考查欧洲西部旅游。",
+          "stepByStep": "欧洲西部有阿尔卑斯山、地中海风光和历史名城。",
+          "dailyExample": "去巴黎、罗马等地旅游可欣赏不同人文景观。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 沙漠面积最大",
+          "B. 人口极少",
+          "C. 丰富的自然和人文景观",
+          "D. 全部位于热带"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "中东地处亚、____、非三洲交界地带。",
+        "answer": "欧",
+        "explanation": {
+          "keyPointHint": "本题重点考查中东位置。",
+          "stepByStep": "中东连接亚洲、欧洲和非洲，地理位置十分重要。",
+          "dailyExample": "许多国际贸易和能源运输航线经过中东附近。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "欧",
+          "欧洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "苏伊士运河沟通地中海与____海。",
+        "answer": "红",
+        "explanation": {
+          "keyPointHint": "本题重点考查中东位置。",
+          "stepByStep": "苏伊士运河位于埃及，是亚非分界。",
+          "dailyExample": "运河缩短了欧洲到亚洲的海上航程。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "红",
+          "红海"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q014",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "欧洲西部大西洋沿岸受____风和暖流影响，气候温和湿润。",
+        "answer": "西",
+        "explanation": {
+          "keyPointHint": "本题重点考查欧洲西部气候。",
+          "stepByStep": "来自大西洋的西风带来湿润气流。",
+          "dailyExample": "西欧国家降雨日数较多，但气温年较差较小。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "西",
+          "西风"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "撒哈拉沙漠位于非洲____部。",
+        "answer": "北",
+        "explanation": {
+          "keyPointHint": "本题重点考查非洲地形气候。",
+          "stepByStep": "撒哈拉沙漠是世界最大的热带沙漠。",
+          "dailyExample": "沙漠地区昼夜温差大，需注意补水。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "北",
+          "北部"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "澳大利亚的首都是____。",
+        "answer": "堪培拉",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚概况。",
+          "stepByStep": "堪培拉位于悉尼和墨尔本之间，是首都。",
+          "dailyExample": "悉尼和墨尔本虽更有名，却不是首都。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "堪培拉",
+          "堪培拉市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q017",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "澳大利亚东北海岸著名珊瑚礁群是____大堡礁。",
+        "answer": "大",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚旅游。",
+          "stepByStep": "大堡礁是世界上最大的珊瑚礁群。",
+          "dailyExample": "潜水游客常到大堡礁观赏珊瑚和热带鱼。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "大",
+          "大堡礁"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "中东石油主要分布在波斯湾及其沿岸地区。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查中东资源。",
+          "stepByStep": "波斯湾沿岸石油资源丰富，是重要出口区。",
+          "dailyExample": "油轮从波斯湾出发，经霍尔木兹海峡外运。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q019",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "欧洲西部畜牧业发达与温带海洋性气候有关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查欧洲西部农业。",
+          "stepByStep": "温和湿润气候适合多汁牧草生长。",
+          "dailyExample": "荷兰奶牛养殖和乳制品业发达。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "撒哈拉以南非洲全部位于南半球。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查非洲位置。",
+          "stepByStep": "赤道穿过非洲中部，该区域地跨南北半球。",
+          "dailyExample": "赤道附近的刚果盆地热带雨林广布。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "澳大利亚由于长期孤立，保存了许多特有动物。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚生物。",
+          "stepByStep": "孤立环境使古老物种得以保存。",
+          "dailyExample": "袋鼠和考拉在其他大陆野生分布很少。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "澳大利亚所有地区都是沙漠，没有人居住。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查澳大利亚人口。",
+          "stepByStep": "澳大利亚沙漠面积较大，但沿海和东南部人口稠密。",
+          "dailyExample": "悉尼、墨尔本都是人口众多的大城市。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u3-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "欧洲西部发展旅游业主要依靠丰富的自然和人文景观。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查欧洲西部旅游。",
+          "stepByStep": "山地、海岸、历史城市和文化遗产吸引游客。",
+          "dailyExample": "埃菲尔铁塔、古罗马遗迹都是重要旅游资源。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=46-75",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-geography-u4": [
@@ -602,6 +4817,489 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "美国本土主要位于五带中的？",
+        "answer": "A. 北温带",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国位置。",
+          "stepByStep": "美国本土主要位于北温带，阿拉斯加州部分位于寒带。",
+          "dailyExample": "美国本土四季分明，农业类型多样。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北温带",
+          "B. 热带",
+          "C. 北寒带",
+          "D. 南寒带"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "美国农业生产的显著特点是？",
+        "answer": "D. 地区生产专业化",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国农业。",
+          "stepByStep": "美国农业区域专业化程度高，形成玉米带、小麦区、乳畜带等。",
+          "dailyExample": "超市里的牛奶、玉米制品可能来自不同农业带。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 所有地区种植同一种作物",
+          "B. 以手工劳动为主",
+          "C. 没有商品农业",
+          "D. 地区生产专业化"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "美国玉米带主要分布在？",
+        "answer": "C. 中部平原",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国农业带。",
+          "stepByStep": "中部平原地形平坦、土壤肥沃、夏季高温，适合玉米生长。",
+          "dailyExample": "玉米可用于食品加工、饲料和工业原料。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 东海岸城市",
+          "B. 阿拉斯加",
+          "C. 中部平原",
+          "D. 西部高山"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "美国“硅谷”位于？",
+        "answer": "B. 旧金山附近",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国高新技术。",
+          "stepByStep": "硅谷位于加利福尼亚州旧金山湾区东南部。",
+          "dailyExample": "许多科技公司在这里研发新产品。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 休斯敦附近",
+          "B. 旧金山附近",
+          "C. 纽约附近",
+          "D. 华盛顿附近"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "美国人口增长较快的主要原因之一是？",
+        "answer": "A. 移民",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国人口。",
+          "stepByStep": "美国是移民国家，人口增长中移民占重要部分。",
+          "dailyExample": "不同族裔共同构成美国多元文化。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 移民",
+          "B. 人口出生率极高",
+          "C. 国土面积扩大",
+          "D. 气候变暖"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "巴西官方语言是？",
+        "answer": "D. 葡萄牙语",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西概况。",
+          "stepByStep": "巴西曾为葡萄牙殖民地，官方语言为葡萄牙语。",
+          "dailyExample": "巴西足球明星和音乐具有鲜明葡萄牙语文化特色。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 西班牙语",
+          "B. 英语",
+          "C. 法语",
+          "D. 葡萄牙语"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q007",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "巴西人口和城市主要分布在？",
+        "answer": "C. 东南沿海地区",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西人口。",
+          "stepByStep": "东南沿海开发较早、气候较适宜、交通便利。",
+          "dailyExample": "圣保罗和里约热内卢都位于东南沿海。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 西部高山",
+          "B. 南极沿岸",
+          "C. 东南沿海地区",
+          "D. 亚马孙内陆"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "巴西热带雨林面积急剧减少可能造成？",
+        "answer": "B. 生物多样性减少和全球气候受影响",
+        "explanation": {
+          "keyPointHint": "本题重点考查雨林保护。",
+          "stepByStep": "雨林具有调节气候、保护生物和涵养水源等功能。",
+          "dailyExample": "购买可持续来源的木材和农产品有助于保护雨林。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 温室效应减弱",
+          "B. 生物多样性减少和全球气候受影响",
+          "C. 全球氧气增加",
+          "D. 水土流失减少"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "巴西发展热带经济作物的有利条件是？",
+        "answer": "A. 热带气候广阔、水热充足",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西农业。",
+          "stepByStep": "巴西大部分位于热带，适合咖啡、甘蔗等生长。",
+          "dailyExample": "巴西是世界重要咖啡生产国和出口国。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 热带气候广阔、水热充足",
+          "B. 全年寒冷",
+          "C. 人口稀少",
+          "D. 沙漠广布"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "南美洲西部的安第斯山脉是由？",
+        "answer": "D. 板块碰撞挤压形成",
+        "explanation": {
+          "keyPointHint": "本题重点考查南美洲地形。",
+          "stepByStep": "南极洲板块与美洲板块碰撞，形成高大山系。",
+          "dailyExample": "安第斯山脉火山、地震活动较频繁。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 河流堆积形成",
+          "B. 风力沉积形成",
+          "C. 冰川退缩形成",
+          "D. 板块碰撞挤压形成"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q011",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "巴拿马运河的开通对国际贸易的主要意义是？",
+        "answer": "C. 缩短太平洋与大西洋之间的航程",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴拿马运河。",
+          "stepByStep": "运河穿过中美洲地峡，大幅缩短海上运输距离。",
+          "dailyExample": "亚洲至美洲东岸的货轮可经此省时。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 沟通印度洋与北冰洋",
+          "B. 把南北美洲连成大陆",
+          "C. 缩短太平洋与大西洋之间的航程",
+          "D. 连接五大湖"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "美国的首都是____。",
+        "answer": "华盛顿",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国概况。",
+          "stepByStep": "华盛顿是美国首都，位于纽约西南方向。",
+          "dailyExample": "白宫、国会大厦等都位于华盛顿。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "华盛顿",
+          "华盛顿哥伦比亚特区",
+          "华盛顿市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "美国最长的河流是____河。",
+        "answer": "密西西比",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国河流。",
+          "stepByStep": "密西西比河是北美流程最长、流域面积最广、水量最大的河流之一。",
+          "dailyExample": "密西西比河沿岸农业和工业发达。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "密西西比",
+          "密西西比河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "巴西的首都是____。",
+        "answer": "巴西利亚",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西概况。",
+          "stepByStep": "巴西利亚位于巴西高原，是规划建设的首都。",
+          "dailyExample": "巴西利亚以现代主义城市建筑闻名。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "巴西利亚",
+          "巴西利亚市"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q015",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "世界上面积最大的热带雨林主要分布在____流域。",
+        "answer": "亚马孙",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西雨林。",
+          "stepByStep": "亚马孙雨林主要分布在南美洲亚马孙河流域。",
+          "dailyExample": "雨林被称为“地球之肺”，具有重要生态功能。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "亚马孙",
+          "亚马孙河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "巴西种植面积和产量均居世界前列的热带经济作物是____。",
+        "answer": "咖啡",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西农业。",
+          "stepByStep": "巴西咖啡生产历史悠久，是世界主要咖啡出口国。",
+          "dailyExample": "咖啡馆里的咖啡豆可能来自巴西种植园。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "咖啡",
+          "咖啡豆"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "南美洲与北美洲的分界线是____运河。",
+        "answer": "巴拿马",
+        "explanation": {
+          "keyPointHint": "本题重点考查南美洲位置。",
+          "stepByStep": "巴拿马运河也是重要的国际航运通道。",
+          "dailyExample": "地图上找巴拿马运河，就能定位两洲分界。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "巴拿马",
+          "巴拿马运河"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "美国农业具有地区生产专业化的特点。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国农业。",
+          "stepByStep": "不同地区根据自然条件专门生产一种或几种农产品。",
+          "dailyExample": "玉米带、棉花带等体现了农业区域专业化。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "巴西全部位于南半球。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西位置。",
+          "stepByStep": "赤道穿过巴西北部，巴西地跨南北半球。",
+          "dailyExample": "巴西北部热带雨林广布，南部亚热带特征明显。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q020",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "亚马孙热带雨林具有调节气候、保护生物多样性等重要生态功能。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查雨林生态功能。",
+          "stepByStep": "雨林影响水循环和碳循环，是众多生物栖息地。",
+          "dailyExample": "保护雨林需要减少毁林和合理开发。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "巴西属于发达国家。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴西经济。",
+          "stepByStep": "巴西是发展中国家，工业体系较完整但发展不平衡。",
+          "dailyExample": "巴西城市化水平较高，但仍有贫困和收入差距问题。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "美国是一个移民国家，多元文化特色明显。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查美国人口。",
+          "stepByStep": "移民和不同族裔共同形成美国多元文化。",
+          "dailyExample": "美国城市中可以看到多种语言、饮食和节庆。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u4-q023",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "巴拿马运河连接了太平洋和大西洋。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查巴拿马运河。",
+          "stepByStep": "运河通过中美洲地峡连接两洋。",
+          "dailyExample": "国际航运图上常用此航线连接亚洲与美洲东岸。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=76-95",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g7-lower-geography-u5": [
@@ -662,6 +5360,488 @@
           "dailyExample": "结合地形图和气候图对比记忆，区域地理最容易拿高分！"
         },
         "knowledgeTag": "GE-EARTH-MAP"
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "北极地区的中心是？",
+        "answer": "A. 北冰洋",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地地区。",
+          "stepByStep": "北极地区以海洋为主，中心是北冰洋。",
+          "dailyExample": "北冰洋大部分海域被海冰覆盖。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北冰洋",
+          "B. 南极洲",
+          "C. 亚洲大陆",
+          "D. 澳大利亚大陆"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "南极地区的中心是？",
+        "answer": "D. 南极大陆",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地地区。",
+          "stepByStep": "南极地区以大陆为主，中心是南极洲。",
+          "dailyExample": "南极冰盖储存了全球大部分淡水资源。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 北冰洋",
+          "B. 格陵兰岛",
+          "C. 南美洲",
+          "D. 南极大陆"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "地球上最寒冷的大洲是？",
+        "answer": "C. 南极洲",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极气候。",
+          "stepByStep": "南极洲纬度高、海拔高、冰雪反射强，气温极低。",
+          "dailyExample": "南极考察需要保暖服和防寒装备。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 欧洲",
+          "B. 非洲",
+          "C. 南极洲",
+          "D. 亚洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "北极地区的代表性动物是？",
+        "answer": "B. 北极熊",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地动物。",
+          "stepByStep": "北极熊主要分布在北极地区。",
+          "dailyExample": "海冰减少会威胁北极熊捕食和栖息。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 长颈鹿",
+          "B. 北极熊",
+          "C. 企鹅",
+          "D. 袋鼠"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "南极地区的代表性动物是？",
+        "answer": "A. 企鹅",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地动物。",
+          "stepByStep": "企鹅主要分布在南半球，南极大陆沿海也有多种企鹅。",
+          "dailyExample": "南极摄影作品中常见企鹅群聚场景。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 企鹅",
+          "B. 北极熊",
+          "C. 北极狐",
+          "D. 驯鹿"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "极地地区科学考察的重要价值是？",
+        "answer": "D. 保存着原始自然环境，可研究全球气候变化",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地科考。",
+          "stepByStep": "冰芯、冰川、大气和海洋记录能反映环境变化。",
+          "dailyExample": "科学家钻取冰芯可以研究古代大气成分。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 全年炎热",
+          "B. 人口稠密",
+          "C. 没有自然资源",
+          "D. 保存着原始自然环境，可研究全球气候变化"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "南极洲被称为“白色荒漠”，主要因为？",
+        "answer": "C. 降水稀少、冰雪广布",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极自然环境。",
+          "stepByStep": "南极降水少，陆地几乎被冰雪覆盖。",
+          "dailyExample": "南极虽有巨量冰，但液态淡水很少。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 河流众多",
+          "B. 全年高温",
+          "C. 降水稀少、冰雪广布",
+          "D. 森林茂密"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q008",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "北极地区常住人口较多的原住民族群是？",
+        "answer": "B. 因纽特人",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地居民。",
+          "stepByStep": "因纽特人长期生活在北极地区，适应寒冷环境。",
+          "dailyExample": "他们传统上善于利用海陆资源。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 阿伊努人",
+          "B. 因纽特人",
+          "C. 毛利人",
+          "D. 阿拉伯人"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "南极洲被许多国家作为科学考察基地，主要因为？",
+        "answer": "A. 原始环境保存好、科研价值高",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地科考。",
+          "stepByStep": "南极对研究气候、冰川、生态和空间环境有重要价值。",
+          "dailyExample": "我国在南极建立了多个科学考察站。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 原始环境保存好、科研价值高",
+          "B. 热带雨林广布",
+          "C. 农业条件优越",
+          "D. 人口稠密"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q010",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "南极条约体系对南极活动的重要规定是？",
+        "answer": "D. 和平利用南极并加强国际合作",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地保护。",
+          "stepByStep": "南极条约主张和平利用、科学考察自由和国际合作。",
+          "dailyExample": "科考队员常跨国合作分享观测数据。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 允许军事占领",
+          "B. 各国可自由倾倒核废料",
+          "C. 禁止科学研究",
+          "D. 和平利用南极并加强国际合作"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q011",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "北极地区海冰减少可能产生的影响是？",
+        "answer": "C. 影响极地动物栖息并可能促进全球变暖",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地环境变化。",
+          "stepByStep": "海冰减少降低反射率，影响生态和能量平衡。",
+          "dailyExample": "保护极地环境需要全球共同减少温室气体排放。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "A. 增加南极冰盖厚度",
+          "B. 使海平面立刻归零",
+          "C. 影响极地动物栖息并可能促进全球变暖",
+          "D. 使全球气温必然下降"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "北极地区的中心海洋是____洋。",
+        "answer": "北冰",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地地区。",
+          "stepByStep": "北极地区主体是北冰洋，周围被亚欧、北美大陆环绕。",
+          "dailyExample": "北冰洋海冰变化受到全球关注。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "北冰",
+          "北冰洋"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "南极地区的中心大陆是____洲。",
+        "answer": "南极",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地地区。",
+          "stepByStep": "南极洲是南极地区的主体。",
+          "dailyExample": "南极考察站多建在沿海，便于物资运输。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "南极",
+          "南极洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地球上最寒冷的大洲是____洲。",
+        "answer": "南极",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极气候。",
+          "stepByStep": "南极洲有“世界寒极”之称。",
+          "dailyExample": "南极冬季气温常低于零下40摄氏度。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "南极",
+          "南极洲"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "北极地区的代表性动物是____熊。",
+        "answer": "北极",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地动物。",
+          "stepByStep": "北极熊适应寒冷环境，以海豹等为食。",
+          "dailyExample": "海冰是北极熊捕猎的重要平台。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "北极",
+          "北极熊"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "南极海洋中丰富的____是鲸、海豹和企鹅的重要食物。",
+        "answer": "磷虾",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地生物。",
+          "stepByStep": "南极周围海域磷虾资源丰富，是食物链重要环节。",
+          "dailyExample": "保护磷虾资源有助于维持南极生态平衡。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "磷虾",
+          "南极磷虾"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "南极洲平均海拔高，主要因为____广布。",
+        "answer": "冰盖",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极地形。",
+          "stepByStep": "巨厚冰盖使南极洲平均海拔居七大洲之首。",
+          "dailyExample": "冰盖储存了全球约70%的淡水资源。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "acceptedAnswers": [
+          "冰盖",
+          "冰雪"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "北极地区以海洋为主，南极地区以大陆为主。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地地区。",
+          "stepByStep": "北极中心是北冰洋，南极中心是南极大陆。",
+          "dailyExample": "看极地地图时，海陆轮廓差异很明显。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "南极洲冰盖广布，是七大洲中平均海拔最高的大洲。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极地形。",
+          "stepByStep": "南极冰盖厚度大，显著抬高平均海拔。",
+          "dailyExample": "南极考察既要适应低温，也要适应缺氧。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "南极洲没有常住人口，但有来自多国的科学考察人员。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查南极居民。",
+          "stepByStep": "南极无常住人口，科考站人员轮流驻守。",
+          "dailyExample": "考察站需要储存大量燃料和食品。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q021",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "北极熊和企鹅都主要生活在南极地区。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地动物。",
+          "stepByStep": "北极熊主要在北极，企鹅主要在南半球和南极。",
+          "dailyExample": "电影中把两种动物放在一起，可能是艺术创作。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "极地地区环境变化可以为研究全球气候变化提供重要线索。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地科考价值。",
+          "stepByStep": "冰芯、冰川和海洋记录能反映长期环境变化。",
+          "dailyExample": "科学家通过冰芯研究过去的大气成分。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-geography-g7-lower-geography-u5-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "南极条约主张和平利用南极并促进国际合作。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查极地保护。",
+          "stepByStep": "南极条约体系强调和平利用和科学合作。",
+          "dailyExample": "各国科考站之间常进行物资和科研合作。"
+        },
+        "knowledgeTag": "GE-EARTH-MAP",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/七年级/义务教育教科书 地理 七年级下册.pdf#page=96-106",
+        "freePepBookId": "1338001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1338001102241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

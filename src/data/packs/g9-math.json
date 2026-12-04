@@ -62,6 +62,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "方程 x² - 5x + 6 = 0 的两个根是多少？",
+        "answer": "B. 2和3",
+        "explanation": {
+          "keyPointHint": "一元二次方程要先化为一般式，解方程可用因式分解、公式法，注意判别式。",
+          "stepByStep": "x² - 5x + 6 = (x - 2)(x - 3) = 0，所以 x = 2 或 3。",
+          "dailyExample": "计算面积、安排场地时，常会列出一元二次方程。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-27",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. -1和6",
+          "B. 2和3",
+          "C. -2和-3",
+          "D. 1和6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "方程 x² - 4x + 4 = 0 的根的情况是什么，填“____”。",
+        "answer": "两个相等的实数根",
+        "explanation": {
+          "keyPointHint": "一元二次方程要先化为一般式，解方程可用因式分解、公式法，注意判别式。",
+          "stepByStep": "判别式 Δ = (-4)² - 4 × 1 × 4 = 0，所以有两个相等实数根。",
+          "dailyExample": "计算面积、安排场地时，常会列出一元二次方程。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-27",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "两个相等的实数根"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个长方形长比宽多 2，面积为 24，它的宽是多少？",
+        "answer": "D. 4",
+        "explanation": {
+          "keyPointHint": "一元二次方程要先化为一般式，解方程可用因式分解、公式法，注意判别式。",
+          "stepByStep": "设宽 x，则 x(x + 2) = 24，x² + 2x - 24 = 0，(x + 6)(x - 4) = 0，舍去负根，x = 4。",
+          "dailyExample": "计算面积、安排场地时，常会列出一元二次方程。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-27",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. 3",
+          "B. 5",
+          "C. 6",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：一元二次方程 ax² + bx + c = 0（a ≠ 0）的判别式 Δ < 0 时，没有实数根。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "一元二次方程要先化为一般式，解方程可用因式分解、公式法，注意判别式。",
+          "stepByStep": "Δ < 0 时，抛物线不与 x 轴相交。",
+          "dailyExample": "计算面积、安排场地时，常会列出一元二次方程。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=2-27",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-math-u2": [
@@ -122,6 +205,90 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-ALGEBRA-FUNC"
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "二次函数 y = (x - 2)² + 3 的对称轴和顶点分别是什么？",
+        "answer": "A. x=2，(2，3)",
+        "explanation": {
+          "keyPointHint": "二次函数顶点式为 y = a(x - h)² + k，对称轴为 x = h，最值与 a 的符号有关。",
+          "stepByStep": "对照顶点式 y = a(x - h)² + k，h = 2、k = 3，所以对称轴 x = 2，顶点 (2，3)。",
+          "dailyExample": "喷泉水流、利润优化问题中，二次函数能描述最值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=28-57",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. x=2，(2，3)",
+          "B. x=-2，(-2，3)",
+          "C. x=3，(3，2)",
+          "D. x=2，(2，-3)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "二次函数 y = x² - 4x + 1 的最小值是多少，填“____”。",
+        "answer": "-3",
+        "explanation": {
+          "keyPointHint": "二次函数顶点式为 y = a(x - h)² + k，对称轴为 x = h，最值与 a 的符号有关。",
+          "stepByStep": "配方得 y = (x - 2)² - 3，所以最小值为 -3。",
+          "dailyExample": "喷泉水流、利润优化问题中，二次函数能描述最值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=28-57",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "-3",
+          "−3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "抛物线 y = -2x² + 8x - 3 的开口方向和对称轴分别是什么？",
+        "answer": "C. 向下，x=2",
+        "explanation": {
+          "keyPointHint": "二次函数顶点式为 y = a(x - h)² + k，对称轴为 x = h，最值与 a 的符号有关。",
+          "stepByStep": "a = -2 < 0，开口向下；对称轴 x = -b/(2a) = -8/(-4) = 2。",
+          "dailyExample": "喷泉水流、利润优化问题中，二次函数能描述最值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=28-57",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. 向下，x=-2",
+          "B. 向上，x=-2",
+          "C. 向下，x=2",
+          "D. 向上，x=2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：二次函数 y = a(x - h)² + k 中，当 a < 0 时，函数有最大值 k。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "二次函数顶点式为 y = a(x - h)² + k，对称轴为 x = h，最值与 a 的符号有关。",
+          "stepByStep": "a < 0 时抛物线开口向下，顶点处取得最大值 k。",
+          "dailyExample": "喷泉水流、利润优化问题中，二次函数能描述最值。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=28-57",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-math-u3": [
@@ -182,6 +349,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "点 A 绕点 O 顺时针旋转 90° 到点 B，OA 与 OB 的长度有什么关系？",
+        "answer": "D. OA = OB",
+        "explanation": {
+          "keyPointHint": "旋转保持线段长度和角的大小不变，中心对称对应点连线经过对称中心。",
+          "stepByStep": "旋转不改变点到旋转中心的距离，所以 OA = OB。",
+          "dailyExample": "风车、钟表指针和旋转门都体现旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=58-77",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. OA = 2OB",
+          "B. OB = 0",
+          "C. OA + OB = 90",
+          "D. OA = OB"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个图形绕中心旋转多少度后，对应点与原中心的关系一定关于中心对称，填“____”。",
+        "answer": "180°",
+        "explanation": {
+          "keyPointHint": "旋转保持线段长度和角的大小不变，中心对称对应点连线经过对称中心。",
+          "stepByStep": "旋转 180° 后，每个点都与原图对应点关于旋转中心对称。",
+          "dailyExample": "风车、钟表指针和旋转门都体现旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=58-77",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "180°"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "点 P(3，2) 绕原点逆时针旋转 90°，新点坐标是多少？",
+        "answer": "B. (-2，3)",
+        "explanation": {
+          "keyPointHint": "旋转保持线段长度和角的大小不变，中心对称对应点连线经过对称中心。",
+          "stepByStep": "绕原点逆时针旋转 90°，坐标 (x，y) 变为 (-y，x)，所以是 (-2，3)。",
+          "dailyExample": "风车、钟表指针和旋转门都体现旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=58-77",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. (2，3)",
+          "B. (-2，3)",
+          "C. (2，-3)",
+          "D. (-3，-2)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：旋转前后的两个图形全等，但对应点的位置可能改变。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "旋转保持线段长度和角的大小不变，中心对称对应点连线经过对称中心。",
+          "stepByStep": "旋转保持形状和大小不变，只改变位置和方向。",
+          "dailyExample": "风车、钟表指针和旋转门都体现旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=58-77",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-math-u4": [
@@ -242,6 +492,104 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "圆中一条弦的弦心距为 3，半径为 5，这条弦长是多少？",
+        "answer": "C. 8",
+        "explanation": {
+          "keyPointHint": "圆的垂径定理、圆心角定理和弧长公式要结合图形运用。",
+          "stepByStep": "半径、弦心距和半弦构成直角三角形，半弦 = √(5² - 3²) = 4，所以弦长为 8。",
+          "dailyExample": "设计圆形花坛、计算圆形跑道时，会用到圆的性质。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=78-115",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. 6",
+          "B. 10",
+          "C. 8",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个扇形的圆心角为 60°，半径为 6，弧长是多少，填“____”。",
+        "answer": "2π",
+        "explanation": {
+          "keyPointHint": "圆的垂径定理、圆心角定理和弧长公式要结合图形运用。",
+          "stepByStep": "弧长 = (60/360) × 2π × 6 = 2π。",
+          "dailyExample": "设计圆形花坛、计算圆形跑道时，会用到圆的性质。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=78-115",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "2π"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "同圆中，圆心角为 80° 的扇形面积与整个圆面积之比是多少，填“____”。",
+        "answer": "2/9",
+        "explanation": {
+          "keyPointHint": "圆的垂径定理、圆心角定理和弧长公式要结合图形运用。",
+          "stepByStep": "扇形面积占整个圆的 80/360 = 2/9。",
+          "dailyExample": "设计圆形花坛、计算圆形跑道时，会用到圆的性质。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=78-115",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "2/9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u4-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "圆的半径为 3，与它等面积的正方形边长是多少，填“____”。",
+        "answer": "3√π",
+        "explanation": {
+          "keyPointHint": "圆的垂径定理、圆心角定理和弧长公式要结合图形运用。",
+          "stepByStep": "正方形面积为 π×3² = 9π，边长为 √(9π) = 3√π。",
+          "dailyExample": "设计圆形花坛、计算圆形跑道时，会用到圆的性质。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=78-115",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "3√π"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "半径为 3 的圆中，120° 圆心角所对的弧长是多少，填“____”。",
+        "answer": "2π",
+        "explanation": {
+          "keyPointHint": "圆的垂径定理、圆心角定理和弧长公式要结合图形运用。",
+          "stepByStep": "弧长 = 120/360 × 2π × 3 = 2π。",
+          "dailyExample": "设计圆形花坛、计算圆形跑道时，会用到圆的性质。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=78-115",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "2π"
+        ]
       }
     ],
     "g9-upper-math-u5": [
@@ -302,6 +650,89 @@
           "dailyExample": "把 x = 7 代回原方程验算：2×7 - 6 = 8，正确！"
         },
         "knowledgeTag": "MA-PROB-STAT"
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "同时掷两枚均匀硬币，至少出现一次正面的概率是多少？",
+        "answer": "B. 3/4",
+        "explanation": {
+          "keyPointHint": "随机事件发生的概率在 0 到 1 之间，列举法要不重不漏。",
+          "stepByStep": "四种等可能结果为正正、正反、反正、反反，前三种至少一次正面，所以概率为 3/4。",
+          "dailyExample": "掷骰子、抽奖、摸球游戏都可以用概率分析。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=116-138",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. 2/3",
+          "B. 3/4",
+          "C. 1/2",
+          "D. 1/4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个袋中有 3 个红球、2 个蓝球，任意摸一个后放回，再摸一个，两次都是红球的概率是多少，填“____”。",
+        "answer": "9/25",
+        "explanation": {
+          "keyPointHint": "随机事件发生的概率在 0 到 1 之间，列举法要不重不漏。",
+          "stepByStep": "每次摸到红球概率都是 3/5，两次独立，概率为 3/5 × 3/5 = 9/25。",
+          "dailyExample": "掷骰子、抽奖、摸球游戏都可以用概率分析。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=116-138",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "acceptedAnswers": [
+          "9/25"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "掷一枚均匀骰子，点数大于 4 的概率是多少？",
+        "answer": "D. 1/3",
+        "explanation": {
+          "keyPointHint": "随机事件发生的概率在 0 到 1 之间，列举法要不重不漏。",
+          "stepByStep": "大于 4 的点数为 5、6，共 2 种，总结果 6 种，概率为 2/6 = 1/3。",
+          "dailyExample": "掷骰子、抽奖、摸球游戏都可以用概率分析。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=116-138",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "A. 1/2",
+          "B. 2/3",
+          "C. 1/6",
+          "D. 1/3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：随机事件发生的概率可以等于 0 或 1。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "随机事件发生的概率在 0 到 1 之间，列举法要不重不漏。",
+          "stepByStep": "随机事件的概率严格在 0 与 1 之间；不可能事件的概率为 0，必然事件的概率为 1。",
+          "dailyExample": "掷骰子、抽奖、摸球游戏都可以用概率分析。"
+        },
+        "knowledgeTag": "MA-PROB-STAT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书数学九年级上册.pdf#page=116-138",
+        "freePepBookId": "1321001301261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001301261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-math-u1": [
@@ -362,6 +793,90 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "反比例函数 y = 6/x 的图像经过哪个点？",
+        "answer": "A. (2，3)",
+        "explanation": {
+          "keyPointHint": "反比例函数 y = k/x 中 k ≠ 0，图像是双曲线，k 的符号决定所在象限。",
+          "stepByStep": "x = 2 时 y = 6/2 = 3，所以经过 (2，3)。",
+          "dailyExample": "路程一定时，速度与时间成反比例；总价一定时，单价与数量成反比例。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. (2，3)",
+          "B. (2，-3)",
+          "C. (3，4)",
+          "D. (-2，3)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "如果 y 与 x 成反比例，且 x = 2 时 y = 3，那么 y 与 x 的函数关系是什么，填“____”。",
+        "answer": "y = 6/x",
+        "explanation": {
+          "keyPointHint": "反比例函数 y = k/x 中 k ≠ 0，图像是双曲线，k 的符号决定所在象限。",
+          "stepByStep": "设 y = k/x，代入 3 = k/2，得 k = 6。",
+          "dailyExample": "路程一定时，速度与时间成反比例；总价一定时，单价与数量成反比例。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "acceptedAnswers": [
+          "y = 6/x",
+          "y=6/x"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "反比例函数 y = -4/x 的图像位于哪些象限？",
+        "answer": "C. 第二、四象限",
+        "explanation": {
+          "keyPointHint": "反比例函数 y = k/x 中 k ≠ 0，图像是双曲线，k 的符号决定所在象限。",
+          "stepByStep": "k = -4 < 0，所以图像在第二、四象限。",
+          "dailyExample": "路程一定时，速度与时间成反比例；总价一定时，单价与数量成反比例。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 第一、二象限",
+          "B. 第三、四象限",
+          "C. 第二、四象限",
+          "D. 第一、三象限"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：反比例函数 y = k/x（k ≠ 0）的图像与 x 轴、y 轴都没有交点。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "反比例函数 y = k/x 中 k ≠ 0，图像是双曲线，k 的符号决定所在象限。",
+          "stepByStep": "x 和 y 都不能为 0，所以双曲线无限接近坐标轴但不接触。",
+          "dailyExample": "路程一定时，速度与时间成反比例；总价一定时，单价与数量成反比例。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=2-23",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-math-u2": [
@@ -422,6 +937,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "两个相似三角形对应边分别为 3 和 6，较小三角形面积 12，较大三角形面积是多少？",
+        "answer": "D. 48",
+        "explanation": {
+          "keyPointHint": "相似三角形对应边成比例、对应角相等，位似中心在对应点连线上。",
+          "stepByStep": "相似比为 1:2，面积比为 1:4，所以较大三角形面积为 12 × 4 = 48。",
+          "dailyExample": "用影子测高、按比例尺放大图形，都运用相似。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=24-53",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 24",
+          "B. 36",
+          "C. 144",
+          "D. 48"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "在△ABC 和△DEF 中，∠A = ∠D，∠B = ∠E，可判定两三角形怎样，填“____”。",
+        "answer": "相似",
+        "explanation": {
+          "keyPointHint": "相似三角形对应边成比例、对应角相等，位似中心在对应点连线上。",
+          "stepByStep": "两角对应相等，可得△ABC ∽ △DEF，但边长未必相等。",
+          "dailyExample": "用影子测高、按比例尺放大图形，都运用相似。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=24-53",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "acceptedAnswers": [
+          "相似"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个直角三角形斜边 5，一条直角边 3，斜边上的高与另一条直角边的比是多少？",
+        "answer": "C. 3:5",
+        "explanation": {
+          "keyPointHint": "相似三角形对应边成比例、对应角相等，位似中心在对应点连线上。",
+          "stepByStep": "另一直角边为 4，面积 = 3 × 4 ÷ 2 = 6，斜边上的高 h = 2×6/5 = 12/5，h:4 = 12/5:4 = 3:5。",
+          "dailyExample": "用影子测高、按比例尺放大图形，都运用相似。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=24-53",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 3:4",
+          "B. 4:5",
+          "C. 3:5",
+          "D. 5:4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：相似三角形的周长比等于相似比，面积比等于相似比的平方。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "相似三角形对应边成比例、对应角相等，位似中心在对应点连线上。",
+          "stepByStep": "边长扩大 k 倍，周长扩大 k 倍，面积扩大 k² 倍。",
+          "dailyExample": "用影子测高、按比例尺放大图形，都运用相似。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=24-53",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-math-u3": [
@@ -482,6 +1080,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "直角三角形中，一个锐角为 30°，斜边长 10，它的对边是多少？",
+        "answer": "C. 5",
+        "explanation": {
+          "keyPointHint": "锐角三角函数要找准斜边与直角边，解直角三角形要善用勾股定理。",
+          "stepByStep": "对边 = 斜边 × sin30° = 10 × 1/2 = 5。",
+          "dailyExample": "测量树高、楼高和斜坡长度时，会用到三角函数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=54-79",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 10",
+          "B. 20",
+          "C. 5",
+          "D. 5√3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "直角三角形一条直角边 3、斜边 5，较小锐角的正切值是多少，填“____”。",
+        "answer": "3/4",
+        "explanation": {
+          "keyPointHint": "锐角三角函数要找准斜边与直角边，解直角三角形要善用勾股定理。",
+          "stepByStep": "另一直角边为 4，较小锐角对边为 3、邻边为 4，所以 tan = 3/4。",
+          "dailyExample": "测量树高、楼高和斜坡长度时，会用到三角函数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=54-79",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "acceptedAnswers": [
+          "3/4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个斜坡与水平面成 20° 角，沿斜坡走 50 米，上升高度约是多少米？",
+        "answer": "A. 17.1",
+        "explanation": {
+          "keyPointHint": "锐角三角函数要找准斜边与直角边，解直角三角形要善用勾股定理。",
+          "stepByStep": "上升高度 = 50 × sin20° ≈ 50 × 0.342 = 17.1（米）。",
+          "dailyExample": "测量树高、楼高和斜坡长度时，会用到三角函数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=54-79",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 17.1",
+          "B. 47.0",
+          "C. 42.5",
+          "D. 25.0"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：在同一个直角三角形中，一个锐角的正弦与余弦互为倒数。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "锐角三角函数要找准斜边与直角边，解直角三角形要善用勾股定理。",
+          "stepByStep": "同一锐角的正弦与余弦之积一般不为 1；互余两角的正弦与余弦才相等。",
+          "dailyExample": "测量树高、楼高和斜坡长度时，会用到三角函数。"
+        },
+        "knowledgeTag": "MA-ALGEBRA-FUNC",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=54-79",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-math-u4": [
@@ -542,6 +1223,89 @@
           "dailyExample": "“勾三股四弦五”是最常用的直角三角形边长比！"
         },
         "knowledgeTag": "MA-GEO-PROOF"
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "太阳光可近似看作平行光，同一时刻直立的两根等高标杆在水平地面上的影长有什么关系？",
+        "answer": "B. 影长相等",
+        "explanation": {
+          "keyPointHint": "投影分平行投影与中心投影，三视图要区分主视图、左视图和俯视图。",
+          "stepByStep": "平行光照射且地面水平、标杆都直立时，等高物体的影长相等。",
+          "dailyExample": "绘制房屋设计图、阅读机械零件图时，会用到三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=80-104",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 矮者影长一定为0",
+          "B. 影长相等",
+          "C. 影长之和等于身高",
+          "D. 高者影长一定更短"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个几何体的主视图和左视图都是长方形，俯视图是圆，这个几何体可能是什么，填“____”。",
+        "answer": "圆柱",
+        "explanation": {
+          "keyPointHint": "投影分平行投影与中心投影，三视图要区分主视图、左视图和俯视图。",
+          "stepByStep": "圆柱直立放置时，主视图、左视图为长方形，俯视图为圆。",
+          "dailyExample": "绘制房屋设计图、阅读机械零件图时，会用到三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=80-104",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "acceptedAnswers": [
+          "圆柱"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "点光源下，一个物体离点光源越近，它的影子通常会怎样变化？",
+        "answer": "D. 影子通常变大",
+        "explanation": {
+          "keyPointHint": "投影分平行投影与中心投影，三视图要区分主视图、左视图和俯视图。",
+          "stepByStep": "中心投影中，物体靠近光源时，投影容易被放大。",
+          "dailyExample": "绘制房屋设计图、阅读机械零件图时，会用到三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=80-104",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "A. 影子一定变小",
+          "B. 影子一定消失",
+          "C. 影子长度不变",
+          "D. 影子通常变大"
+        ]
+      },
+      {
+        "id": "original-batch-math-g9-lower-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：平行投影中，同一物体在不同时刻的影子方向可能不同。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "投影分平行投影与中心投影，三视图要区分主视图、左视图和俯视图。",
+          "stepByStep": "太阳方向随时间变化，因此影子方向也会改变。",
+          "dailyExample": "绘制房屋设计图、阅读机械零件图时，会用到三视图。"
+        },
+        "knowledgeTag": "MA-GEO-PROOF",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书 数学 九年级下册.pdf#page=80-104",
+        "freePepBookId": "1321001302141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1321001302141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

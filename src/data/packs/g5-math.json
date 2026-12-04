@@ -324,6 +324,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 3.6 × 2.5，结果是多少？",
+        "answer": "C. 9",
+        "explanation": {
+          "keyPointHint": "小数乘法先按整数乘法计算，再根据因数的小数位数确定积的小数点。",
+          "stepByStep": "36 × 25 = 900，两个因数共有两位小数，所以积为 9.00，即 9。",
+          "dailyExample": "计算购物总价时，先估积的大小，再核对小数位数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 9.5",
+          "B. 0.9",
+          "C. 9",
+          "D. 8.1"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "计算 0.48 × 1.2，结果是多少，填“____”。",
+        "answer": "0.576",
+        "explanation": {
+          "keyPointHint": "小数乘法先按整数乘法计算，再根据因数的小数位数确定积的小数点。",
+          "stepByStep": "48 × 12 = 576，共有三位小数，所以积是 0.576。",
+          "dailyExample": "计算购物总价时，先估积的大小，再核对小数位数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "0.576"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "每千克苹果 7.8 元，买 2.5 千克需要多少元？",
+        "answer": "A. 19.5",
+        "explanation": {
+          "keyPointHint": "小数乘法先按整数乘法计算，再根据因数的小数位数确定积的小数点。",
+          "stepByStep": "7.8 × 2.5 = 19.5（元）。",
+          "dailyExample": "计算购物总价时，先估积的大小，再核对小数位数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 19.5",
+          "B. 18.5",
+          "C. 20.5",
+          "D. 195"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：一个不为 0 的数乘大于 1 的数，积一定大于原数。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "小数乘法先按整数乘法计算，再根据因数的小数位数确定积的小数点。",
+          "stepByStep": "例如 0.8 × 1.5 = 1.2 > 0.8。",
+          "dailyExample": "计算购物总价时，先估积的大小，再核对小数位数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-upper-math-u2": [
@@ -478,6 +561,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=19-23",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小乐在教室的座位是第 4 列第 3 行，用数对怎样表示？",
+        "answer": "B. (4，3)",
+        "explanation": {
+          "keyPointHint": "数对中前一个数表示列，后一个数表示行，顺序不能颠倒。",
+          "stepByStep": "数对先写列数再写行数，所以是 (4，3)。",
+          "dailyExample": "用座位号找电影座位时，先找列再找行很方便。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=19-23",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. (3，3)",
+          "B. (4，3)",
+          "C. (3，4)",
+          "D. (4，4)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "点 A 的位置是 (2，5)，点 B 与 A 同列且在其下方一行，B 的位置是多少，填“____”。",
+        "answer": "(2，4)",
+        "explanation": {
+          "keyPointHint": "数对中前一个数表示列，后一个数表示行，顺序不能颠倒。",
+          "stepByStep": "列数不变为 2，行数向下减 1，变为 4。",
+          "dailyExample": "用座位号找电影座位时，先找列再找行很方便。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=19-23",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "(2，4)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "点 P 从 (3，2) 向右平移 4 格，再向上平移 1 格，新位置是多少？",
+        "answer": "D. (7，3)",
+        "explanation": {
+          "keyPointHint": "数对中前一个数表示列，后一个数表示行，顺序不能颠倒。",
+          "stepByStep": "列 3 + 4 = 7，行 2 + 1 = 3，所以是 (7，3)。",
+          "dailyExample": "用座位号找电影座位时，先找列再找行很方便。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=19-23",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. (7，1)",
+          "B. (3，6)",
+          "C. (-1，3)",
+          "D. (7，3)"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：数对 (5，1) 表示第 5 列第 1 行的位置。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "数对中前一个数表示列，后一个数表示行，顺序不能颠倒。",
+          "stepByStep": "数对的约定是先列后行。",
+          "dailyExample": "用座位号找电影座位时，先找列再找行很方便。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=19-23",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-upper-math-u3": [
@@ -716,6 +882,104 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 7.5 ÷ 0.5，结果是多少？",
+        "answer": "A. 15",
+        "explanation": {
+          "keyPointHint": "小数除法要转化成除数是整数的除法，商的近似数按指定精度取近似值。",
+          "stepByStep": "被除数和除数同时乘 10，变成 75 ÷ 5 = 15。",
+          "dailyExample": "计算车费、平均分物品时，有时需要根据实际意义取近似数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 15",
+          "B. 1.5",
+          "C. 150",
+          "D. 0.15"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "计算 5.8 ÷ 1.4，商保留两位小数约是多少，填“____”。",
+        "answer": "4.14",
+        "explanation": {
+          "keyPointHint": "小数除法要转化成除数是整数的除法，商的近似数按指定精度取近似值。",
+          "stepByStep": "5.8 ÷ 1.4 = 58 ÷ 14 = 4.142857……，保留两位小数约为 4.14。",
+          "dailyExample": "计算车费、平均分物品时，有时需要根据实际意义取近似数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "4.14"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u3-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "3.6 千克苹果装进每袋 0.4 千克的袋子，需要多少个袋子，填“____”。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "小数除法要转化成除数是整数的除法，商的近似数按指定精度取近似值。",
+          "stepByStep": "3.6 ÷ 0.4 = 9（个）。",
+          "dailyExample": "计算车费、平均分物品时，有时需要根据实际意义取近似数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u3-q004",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一根 10 米长的绳子剪成 0.75 米一段，最多能剪多少段，还剩多少米，填“____”。",
+        "answer": "13段，0.25米",
+        "explanation": {
+          "keyPointHint": "小数除法要转化成除数是整数的除法，商的近似数按指定精度取近似值。",
+          "stepByStep": "10 ÷ 0.75 = 13（段）……0.25（米）。",
+          "dailyExample": "计算车费、平均分物品时，有时需要根据实际意义取近似数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "13段，0.25米"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "6.3 平均分成 0.7，商是多少，填“____”。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "小数除法要转化成除数是整数的除法，商的近似数按指定精度取近似值。",
+          "stepByStep": "6.3 ÷ 0.7 = 63 ÷ 7 = 9。",
+          "dailyExample": "计算车费、平均分物品时，有时需要根据实际意义取近似数。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=24-43",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "9"
+        ]
       }
     ],
     "g5-upper-math-u4": [
@@ -870,6 +1134,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=44-51",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "袋中有 3 个红球、2 个白球，任意摸一个，摸到红球的可能性是多少？",
+        "answer": "D. 3/5",
+        "explanation": {
+          "keyPointHint": "可能性可以用分数表示，事件发生越确定，可能性越接近 1。",
+          "stepByStep": "共有 5 个球，红球 3 个，所以可能性为 3/5。",
+          "dailyExample": "抽签、掷硬币和摸球游戏都能帮助理解可能性大小。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=44-51",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 2/5",
+          "B. 3/2",
+          "C. 1/2",
+          "D. 3/5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "掷一枚均匀的硬币，正面朝上的可能性是多少，填“____”。",
+        "answer": "1/2",
+        "explanation": {
+          "keyPointHint": "可能性可以用分数表示，事件发生越确定，可能性越接近 1。",
+          "stepByStep": "正、反两种结果等可能，各占一半，所以是 1/2。",
+          "dailyExample": "抽签、掷硬币和摸球游戏都能帮助理解可能性大小。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=44-51",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "1/2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "盒中有 8 个蓝球，没有其他颜色的球，任意摸一个，摸到蓝球的可能性是多少？",
+        "answer": "B. 1",
+        "explanation": {
+          "keyPointHint": "可能性可以用分数表示，事件发生越确定，可能性越接近 1。",
+          "stepByStep": "全部都是蓝球，摸到蓝球是必然事件，可能性为 1。",
+          "dailyExample": "抽签、掷硬币和摸球游戏都能帮助理解可能性大小。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=44-51",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 1/8",
+          "B. 1",
+          "C. 0",
+          "D. 8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：盒中只有红球，任意摸一个，摸到红球的可能性为 1。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "可能性可以用分数表示，事件发生越确定，可能性越接近 1。",
+          "stepByStep": "盒中只有一种结果，且一定发生，所以可能性为 1。",
+          "dailyExample": "抽签、掷硬币和摸球游戏都能帮助理解可能性大小。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=44-51",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-upper-math-u5": [
@@ -1192,6 +1539,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "方程 3x + 7 = 25 的解是多少？",
+        "answer": "C. 6",
+        "explanation": {
+          "keyPointHint": "列方程解题要先设未知数，再找等量关系，解方程后要检验。",
+          "stepByStep": "3x = 25 - 7 = 18，所以 x = 6。",
+          "dailyExample": "计划零花钱或比较两种收费方式时，可以列方程。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 7",
+          "B. 8",
+          "C. 6",
+          "D. 5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "小明买 4 本同样的书，付 50 元找回 14 元，每本书多少元，填“____”。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "列方程解题要先设未知数，再找等量关系，解方程后要检验。",
+          "stepByStep": "4x = 50 - 14 = 36，所以 x = 9（元）。",
+          "dailyExample": "计划零花钱或比较两种收费方式时，可以列方程。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个数的 3 倍比它的 5 倍少 18，这个数是多少？",
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "列方程解题要先设未知数，再找等量关系，解方程后要检验。",
+          "stepByStep": "设这个数为 x，5x - 3x = 18，2x = 18，x = 9。",
+          "dailyExample": "计划零花钱或比较两种收费方式时，可以列方程。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 9",
+          "B. 6",
+          "C. 12",
+          "D. 18"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：方程两边同时加上或减去同一个数，方程的解不变。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "列方程解题要先设未知数，再找等量关系，解方程后要检验。",
+          "stepByStep": "这是等式的基本性质，常用于解方程。",
+          "dailyExample": "计划零花钱或比较两种收费方式时，可以列方程。"
+        },
+        "knowledgeTag": "MA-DECIMAL-EQUATION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=52-85",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-upper-math-u6": [
@@ -1385,6 +1815,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一块平行四边形菜地底 18 米、高 12 米，面积是多少平方米？",
+        "answer": "B. 216",
+        "explanation": {
+          "keyPointHint": "平行四边形面积 = 底 × 高，三角形面积 = 底 × 高 ÷ 2，梯形面积 = (上底 + 下底) × 高 ÷ 2。",
+          "stepByStep": "18 × 12 = 216（平方米）。",
+          "dailyExample": "计算菜地、花坛和组合图形的面积，要分清底与高。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 432",
+          "B. 216",
+          "C. 60",
+          "D. 108"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个三角形花坛底 16 米、高 9 米，面积是多少平方米，填“____”。",
+        "answer": "72",
+        "explanation": {
+          "keyPointHint": "平行四边形面积 = 底 × 高，三角形面积 = 底 × 高 ÷ 2，梯形面积 = (上底 + 下底) × 高 ÷ 2。",
+          "stepByStep": "16 × 9 ÷ 2 = 72（平方米）。",
+          "dailyExample": "计算菜地、花坛和组合图形的面积，要分清底与高。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "72"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u6-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个梯形上底 8 厘米、下底 14 厘米、高 6 厘米，面积是多少平方厘米？",
+        "answer": "D. 66",
+        "explanation": {
+          "keyPointHint": "平行四边形面积 = 底 × 高，三角形面积 = 底 × 高 ÷ 2，梯形面积 = (上底 + 下底) × 高 ÷ 2。",
+          "stepByStep": "(8 + 14) × 6 ÷ 2 = 66（平方厘米）。",
+          "dailyExample": "计算菜地、花坛和组合图形的面积，要分清底与高。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 132",
+          "B. 48",
+          "C. 84",
+          "D. 66"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：等底等高的三角形和平行四边形，三角形面积是平行四边形面积的一半。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "平行四边形面积 = 底 × 高，三角形面积 = 底 × 高 ÷ 2，梯形面积 = (上底 + 下底) × 高 ÷ 2。",
+          "stepByStep": "三角形面积公式中有除以 2，而平行四边形没有。",
+          "dailyExample": "计算菜地、花坛和组合图形的面积，要分清底与高。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=86-105",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-upper-math-u7": [
@@ -1539,6 +2052,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=106-111",
         "freePepBookId": "1221001501261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/"
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u7-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一条 40 米长的小路，每隔 5 米栽一棵树，两端都栽，需要多少棵？",
+        "answer": "A. 9",
+        "explanation": {
+          "keyPointHint": "两端都栽时棵数 = 间隔数 + 1；两端都不栽时棵数 = 间隔数 - 1。",
+          "stepByStep": "间隔数 40 ÷ 5 = 8，两端都栽，棵数 = 8 + 1 = 9。",
+          "dailyExample": "沿路边安装路灯、给栏杆刷漆时，要分清是否包含两端。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=106-111",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 9",
+          "B. 7",
+          "C. 8",
+          "D. 10"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u7-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一条 60 米长的走廊，两端都不放花盆，每隔 6 米放一盆，需要多少盆，填“____”。",
+        "answer": "9",
+        "explanation": {
+          "keyPointHint": "两端都栽时棵数 = 间隔数 + 1；两端都不栽时棵数 = 间隔数 - 1。",
+          "stepByStep": "60 ÷ 6 = 10 个间隔，两端都不放，盆数 = 10 - 1 = 9。",
+          "dailyExample": "沿路边安装路灯、给栏杆刷漆时，要分清是否包含两端。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=106-111",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "acceptedAnswers": [
+          "9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u7-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把一根木头锯成 5 段，每锯一次用时 3 分钟，一共需要多少分钟？",
+        "answer": "C. 12",
+        "explanation": {
+          "keyPointHint": "两端都栽时棵数 = 间隔数 + 1；两端都不栽时棵数 = 间隔数 - 1。",
+          "stepByStep": "锯成 5 段需要锯 4 次，4 × 3 = 12（分钟）。",
+          "dailyExample": "沿路边安装路灯、给栏杆刷漆时，要分清是否包含两端。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=106-111",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "A. 15",
+          "B. 18",
+          "C. 12",
+          "D. 9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-upper-math-u7-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：在一条直线上两端都栽树，树的棵数比间隔数多 1。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "两端都栽时棵数 = 间隔数 + 1；两端都不栽时棵数 = 间隔数 - 1。",
+          "stepByStep": "每个间隔对应一段，起点还要多一棵，所以棵数 = 间隔数 + 1。",
+          "dailyExample": "沿路边安装路灯、给栏杆刷漆时，要分清是否包含两端。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书数学五年级上册.pdf#page=106-111",
+        "freePepBookId": "1221001501261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001501261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u1": [
@@ -1693,6 +2289,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=2-4",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个物体由 4 个小正方体组成，从上面看是 2×2 的四个正方形，从正面看只有一行两个正方形，怎样摆放可以满足？",
+        "answer": "D. 摆成一层2行2列",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要分层、按行列数清。",
+          "stepByStep": "四个正方体在同一层按 2 行 2 列摆开，上面看是 2×2，正面看是一行 2 个。",
+          "dailyExample": "用积木搭城堡后画三视图，可以练习空间还原。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=2-4",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 摆成一行4个",
+          "B. 摆成2层每层2个叠在同列",
+          "C. 摆成2层每层2个叠在同一格",
+          "D. 摆成一层2行2列"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一个物体从正面看是 3 个正方形排成一行，从侧面看是 2 层，至少需要几个小正方体，填“____”。",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要分层、按行列数清。",
+          "stepByStep": "一行 3 个正方体，把其中一个叠在另一个上，即可在前面看仍为 3 个、侧面看为 2 层。",
+          "dailyExample": "用积木搭城堡后画三视图，可以练习空间还原。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=2-4",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "从正面看一个物体是两层，下面 3 个、上面 1 个正方形，至少需要几个小正方体？",
+        "answer": "B. 4",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要分层、按行列数清。",
+          "stepByStep": "下面一层至少 3 个，上面一层至少 1 个，共 4 个。",
+          "dailyExample": "用积木搭城堡后画三视图，可以练习空间还原。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=2-4",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 6",
+          "B. 4",
+          "C. 3",
+          "D. 5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：用小正方体搭物体时，上面看到的视图能反映物体的左右和前后分布。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "观察由小正方体搭成的图形，要分层、按行列数清。",
+          "stepByStep": "从上面观察可以看清各列各行在水平面上的排列。",
+          "dailyExample": "用积木搭城堡后画三视图，可以练习空间还原。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=2-4",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u2": [
@@ -1847,6 +2526,104 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=5-17",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "24 的所有正因数一共有多少个？",
+        "answer": "C. 8",
+        "explanation": {
+          "keyPointHint": "一个数的因数和倍数都要考虑是否为正整数，质数只有 1 和它本身两个因数。",
+          "stepByStep": "24 的正因数为 1、2、3、4、6、8、12、24，共 8 个。",
+          "dailyExample": "分组排队、包装物品时，会用到因数和倍数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=5-17",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 7",
+          "B. 10",
+          "C. 8",
+          "D. 6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "15 和 20 的最大公因数是几，填“____”。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "一个数的因数和倍数都要考虑是否为正整数，质数只有 1 和它本身两个因数。",
+          "stepByStep": "15 的因数有 1、3、5、15，20 的因数有 1、2、4、5、10、20，最大公因数是 5。",
+          "dailyExample": "分组排队、包装物品时，会用到因数和倍数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=5-17",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u2-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "两个质数的和是 15，这两质数是多少？请按从小到大回答。____。",
+        "answer": "2，13",
+        "explanation": {
+          "keyPointHint": "一个数的因数和倍数都要考虑是否为正整数，质数只有 1 和它本身两个因数。",
+          "stepByStep": "15 是奇数，必有一个加数是偶数质数 2，另一个是 13，且 13 也是质数。",
+          "dailyExample": "分组排队、包装物品时，会用到因数和倍数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=5-17",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "2，13"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u2-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "同时是 2、3、5 的倍数的最小两位数是几，填“____”。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "一个数的因数和倍数都要考虑是否为正整数，质数只有 1 和它本身两个因数。",
+          "stepByStep": "最小公倍数是 30，且 30 是两位数。",
+          "dailyExample": "分组排队、包装物品时，会用到因数和倍数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=5-17",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "30"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u2-q005",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "36 和 24 的最大公因数与最小公倍数分别是多少，填“____”。",
+        "answer": "12，72",
+        "explanation": {
+          "keyPointHint": "一个数的因数和倍数都要考虑是否为正整数，质数只有 1 和它本身两个因数。",
+          "stepByStep": "最大公因数为 12，最小公倍数为 72。",
+          "dailyExample": "分组排队、包装物品时，会用到因数和倍数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=5-17",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "12，72"
+        ]
       }
     ],
     "g5-lower-math-u3": [
@@ -1923,7 +2700,7 @@
         "stem": "一个正方体的棱长是 6 厘米，它的体积是多少？",
         "options": [
           "A. 216 立方厘米",
-          "B. 216 立方厘米",
+          "B. 108 立方厘米",
           "C. 72 立方厘米",
           "D. 36 立方厘米"
         ],
@@ -1946,7 +2723,7 @@
         "options": [
           "A. 24 平方厘米",
           "B. 8 平方厘米",
-          "C. 8 平方厘米",
+          "C. 16 平方厘米",
           "D. 4 平方厘米"
         ],
         "answer": "A. 24 平方厘米",
@@ -1991,7 +2768,7 @@
           "A. 96 平方厘米",
           "B. 64 平方厘米",
           "C. 16 平方厘米",
-          "D. 16 平方厘米"
+          "D. 48 平方厘米"
         ],
         "answer": "A. 96 平方厘米",
         "explanation": {
@@ -2193,6 +2970,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个正方体棱长 6 厘米，它的表面积和体积分别是多少？请按“表面积，体积”回答。",
+        "answer": "B. 216平方厘米，216立方厘米",
+        "explanation": {
+          "keyPointHint": "长方体表面积 = (长×宽 + 长×高 + 宽×高)×2，体积 = 长×宽×高。",
+          "stepByStep": "表面积 6 × 6 × 6 = 216（平方厘米），体积也是 6 × 6 × 6 = 216（立方厘米），单位不同。",
+          "dailyExample": "设计礼品盒、计算水池容积时，要分清表面积和体积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 216厘米，216平方厘米",
+          "B. 216平方厘米，216立方厘米",
+          "C. 36平方厘米，216立方厘米",
+          "D. 216平方厘米，36立方厘米"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "长方体长 8 厘米、宽 5 厘米、高 4 厘米，体积是多少立方厘米，填“____”。",
+        "answer": "160",
+        "explanation": {
+          "keyPointHint": "长方体表面积 = (长×宽 + 长×高 + 宽×高)×2，体积 = 长×宽×高。",
+          "stepByStep": "8 × 5 × 4 = 160（立方厘米）。",
+          "dailyExample": "设计礼品盒、计算水池容积时，要分清表面积和体积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "160"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个长方体铁块体积 90 立方厘米，底面积 15 平方厘米，高是多少厘米？",
+        "answer": "D. 6",
+        "explanation": {
+          "keyPointHint": "长方体表面积 = (长×宽 + 长×高 + 宽×高)×2，体积 = 长×宽×高。",
+          "stepByStep": "高 = 体积 ÷ 底面积 = 90 ÷ 15 = 6（厘米）。",
+          "dailyExample": "设计礼品盒、计算水池容积时，要分清表面积和体积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 5",
+          "B. 8",
+          "C. 75",
+          "D. 6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：体积相等的两个长方体，形状一定完全相同。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "长方体表面积 = (长×宽 + 长×高 + 宽×高)×2，体积 = 长×宽×高。",
+          "stepByStep": "例如长、宽、高为 4、3、2 和 6、2、2 的两个长方体体积都为 24，形状不同。",
+          "dailyExample": "设计礼品盒、计算水池容积时，要分清表面积和体积。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=18-44",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u4": [
@@ -2536,6 +3396,91 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把图中每一小份再平均分成6份。如果涂色保持原样，下面哪个分数用新的总份数表示涂色部分？",
+        "answer": "D. 18/24",
+        "explanation": {
+          "keyPointHint": "同时考虑涂色份数和总份数怎样改变。",
+          "stepByStep": "原来涂了3份，共4份。每份分成6份，涂色就占18份，总数为24份，所以是18/24。",
+          "dailyExample": "切蛋糕时，把每一块再对半切，不会改变原有蛋糕的总量。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 6/24",
+          "B. 3/24",
+          "C. 18/4",
+          "D. 18/24"
+        ],
+        "svgPreset": "math-fraction-3-4",
+        "imageCaption": "分成相等扇形的圆"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "把 1/6 和 1/8 通分，分母最小应是多少，填“____”。",
+        "answer": "24",
+        "explanation": {
+          "keyPointHint": "约分和通分依据分数的基本性质，公分母通常取分母的最小公倍数。",
+          "stepByStep": "6 和 8 的最小公倍数是 24，所以公分母最小为 24。",
+          "dailyExample": "调配饮料、比较不同规格包装的性价比时，会用到分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "24"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u4-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "3/7 的分子加上 6，要使分数大小不变，分母应变成多少？",
+        "answer": "C. 21",
+        "explanation": {
+          "keyPointHint": "约分和通分依据分数的基本性质，公分母通常取分母的最小公倍数。",
+          "stepByStep": "分子 3 + 6 = 9，相当于乘 3，分母也乘 3，7 × 3 = 21。",
+          "dailyExample": "调配饮料、比较不同规格包装的性价比时，会用到分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 18",
+          "B. 28",
+          "C. 21",
+          "D. 14"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：分数的分子和分母同时乘或除以同一个不为 0 的数，分数大小不变。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "约分和通分依据分数的基本性质，公分母通常取分母的最小公倍数。",
+          "stepByStep": "这是分数的基本性质。",
+          "dailyExample": "调配饮料、比较不同规格包装的性价比时，会用到分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=45-82",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u5": [
@@ -2690,6 +3635,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=83-88",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个图形绕一点旋转 90° 后，对应点到旋转中心的距离会怎样变化？",
+        "answer": "D. 不变",
+        "explanation": {
+          "keyPointHint": "旋转前后图形形状、大小不变，对应点到旋转中心距离相等。",
+          "stepByStep": "旋转不改变点到旋转中心的距离。",
+          "dailyExample": "风车转动、钟表指针旋转都体现图形的旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=83-88",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 变为一半",
+          "B. 变为两倍",
+          "C. 一定增大",
+          "D. 不变"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "钟表的分针从 12 转到 3，绕中心旋转了多少度，填“____”。",
+        "answer": "90",
+        "explanation": {
+          "keyPointHint": "旋转前后图形形状、大小不变，对应点到旋转中心距离相等。",
+          "stepByStep": "每个大格 30°，12 到 3 共 3 个大格，3 × 30° = 90°。",
+          "dailyExample": "风车转动、钟表指针旋转都体现图形的旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=83-88",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "90"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个长方形绕中心旋转多少度能与原图形重合？",
+        "answer": "B. 180",
+        "explanation": {
+          "keyPointHint": "旋转前后图形形状、大小不变，对应点到旋转中心距离相等。",
+          "stepByStep": "长方形旋转 180° 后，长和宽的位置互换但与自身重合。",
+          "dailyExample": "风车转动、钟表指针旋转都体现图形的旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=83-88",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 360",
+          "B. 180",
+          "C. 90",
+          "D. 45"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：图形旋转时，旋转中心在旋转过程中保持不动。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "旋转前后图形形状、大小不变，对应点到旋转中心距离相等。",
+          "stepByStep": "旋转中心是固定的，图形上的点绕它转动。",
+          "dailyExample": "风车转动、钟表指针旋转都体现图形的旋转。"
+        },
+        "knowledgeTag": "MA-GEO-PLANE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=83-88",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u6": [
@@ -2970,6 +3998,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 1/3 + 1/4，结果是多少？",
+        "answer": "C. 7/12",
+        "explanation": {
+          "keyPointHint": "异分母分数相加减先通分，化成同分母后再计算。",
+          "stepByStep": "通分为 4/12 + 3/12 = 7/12。",
+          "dailyExample": "调配果汁、计算剩余材料时，常要进行分数加减。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 1/7",
+          "B. 5/12",
+          "C. 7/12",
+          "D. 2/7"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "计算 5/6 - 1/3，结果是多少，填“____”。",
+        "answer": "1/2",
+        "explanation": {
+          "keyPointHint": "异分母分数相加减先通分，化成同分母后再计算。",
+          "stepByStep": "1/3 = 2/6，所以 5/6 - 2/6 = 3/6 = 1/2。",
+          "dailyExample": "调配果汁、计算剩余材料时，常要进行分数加减。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "1/2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一桶油先用去 1/5，又用去 1/4，一共用去这桶油的几分之几？",
+        "answer": "A. 9/20",
+        "explanation": {
+          "keyPointHint": "异分母分数相加减先通分，化成同分母后再计算。",
+          "stepByStep": "1/5 + 1/4 = 4/20 + 5/20 = 9/20。",
+          "dailyExample": "调配果汁、计算剩余材料时，常要进行分数加减。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 9/20",
+          "B. 2/9",
+          "C. 1/20",
+          "D. 7/20"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：同分母分数相加减，分母不变，只把分子相加减。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "异分母分数相加减先通分，化成同分母后再计算。",
+          "stepByStep": "例如 2/9 + 3/9 = 5/9。",
+          "dailyExample": "调配果汁、计算剩余材料时，常要进行分数加减。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=89-103",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u7": [
@@ -3124,6 +4235,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=104-110",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u7-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "某地周一到周五气温为 18、21、20、24、27℃，哪天升温最快？",
+        "answer": "B. 周四",
+        "explanation": {
+          "keyPointHint": "折线统计图既能看数量多少，也能看数量的增减变化趋势。",
+          "stepByStep": "相邻两天温差依次为 3、-1、4、3℃，周四比周三升高 4℃，升温最快。",
+          "dailyExample": "记录一周气温或运动步数，折线能清楚展示变化。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=104-110",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 周五",
+          "B. 周四",
+          "C. 周二",
+          "D. 周三"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u7-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一组步数为 6000、7200、6800、8400，第二天比第一天多走多少步，填“____”。",
+        "answer": "1200",
+        "explanation": {
+          "keyPointHint": "折线统计图既能看数量多少，也能看数量的增减变化趋势。",
+          "stepByStep": "7200 - 6000 = 1200（步）。",
+          "dailyExample": "记录一周气温或运动步数，折线能清楚展示变化。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=104-110",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "1200"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u7-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "某产品 1～4 月销量为 80、120、100、160 件，哪两个月之间销量下降？",
+        "answer": "D. 2月到3月",
+        "explanation": {
+          "keyPointHint": "折线统计图既能看数量多少，也能看数量的增减变化趋势。",
+          "stepByStep": "1～2 月增加，2～3 月从 120 降到 100，3～4 月又增加。",
+          "dailyExample": "记录一周气温或运动步数，折线能清楚展示变化。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=104-110",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 1月到2月",
+          "B. 3月到4月",
+          "C. 没有下降",
+          "D. 2月到3月"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u7-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：折线统计图比条形统计图更适合观察数量的变化趋势。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "折线统计图既能看数量多少，也能看数量的增减变化趋势。",
+          "stepByStep": "折线连接各数据点，能直观呈现上升、下降和波动。",
+          "dailyExample": "记录一周气温或运动步数，折线能清楚展示变化。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=104-110",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g5-lower-math-u8": [
@@ -3278,6 +4472,104 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=111-114",
         "freePepBookId": "1221001502141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/"
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u8-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "9 盒饼干中有一盒较轻，用天平至少称几次一定能找到？",
+        "answer": "A. 2",
+        "explanation": {
+          "keyPointHint": "找次品用天平称，尽量把物品分成 3 份，能使最坏次数最少。",
+          "stepByStep": "分成 3 份各 3 盒，第一次找出较轻的一份；再分成 3 份各 1 盒，第二次找出次品。",
+          "dailyExample": "从包装中找出较轻的一盒，可以用三分法逐步缩小范围。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=111-114",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "options": [
+          "A. 2",
+          "B. 1",
+          "C. 3",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u8-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "12 个零件中有 1 个偏轻，用天平至少称几次能保证找到，填“____”。",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "找次品用天平称，尽量把物品分成 3 份，能使最坏次数最少。",
+          "stepByStep": "12 分成 4、4、4，第一次找出有问题的一组；再称一次可找出 4 个中的一组 1 个或排除；第三次称剩余两个，保证找到。",
+          "dailyExample": "从包装中找出较轻的一盒，可以用三分法逐步缩小范围。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=111-114",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u8-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用天平找次品时，每次把待测物品尽量分成几份，效率最高，填“____”。",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "找次品用天平称，尽量把物品分成 3 份，能使最坏次数最少。",
+          "stepByStep": "天平有平衡与不平衡两种信息，三份分组能充分利用结果，通常分 3 份最优。",
+          "dailyExample": "从包装中找出较轻的一盒，可以用三分法逐步缩小范围。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=111-114",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u8-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "有 3 盒饼干，其中一盒较轻，用天平至少称几次能找到，填“____”。",
+        "answer": "1",
+        "explanation": {
+          "keyPointHint": "找次品用天平称，尽量把物品分成 3 份，能使最坏次数最少。",
+          "stepByStep": "任意两盒分别放天平两边，若平衡则第三盒次品，若不平衡则较轻的一边是次品。",
+          "dailyExample": "从包装中找出较轻的一盒，可以用三分法逐步缩小范围。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=111-114",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "1"
+        ]
+      },
+      {
+        "id": "original-batch-math-g5-lower-math-u8-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "4 个零件中有 1 个偏轻，用天平至少称几次能保证找到，填“____”。",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "找次品用天平称，尽量把物品分成 3 份，能使最坏次数最少。",
+          "stepByStep": "先称其中两个：若不平衡，较轻的就是次品，1 次即可找到；若平衡，次品在剩余两个中，再称一次就能确定。因此最坏需要称 2 次。",
+          "dailyExample": "从包装中找出较轻的一盒，可以用三分法逐步缩小范围。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 数学 五年级下册.pdf#page=111-114",
+        "freePepBookId": "1221001502141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001502141/",
+        "acceptedAnswers": [
+          "2"
+        ]
       }
     ]
   }

@@ -161,9 +161,9 @@
         "id": "g2-upper-math-u1-mm1",
         "type": "single",
         "difficulty": "basic",
-        "stem": "看路线图：乐乐从家出发，先走 300 米到公园，再走 500 米到学校，他一共走了多少米？",
+        "stem": "看路线图，乐乐从家经过书店走到学校，两段路程合起来是多少米？",
         "svgPreset": "math-route-school",
-        "imageCaption": "家—公园—学校路线示意图",
+        "imageCaption": "家—书店—学校路线示意图",
         "options": [
           "A. 200 米",
           "B. 700 米",
@@ -173,13 +173,96 @@
         "answer": "C. 800 米",
         "explanation": {
           "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】及整百数加法。",
-          "stepByStep": "两段路程相加：300 + 500 = 800（米）。",
+          "stepByStep": "先读图，从家到书店是320米，从书店到学校是480米。合起来是320＋480＝800（米）。",
           "dailyExample": "早上从家走去地铁站再步行到学校，把两段路加起来就是总路程。"
         },
         "knowledgeTag": "MA-UNIT-MEASURE",
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=2-11",
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "阅读角有 12 本书，分为绘本和科普书两类，其中绘本 7 本，科普书有多少本？",
+        "answer": "C. 5",
+        "explanation": {
+          "keyPointHint": "分类时要按同一个标准，分类后可用统计表表示数量。",
+          "stepByStep": "12 - 7 = 5（本）。",
+          "dailyExample": "收拾书桌时按用途给物品分类，再数一数各类数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 4",
+          "B. 19",
+          "C. 5",
+          "D. 6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "同学们带来 8 个苹果、6 根香蕉和 5 个梨，一共有多少个水果，填“____”。",
+        "answer": "19",
+        "explanation": {
+          "keyPointHint": "分类时要按同一个标准，分类后可用统计表表示数量。",
+          "stepByStep": "8 + 6 + 5 = 19（个）。",
+          "dailyExample": "收拾书桌时按用途给物品分类，再数一数各类数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "acceptedAnswers": [
+          "19"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "卫生角有 14 件物品，其中扫把 3 把，其余是抹布，抹布有多少条？",
+        "answer": "A. 11",
+        "explanation": {
+          "keyPointHint": "分类时要按同一个标准，分类后可用统计表表示数量。",
+          "stepByStep": "14 - 3 = 11（条）。",
+          "dailyExample": "收拾书桌时按用途给物品分类，再数一数各类数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 11",
+          "B. 10",
+          "C. 12",
+          "D. 17"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：按“能否食用”给水果和铅笔分类，铅笔都应归入不能食用的一类。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "分类时要按同一个标准，分类后可用统计表表示数量。",
+          "stepByStep": "分类标准要统一，不能食用是这里采用的同一标准。",
+          "dailyExample": "收拾书桌时按用途给物品分类，再数一数各类数量。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=2-11",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-upper-math-u2": [
@@ -379,6 +462,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=12-31",
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "每个笔筒插 4 支笔，3 个笔筒一共插多少支？",
+        "answer": "B. 12",
+        "explanation": {
+          "keyPointHint": "表内乘法表示几个相同加数的和，可用乘法口诀求积。",
+          "stepByStep": "4 × 3 = 12（支）。",
+          "dailyExample": "一盒铅笔有相同的支数，求几盒的总支数用乘法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=12-31",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 16",
+          "B. 12",
+          "C. 7",
+          "D. 9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "5 盘草莓，每盘放 6 颗，一共有多少颗，填“____”。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "表内乘法表示几个相同加数的和，可用乘法口诀求积。",
+          "stepByStep": "5 × 6 = 30（颗）。",
+          "dailyExample": "一盒铅笔有相同的支数，求几盒的总支数用乘法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=12-31",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "acceptedAnswers": [
+          "30"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "2 排座位，每排 8 个座位，共有多少个座位？",
+        "answer": "D. 16",
+        "explanation": {
+          "keyPointHint": "表内乘法表示几个相同加数的和，可用乘法口诀求积。",
+          "stepByStep": "2 × 8 = 16（个）。",
+          "dailyExample": "一盒铅笔有相同的支数，求几盒的总支数用乘法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=12-31",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 10",
+          "B. 14",
+          "C. 18",
+          "D. 16"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：3 + 3 + 3 + 3 可以写成 3 × 4，表示 4 个 3 相加。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "表内乘法表示几个相同加数的和，可用乘法口诀求积。",
+          "stepByStep": "相同加数都是 3，有 4 个，所以写作 3 × 4。",
+          "dailyExample": "一盒铅笔有相同的支数，求几盒的总支数用乘法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=12-31",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-upper-math-u3": [
@@ -533,6 +699,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=32-49",
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 12 块饼干平均分给 3 人，每人分到几块？",
+        "answer": "A. 4",
+        "explanation": {
+          "keyPointHint": "平均分要用除法，要区分“每几个一份”和“平均分成几份”。",
+          "stepByStep": "12 ÷ 3 = 4（块）。",
+          "dailyExample": "给同学分发同样数量的饼干，就是在平均分。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=32-49",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 4",
+          "B. 3",
+          "C. 5",
+          "D. 9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "18 朵花，每 3 朵扎成一束，可以扎几束，填“____”。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "平均分要用除法，要区分“每几个一份”和“平均分成几份”。",
+          "stepByStep": "18 ÷ 3 = 6（束）。",
+          "dailyExample": "给同学分发同样数量的饼干，就是在平均分。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=32-49",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "acceptedAnswers": [
+          "6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 20 颗糖平均装进 4 个袋子，每袋有几颗？",
+        "answer": "C. 5",
+        "explanation": {
+          "keyPointHint": "平均分要用除法，要区分“每几个一份”和“平均分成几份”。",
+          "stepByStep": "20 ÷ 4 = 5（颗）。",
+          "dailyExample": "给同学分发同样数量的饼干，就是在平均分。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=32-49",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 6",
+          "B. 16",
+          "C. 5",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：把 10 个苹果平均分成 2 份，每份是 5 个。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "平均分要用除法，要区分“每几个一份”和“平均分成几份”。",
+          "stepByStep": "10 ÷ 2 = 5（个）。",
+          "dailyExample": "给同学分发同样数量的饼干，就是在平均分。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=32-49",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-upper-math-u4": [
@@ -750,6 +999,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一把直尺长 20 厘米，几把这样的直尺接起来长 1 米？",
+        "answer": "D. 5",
+        "explanation": {
+          "keyPointHint": "量较短物体用厘米，量较长距离用米，1 米 = 100 厘米。",
+          "stepByStep": "1 米 = 100 厘米，100 ÷ 20 = 5（把）。",
+          "dailyExample": "用拃估一估书桌长度，再用尺子测量，能建立长度观念。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 4",
+          "B. 10",
+          "C. 20",
+          "D. 5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "书桌高 75 厘米，比 1 米矮多少厘米，填“____”。",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "量较短物体用厘米，量较长距离用米，1 米 = 100 厘米。",
+          "stepByStep": "1 米 = 100 厘米，100 - 75 = 25（厘米）。",
+          "dailyExample": "用拃估一估书桌长度，再用尺子测量，能建立长度观念。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "acceptedAnswers": [
+          "25"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "彩带长 2 米，剪下 80 厘米，还剩多少厘米？",
+        "answer": "B. 120",
+        "explanation": {
+          "keyPointHint": "量较短物体用厘米，量较长距离用米，1 米 = 100 厘米。",
+          "stepByStep": "2 米 = 200 厘米，200 - 80 = 120（厘米）。",
+          "dailyExample": "用拃估一估书桌长度，再用尺子测量，能建立长度观念。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 280",
+          "B. 120",
+          "C. 100",
+          "D. 110"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：测量课本长度时，用“米”作单位比用“厘米”作单位更方便。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "量较短物体用厘米，量较长距离用米，1 米 = 100 厘米。",
+          "stepByStep": "课本较短，用厘米作单位更合适。",
+          "dailyExample": "用拃估一估书桌长度，再用尺子测量，能建立长度观念。"
+        },
+        "knowledgeTag": "MA-UNIT-MEASURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=50-67",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-upper-math-u5": [
@@ -1030,6 +1362,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "每盒装 7 个鸡蛋，4 盒共有多少个？",
+        "answer": "C. 28",
+        "explanation": {
+          "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
+          "stepByStep": "7 × 4 = 28（个）。",
+          "dailyExample": "每袋装同样多的水果，求袋数或总数可用乘除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 24",
+          "B. 32",
+          "C. 28",
+          "D. 21"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "8 行小树，每行 9 棵，一共有多少棵，填“____”。",
+        "answer": "72",
+        "explanation": {
+          "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
+          "stepByStep": "8 × 9 = 72（棵）。",
+          "dailyExample": "每袋装同样多的水果，求袋数或总数可用乘除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "acceptedAnswers": [
+          "72"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把 36 个橘子平均分成 6 份，每份有几个？",
+        "answer": "A. 6",
+        "explanation": {
+          "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
+          "stepByStep": "36 ÷ 6 = 6（个）。",
+          "dailyExample": "每袋装同样多的水果，求袋数或总数可用乘除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 6",
+          "B. 5",
+          "C. 7",
+          "D. 30"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "45 块积木，每 9 块搭一座小桥，可以搭几座？",
+        "answer": "D. 5",
+        "explanation": {
+          "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
+          "stepByStep": "45 ÷ 9 = 5（座）。",
+          "dailyExample": "每袋装同样多的水果，求袋数或总数可用乘除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 4",
+          "B. 6",
+          "C. 36",
+          "D. 5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u5-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "每串有 9 颗珠子，6 串共有多少颗？",
+        "answer": "C. 54",
+        "explanation": {
+          "keyPointHint": "7～9 的乘法口诀既能求积，也能求商。",
+          "stepByStep": "9 × 6 = 54（颗）。",
+          "dailyExample": "每袋装同样多的水果，求袋数或总数可用乘除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=68-89",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 56",
+          "B. 63",
+          "C. 54",
+          "D. 45"
+        ]
       }
     ],
     "g2-upper-math-u6": [
@@ -1312,6 +1751,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=90-102",
         "freePepBookId": "1221001201251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/"
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "6 个同学，每人做 7 道题，一共做多少道？",
+        "answer": "B. 42",
+        "explanation": {
+          "keyPointHint": "复习乘除法时，先判断是求总数还是平均分，再列式。",
+          "stepByStep": "6 × 7 = 42（道）。",
+          "dailyExample": "安排座位、分装物品都能帮助判断该用乘法还是除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=90-102",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 48",
+          "B. 42",
+          "C. 13",
+          "D. 36"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一筐 48 个土豆，平均装在 6 个袋子里，每袋装几个，填“____”。",
+        "answer": "8",
+        "explanation": {
+          "keyPointHint": "复习乘除法时，先判断是求总数还是平均分，再列式。",
+          "stepByStep": "48 ÷ 6 = 8（个）。",
+          "dailyExample": "安排座位、分装物品都能帮助判断该用乘法还是除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=90-102",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "acceptedAnswers": [
+          "8"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "每张纸可以做 4 个风车，做 9 张纸能做多少个？",
+        "answer": "D. 36",
+        "explanation": {
+          "keyPointHint": "复习乘除法时，先判断是求总数还是平均分，再列式。",
+          "stepByStep": "4 × 9 = 36（个）。",
+          "dailyExample": "安排座位、分装物品都能帮助判断该用乘法还是除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=90-102",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "A. 13",
+          "B. 32",
+          "C. 40",
+          "D. 36"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-upper-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：求 8 个 6 的和，可以用 8 × 6 表示。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "复习乘除法时，先判断是求总数还是平均分，再列式。",
+          "stepByStep": "8 × 6 表示 8 个 6 相加。",
+          "dailyExample": "安排座位、分装物品都能帮助判断该用乘法还是除法。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书数学二年级上册.pdf#page=90-102",
+        "freePepBookId": "1221001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001201251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-lower-math-u1": [
@@ -1487,6 +2009,91 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=2-11",
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "电影 7 时 30 分开始，这里的 30 分应怎样从钟面上看？",
+        "answer": "A. 分针指向6",
+        "explanation": {
+          "keyPointHint": "钟面上短针是时针、长针是分针，会辨认时和分。",
+          "stepByStep": "钟面每个大格是 5 分钟，30 分对应 6 个大格，分针指向 6。",
+          "dailyExample": "给自己制作作息时间表，可以练习读取钟面时间。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=2-11",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 分针指向6",
+          "B. 时针指向6",
+          "C. 分针指向3",
+          "D. 时针指向12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "现在是 8 时 10 分，再过 20 分是几时几分，填“____”。",
+        "answer": "8时30分",
+        "explanation": {
+          "keyPointHint": "钟面上短针是时针、长针是分针，会辨认时和分。",
+          "stepByStep": "10 分 + 20 分 = 30 分，所以是 8 时 30 分。",
+          "dailyExample": "给自己制作作息时间表，可以练习读取钟面时间。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=2-11",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "acceptedAnswers": [
+          "8时30分"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "图中是上课时的钟面。上午9时下课，这节课上了多少分钟？",
+        "answer": "C. 30",
+        "explanation": {
+          "keyPointHint": "钟面上短针是时针、长针是分针，会辨认时和分。",
+          "stepByStep": "上课时是8时30分，再过30分钟到9时。",
+          "dailyExample": "给自己制作作息时间表，可以练习读取钟面时间。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=2-11",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 15",
+          "B. 20",
+          "C. 30",
+          "D. 45"
+        ],
+        "svgPreset": "math-clock-8-30",
+        "imageCaption": "上课时教室里的钟面"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：钟面上的分针走一圈是 60 分钟，时针走一大格是 1 小时。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "钟面上短针是时针、长针是分针，会辨认时和分。",
+          "stepByStep": "分针走一圈经过 60 分钟，时针相应走一大格。",
+          "dailyExample": "给自己制作作息时间表，可以练习读取钟面时间。"
+        },
+        "knowledgeTag": "MA-UNIT-TIME",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=2-11",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-lower-math-u2": [
@@ -1808,6 +2415,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "17 支铅笔平均分给 5 人，每人几支，还剩几支？请按“每人几支，剩几支”回答。",
+        "answer": "D. 3支，2支",
+        "explanation": {
+          "keyPointHint": "有余数除法中，余数必须比除数小。",
+          "stepByStep": "17 ÷ 5 = 3（支）……2（支），余数 2 小于除数 5。",
+          "dailyExample": "把铅笔平均分给同学后看看余下几支，能理解余数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 2支，3支",
+          "B. 4支，1支",
+          "C. 3支，3支",
+          "D. 3支，2支"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "23 颗糖，每袋装 4 颗，能装满几袋，还剩几颗，填“____”。",
+        "answer": "5袋，3颗",
+        "explanation": {
+          "keyPointHint": "有余数除法中，余数必须比除数小。",
+          "stepByStep": "23 ÷ 4 = 5（袋）……3（颗），3 < 4。",
+          "dailyExample": "把铅笔平均分给同学后看看余下几支，能理解余数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "acceptedAnswers": [
+          "5袋，3颗"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "在有余数除法中，除数是 6，余数最大可以是几？",
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "有余数除法中，余数必须比除数小。",
+          "stepByStep": "余数必须小于除数，所以最大是 6 - 1 = 5。",
+          "dailyExample": "把铅笔平均分给同学后看看余下几支，能理解余数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 7",
+          "B. 5",
+          "C. 4",
+          "D. 6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：算式 31 ÷ 5 = 5……6 是正确的。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "有余数除法中，余数必须比除数小。",
+          "stepByStep": "除数是 5，余数不能是 6；正确结果应是 31 ÷ 5 = 6……1。",
+          "dailyExample": "把铅笔平均分给同学后看看余下几支，能理解余数。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=12-29",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-lower-math-u3": [
@@ -2067,6 +2757,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "红花有 8 朵，黄花有 24 朵，黄花的朵数是红花的几倍？",
+        "answer": "C. 3",
+        "explanation": {
+          "keyPointHint": "求一个数是另一个数的几倍用除法，求几倍是多少用乘法。",
+          "stepByStep": "24 ÷ 8 = 3，黄花的朵数是红花的 3 倍。",
+          "dailyExample": "比较两盒水果数量时，可以用“几倍”描述数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 4",
+          "B. 16",
+          "C. 3",
+          "D. 2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "白兔有 6 只，黑兔只数是白兔的 4 倍，黑兔有几只，填“____”。",
+        "answer": "24",
+        "explanation": {
+          "keyPointHint": "求一个数是另一个数的几倍用除法，求几倍是多少用乘法。",
+          "stepByStep": "6 × 4 = 24（只）。",
+          "dailyExample": "比较两盒水果数量时，可以用“几倍”描述数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "acceptedAnswers": [
+          "24"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小华有 5 枚邮票，小明的邮票比小华的 3 倍多 2 枚，小明有多少枚？",
+        "answer": "A. 17",
+        "explanation": {
+          "keyPointHint": "求一个数是另一个数的几倍用除法，求几倍是多少用乘法。",
+          "stepByStep": "5 × 3 + 2 = 17（枚）。",
+          "dailyExample": "比较两盒水果数量时，可以用“几倍”描述数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 17",
+          "B. 15",
+          "C. 16",
+          "D. 18"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：“黑兔的只数是白兔的 4 倍”表示黑兔有 4 个白兔那么多，求黑兔只数用乘法。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "求一个数是另一个数的几倍用除法，求几倍是多少用乘法。",
+          "stepByStep": "求一个数的几倍是多少，用这个数乘倍数。",
+          "dailyExample": "比较两盒水果数量时，可以用“几倍”描述数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=30-45",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-lower-math-u4": [
@@ -2241,6 +3014,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=46-65",
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "3 个千、6 个百、5 个十和 2 个一组成的数是多少？",
+        "answer": "B. 3652",
+        "explanation": {
+          "keyPointHint": "万以内数要按个、十、百、千位读写，中间有 0 要特别注意。",
+          "stepByStep": "千位 3、百位 6、十位 5、个位 2，合起来是 3652。",
+          "dailyExample": "记录家庭物品价格或给模型编号，能练习大数读写。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=46-65",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 3052",
+          "B. 3652",
+          "C. 3562",
+          "D. 3625"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "四千零八十写作多少，填“____”。",
+        "answer": "4080",
+        "explanation": {
+          "keyPointHint": "万以内数要按个、十、百、千位读写，中间有 0 要特别注意。",
+          "stepByStep": "四千写作 4000，八十表示十位 8，中间百位、个位补 0，得 4080。",
+          "dailyExample": "记录家庭物品价格或给模型编号，能练习大数读写。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=46-65",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "acceptedAnswers": [
+          "4080"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用 8、0、4、0 组成只读一个“零”的最大四位数，这个数是多少？",
+        "answer": "D. 8040",
+        "explanation": {
+          "keyPointHint": "万以内数要按个、十、百、千位读写，中间有 0 要特别注意。",
+          "stepByStep": "从大到小排列非零数字为 8、4、把两个 0 分别放在百位和个位，得 8040，读作八千零四十。",
+          "dailyExample": "记录家庭物品价格或给模型编号，能练习大数读写。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=46-65",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 8400",
+          "B. 8004",
+          "C. 4080",
+          "D. 8040"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：读数时，数位中间有一个 0 或连续几个 0，都只读一个“零”。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "万以内数要按个、十、百、千位读写，中间有 0 要特别注意。",
+          "stepByStep": "例如 4008 读作四千零八。",
+          "dailyExample": "记录家庭物品价格或给模型编号，能练习大数读写。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=46-65",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-lower-math-u5": [
@@ -2395,6 +3251,113 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=66-87",
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "计算 2356 + 1487，结果是多少？",
+        "answer": "A. 3843",
+        "explanation": {
+          "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
+          "stepByStep": "个位 6 + 7 = 13；十位 5 + 8 + 1 = 14；百位 3 + 4 + 1 = 8；千位 2 + 1 = 3，得 3843。",
+          "dailyExample": "核对活动经费收支时，需要准确进行万以内加减。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=66-87",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 3843",
+          "B. 3833",
+          "C. 3743",
+          "D. 3853"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "计算 5000 - 1286，结果是多少，填“____”。",
+        "answer": "3714",
+        "explanation": {
+          "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
+          "stepByStep": "从 5000 连续退位，个位 10 - 6 = 4，十位 9 - 8 = 1，百位 9 - 2 = 7，千位 4 - 1 = 3。",
+          "dailyExample": "核对活动经费收支时，需要准确进行万以内加减。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=66-87",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "acceptedAnswers": [
+          "3714"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "图书馆原有故事书 3200 本，借出 856 本，还剩多少本？",
+        "answer": "C. 2344",
+        "explanation": {
+          "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
+          "stepByStep": "3200 - 856 = 2344（本）。",
+          "dailyExample": "核对活动经费收支时，需要准确进行万以内加减。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=66-87",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 2444",
+          "B. 2354",
+          "C. 2344",
+          "D. 2334"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u5-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "超市上午收款 4580 元，下午收款 3265 元，全天共收款多少元？",
+        "answer": "B. 7845",
+        "explanation": {
+          "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
+          "stepByStep": "4580 + 3265 = 7845（元）。",
+          "dailyExample": "核对活动经费收支时，需要准确进行万以内加减。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=66-87",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 8855",
+          "B. 7845",
+          "C. 7745",
+          "D. 7835"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u5-q005",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "计算 1600 + 700，结果是多少？",
+        "answer": "A. 2300",
+        "explanation": {
+          "keyPointHint": "万以内加减法笔算要数位对齐，连续进退位要细心。",
+          "stepByStep": "16 个百加 7 个百是 23 个百，即 2300。",
+          "dailyExample": "核对活动经费收支时，需要准确进行万以内加减。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=66-87",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 2300",
+          "B. 2200",
+          "C. 2400",
+          "D. 1700"
+        ]
       }
     ],
     "g2-lower-math-u6": [
@@ -2849,6 +3812,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=88-104",
         "freePepBookId": "1221001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/"
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一辆车坐 8 人，3 辆车坐满后又来了 5 人，现在共有多少人？",
+        "answer": "D. 29",
+        "explanation": {
+          "keyPointHint": "连环画问题要把多个步骤按顺序列式，并检查单位。",
+          "stepByStep": "8 × 3 + 5 = 29（人）。",
+          "dailyExample": "把春游中的人数、车辆和费用编成数学故事，可以练习表达数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=88-104",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 24",
+          "B. 27",
+          "C. 34",
+          "D. 29"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "小卖部有 60 瓶水，卖出 24 瓶，又进货 18 瓶，现在有多少瓶，填“____”。",
+        "answer": "54",
+        "explanation": {
+          "keyPointHint": "连环画问题要把多个步骤按顺序列式，并检查单位。",
+          "stepByStep": "60 - 24 + 18 = 54（瓶）。",
+          "dailyExample": "把春游中的人数、车辆和费用编成数学故事，可以练习表达数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=88-104",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "acceptedAnswers": [
+          "54"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "每组种 6 棵树，4 组一共种多少棵？",
+        "answer": "B. 24",
+        "explanation": {
+          "keyPointHint": "连环画问题要把多个步骤按顺序列式，并检查单位。",
+          "stepByStep": "6 × 4 = 24（棵）。",
+          "dailyExample": "把春游中的人数、车辆和费用编成数学故事，可以练习表达数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=88-104",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "A. 28",
+          "B. 24",
+          "C. 10",
+          "D. 18"
+        ]
+      },
+      {
+        "id": "original-batch-math-g2-lower-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：求 3 辆车每辆坐 8 人的总人数，列式 8 × 3 是正确的。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "连环画问题要把多个步骤按顺序列式，并检查单位。",
+          "stepByStep": "每辆车人数相同，求 3 个 8 的和用乘法。",
+          "dailyExample": "把春游中的人数、车辆和费用编成数学故事，可以练习表达数量关系。"
+        },
+        "knowledgeTag": "MA-NUM-CALC100",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 数学 二年级下册.pdf#page=88-104",
+        "freePepBookId": "1221001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

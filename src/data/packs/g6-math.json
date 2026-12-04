@@ -210,6 +210,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一根绳子长 24 米，用去 3/8，用去多少米？",
+        "answer": "D. 9",
+        "explanation": {
+          "keyPointHint": "求一个数的几分之几用乘法，先找准单位“1”。",
+          "stepByStep": "24 × 3/8 = 9（米）。",
+          "dailyExample": "计算布料用去多少、路程剩下多少，都要找准整体。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 6",
+          "B. 8",
+          "C. 18",
+          "D. 9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u1-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一本书 120 页，第一天看 1/4，第二天看 1/3，两天共看多少页，填“____”。",
+        "answer": "70",
+        "explanation": {
+          "keyPointHint": "求一个数的几分之几用乘法，先找准单位“1”。",
+          "stepByStep": "120 × 1/4 + 120 × 1/3 = 30 + 40 = 70（页）。",
+          "dailyExample": "计算布料用去多少、路程剩下多少，都要找准整体。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "70"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一条路长 300 米，已修 2/5，还剩多少米？",
+        "answer": "B. 180",
+        "explanation": {
+          "keyPointHint": "求一个数的几分之几用乘法，先找准单位“1”。",
+          "stepByStep": "300 × (1 - 2/5) = 300 × 3/5 = 180（米）。",
+          "dailyExample": "计算布料用去多少、路程剩下多少，都要找准整体。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 150",
+          "B. 180",
+          "C. 120",
+          "D. 200"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：求 36 的 5/6，可以用 36 × 5/6 计算。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "求一个数的几分之几用乘法，先找准单位“1”。",
+          "stepByStep": "一个数乘分数表示求这个数的几分之几是多少。",
+          "dailyExample": "计算布料用去多少、路程剩下多少，都要找准整体。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=2-18",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-upper-math-u2": [
@@ -315,19 +398,106 @@
         "id": "g6-upper-math-u2-mm2",
         "type": "fill",
         "difficulty": "standard",
-        "stem": "看路线图：从家到学校全程共 1000 米，小明从家走到公园已走了全程的 40%，他还要再走 ____ 米才能到学校。",
+        "stem": "看路线图，从书店到学校的路程占家到学校全程的百分之几？请在空格内填数：____%。",
         "svgPreset": "math-route-school",
-        "imageCaption": "家—公园—学校路线百分比示意图",
-        "answer": "600",
+        "imageCaption": "家—书店—学校路线示意图",
+        "answer": "60",
         "explanation": {
           "keyPointHint": "本题重点考查【分数、百分数与比例应用】中的百分数剩余量计算。",
-          "stepByStep": "已走 40%，还剩 1 - 40% = 60%，1000 × 60% = 600（米）。",
+          "stepByStep": "全程320＋480＝800米。从书店到学校占全程的480÷800＝60%。",
           "dailyExample": "手机电量显示还剩 60% 时，和路程进度条的百分数道理是一样的。"
         },
         "knowledgeTag": "MA-FRACTION-PERCENT",
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=19-27",
         "freePepBookId": "1221001601261",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "60",
+          "60%"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "以学校为观测点，图书馆在东偏北 30° 方向、距离 400 米，图书馆在学校的哪个方向？",
+        "answer": "C. 东偏北30°",
+        "explanation": {
+          "keyPointHint": "描述位置要确定观测点、方向和距离，方向用角度表示。",
+          "stepByStep": "方向由“东偏北 30°”确定，距离为 400 米。",
+          "dailyExample": "看地图导航时，需要同时关注方向和距离。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=19-27",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 东偏南30°",
+          "B. 西偏北30°",
+          "C. 东偏北30°",
+          "D. 北偏东30°"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u2-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "甲地在乙地北偏西 40° 方向，那么乙地在甲地的什么方向，填“____”。",
+        "answer": "南偏东40°",
+        "explanation": {
+          "keyPointHint": "描述位置要确定观测点、方向和距离，方向用角度表示。",
+          "stepByStep": "观测点互换，方向相反，北偏西变为南偏东，角度不变。",
+          "dailyExample": "看地图导航时，需要同时关注方向和距离。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=19-27",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "南偏东40°"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一辆车从 A 地到 B 地，先向东行 200 米，再向北行 200 米，B 地在 A 地的什么方向？",
+        "answer": "A. 东北方向",
+        "explanation": {
+          "keyPointHint": "描述位置要确定观测点、方向和距离，方向用角度表示。",
+          "stepByStep": "同时有向东和向北的分量，因此 B 地在 A 地的东北方向。",
+          "dailyExample": "看地图导航时，需要同时关注方向和距离。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=19-27",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 东北方向",
+          "B. 东南方向",
+          "C. 西北方向",
+          "D. 西南方向"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：确定一个物体的位置，通常需要观测点、方向和距离三个要素。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "描述位置要确定观测点、方向和距离，方向用角度表示。",
+          "stepByStep": "三者共同确定平面上的位置。",
+          "dailyExample": "看地图导航时，需要同时关注方向和距离。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=19-27",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-upper-math-u3": [
@@ -491,6 +661,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "计算 3/4 ÷ 2/3，结果是多少？",
+        "answer": "B. 9/8",
+        "explanation": {
+          "keyPointHint": "分数除法转化为乘倒数，工程问题常把工作总量看作单位 1。",
+          "stepByStep": "3/4 × 3/2 = 9/8。",
+          "dailyExample": "安排多人完成同一项任务时，工作效率可以相加。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 6/8",
+          "B. 9/8",
+          "C. 1/2",
+          "D. 8/9"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一项工程甲单独做 6 天完成，乙单独做 3 天完成，两人合作几天完成，填“____”。",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "分数除法转化为乘倒数，工程问题常把工作总量看作单位 1。",
+          "stepByStep": "甲效率 1/6，乙效率 1/3，合作效率 1/2，所以需要 2 天。",
+          "dailyExample": "安排多人完成同一项任务时，工作效率可以相加。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u3-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一根 3/2 米长的绳子，每 3/4 米剪一段，可以剪几段？",
+        "answer": "D. 2",
+        "explanation": {
+          "keyPointHint": "分数除法转化为乘倒数，工程问题常把工作总量看作单位 1。",
+          "stepByStep": "3/2 ÷ 3/4 = 3/2 × 4/3 = 2（段）。",
+          "dailyExample": "安排多人完成同一项任务时，工作效率可以相加。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 1",
+          "B. 3",
+          "C. 8/9",
+          "D. 2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：除以一个不为 0 的数，等于乘这个数的倒数。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "分数除法转化为乘倒数，工程问题常把工作总量看作单位 1。",
+          "stepByStep": "这是分数除法的基本计算法则。",
+          "dailyExample": "安排多人完成同一项任务时，工作效率可以相加。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=28-47",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-upper-math-u4": [
@@ -675,6 +928,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把 18 : 24 化成最简单的整数比，结果是多少？",
+        "answer": "A. 3:4",
+        "explanation": {
+          "keyPointHint": "比的前项和后项同时乘或除以同一个不为 0 的数，比值不变。",
+          "stepByStep": "18 和 24 同除以最大公因数 6，得 3:4。",
+          "dailyExample": "按比例调配颜料、分配任务时，要保持比不变。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 3:4",
+          "B. 4:3",
+          "C. 6:8",
+          "D. 2:3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u4-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "甲、乙两班人数比是 4:5，甲班有 32 人，乙班有多少人，填“____”。",
+        "answer": "40",
+        "explanation": {
+          "keyPointHint": "比的前项和后项同时乘或除以同一个不为 0 的数，比值不变。",
+          "stepByStep": "每份 32 ÷ 4 = 8 人，乙班 5 × 8 = 40（人）。",
+          "dailyExample": "按比例调配颜料、分配任务时，要保持比不变。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "40"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个三角形内角比是 2:3:4，三个角各是多少度？请按从小到大回答。",
+        "answer": "C. 40°，60°，80°",
+        "explanation": {
+          "keyPointHint": "比的前项和后项同时乘或除以同一个不为 0 的数，比值不变。",
+          "stepByStep": "总份数 2 + 3 + 4 = 9，每份 180 ÷ 9 = 20°，三角分别为 40°、60°、80°。",
+          "dailyExample": "按比例调配颜料、分配任务时，要保持比不变。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 36°，54°，90°",
+          "B. 20°，30°，130°",
+          "C. 40°，60°，80°",
+          "D. 30°，45°，105°"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：比的前项和后项同时乘 2，比值不变。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "比的前项和后项同时乘或除以同一个不为 0 的数，比值不变。",
+          "stepByStep": "例如 3:4 = 6:8，比值都为 0.75。",
+          "dailyExample": "按比例调配颜料、分配任务时，要保持比不变。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=48-56",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-upper-math-u5": [
@@ -847,6 +1183,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个圆半径 5 厘米，周长和面积分别是多少？请按“π 的倍数”回答，格式“周长，面积”。",
+        "answer": "D. 10π厘米，25π平方厘米",
+        "explanation": {
+          "keyPointHint": "圆的周长 = 2πr，面积 = πr²，半圆周长还要加直径。",
+          "stepByStep": "周长 2πr = 10π（厘米），面积 πr² = 25π（平方厘米）。",
+          "dailyExample": "计算圆形花坛围栏和铺草坪费用时，会用到圆的公式。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 5π厘米，25π平方厘米",
+          "B. 10π厘米，10π平方厘米",
+          "C. 25π厘米，10π平方厘米",
+          "D. 10π厘米，25π平方厘米"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u5-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一个圆形喷泉直径 12 米，它的面积是多少平方米？（π 取 3.14）____。",
+        "answer": "113.04",
+        "explanation": {
+          "keyPointHint": "圆的周长 = 2πr，面积 = πr²，半圆周长还要加直径。",
+          "stepByStep": "r = 6 米，面积 = 3.14 × 6² = 113.04（平方米）。",
+          "dailyExample": "计算圆形花坛围栏和铺草坪费用时，会用到圆的公式。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "113.04"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个圆环外半径 6 厘米、内半径 4 厘米，面积是多少平方厘米？（π 取 3.14）",
+        "answer": "B. 62.8",
+        "explanation": {
+          "keyPointHint": "圆的周长 = 2πr，面积 = πr²，半圆周长还要加直径。",
+          "stepByStep": "圆环面积 = π(6² - 4²) = 3.14 × 20 = 62.8（平方厘米）。",
+          "dailyExample": "计算圆形花坛围栏和铺草坪费用时，会用到圆的公式。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 31.4",
+          "B. 62.8",
+          "C. 20",
+          "D. 125.6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：同一个圆中，直径是半径的 2 倍，半径是直径的一半。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "圆的周长 = 2πr，面积 = πr²，半圆周长还要加直径。",
+          "stepByStep": "d = 2r，r = d ÷ 2。",
+          "dailyExample": "计算圆形花坛围栏和铺草坪费用时，会用到圆的公式。"
+        },
+        "knowledgeTag": "MA-GEO-CIRCLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=57-81",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-upper-math-u6": [
@@ -1000,6 +1419,104 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一件衣服原价 200 元，打八五折出售，现价多少元？",
+        "answer": "C. 170",
+        "explanation": {
+          "keyPointHint": "百分数是表示一个数是另一个数的百分之几，增减百分数要找准单位“1”。",
+          "stepByStep": "八五折表示按原价的 85% 付款，200 × 85% = 170（元）。",
+          "dailyExample": "商场折扣、产量变化都涉及百分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 180",
+          "B. 175",
+          "C. 170",
+          "D. 160"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "某班今天出勤 48 人，缺席 2 人，出勤率是多少，填“____”。",
+        "answer": "96%",
+        "explanation": {
+          "keyPointHint": "百分数是表示一个数是另一个数的百分之几，增减百分数要找准单位“1”。",
+          "stepByStep": "总人数 48 + 2 = 50，出勤率 48 ÷ 50 = 96%。",
+          "dailyExample": "商场折扣、产量变化都涉及百分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "96%"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u6-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一种商品先涨价 10%，再降价 10%，现价与原价相比怎样，填“____”。",
+        "answer": "比原价低1%",
+        "explanation": {
+          "keyPointHint": "百分数是表示一个数是另一个数的百分之几，增减百分数要找准单位“1”。",
+          "stepByStep": "设原价为 1，现价 1 × 1.1 × 0.9 = 0.99，比原价低 1%。",
+          "dailyExample": "商场折扣、产量变化都涉及百分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "比原价低1%"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u6-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一条河今年治理长度 120 千米，比去年增加 20%，去年治理多少千米，填“____”。",
+        "answer": "100",
+        "explanation": {
+          "keyPointHint": "百分数是表示一个数是另一个数的百分之几，增减百分数要找准单位“1”。",
+          "stepByStep": "去年长度 = 120 ÷ (1 + 20%) = 100（千米）。",
+          "dailyExample": "商场折扣、产量变化都涉及百分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "100"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u6-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "六年级今天出勤 47 人，缺席 3 人，出勤率是多少，填“____”。",
+        "answer": "94%",
+        "explanation": {
+          "keyPointHint": "百分数是表示一个数是另一个数的百分之几，增减百分数要找准单位“1”。",
+          "stepByStep": "总人数 50，出勤率 47 ÷ 50 = 94%。",
+          "dailyExample": "商场折扣、产量变化都涉及百分数。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=82-95",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "94%"
+        ]
       }
     ],
     "g6-upper-math-u7": [
@@ -1100,6 +1617,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=96-106",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u7-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "在一个扇形统计图中，表示“35%”的扇形的圆心角是多少度？",
+        "answer": "B. 126",
+        "explanation": {
+          "keyPointHint": "扇形统计图用整个圆表示总体，用扇形面积表示部分所占百分比。",
+          "stepByStep": "整个圆为 360°，360° × 35% = 126°。",
+          "dailyExample": "查看家庭开支或班级活动项目占比时，扇形统计图很直观。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=96-106",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 144",
+          "B. 126",
+          "C. 35",
+          "D. 70"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u7-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "某校 600 名学生中，参加社团的占 45%，参加社团的有多少人，填“____”。",
+        "answer": "270",
+        "explanation": {
+          "keyPointHint": "扇形统计图用整个圆表示总体，用扇形面积表示部分所占百分比。",
+          "stepByStep": "600 × 45% = 270（人）。",
+          "dailyExample": "查看家庭开支或班级活动项目占比时，扇形统计图很直观。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=96-106",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "270"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u7-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一项支出占总预算的 25%，总预算 8000 元，这项支出多少元？",
+        "answer": "D. 2000",
+        "explanation": {
+          "keyPointHint": "扇形统计图用整个圆表示总体，用扇形面积表示部分所占百分比。",
+          "stepByStep": "8000 × 25% = 2000（元）。",
+          "dailyExample": "查看家庭开支或班级活动项目占比时，扇形统计图很直观。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=96-106",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 1600",
+          "B. 2500",
+          "C. 3200",
+          "D. 2000"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u7-q004",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "判断：扇形统计图能清楚地表示各部分数量与总数之间的关系。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "扇形统计图用整个圆表示总体，用扇形面积表示部分所占百分比。",
+          "stepByStep": "它主要反映部分占整体的百分比，不擅长显示具体数量的变化趋势。",
+          "dailyExample": "查看家庭开支或班级活动项目占比时，扇形统计图很直观。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=96-106",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-upper-math-u8": [
@@ -1200,6 +1800,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=107-111",
         "freePepBookId": "1221001601261",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/"
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "1 + 3 + 5 + 7 + 9 等于多少？",
+        "answer": "A. 25",
+        "explanation": {
+          "keyPointHint": "数与形结合可以发现规律，例如连续奇数之和与平方数的关系。",
+          "stepByStep": "前 5 个连续奇数的和等于 5² = 25。",
+          "dailyExample": "用积木摆正方形或点阵，可以直观发现数学规律。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=107-111",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 25",
+          "B. 20",
+          "C. 24",
+          "D. 30"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u8-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "1 + 3 + 5 + …… + (2n - 1) 的和是多少？（n 为正整数）____。",
+        "answer": "n²",
+        "explanation": {
+          "keyPointHint": "数与形结合可以发现规律，例如连续奇数之和与平方数的关系。",
+          "stepByStep": "前 n 个连续奇数的和为 n²，可以用点阵或等差数列说明。",
+          "dailyExample": "用积木摆正方形或点阵，可以直观发现数学规律。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=107-111",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "acceptedAnswers": [
+          "n²"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u8-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用 12 根同样长的小棒摆成一个“田”字形，它由几个小正方形组成？",
+        "answer": "C. 4",
+        "explanation": {
+          "keyPointHint": "数与形结合可以发现规律，例如连续奇数之和与平方数的关系。",
+          "stepByStep": "田字形有上、下、左、右 4 个小正方形。",
+          "dailyExample": "用积木摆正方形或点阵，可以直观发现数学规律。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=107-111",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "A. 5",
+          "B. 9",
+          "C. 4",
+          "D. 3"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-upper-math-u8-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：1 + 3 + 5 + 7 = 4²，这个规律对前 n 个连续奇数也成立。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "数与形结合可以发现规律，例如连续奇数之和与平方数的关系。",
+          "stepByStep": "前 n 个连续奇数的和是 n²。",
+          "dailyExample": "用积木摆正方形或点阵，可以直观发现数学规律。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书数学六年级上册.pdf#page=107-111",
+        "freePepBookId": "1221001601261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001601261/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-lower-math-u1": [
@@ -1300,6 +1983,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=2-7",
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "某地海拔 -35 米，比海平面低多少米？",
+        "answer": "D. 35",
+        "explanation": {
+          "keyPointHint": "正负数可以表示相反意义的量，数轴上右边的数比左边大。",
+          "stepByStep": "-35 米表示在海平面下 35 米，所以比海平面低 35 米。",
+          "dailyExample": "气温、海拔和账本收支都常用正负数表示。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=2-7",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. -35",
+          "B. 0",
+          "C. 70",
+          "D. 35"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u1-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "数轴上点 A 表示 -2，点 B 表示 3，A、B 两点相距几个单位长度，填“____”。",
+        "answer": "5",
+        "explanation": {
+          "keyPointHint": "正负数可以表示相反意义的量，数轴上右边的数比左边大。",
+          "stepByStep": "距离 = 3 - (-2) = 5（个单位长度）。",
+          "dailyExample": "气温、海拔和账本收支都常用正负数表示。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=2-7",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u1-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一天最高气温 8℃，最低气温 -3℃，最高气温比最低气温高多少℃？",
+        "answer": "B. 11",
+        "explanation": {
+          "keyPointHint": "正负数可以表示相反意义的量，数轴上右边的数比左边大。",
+          "stepByStep": "8 - (-3) = 11（℃）。",
+          "dailyExample": "气温、海拔和账本收支都常用正负数表示。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=2-7",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. -11",
+          "B. 11",
+          "C. 5",
+          "D. -5"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：0℃ 表示没有温度，比 -5℃ 更低。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "正负数可以表示相反意义的量，数轴上右边的数比左边大。",
+          "stepByStep": "0℃ 是温度的一个刻度，且 0℃ 高于 -5℃。",
+          "dailyExample": "气温、海拔和账本收支都常用正负数表示。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=2-7",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-lower-math-u2": [
@@ -1432,6 +2198,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一台冰箱原价 4000 元，降价 15% 后售价多少元？",
+        "answer": "C. 3400",
+        "explanation": {
+          "keyPointHint": "折扣、成数、税率、利率都要先判断单位“1”，再用乘法或除法。",
+          "stepByStep": "4000 × (1 - 15%) = 3400（元）。",
+          "dailyExample": "购物、纳税和存款时，百分数计算很常见。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 3850",
+          "B. 600",
+          "C. 3400",
+          "D. 3600"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u2-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一种商品打六折后售价 180 元，原价多少元，填“____”。",
+        "answer": "300",
+        "explanation": {
+          "keyPointHint": "折扣、成数、税率、利率都要先判断单位“1”，再用乘法或除法。",
+          "stepByStep": "原价 = 180 ÷ 60% = 300（元）。",
+          "dailyExample": "购物、纳税和存款时，百分数计算很常见。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "300"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u2-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "李阿姨工资 6000 元，超过 5000 元的部分按 3% 缴税，她应缴税多少元？",
+        "answer": "A. 30",
+        "explanation": {
+          "keyPointHint": "折扣、成数、税率、利率都要先判断单位“1”，再用乘法或除法。",
+          "stepByStep": "应税部分 6000 - 5000 = 1000 元，1000 × 3% = 30（元）。",
+          "dailyExample": "购物、纳税和存款时，百分数计算很常见。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 30",
+          "B. 60",
+          "C. 150",
+          "D. 180"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u2-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "判断：“打七五折”表示现价是原价的 75%。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "折扣、成数、税率、利率都要先判断单位“1”，再用乘法或除法。",
+          "stepByStep": "折扣表示现价占原价的百分比。",
+          "dailyExample": "购物、纳税和存款时，百分数计算很常见。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=8-16",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-lower-math-u3": [
@@ -1694,6 +2543,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u3-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个圆柱底面半径 3 厘米、高 5 厘米，体积是多少立方厘米？（π 取 3.14）",
+        "answer": "B. 141.3",
+        "explanation": {
+          "keyPointHint": "圆柱侧面积 = 底面周长 × 高，体积 = 底面积 × 高；等底等高圆锥体积是圆柱的 1/3。",
+          "stepByStep": "体积 = πr²h = 3.14 × 3² × 5 = 141.3（立方厘米）。",
+          "dailyExample": "计算水桶装水量、罐头表面积时，要选用正确公式。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 282.6",
+          "B. 141.3",
+          "C. 94.2",
+          "D. 45"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u3-q002",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一个圆柱侧面积 188.4 平方厘米，高 5 厘米，底面半径是多少厘米？（π 取 3.14）____。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "圆柱侧面积 = 底面周长 × 高，体积 = 底面积 × 高；等底等高圆锥体积是圆柱的 1/3。",
+          "stepByStep": "底面周长 = 188.4 ÷ 5 = 37.68 厘米，r = 37.68 ÷ 6.28 = 6（厘米）。",
+          "dailyExample": "计算水桶装水量、罐头表面积时，要选用正确公式。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "6"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一个圆锥与圆柱等底等高，圆锥体积 24 立方厘米，圆柱体积是多少？",
+        "answer": "D. 72",
+        "explanation": {
+          "keyPointHint": "圆柱侧面积 = 底面周长 × 高，体积 = 底面积 × 高；等底等高圆锥体积是圆柱的 1/3。",
+          "stepByStep": "圆柱体积是圆锥的 3 倍，24 × 3 = 72（立方厘米）。",
+          "dailyExample": "计算水桶装水量、罐头表面积时，要选用正确公式。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 8",
+          "B. 48",
+          "C. 24",
+          "D. 72"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u3-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：圆锥的体积等于与它等底等高的圆柱体积的 1/3。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "圆柱侧面积 = 底面周长 × 高，体积 = 底面积 × 高；等底等高圆锥体积是圆柱的 1/3。",
+          "stepByStep": "V锥 = 1/3 Sh，V柱 = Sh。",
+          "dailyExample": "计算水桶装水量、罐头表面积时，要选用正确公式。"
+        },
+        "knowledgeTag": "MA-GEO-SOLID",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=17-39",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-lower-math-u4": [
@@ -1878,6 +2810,104 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一幅地图比例尺是 1:50000，图上 4 厘米表示实际多少千米？",
+        "answer": "A. 2",
+        "explanation": {
+          "keyPointHint": "正比例中比值一定，反比例中乘积一定；比例尺 = 图上距离:实际距离。",
+          "stepByStep": "4 × 50000 = 200000 厘米 = 2 千米。",
+          "dailyExample": "按地图规划路线、比较固定单价商品时，会遇到比例。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 2",
+          "B. 0.2",
+          "C. 20",
+          "D. 200"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u4-q002",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "总价一定时，单价与数量成什么比例，填“____”。",
+        "answer": "反比例",
+        "explanation": {
+          "keyPointHint": "正比例中比值一定，反比例中乘积一定；比例尺 = 图上距离:实际距离。",
+          "stepByStep": "单价 × 数量 = 总价，乘积一定，所以成反比例。",
+          "dailyExample": "按地图规划路线、比较固定单价商品时，会遇到比例。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "反比例"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u4-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "一辆车以恒定速度行驶，路程与时间成什么比例，填“____”。",
+        "answer": "正比例",
+        "explanation": {
+          "keyPointHint": "正比例中比值一定，反比例中乘积一定；比例尺 = 图上距离:实际距离。",
+          "stepByStep": "路程 ÷ 时间 = 速度，比值一定，所以成正比例。",
+          "dailyExample": "按地图规划路线、比较固定单价商品时，会遇到比例。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "正比例"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u4-q004",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "甲乙两数之比为 3:7，甲数是 18，乙数是多少，填“____”。",
+        "answer": "42",
+        "explanation": {
+          "keyPointHint": "正比例中比值一定，反比例中乘积一定；比例尺 = 图上距离:实际距离。",
+          "stepByStep": "每份 18 ÷ 3 = 6，乙数 = 7 × 6 = 42。",
+          "dailyExample": "按地图规划路线、比较固定单价商品时，会遇到比例。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "42"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "若总价保持 96 元不变，购买同一种本子，单价与购买数量成什么比例，填“____”。",
+        "answer": "反比例",
+        "explanation": {
+          "keyPointHint": "正比例中比值一定，反比例中乘积一定；比例尺 = 图上距离:实际距离。",
+          "stepByStep": "单价 × 数量 = 总价，乘积一定，所以成反比例。",
+          "dailyExample": "按地图规划路线、比较固定单价商品时，会遇到比例。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=40-67",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "反比例"
+        ]
       }
     ],
     "g6-lower-math-u5": [
@@ -1978,6 +3008,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=68-71",
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个盒子里有红、蓝、黄三种颜色的袜子，任意取，至少取几只才能保证有一双同色？",
+        "answer": "D. 4",
+        "explanation": {
+          "keyPointHint": "鸽巢原理要先确定抽屉数，再考虑最不利情况。",
+          "stepByStep": "最不利情况先取到红、蓝、黄各 1 只，共 3 只且没有同色；再取 1 只必与已有某只同色，所以至少 4 只。",
+          "dailyExample": "从不同颜色袜子中保证拿到同色时，可以用抽屉原理。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=68-71",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 2",
+          "B. 3",
+          "C. 5",
+          "D. 4"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u5-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "13 名同学中至少有几人是在同一个月出生的，填“____”。",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "鸽巢原理要先确定抽屉数，再考虑最不利情况。",
+          "stepByStep": "一年有 12 个月，把月份看作抽屉，13 人放入 12 个抽屉，至少一个抽屉有 2 人。",
+          "dailyExample": "从不同颜色袜子中保证拿到同色时，可以用抽屉原理。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=68-71",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "2"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一副扑克牌去掉大小王，任意抽牌，至少抽几张才能保证有两张花色相同？",
+        "answer": "B. 5",
+        "explanation": {
+          "keyPointHint": "鸽巢原理要先确定抽屉数，再考虑最不利情况。",
+          "stepByStep": "四种花色看作 4 个抽屉，最不利先抽 4 张且花色各不相同，第 5 张必与某张同色。",
+          "dailyExample": "从不同颜色袜子中保证拿到同色时，可以用抽屉原理。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=68-71",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 14",
+          "B. 5",
+          "C. 4",
+          "D. 13"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u5-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：鸽巢原理中，“保证”某事发生，要考虑最不利的情况。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "鸽巢原理要先确定抽屉数，再考虑最不利情况。",
+          "stepByStep": "最不利情况再增加一个元素，才能保证目标事件发生。",
+          "dailyExample": "从不同颜色袜子中保证拿到同色时，可以用抽屉原理。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=68-71",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g6-lower-math-u6": [
@@ -2078,6 +3191,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=72-112",
         "freePepBookId": "1221001602141",
         "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/"
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一个半径 4 厘米的圆，面积是多少平方厘米？（π 取 3.14）",
+        "answer": "C. 50.24",
+        "explanation": {
+          "keyPointHint": "总复习要综合运用数与代数、图形几何和统计知识，注意检查单位。",
+          "stepByStep": "3.14 × 4² = 50.24（平方厘米）。",
+          "dailyExample": "制定家庭旅行预算，可以综合练习比例、百分数和面积。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=72-112",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 12.56",
+          "B. 200.96",
+          "C. 50.24",
+          "D. 25.12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u6-q002",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "某商品先降价 20%，再涨价 25%，现价是原价的百分之几，填“____”。",
+        "answer": "100%",
+        "explanation": {
+          "keyPointHint": "总复习要综合运用数与代数、图形几何和统计知识，注意检查单位。",
+          "stepByStep": "1 × 80% × 125% = 100%，现价等于原价。",
+          "dailyExample": "制定家庭旅行预算，可以综合练习比例、百分数和面积。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=72-112",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "acceptedAnswers": [
+          "100%"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u6-q003",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一个长方体长 5 分米、宽 4 分米、高 3 分米，体积是多少立方分米？",
+        "answer": "A. 60",
+        "explanation": {
+          "keyPointHint": "总复习要综合运用数与代数、图形几何和统计知识，注意检查单位。",
+          "stepByStep": "5 × 4 × 3 = 60（立方分米）。",
+          "dailyExample": "制定家庭旅行预算，可以综合练习比例、百分数和面积。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=72-112",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "A. 60",
+          "B. 47",
+          "C. 94",
+          "D. 12"
+        ]
+      },
+      {
+        "id": "original-batch-math-g6-lower-math-u6-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "判断：一件商品先降价 20% 再涨价 25%，价格回到原价，是因为两个百分数的基数不同。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "总复习要综合运用数与代数、图形几何和统计知识，注意检查单位。",
+          "stepByStep": "第二次涨价基于降价后的价格，1 × 0.8 × 1.25 = 1。",
+          "dailyExample": "制定家庭旅行预算，可以综合练习比例、百分数和面积。"
+        },
+        "knowledgeTag": "MA-FRACTION-PERCENT",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/六年级/义务教育教科书 数学 六年级下册.pdf#page=72-112",
+        "freePepBookId": "1221001602141",
+        "freePepReaderUrl": "https://book.pep.com.cn/1221001602141/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }
