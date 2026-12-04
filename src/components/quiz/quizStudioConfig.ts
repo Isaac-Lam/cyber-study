@@ -1,5 +1,6 @@
 import type { PracticeMode, QuestionItem, SubjectId } from '../../types/study';
 import { checkQuestionAnswer } from '../../data/questionBank';
+import { stripOptionPrefix } from '../../utils/optionText';
 
 export type QuizFontScale = 'standard' | 'large' | 'xlarge';
 export type QuizReviewFilter = 'all' | 'wrong' | 'flagged';
@@ -89,7 +90,7 @@ export function buildSpeechText(question: QuestionItem): string {
   const parts: string[] = [question.stem];
   if (question.type === 'single' && question.options) {
     question.options.forEach((opt, idx) => {
-      parts.push(`${String.fromCharCode(65 + idx)}. ${opt}`);
+      parts.push(`${String.fromCharCode(65 + idx)}. ${stripOptionPrefix(opt)}`);
     });
   }
   return parts.join('。 ');

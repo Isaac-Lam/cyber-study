@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Tag } from 'lucide-react';
-import { SUBJECT_EDITIONS } from '../data/curriculumData';
+import { ALL_SUBJECT_IDS, SUBJECT_EDITIONS } from '../data/curriculumData';
 import { getKnowledgeTagMeta } from '../data/taxonomy';
 import type { ExamRecord, MistakeEntry, SubjectId } from '../types/study';
 
@@ -23,6 +23,14 @@ interface TagStatRow {
 }
 
 type SubjectTab = 'all' | SubjectId;
+
+export const KNOWLEDGE_SUBJECT_TABS: readonly {
+  readonly id: SubjectTab;
+  readonly label: string;
+}[] = [
+  { id: 'all', label: '全科' },
+  ...ALL_SUBJECT_IDS.map((id) => ({ id, label: SUBJECT_EDITIONS[id].name })),
+];
 
 export const KnowledgeTagAnalytics: React.FC<KnowledgeTagAnalyticsProps> = ({
   records,
@@ -119,15 +127,8 @@ export const KnowledgeTagAnalytics: React.FC<KnowledgeTagAnalyticsProps> = ({
           </div>
         </div>
 
-        <div className="inline-flex rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
-          {(
-            [
-              { id: 'all', label: '全科' },
-              { id: 'chinese', label: '语文' },
-              { id: 'math', label: '数学' },
-              { id: 'english', label: '英语' },
-            ] as const
-          ).map((tab) => (
+        <div className="inline-flex flex-wrap rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
+          {KNOWLEDGE_SUBJECT_TABS.map((tab) => (
             <button
               key={tab.id}
               type="button"

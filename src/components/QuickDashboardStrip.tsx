@@ -4,6 +4,7 @@ import { ArrowRight, RotateCcw } from 'lucide-react';
 import { AccuracyTrendChart } from './AccuracyTrendChart';
 import { SUBJECT_EDITIONS } from '../data/curriculumData';
 import { getKnowledgeTagLabel } from '../data/taxonomy';
+import { computeAccountSummaryStats } from '../utils/studyStats';
 import type { MistakeEntry, UserAccount } from '../types/study';
 
 export interface QuickDashboardStripProps {
@@ -15,19 +16,7 @@ export const QuickDashboardStrip: React.FC<QuickDashboardStripProps> = ({
   account,
   onQuickRetryMistakes,
 }) => {
-  const totalPracticed = account.records.reduce(
-    (sum, rec) => sum + rec.totalCount,
-    0
-  );
-  const totalCorrect = account.records.reduce(
-    (sum, rec) => sum + rec.correctCount,
-    0
-  );
-  const avgAccuracy =
-    totalPracticed > 0
-      ? ((totalCorrect / totalPracticed) * 100).toFixed(1)
-      : '0.0';
-
+  const stats = computeAccountSummaryStats(account);
   const topMistakes = account.mistakes.slice(0, 2);
 
   return (
@@ -44,19 +33,19 @@ export const QuickDashboardStrip: React.FC<QuickDashboardStripProps> = ({
             </span>
           </div>
           <span className="rounded-sm border border-primary/35 bg-primary-container dark:bg-dark-primary-container px-2 py-0.5 font-mono text-xs font-semibold text-primary dark:text-on-primary tabular-nums">
-            均率 {avgAccuracy}%
+            均率 {stats.avgAccuracy}%
           </span>
         </div>
 
         <AccuracyTrendChart
-          data={account.weeklyTrend}
+          data={stats.weeklyTrend}
           selectedFilter="overall"
           compact
         />
 
         <div className="flex items-center justify-between border-t border-rule-divider dark:border-dark-rule-divider pt-3 text-xs">
           <span className="font-mono text-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
-            累计 {totalPracticed + account.todayAnsweredCount} 题 · 共 {account.records.length} 场
+            累计 {stats.totalQuestions} 题 · 共 {stats.recordCount} 场
           </span>
           <Link
             to="/records"

@@ -66,6 +66,7 @@ import {
   toQuestionHistoryEntries,
   type QuestionHistoryEntry,
 } from '../utils/questionSelection';
+import { createEmptyWeeklyTrend } from '../utils/studyStats';
 
 const EMPTY_QUESTION_HISTORY: readonly QuestionHistoryEntry[] = [];
 
@@ -772,7 +773,7 @@ export function useStudyStore() {
         grade: input.grade,
         avatarEmoji: input.avatarEmoji,
         role: input.role,
-        streakDays: 1,
+        streakDays: 0,
         todayAnsweredCount: 0,
         lastPracticeDate: today,
         parentSettings: {
@@ -786,15 +787,7 @@ export function useStudyStore() {
         },
         records: [],
         mistakes: [],
-        weeklyTrend: [
-          { dateLabel: 'Day 1', dayLabel: '周一', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-          { dateLabel: 'Day 2', dayLabel: '周二', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-          { dateLabel: 'Day 3', dayLabel: '周三', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-          { dateLabel: 'Day 4', dayLabel: '周四', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-          { dateLabel: 'Day 5', dayLabel: '周五', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-          { dateLabel: 'Day 6', dayLabel: '周六', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-          { dateLabel: 'Day 7', dayLabel: '周日', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-        ],
+        weeklyTrend: createEmptyWeeklyTrend(today),
       };
 
       setState((prev) => ({

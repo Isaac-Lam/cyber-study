@@ -15,6 +15,7 @@ import {
 } from '../components/AccuracyTrendChart';
 import { KnowledgeTagAnalytics } from '../components/KnowledgeTagAnalytics';
 import { RecordReviewModal } from '../components/RecordReviewModal';
+import { computeAccountSummaryStats } from '../utils/studyStats';
 import type { ExamRecord, SubjectId } from '../types/study';
 
 export interface RecordsPageProps {
@@ -47,27 +48,10 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
   const [subjectFilter, setSubjectFilter] = useState<RecordSubjectFilter>('all');
   const [reviewRecord, setReviewRecord] = useState<ExamRecord | null>(null);
 
-  const stats = useMemo(() => {
-    const totalQuestions = currentAccount.records.reduce(
-      (sum, r) => sum + r.totalCount,
-      0
-    );
-    const totalCorrect = currentAccount.records.reduce(
-      (sum, r) => sum + r.correctCount,
-      0
-    );
-    const avgAccuracy =
-      totalQuestions > 0
-        ? ((totalCorrect / totalQuestions) * 100).toFixed(1)
-        : '0.0';
-    return {
-      totalQuestions,
-      todayAnsweredCount: currentAccount.todayAnsweredCount,
-      avgAccuracy,
-      streakDays: currentAccount.streakDays,
-      recordCount: currentAccount.records.length,
-    };
-  }, [currentAccount]);
+  const stats = useMemo(
+    () => computeAccountSummaryStats(currentAccount),
+    [currentAccount]
+  );
 
   const subjectCounts = useMemo(() => {
     const counts = { all: currentAccount.records.length } as Record<
@@ -144,7 +128,7 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
       {/* 7-Day Accuracy Trend Chart */}
       <section className="stationery-sheet p-5 md:p-6">
         <AccuracyTrendChart
-          data={currentAccount.weeklyTrend}
+          data={stats.weeklyTrend}
           selectedFilter={trendFilter}
           onFilterChange={setTrendFilter}
         />

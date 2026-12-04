@@ -7,6 +7,7 @@ import {
   type PromptQuestionKind,
 } from '../../data/aiPromptTemplates';
 import { GRADES, SUBJECT_EDITIONS } from '../../data/curriculumData';
+import { IMPORT_SUBJECT_IDS } from './importConstants';
 import type { GradeNumber, SubjectId } from '../../types/study';
 
 export interface AiPromptSectionProps {
@@ -111,7 +112,7 @@ export const AiPromptSection: React.FC<AiPromptSectionProps> = ({
           onChange={(e) => onSubjectChange(e.target.value as SubjectId)}
           className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
         >
-          {(['chinese', 'math', 'english'] as const).map((sub) => (
+          {IMPORT_SUBJECT_IDS.map((sub) => (
             <option key={sub} value={sub}>
               {SUBJECT_EDITIONS[sub].name}
             </option>

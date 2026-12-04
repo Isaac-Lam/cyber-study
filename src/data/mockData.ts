@@ -1,5 +1,9 @@
 import { BUILTIN_QUESTION_BANK } from './questionBank';
-import type { UserAccount } from '../types/study';
+import {
+  formatLocalDateKey,
+  normalizeWeeklyTrend,
+} from '../utils/studyStats';
+import type { DailyAccuracyPoint, UserAccount } from '../types/study';
 
 export const APP_BRAND = {
   cnName: 'Cyber智学',
@@ -49,12 +53,20 @@ export function getEncouragementTier(score: number) {
   );
 }
 
-export function getTodayKey(): string {
-  const d = new Date();
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const day = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${day}`;
+export function getTodayKey(date?: Date): string {
+  return formatLocalDateKey(date);
+}
+
+function buildDemoWeeklyTrend(
+  todayKey: string,
+  entries: readonly Omit<DailyAccuracyPoint, 'dateLabel' | 'dayLabel'>[]
+): readonly DailyAccuracyPoint[] {
+  const placeholder: DailyAccuracyPoint[] = entries.map((entry, idx) => ({
+    dateLabel: `Day ${idx + 1}`,
+    dayLabel: '',
+    ...entry,
+  }));
+  return normalizeWeeklyTrend(placeholder, todayKey, todayKey);
 }
 
 function pickQ(id: string) {
@@ -80,15 +92,15 @@ export const INITIAL_DEMO_ACCOUNTS: readonly UserAccount[] = [
       defaultDifficulty: 'standard',
       dailyGoalCount: 20,
     },
-    weeklyTrend: [
-      { dateLabel: 'Day 1', dayLabel: '周一', chinese: 88, math: 82, english: 90, overall: 86, count: 20 },
-      { dateLabel: 'Day 2', dayLabel: '周二', chinese: 92, math: 88, english: 94, overall: 91, count: 25 },
-      { dateLabel: 'Day 3', dayLabel: '周三', chinese: 85, math: 90, english: 88, overall: 88, count: 15 },
-      { dateLabel: 'Day 4', dayLabel: '周四', chinese: 95, math: 94, english: 96, overall: 95, count: 30 },
-      { dateLabel: 'Day 5', dayLabel: '周五', chinese: 90, math: 84, english: 92, overall: 88, count: 20 },
-      { dateLabel: 'Day 6', dayLabel: '周六', chinese: 100, math: 100, english: 98, overall: 99, count: 35 },
-      { dateLabel: 'Day 7', dayLabel: '周日', chinese: 94, math: 92, english: 95, overall: 94, count: 15 },
-    ],
+    weeklyTrend: buildDemoWeeklyTrend(getTodayKey(), [
+      { chinese: 88, math: 82, english: 90, overall: 86, count: 20 },
+      { chinese: 92, math: 88, english: 94, overall: 91, count: 25 },
+      { chinese: 85, math: 90, english: 88, overall: 88, count: 15 },
+      { chinese: 95, math: 94, english: 96, overall: 95, count: 30 },
+      { chinese: 90, math: 84, english: 92, overall: 88, count: 20 },
+      { chinese: 100, math: 100, english: 98, overall: 99, count: 35 },
+      { chinese: 94, math: 92, english: 95, overall: 94, count: 15 },
+    ]),
     records: [
       {
         id: 'rec-demo-1',
@@ -203,15 +215,15 @@ export const INITIAL_DEMO_ACCOUNTS: readonly UserAccount[] = [
       defaultDifficulty: 'advanced',
       dailyGoalCount: 20,
     },
-    weeklyTrend: [
-      { dateLabel: 'Day 1', dayLabel: '周一', chinese: 90, math: 88, english: 92, overall: 90, count: 25 },
-      { dateLabel: 'Day 2', dayLabel: '周二', chinese: 94, math: 92, english: 96, overall: 94, count: 30 },
-      { dateLabel: 'Day 3', dayLabel: '周三', chinese: 88, math: 95, english: 90, overall: 91, count: 20 },
-      { dateLabel: 'Day 4', dayLabel: '周四', chinese: 92, math: 96, english: 94, overall: 94, count: 25 },
-      { dateLabel: 'Day 5', dayLabel: '周五', chinese: 96, math: 90, english: 95, overall: 94, count: 30 },
-      { dateLabel: 'Day 6', dayLabel: '周六', chinese: 98, math: 94, english: 100, overall: 97, count: 30 },
-      { dateLabel: 'Day 7', dayLabel: '周日', chinese: 95, math: 96, english: 97, overall: 96, count: 20 },
-    ],
+    weeklyTrend: buildDemoWeeklyTrend(getTodayKey(), [
+      { chinese: 90, math: 88, english: 92, overall: 90, count: 25 },
+      { chinese: 94, math: 92, english: 96, overall: 94, count: 30 },
+      { chinese: 88, math: 95, english: 90, overall: 91, count: 20 },
+      { chinese: 92, math: 96, english: 94, overall: 94, count: 25 },
+      { chinese: 96, math: 90, english: 95, overall: 94, count: 30 },
+      { chinese: 98, math: 94, english: 100, overall: 97, count: 30 },
+      { chinese: 95, math: 96, english: 97, overall: 96, count: 20 },
+    ]),
     records: [
       {
         id: 'rec-lt-1',
