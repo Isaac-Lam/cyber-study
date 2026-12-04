@@ -936,6 +936,39 @@ export function useStudyStore() {
         practiceMode,
       });
       submittedQuizIdRef.current = null;
+      activeQuizRef.current = session;
+      setActiveQuiz(session);
+      return session;
+    },
+    []
+  );
+
+  const startDailyChallengeQuiz = useCallback(
+    (
+      questions: readonly QuestionItem[],
+      grade: GradeNumber,
+      practiceMode: PracticeMode = 'instant'
+    ) => {
+      if (questions.length === 0) return null;
+      const first = questions[0];
+      const session = createQuizSession({
+        id: `daily-quiz-${Date.now()}`,
+        config: {
+          grade,
+          semester: first.semester,
+          subject: first.subject,
+          unitIds: Array.from(new Set(questions.map((q) => q.unitId))),
+          difficulty: first.difficulty,
+          count: pickQuizCount(questions.length),
+          mode: 'custom',
+          practiceMode,
+          isDailyChallenge: true,
+        },
+        questions,
+        practiceMode,
+      });
+      submittedQuizIdRef.current = null;
+      activeQuizRef.current = session;
       setActiveQuiz(session);
       return session;
     },
@@ -1095,6 +1128,7 @@ export function useStudyStore() {
     startSyncQuiz,
     startMistakeRetryQuiz,
     startCustomQuiz,
+    startDailyChallengeQuiz,
     setQuizAnswer,
     setQuizIndex,
     setQuizPracticeMode,

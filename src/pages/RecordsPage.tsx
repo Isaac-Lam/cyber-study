@@ -15,6 +15,8 @@ import {
 } from '../components/AccuracyTrendChart';
 import { KnowledgeTagAnalytics } from '../components/KnowledgeTagAnalytics';
 import { RecordReviewModal } from '../components/RecordReviewModal';
+import { StampLedgerSheet } from '../components/StampLedgerSheet';
+import { getRecordSubjects, getRecordSubjectLabel } from '../utils/stampLedger';
 import type { ExamRecord, SubjectId } from '../types/study';
 
 export interface RecordsPageProps {
@@ -78,14 +80,14 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
       counts[id] = 0;
     }
     for (const r of currentAccount.records) {
-      counts[r.subject] = (counts[r.subject] ?? 0) + 1;
+      for (const subject of getRecordSubjects(r)) counts[subject] += 1;
     }
     return counts;
   }, [currentAccount.records]);
 
   const filteredRecords = useMemo(() => {
     if (subjectFilter === 'all') return currentAccount.records;
-    return currentAccount.records.filter((r) => r.subject === subjectFilter);
+    return currentAccount.records.filter((r) => getRecordSubjects(r).includes(subjectFilter));
   }, [currentAccount.records, subjectFilter]);
 
   return (
@@ -140,6 +142,13 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
           </p>
         </div>
       </section>
+
+      {/* 28-Day Hanko Stamp Ledger */}
+      <StampLedgerSheet
+        id="stamp-ledger"
+        records={currentAccount.records}
+        dailyGoal={currentAccount.parentSettings.dailyGoalCount}
+      />
 
       {/* 7-Day Accuracy Trend Chart */}
       <section className="stationery-sheet p-5 md:p-6">
@@ -261,7 +270,7 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span className="font-serif text-sm md:text-base font-bold text-on-surface dark:text-dark-on-surface">
                           {getGradeLabel(rec.grade)} ·{' '}
-                          {SUBJECT_EDITIONS[rec.subject].name}（{rec.editionName}）
+                          {getRecordSubjectLabel(rec)}
                         </span>
                         <span className="rounded-sm border border-surface-border dark:border-dark-surface-border px-1.5 py-0.5 text-[11px] text-on-surface-variant dark:text-dark-on-surface-variant">
                           {rec.volumeLabel}
@@ -279,6 +288,11 @@ export const RecordsPage: React.FC<RecordsPageProps> = ({ className = '' }) => {
                         {rec.mode === 'mistake-retry' && (
                           <span className="rounded-sm border border-warning/40 bg-warning-container dark:bg-dark-warning-container px-1.5 py-0.5 text-[11px] font-semibold text-warning">
                             错题订正
+                          </span>
+                        )}
+                        {rec.isDailyChallenge && (
+                          <span className="rounded-sm border border-success/40 bg-success-container dark:bg-dark-success-container px-1.5 py-0.5 text-[11px] font-semibold text-success dark:text-dark-success">
+                            今日 5 题
                           </span>
                         )}
                       </div>

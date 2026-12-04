@@ -12,14 +12,21 @@ import { ensureGradePacksLoaded } from '../data/questionBank';
 import { useStudy } from '../context/StudyContext';
 import { formatDuration } from '../hooks/useQuizTimer';
 import { WelcomeGoalBanner } from '../components/WelcomeGoalBanner';
+import { DailyPocketCard } from '../components/DailyPocketCard';
 import { TextbookFilterPanel } from '../components/TextbookFilterPanel';
 import { QuizConfigSidebar } from '../components/QuizConfigSidebar';
 import { QuickDashboardStrip } from '../components/QuickDashboardStrip';
+import {
+  buildDailyChallenge,
+  hasCompletedDailyChallengeToday,
+} from '../utils/dailyChallenge';
+import { buildStampLedger, formatLocalDateKey } from '../utils/stampLedger';
 import type {
   DifficultyLevel,
   GradeNumber,
   MistakeEntry,
   PracticeMode,
+  QuestionItem,
   Semester,
   SubjectId,
 } from '../types/study';
@@ -40,6 +47,7 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
     openImportModal,
     startSyncQuiz,
     startMistakeRetryQuiz,
+    startDailyChallengeQuiz,
     discardActiveQuiz,
   } = useStudy();
 
@@ -55,6 +63,10 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
   );
   const [count, setCount] = useState<5 | 10 | 20>(10);
   const [practiceMode, setPracticeMode] = useState<PracticeMode>('instant');
+  const [loadedGradePool, setLoadedGradePool] = useState<{
+    readonly grade: GradeNumber;
+    readonly items: readonly QuestionItem[];
+  } | null>(null);
 
   useEffect(() => {
     setGrade(
@@ -99,12 +111,89 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
   };
 
   useEffect(() => {
-    void ensureGradePacksLoaded(grade);
+    let cancelled = false;
+    void ensureGradePacksLoaded(grade)
+      .then((items) => {
+        if (!cancelled) {
+          setLoadedGradePool({ grade, items });
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setLoadedGradePool({ grade, items: [] });
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [grade]);
+
+  const gradePool = useMemo(
+    () => (loadedGradePool?.grade === grade ? loadedGradePool.items : []),
+    [loadedGradePool, grade]
+  );
+  const isGradePoolLoading = loadedGradePool?.grade !== grade;
+
+  useEffect(() => {
     const validSubjects = getSubjectsForGrade(grade);
     if (!validSubjects.includes(subject)) {
       setSubject(validSubjects[0] ?? 'math');
     }
   }, [grade, subject]);
+
+  const todayKey = formatLocalDateKey();
+
+  const dailySelection = useMemo(
+    () =>
+      buildDailyChallenge({
+        dateKey: todayKey,
+        grade,
+        pool: [...customQuestions, ...gradePool],
+        mistakes: currentAccount.mistakes,
+      }),
+    [todayKey, grade, customQuestions, gradePool, currentAccount.mistakes]
+  );
+
+  const todayStampCell = useMemo(() => {
+    const ledger = buildStampLedger(currentAccount.records, {
+      days: 1,
+      dailyGoal: parentSettings.dailyGoalCount,
+      todayKey,
+    });
+    return ledger.cells[0] ?? null;
+  }, [currentAccount.records, parentSettings.dailyGoalCount, todayKey]);
+
+  const completedDailyToday = useMemo(
+    () =>
+      hasCompletedDailyChallengeToday({
+        records: currentAccount.records,
+        todayKey,
+        todayAnsweredCount: currentAccount.todayAnsweredCount,
+        lastPracticeDate: currentAccount.lastPracticeDate,
+        dailyGoal: parentSettings.dailyGoalCount,
+        selection: dailySelection,
+      }),
+    [
+      currentAccount.records,
+      todayKey,
+      currentAccount.todayAnsweredCount,
+      currentAccount.lastPracticeDate,
+      parentSettings.dailyGoalCount,
+      dailySelection,
+    ]
+  );
+
+  const handleStartDailyChallenge = () => {
+    if (isGradePoolLoading || dailySelection.questions.length === 0) return;
+    const session = startDailyChallengeQuiz(
+      dailySelection.questions,
+      grade,
+      'instant'
+    );
+    if (session) {
+      navigate('/quiz');
+    }
+  };
 
   const handleStartQuiz = async () => {
     if (selectedUnitIds.length === 0) return;
@@ -154,6 +243,14 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
         />
       </div>
 
+      <DailyPocketCard
+        selection={dailySelection}
+        isLoading={isGradePoolLoading}
+        completedToday={completedDailyToday}
+        todayStampCell={todayStampCell}
+        onStartDailyChallenge={handleStartDailyChallenge}
+      />
+
       {unfinishedQuiz && (
         <section
           aria-label="继续未完答卷"
@@ -173,13 +270,18 @@ export const GeneratorPage: React.FC<GeneratorPageProps> = ({
                   错题订正卷
                 </span>
               )}
+              {unfinishedQuiz.config.isDailyChallenge && (
+                <span className="rounded-sm border border-success/40 bg-success-container dark:bg-dark-success-container px-2 py-0.5 text-[11px] font-semibold text-success dark:text-dark-success">
+                  今日 5 题微挑战
+                </span>
+              )}
             </div>
 
             <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <p className="font-serif text-sm md:text-base font-bold text-on-surface dark:text-dark-on-surface">
                 {getGradeLabel(unfinishedQuiz.config.grade)}
                 {getSemesterLabel(unfinishedQuiz.config.semester)} ·{' '}
-                {SUBJECT_EDITIONS[unfinishedQuiz.config.subject].name}同步练习卷
+                {unfinishedQuiz.config.isDailyChallenge ? '今日微挑战' : `${SUBJECT_EDITIONS[unfinishedQuiz.config.subject].name}同步练习卷`}
               </p>
               <div className="flex flex-wrap items-center gap-3 font-mono text-xs text-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
                 <span>

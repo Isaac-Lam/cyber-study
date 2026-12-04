@@ -77,7 +77,7 @@ export const QuizResultBanner: React.FC<QuizResultBannerProps> = ({
   return (
     <section className="stationery-sheet relative p-6 md:p-7 animate-ink-fade">
       {/* Top-Right Teacher Red-Pen Hand-Graded Score Stamp */}
-      <div className="mb-4 sm:mb-0 sm:absolute sm:right-6 sm:top-6 inline-block rounded-md border-[1.5px] border-warning bg-surface dark:bg-dark-surface px-4 py-2 text-center -rotate-2">
+      <div className="mb-4 sm:mb-0 sm:absolute sm:right-6 sm:top-6 inline-block rounded-md border-[1.5px] border-warning bg-surface dark:bg-dark-surface px-4 py-2 text-center animate-stamp-drop">
         <span className="block font-mono text-[10px] font-bold tracking-[0.2em] text-warning">
           TEACHER GRADED
         </span>

@@ -186,6 +186,7 @@ export interface QuizConfig {
   readonly count: 5 | 10 | 20;
   readonly mode: 'sync' | 'mistake-retry' | 'custom';
   readonly practiceMode?: PracticeMode;
+  readonly isDailyChallenge?: boolean;
 }
 
 export interface QuizSession {
@@ -217,6 +218,7 @@ export interface ExamRecord {
   readonly difficulty: DifficultyLevel;
   readonly mode: 'sync' | 'mistake-retry' | 'custom';
   readonly practiceMode?: PracticeMode;
+  readonly isDailyChallenge?: boolean;
   readonly totalCount: number;
   readonly correctCount: number;
   readonly score: number;
