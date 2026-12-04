@@ -303,6 +303,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             const isStandardAnswer = opt === question.answer;
             const isBooleanOption = isBooleanQuestion;
             const letterBadge = String.fromCharCode(65 + optIdx);
+            const displayOption = isBooleanOption ? opt : stripOptionPrefix(opt);
 
             let stateClass =
               'border-[1.5px] border-surface-border dark:border-dark-surface-border bg-surface dark:bg-dark-surface text-on-surface dark:text-dark-on-surface shadow-keycap-soft dark:shadow-keycap-dark hover:border-primary';
@@ -356,7 +357,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   )}
                 </span>
                 <span className={`flex-1 font-medium leading-snug ${scale.option}`}>
-                  {isBooleanOption ? opt : stripOptionPrefix(opt)}
+                  {displayOption}
                 </span>
               </button>
             );

@@ -3360,26 +3360,6 @@
         "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
       },
       {
-        "id": "g4-lower-math-u5-q6",
-        "type": "boolean",
-        "difficulty": "standard",
-        "stem": "一个三角形中最多只能有 1 个钝角或 1 个直角。",
-        "options": [
-          "正确",
-          "错误"
-        ],
-        "answer": "正确",
-        "explanation": {
-          "keyPointHint": "本题重点考查【长度、质量与人民币单位换算】（三角形内角和 180°）。1 米=100 厘米，1 千米=1000 米，1 吨=1000 千克，1 元=10 角。",
-          "stepByStep": "三角形内角和是 180°，如果有两个直角或钝角，和就超过 180° 了！",
-          "dailyExample": "去超市称水果看电子秤上的“克/千克”，或者绕操场跑 5 圈正好是 2 千米，单位感知立刻变清晰！"
-        },
-        "knowledgeTag": "MA-UNIT-MEASURE",
-        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 数学 四年级下册.pdf#page=59-70",
-        "freePepBookId": "1221001402131",
-        "freePepReaderUrl": "https://book.pep.com.cn/1221001402131/"
-      },
-      {
         "id": "g4-lower-math-u5-q7",
         "type": "fill",
         "difficulty": "advanced",

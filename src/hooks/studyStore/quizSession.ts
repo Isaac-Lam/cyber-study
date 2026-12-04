@@ -16,7 +16,11 @@ import type {
   UserAccount,
 } from '../../types/study';
 import { DAILY_CHALLENGE_UNIT_MARKER, getRecordSubjects } from '../../utils/stampLedger';
-import { rotateWeeklyTrend } from './storage';
+import {
+  computeNextStreakDays,
+  computeNextTodayAnsweredCount,
+  normalizeWeeklyTrend,
+} from '../../utils/studyStats';
 
 export function createQuizSession(input: {
   readonly id: string;
@@ -126,10 +130,11 @@ export function gradeQuizSession(
 export function applyGradedQuizToAccount(
   account: UserAccount,
   quiz: QuizSession,
-  graded: ReturnType<typeof gradeQuizSession>
+  graded: ReturnType<typeof gradeQuizSession>,
+  todayKeyOverride?: string
 ): UserAccount {
   const { record, gradedItems, totalCount, score, nowIso } = graded;
-  const todayKey = getTodayKey();
+  const todayKey = todayKeyOverride ?? getTodayKey();
 
   const mistakeMap = new Map<string, MistakeEntry>();
   for (const m of account.mistakes) {
@@ -150,7 +155,7 @@ export function applyGradedQuizToAccount(
     }
   }
 
-  const rotatedTrend = rotateWeeklyTrend(
+  const rotatedTrend = normalizeWeeklyTrend(
     account.weeklyTrend,
     account.lastPracticeDate,
     todayKey
@@ -177,12 +182,10 @@ export function applyGradedQuizToAccount(
     return { ...nextPoint, overall };
   });
 
-  const isNewDay = account.lastPracticeDate !== todayKey;
-
   return {
     ...account,
-    streakDays: isNewDay ? account.streakDays + 1 : Math.max(1, account.streakDays),
-    todayAnsweredCount: isNewDay ? totalCount : account.todayAnsweredCount + totalCount,
+    streakDays: computeNextStreakDays(account, todayKey),
+    todayAnsweredCount: computeNextTodayAnsweredCount(account, totalCount, todayKey),
     lastPracticeDate: todayKey,
     records: [record, ...account.records],
     mistakes: Array.from(mistakeMap.values()).sort(

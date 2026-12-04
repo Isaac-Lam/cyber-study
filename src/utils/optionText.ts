@@ -1,0 +1,1 @@
+export { stripOptionPrefix } from './questionOptions';

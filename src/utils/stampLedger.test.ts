@@ -355,7 +355,13 @@ describe('buildStampLedger', () => {
       lastPracticeDate: getTodayKey(),
       weeklyTrend: [{ dateLabel: '', dayLabel: '', overall: 0, count: 0 }],
     }, session, graded);
-    expect(account.weeklyTrend[0]).toMatchObject({ math: 100, science: 0, count: 5 });
+    expect(account.weeklyTrend).toHaveLength(7);
+    expect(account.weeklyTrend[account.weeklyTrend.length - 1]).toMatchObject({
+      math: 100,
+      science: 0,
+      overall: 50,
+      count: 5,
+    });
 
 
     const recordDateKey = extractRecordDateKey(graded.record.createdAt);

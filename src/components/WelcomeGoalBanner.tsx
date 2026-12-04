@@ -3,6 +3,10 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Lock } from 'lucide-react';
 import { getGradeLabel } from '../data/curriculumData';
 import { TOTAL_BUILTIN_QUESTIONS } from '../data/questionBank';
+import {
+  getDisplayStreakDays,
+  getDisplayTodayAnsweredCount,
+} from '../utils/studyStats';
 import type { UserAccount } from '../types/study';
 import { buildStampLedger } from '../utils/stampLedger';
 import { HankoStamp } from './HankoStamp';
@@ -17,7 +21,8 @@ export const WelcomeGoalBanner: React.FC<WelcomeGoalBannerProps> = ({
   onOpenParentModal,
 }) => {
   const goal = account.parentSettings.dailyGoalCount;
-  const done = account.todayAnsweredCount;
+  const done = getDisplayTodayAnsweredCount(account);
+  const streakDays = getDisplayStreakDays(account);
   const percent = Math.min(100, Math.round((done / Math.max(1, goal)) * 100));
   const latestScore = account.records[0]?.score;
 
@@ -46,7 +51,7 @@ export const WelcomeGoalBanner: React.FC<WelcomeGoalBannerProps> = ({
 
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-on-surface-variant dark:text-dark-on-surface-variant">
             <span className="font-mono font-semibold text-on-surface dark:text-dark-on-surface tabular-nums">
-              连续打卡 {account.streakDays} 天
+              连续打卡 {streakDays} 天
             </span>
             {(account.parentSettings.lockGrade ||
               account.parentSettings.lockDifficulty) && (

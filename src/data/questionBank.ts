@@ -5,6 +5,10 @@ import {
   getDefaultKnowledgeTagForSubject,
   getKnowledgeTagMeta,
 } from './taxonomy';
+import {
+  selectTieredQuizQuestions,
+  type QuestionSelectionOptions,
+} from '../utils/questionSelection';
 import type {
   DifficultyLevel,
   GradeNumber,
@@ -370,19 +374,13 @@ export function normalizeExplanation(
   };
 }
 
-function shuffleArray<T>(items: readonly T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
+export type GenerateQuizOptions = QuestionSelectionOptions;
 
 export function generateQuizQuestions(
   config: QuizConfig,
   customQuestions: readonly QuestionItem[] = [],
-  builtinPool?: readonly QuestionItem[]
+  builtinPool?: readonly QuestionItem[],
+  options?: GenerateQuizOptions
 ): readonly QuestionItem[] {
   const gradePool = builtinPool ?? loadedGradeCache.get(config.grade) ?? BUILTIN_QUESTION_BANK;
   const combinedPool = [...customQuestions, ...gradePool];
@@ -413,46 +411,20 @@ export function generateQuizQuestions(
       !(q.semester === config.semester && selectedUnitSet.has(q.unitId))
   );
 
-  const picked: QuestionItem[] = [];
-  const seenStem = new Set<string>();
-
-  const pushUnique = (list: readonly QuestionItem[]) => {
-    const customPart = list.filter((q) => q.isCustom);
-    const builtinPart = shuffleArray(list.filter((q) => !q.isCustom));
-    for (const item of [...customPart, ...builtinPart]) {
-      if (picked.length >= config.count) break;
-      const dedupeKey = `${item.subject}-${item.stem}`;
-      if (!seenStem.has(dedupeKey)) {
-        seenStem.add(dedupeKey);
-        picked.push(item);
-      }
-    }
-  };
-
-  pushUnique(tier1);
-  pushUnique(tier2);
-  pushUnique(tier3);
-
-  if (picked.length < config.count) {
-    const seenIds = new Set(picked.map((q) => q.id));
-    for (const item of [...tier1, ...tier2, ...tier3]) {
-      if (picked.length >= config.count) break;
-      if (!seenIds.has(item.id)) {
-        seenIds.add(item.id);
-        picked.push(item);
-      }
-    }
-  }
-
-  return picked.slice(0, config.count);
+  return selectTieredQuizQuestions(
+    { tier1, tier2, tier3 },
+    config.count,
+    options
+  );
 }
 
 export async function generateQuizQuestionsAsync(
   config: QuizConfig,
-  customQuestions: readonly QuestionItem[] = []
+  customQuestions: readonly QuestionItem[] = [],
+  options?: GenerateQuizOptions
 ): Promise<readonly QuestionItem[]> {
   const gradePool = await ensureGradePacksLoaded(config.grade);
-  return generateQuizQuestions(config, customQuestions, gradePool);
+  return generateQuizQuestions(config, customQuestions, gradePool, options);
 }
 
 const SUBSCRIPT_DIGIT_MAP: Readonly<Record<string, string>> = {

@@ -14,7 +14,11 @@ import {
 import { ALL_SUBJECT_IDS, SUBJECT_EDITIONS } from '../data/curriculumData';
 import { getKnowledgeTagLabel } from '../data/taxonomy';
 import { ensureGradePacksLoaded } from '../data/questionBank';
-import { createSimilarQuestionLookup } from '../utils/similarQuestions';
+import { buildQuestionHistoryRank } from '../utils/questionSelection';
+import {
+  createSimilarQuestionLookup,
+  pickSimilarQuestion,
+} from '../utils/similarQuestions';
 import { useStudy } from '../context/StudyContext';
 import { TextbookMetaBadge } from '../components/TextbookMetaBadge';
 import { ThreeStepExplanation } from '../components/ThreeStepExplanation';
@@ -32,8 +36,15 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
 }) => {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const { currentAccount, customQuestions, startCustomQuiz, startMistakeRetryQuiz, markMistakeMastered } =
-    useStudy();
+  const {
+    currentAccount,
+    customQuestions,
+    recentQuestionHistory,
+    activeQuiz,
+    startCustomQuiz,
+    startMistakeRetryQuiz,
+    markMistakeMastered,
+  } = useStudy();
 
   const [subjectFilter, setSubjectFilter] = useState<SubjectFilter>('all');
   const [unitFilter, setUnitFilter] = useState<string>('all');
@@ -146,12 +157,33 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
     for (const record of currentAccount.records) {
       for (const item of record.items) ids.add(item.question.id);
     }
+    for (const entry of recentQuestionHistory) {
+      ids.add(entry.id);
+    }
+    if (activeQuiz) {
+      for (const q of activeQuiz.questions) ids.add(q.id);
+    }
     return ids;
-  }, [currentAccount.records, currentAccount.mistakes]);
+  }, [currentAccount.records, currentAccount.mistakes, recentQuestionHistory, activeQuiz]);
+
+  const historyRank = useMemo(
+    () =>
+      buildQuestionHistoryRank({
+        recentHistory: recentQuestionHistory,
+        records: currentAccount.records,
+        activeQuestions: activeQuiz?.questions,
+      }),
+    [recentQuestionHistory, currentAccount.records, activeQuiz]
+  );
 
   const getSimilarQuestions = useMemo(
-    () => createSimilarQuestionLookup([...builtinQuestions, ...customQuestions], attemptedIds),
-    [builtinQuestions, customQuestions, attemptedIds]
+    () =>
+      createSimilarQuestionLookup(
+        [...builtinQuestions, ...customQuestions],
+        attemptedIds,
+        historyRank
+      ),
+    [builtinQuestions, customQuestions, attemptedIds, historyRank]
   );
 
   const handleSelectTag = (code: string) => {
@@ -449,8 +481,8 @@ export const MistakesPage: React.FC<MistakesPageProps> = ({
                       <button
                         type="button"
                         onClick={() => {
-                          const alternative = alternatives[Math.floor(Math.random() * alternatives.length)];
-                          if (startCustomQuiz([alternative])) navigate('/quiz');
+                          const alternative = pickSimilarQuestion(alternatives, historyRank);
+                          if (alternative && startCustomQuiz([alternative])) navigate('/quiz');
                         }}
                         className="stationery-btn-outline inline-flex items-center gap-1 px-3 py-1.5 text-xs font-semibold"
                       >

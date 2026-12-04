@@ -1,6 +1,7 @@
 import { ALL_SUBJECT_IDS, buildFreePepReaderUrl, getUnitById } from '../data/curriculumData';
 import { getTodayKey } from '../data/mockData';
 import { normalizeExplanation } from '../data/questionBank';
+import { normalizeWeeklyTrend } from '../utils/studyStats';
 import type {
   AdminOverview,
   AdminUserSummary,
@@ -85,16 +86,6 @@ export function clearStoredAuthToken(): void {
   }
 }
 
-const DEFAULT_WEEKLY_TREND: readonly DailyAccuracyPoint[] = [
-  { dateLabel: 'Day 1', dayLabel: '周一', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  { dateLabel: 'Day 2', dayLabel: '周二', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  { dateLabel: 'Day 3', dayLabel: '周三', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  { dateLabel: 'Day 4', dayLabel: '周四', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  { dateLabel: 'Day 5', dayLabel: '周五', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  { dateLabel: 'Day 6', dayLabel: '周六', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-  { dateLabel: 'Day 7', dayLabel: '周日', chinese: 0, math: 0, english: 0, overall: 0, count: 0 },
-];
-
 function clampGrade(val: unknown): GradeNumber {
   const num = Number(val);
   if (num >= 1 && num <= 9) return num as GradeNumber;
@@ -139,6 +130,16 @@ export function buildUserAccountFromAuth(
   const name = String(u.name ?? 'Cyber智学同学').trim() || 'Cyber智学同学';
   const avatarEmoji = String(u.avatarEmoji ?? u.avatar_emoji ?? (name.slice(0, 1) || '学'));
 
+  const todayKey = getTodayKey();
+  const lastPracticeDate =
+    typeof s.lastPracticeDate === 'string' && s.lastPracticeDate
+      ? s.lastPracticeDate
+      : todayKey;
+  const rawTrend =
+    Array.isArray(s.weeklyTrend) && s.weeklyTrend.length > 0
+      ? (s.weeklyTrend as DailyAccuracyPoint[])
+      : undefined;
+
   return {
     id: String(u.id ?? `user-${Date.now()}`),
     username: typeof u.username === 'string' ? u.username : undefined,
@@ -147,19 +148,13 @@ export function buildUserAccountFromAuth(
     grade,
     avatarEmoji,
     role: normalizeRole(u.role),
-    streakDays: typeof s.streakDays === 'number' ? s.streakDays : 1,
+    streakDays: typeof s.streakDays === 'number' ? s.streakDays : 0,
     todayAnsweredCount: typeof s.todayAnsweredCount === 'number' ? s.todayAnsweredCount : 0,
-    lastPracticeDate:
-      typeof s.lastPracticeDate === 'string' && s.lastPracticeDate
-        ? s.lastPracticeDate
-        : getTodayKey(),
+    lastPracticeDate,
     parentSettings: normalizeParentSettings(s.parentSettings, grade),
     records: Array.isArray(s.records) ? (s.records as ExamRecord[]) : [],
     mistakes: Array.isArray(s.mistakes) ? (s.mistakes as MistakeEntry[]) : [],
-    weeklyTrend:
-      Array.isArray(s.weeklyTrend) && s.weeklyTrend.length > 0
-        ? (s.weeklyTrend as DailyAccuracyPoint[])
-        : DEFAULT_WEEKLY_TREND,
+    weeklyTrend: normalizeWeeklyTrend(rawTrend, lastPracticeDate, todayKey),
     revision: typeof s.revision === 'number' ? s.revision : 0,
     updatedAt: typeof s.updatedAt === 'string' ? s.updatedAt : null,
   };

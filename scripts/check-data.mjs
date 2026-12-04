@@ -203,6 +203,15 @@ const taxonomyTags = taxonomy.tags || {};
 const seenQuestionIds = new Map();
 const seenStems = new Map();
 let totalQuestions = 0;
+let crossUnitDuplicateStems = 0;
+
+function normalizeStemKey(stem) {
+  return stem
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/【[^】]{1,30}】/gu, '')
+    .replace(/[\s，。！？、；：“”‘’（）()_\[\]"'?!.,:;—\-·]+/gu, '');
+}
 
 if (packFiles.length === 0) {
   pushError('No pack JSON files found in src/data/packs');
@@ -234,6 +243,7 @@ for (const file of packFiles) {
       );
     }
     treeUnit.questionCount += questions.length;
+    const seenUnitStems = new Map();
 
     for (let i = 0; i < questions.length; i++) {
       const q = questions[i];
@@ -243,15 +253,24 @@ for (const file of packFiles) {
         pushError(`${loc}: retired external question must not be included in public packs`);
       }
       if (typeof q.stem === 'string') {
-        const key = q.stem.normalize('NFKC').toLowerCase()
-          .replace(/【[^】]{1,30}】/gu, '')
-          .replace(/[\s，。！？、；：“”‘’（）()_\[\]"'?!]/gu, '');
-        const previous = seenStems.get(key);
-        const original = typeof q.id === 'string' && q.id.startsWith('original-');
-        if (previous && (previous.original || original)) {
-          pushError(`${loc}: original question repeats stem of ${previous.loc}`);
+        const key = normalizeStemKey(q.stem);
+        if (key) {
+          if (seenUnitStems.has(key)) {
+            pushError(`${loc}: duplicate stem within unit "${unitId}" (first seen at ${seenUnitStems.get(key)})`);
+          } else {
+            seenUnitStems.set(key, loc);
+          }
+          const packStemKey = `${pack.subject}::${key}`;
+          const previous = seenStems.get(packStemKey);
+          const original = typeof q.id === 'string' && q.id.startsWith('original-');
+          if (previous) {
+            crossUnitDuplicateStems += 1;
+            if (previous.original || original) {
+              pushError(`${loc}: original question repeats stem of ${previous.loc}`);
+            }
+          }
+          if (!previous || original) seenStems.set(packStemKey, { original, loc });
         }
-        if (!previous || original) seenStems.set(key, { original, loc });
       }
 
       if (typeof q.id !== 'string' || !q.id.trim()) {
@@ -383,6 +402,11 @@ if (speakingCount < Math.max(18, packFiles.length)) {
 }
 if (svgCount < 30) {
   warnings.push(`svgPreset coverage low: only ${svgCount} illustrated questions`);
+}
+if (crossUnitDuplicateStems > 0) {
+  warnings.push(
+    `cross-unit duplicate stems detected across packs: ${crossUnitDuplicateStems} extra copies (runtime deduplication active)`
+  );
 }
 
 console.log(

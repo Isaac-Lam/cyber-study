@@ -55,6 +55,8 @@ import { ImportManagedLibrary } from './questionImport/ImportManagedLibrary';
 import {
   EMPTY_OPTION_RE,
   FORMAT_LABELS,
+  IMPORT_SUBJECT_IDS,
+  resolveGradeForSubject,
   TYPE_LABELS,
 } from './questionImport/importConstants';
 import type {
@@ -571,8 +573,13 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                 promptPreviewText={generatedPrompt}
                 copiedPrompt={copiedPrompt}
                 onSubjectChange={(sub) => {
+                  const nextGrade = resolveGradeForSubject(sub, promptGrade);
                   setPromptSubject(sub);
                   setBatchSubject(sub);
+                  if (nextGrade !== promptGrade) {
+                    setPromptGrade(nextGrade);
+                    setBatchGrade(nextGrade);
+                  }
                 }}
                 onGradeChange={(g) => {
                   setPromptGrade(g);
@@ -686,10 +693,14 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                     </span>
                     <select
                       value={batchSubject}
-                      onChange={(e) => setBatchSubject(e.target.value as SubjectId)}
+                      onChange={(e) => {
+                        const nextSub = e.target.value as SubjectId;
+                        setBatchSubject(nextSub);
+                        setBatchGrade((prev) => resolveGradeForSubject(nextSub, prev));
+                      }}
                       className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-1.5 font-semibold text-on-surface dark:text-dark-on-surface"
                     >
-                      {(['chinese', 'math', 'english'] as const).map((sub) => (
+                      {IMPORT_SUBJECT_IDS.map((sub) => (
                         <option key={sub} value={sub}>
                           {SUBJECT_EDITIONS[sub].name}
                         </option>
@@ -972,10 +983,14 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                   </span>
                   <select
                     value={mSubject}
-                    onChange={(e) => setMSubject(e.target.value as SubjectId)}
+                    onChange={(e) => {
+                      const nextSub = e.target.value as SubjectId;
+                      setMSubject(nextSub);
+                      setMGrade((prev) => resolveGradeForSubject(nextSub, prev));
+                    }}
                     className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-2 font-semibold text-on-surface dark:text-dark-on-surface"
                   >
-                    {(['chinese', 'math', 'english'] as const).map((sub) => (
+                    {IMPORT_SUBJECT_IDS.map((sub) => (
                       <option key={sub} value={sub}>
                         {SUBJECT_EDITIONS[sub].name}
                       </option>
@@ -994,11 +1009,15 @@ export const QuestionImportModal: React.FC<QuestionImportModalProps> = ({
                     onChange={(e) => setMUnitId(e.target.value)}
                     className="w-full rounded-md border border-surface-border dark:border-dark-surface-border bg-background dark:bg-dark-surface-muted px-2.5 py-2 font-semibold text-on-surface dark:text-dark-on-surface"
                   >
-                    {manualUnits.map((u) => (
-                      <option key={u.id} value={u.id}>
-                        {u.title}
-                      </option>
-                    ))}
+                    {manualUnits.length === 0 ? (
+                      <option value="">当前年级暂无该学科教材单元</option>
+                    ) : (
+                      manualUnits.map((u) => (
+                        <option key={u.id} value={u.id}>
+                          {u.title}
+                        </option>
+                      ))
+                    )}
                   </select>
                 </label>
 

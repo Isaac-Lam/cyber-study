@@ -11,7 +11,10 @@ export interface AccuracyTrendChartProps {
   readonly compact?: boolean;
 }
 
-const FILTER_TABS: readonly { readonly id: TrendFilter; readonly label: string }[] = [
+export const TREND_FILTER_TABS: readonly {
+  readonly id: TrendFilter;
+  readonly label: string;
+}[] = [
   { id: 'overall', label: '全科' },
   ...ALL_SUBJECT_IDS.map((id) => ({ id, label: SUBJECT_EDITIONS[id].name })),
 ];
@@ -35,7 +38,7 @@ export const AccuracyTrendChart: React.FC<AccuracyTrendChartProps> = ({
             </span>
           </div>
           <div className="inline-flex flex-wrap rounded-md border border-surface-border dark:border-dark-surface-border bg-surface-muted/50 dark:bg-dark-surface-muted p-0.5">
-            {FILTER_TABS.map((tab) => {
+            {TREND_FILTER_TABS.map((tab) => {
               const active = selectedFilter === tab.id;
               return (
                 <button
@@ -96,7 +99,7 @@ export const AccuracyTrendChart: React.FC<AccuracyTrendChartProps> = ({
                 <div
                   className={`w-full rounded-t-sm transition-all duration-300 ${barColorClass}`}
                   style={{ height: `${barHeight}%` }}
-                  title={`${point.dayLabel} 正确率：${val}%`}
+                  title={`${point.dateLabel} ${point.dayLabel} 正确率：${val}%`}
                 />
               </div>
             </div>

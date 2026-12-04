@@ -1,5 +1,5 @@
 import React, { Suspense } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { BookOpen } from 'lucide-react';
 import { StudyProvider, useStudy } from './context/StudyContext';
 import { TopNavBar } from './components/TopNavBar';
@@ -35,6 +35,8 @@ export interface AppShellProps {
 }
 
 const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
+  const location = useLocation();
+  const isQuizRoute = location.pathname === '/quiz';
   const {
     currentAccount,
     customQuestions,
@@ -94,7 +96,11 @@ const AppShell: React.FC<AppShellProps> = ({ className = '' }) => {
     >
       <TopNavBar />
 
-      <main className="mx-auto w-full max-w-[1280px] flex-1 px-4 md:px-6 pt-5 pb-24 md:pb-12">
+      <main
+        className={`mx-auto w-full ${
+          isQuizRoute ? 'max-w-[1600px]' : 'max-w-[1280px]'
+        } flex-1 px-4 md:px-6 pt-5 pb-24 md:pb-12`}
+      >
         <Suspense fallback={<RouteFallback />}>
           <Routes>
             <Route path="/" element={<GeneratorPage />} />

@@ -121,10 +121,30 @@ function buildFreePepReaderUrl(bookId) {
   return id ? `${PEP_READER_BASE_URL}/${encodeURIComponent(id)}/` : FREEPEP_REPO_URL;
 }
 
-export function createEmptyWeeklyTrend() {
-  const weekdays = ['周一', '周二', '周三', '周四', '周五', '周六', '周日'];
-  return weekdays.map((dayLabel, idx) => ({
-    dateLabel: `Day ${idx + 1}`,
+const WEEKDAY_LABELS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+
+function buildRecentDateSlotLabels(todayKey = getTodayKey()) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(todayKey);
+  const now = new Date();
+  const baseMs = m
+    ? Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))
+    : Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const slots = [];
+  for (let offset = 6; offset >= 0; offset -= 1) {
+    const d = new Date(baseMs - offset * 86_400_000);
+    const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
+    const dd = String(d.getUTCDate()).padStart(2, '0');
+    slots.push({
+      dateLabel: `${mm}-${dd}`,
+      dayLabel: WEEKDAY_LABELS[d.getUTCDay()],
+    });
+  }
+  return slots;
+}
+
+export function createEmptyWeeklyTrend(todayKey = getTodayKey()) {
+  return buildRecentDateSlotLabels(todayKey).map(({ dateLabel, dayLabel }) => ({
+    dateLabel,
     dayLabel,
     chinese: 0,
     math: 0,
@@ -196,14 +216,15 @@ export function sanitizeStateForClient(state) {
 }
 
 export function createDefaultState(grade = 3) {
+  const today = getTodayKey();
   return {
-    streakDays: 1,
+    streakDays: 0,
     todayAnsweredCount: 0,
-    lastPracticeDate: getTodayKey(),
+    lastPracticeDate: today,
     parentSettings: createDefaultParentSettings(grade),
     records: [],
     mistakes: [],
-    weeklyTrend: createEmptyWeeklyTrend(),
+    weeklyTrend: createEmptyWeeklyTrend(today),
     revision: 0,
     updatedAt: null,
   };
@@ -944,15 +965,18 @@ function buildXiaomanSampleState() {
     todayAnsweredCount: 15,
     lastPracticeDate: today,
     parentSettings: createDefaultParentSettings(3),
-    weeklyTrend: [
-      { dateLabel: 'Day 1', dayLabel: '周一', chinese: 88, math: 82, english: 90, overall: 86, count: 20 },
-      { dateLabel: 'Day 2', dayLabel: '周二', chinese: 92, math: 88, english: 94, overall: 91, count: 25 },
-      { dateLabel: 'Day 3', dayLabel: '周三', chinese: 85, math: 90, english: 88, overall: 88, count: 15 },
-      { dateLabel: 'Day 4', dayLabel: '周四', chinese: 95, math: 94, english: 96, overall: 95, count: 30 },
-      { dateLabel: 'Day 5', dayLabel: '周五', chinese: 90, math: 84, english: 92, overall: 88, count: 20 },
-      { dateLabel: 'Day 6', dayLabel: '周六', chinese: 100, math: 100, english: 98, overall: 99, count: 35 },
-      { dateLabel: 'Day 7', dayLabel: '周日', chinese: 94, math: 92, english: 95, overall: 94, count: 15 },
-    ],
+    weeklyTrend: buildRecentDateSlotLabels(today).map((slot, idx) => {
+      const seed = [
+        { chinese: 88, math: 82, english: 90, overall: 86, count: 20 },
+        { chinese: 92, math: 88, english: 94, overall: 91, count: 25 },
+        { chinese: 85, math: 90, english: 88, overall: 88, count: 15 },
+        { chinese: 95, math: 94, english: 96, overall: 95, count: 30 },
+        { chinese: 90, math: 84, english: 92, overall: 88, count: 20 },
+        { chinese: 100, math: 100, english: 98, overall: 99, count: 35 },
+        { chinese: 94, math: 92, english: 95, overall: 94, count: 15 },
+      ][idx];
+      return { ...slot, ...seed };
+    }),
     records: [
       {
         id: 'rec-demo-1',

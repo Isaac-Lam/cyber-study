@@ -19,10 +19,16 @@ import {
   computeStreakSummary,
   FONT_SCALE_STORAGE_KEY,
   readStoredFontScale,
+  readStoredScratchWidthMode,
+  SCRATCH_WIDTH_STORAGE_KEY,
   type QuizFontScale,
   type QuizReviewFilter,
   type ScratchStroke,
 } from './quizStudioConfig';
+import {
+  computeScratchpadSidebarWidth,
+  type ScratchpadWidthMode,
+} from './scratchpadGeometry';
 
 export interface QuizStudioProps {
   readonly quiz: QuizSession;
@@ -48,6 +54,10 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
   const [fontScale, setFontScale] = useState<QuizFontScale>(() => readStoredFontScale());
   const [focusMode, setFocusMode] = useState(false);
   const [scratchOpen, setScratchOpen] = useState(false);
+  const [scratchWidthMode, setScratchWidthMode] = useState<ScratchpadWidthMode>(() =>
+    readStoredScratchWidthMode()
+  );
+  const [layoutWidth, setLayoutWidth] = useState<number>(0);
   const [paused, setPaused] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [reviewFilter, setReviewFilter] = useState<QuizReviewFilter>('all');
@@ -57,9 +67,23 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
   >({});
 
   const shellRef = useRef<HTMLDivElement | null>(null);
+  const layoutRef = useRef<HTMLDivElement | null>(null);
   const keyHandlerRef = useRef<(e: KeyboardEvent) => void>(() => undefined);
   const localElapsedRef = useRef<number>(quiz.elapsedSeconds);
   const isWide = useMediaQuery('(min-width: 1024px)');
+
+  useEffect(() => {
+    const el = layoutRef.current;
+    if (!el) return;
+    const sync = () => {
+      const next = Math.round(el.getBoundingClientRect().width || el.clientWidth);
+      setLayoutWidth((prev) => (prev === next ? prev : next));
+    };
+    sync();
+    const observer = new ResizeObserver(sync);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [focusMode]);
 
   const practiceMode: PracticeMode =
     quiz.practiceMode ?? quiz.config.practiceMode ?? 'instant';
@@ -178,6 +202,18 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
 
   const handleStrokesChange = (next: readonly ScratchStroke[]) => {
     setStrokesByKey((prev) => ({ ...prev, [scratchKey]: next }));
+  };
+
+  const handleToggleScratchWidthMode = () => {
+    setScratchWidthMode((prev) => {
+      const next: ScratchpadWidthMode = prev === 'wide' ? 'expanded' : 'wide';
+      try {
+        window.localStorage.setItem(SCRATCH_WIDTH_STORAGE_KEY, next);
+      } catch {
+        // Ignore storage errors
+      }
+      return next;
+    });
   };
 
   const jumpToReviewCard = (idx: number) => {
@@ -409,16 +445,24 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
   const shellClass = focusMode
     ? 'fixed inset-0 z-[45] overflow-y-auto overscroll-contain bg-background dark:bg-dark-background paper-canvas print:static print:overflow-visible'
     : '';
-  const innerClass = focusMode ? 'mx-auto w-full max-w-[1280px] px-4 md:px-6 py-5 pb-16' : '';
+  const innerClass = focusMode ? 'mx-auto w-full max-w-[1600px] px-4 md:px-6 py-5 pb-16' : '';
   const columnWidth = focusMode ? 'max-w-3xl' : 'max-w-4xl';
+  const scratchSidebarWidth =
+    layoutWidth > 0
+      ? computeScratchpadSidebarWidth(layoutWidth, scratchWidthMode)
+      : undefined;
+  const fallbackScratchWidthClass =
+    scratchWidthMode === 'expanded'
+      ? 'w-[560px] xl:w-[700px] 2xl:w-[820px]'
+      : 'w-[480px] xl:w-[580px] 2xl:w-[680px]';
 
   return (
     <div ref={shellRef} className={`${shellClass} ${className}`}>
       <div className={innerClass}>
-        <div className="lg:flex lg:items-start lg:gap-5">
+        <div ref={layoutRef} className="lg:flex lg:items-start lg:gap-5">
           <div
             className={`min-w-0 flex-1 space-y-4 ${scratchOnWide ? '' : `mx-auto ${columnWidth}`} ${
-              scratchDrawer ? 'pb-[64vh]' : ''
+              scratchDrawer ? 'pb-[68vh]' : ''
             }`}
           >
             <QuizTopBar
@@ -625,7 +669,12 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
 
           {scratchOnWide && (
             <aside
-              className={`w-[400px] shrink-0 sticky ${
+              style={
+                scratchSidebarWidth !== undefined
+                  ? { width: `${scratchSidebarWidth}px` }
+                  : undefined
+              }
+              className={`${fallbackScratchWidthClass} max-w-full shrink-0 sticky ${
                 focusMode ? 'top-4 h-[calc(100vh-2rem)]' : 'top-[84px] h-[calc(100vh-7rem)]'
               } no-print`}
             >
@@ -634,6 +683,8 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
                 title={scratchTitle}
                 strokes={scratchStrokes}
                 onStrokesChange={handleStrokesChange}
+                widthMode={scratchWidthMode}
+                onToggleWidthMode={handleToggleScratchWidthMode}
                 onClose={() => setScratchOpen(false)}
               />
             </aside>
@@ -642,7 +693,7 @@ export const QuizStudio: React.FC<QuizStudioProps> = ({ quiz, className = '' }) 
       </div>
 
       {scratchDrawer && (
-        <div className="fixed inset-x-0 bottom-0 z-[48] h-[60vh] no-print">
+        <div className="fixed inset-x-0 bottom-0 z-[48] h-[64vh] w-full max-w-full no-print">
           <ScratchpadCanvas
             variant="drawer"
             className="h-full"

@@ -1,18 +1,20 @@
 import type { PracticeMode, QuestionItem, SubjectId } from '../../types/study';
 import { checkQuestionAnswer } from '../../data/questionBank';
+import { stripOptionPrefix } from '../../utils/optionText';
 
 export type QuizFontScale = 'standard' | 'large' | 'xlarge';
 export type QuizReviewFilter = 'all' | 'wrong' | 'flagged';
 export type ScratchTool = 'pencil' | 'red' | 'eraser';
 export type ScratchPaper = 'grid' | 'dot';
 
-/** A scratchpad stroke. Points are normalised by canvas width so layouts can resize. */
+/** A scratchpad stroke. Points are stored in logical CSS pixels and scaled isotropically if the viewport shrinks. */
 export interface ScratchStroke {
   readonly tool: ScratchTool;
   readonly points: readonly (readonly [number, number])[];
 }
 
 export const FONT_SCALE_STORAGE_KEY = 'gz_quiz_font_scale_v1';
+export const SCRATCH_WIDTH_STORAGE_KEY = 'gz_quiz_scratch_width_v1';
 
 export const FONT_SCALE_OPTIONS: readonly {
   readonly id: QuizFontScale;
@@ -70,6 +72,16 @@ export function readStoredFontScale(): QuizFontScale {
   return 'standard';
 }
 
+export function readStoredScratchWidthMode(): 'wide' | 'expanded' {
+  try {
+    const raw = window.localStorage.getItem(SCRATCH_WIDTH_STORAGE_KEY);
+    if (raw === 'wide' || raw === 'expanded') return raw;
+  } catch {
+    // Ignore storage errors
+  }
+  return 'wide';
+}
+
 export function getSpeechLang(subject: SubjectId): string {
   return subject === 'english' ? 'en-US' : 'zh-CN';
 }
@@ -78,7 +90,7 @@ export function buildSpeechText(question: QuestionItem): string {
   const parts: string[] = [question.stem];
   if (question.type === 'single' && question.options) {
     question.options.forEach((opt, idx) => {
-      parts.push(`${String.fromCharCode(65 + idx)}. ${opt}`);
+      parts.push(`${String.fromCharCode(65 + idx)}. ${stripOptionPrefix(opt)}`);
     });
   }
   return parts.join('。 ');
