@@ -62,6 +62,152 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q001",
+        "type": "fill",
+        "stem": "班规制定应经过充分____和民主程序。",
+        "answer": "讨论",
+        "acceptedAnswers": [
+          "讨论",
+          "协商"
+        ],
+        "explanation": {
+          "keyPointHint": "班规制定需要共同参与。",
+          "stepByStep": "充分表达、协商并按程序表决，规则更有认同感。",
+          "dailyExample": "家庭制定旅行计划时每人提出建议再投票。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q002",
+        "type": "single",
+        "stem": "班规已经规定课前准备好书本，但小宇没做到，班干部应该？",
+        "options": [
+          "A. 提醒规则，帮他改正",
+          "B. 让全班不理他",
+          "C. 当众羞辱他",
+          "D. 把他这一次的表现定为今后都不能遵守班规"
+        ],
+        "answer": "A. 提醒规则，帮他改正",
+        "explanation": {
+          "keyPointHint": "执行规则要明确而尊重。",
+          "stepByStep": "指出具体行为并给予改进机会，有助于自律。",
+          "dailyExample": "值日生提醒同学关灯，并一起检查。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q003",
+        "type": "fill",
+        "stem": "班规一旦制定，所有成员都应____，包括班干部。",
+        "answer": "遵守",
+        "acceptedAnswers": [
+          "遵守",
+          "自觉遵守"
+        ],
+        "explanation": {
+          "keyPointHint": "规则面前人人平等。",
+          "stepByStep": "班干部带头遵守，规则才有公信力。",
+          "dailyExample": "排队时老师的孩子也按顺序等候。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q004",
+        "type": "boolean",
+        "stem": "班规只用来约束表现不好的同学，班干部可以不遵守。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "班规适用于全体成员。",
+          "stepByStep": "规则面前没有特权，才能维护公平。",
+          "dailyExample": "体育委员也要参加值日并遵守课堂纪律。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q005",
+        "type": "single",
+        "stem": "有同学建议增加“图书角借阅登记”规则，主要目的是？",
+        "options": [
+          "A. 检查谁读书最多并嘲笑别人",
+          "B. 把图书角占为己有",
+          "C. 方便爱护和归还图书",
+          "D. 让同学不能借书"
+        ],
+        "answer": "C. 方便爱护和归还图书",
+        "explanation": {
+          "keyPointHint": "规则可以解决实际问题。",
+          "stepByStep": "登记能明确借阅情况，减少遗失和争执。",
+          "dailyExample": "家庭工具借用后放回原处并告诉家人。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q006",
+        "type": "single",
+        "stem": "班级决定每周五进行图书整理，小周有事不能参加，应该？",
+        "options": [
+          "A. 等大家整理完再解释，认为别人自然会顶上",
+          "B. 破坏图书角",
+          "C. 故意缺席不解释",
+          "D. 事先说明，商量换班"
+        ],
+        "answer": "D. 事先说明，商量换班",
+        "explanation": {
+          "keyPointHint": "承担集体责任需要诚信沟通。",
+          "stepByStep": "提前协商调换，能保证任务落实。",
+          "dailyExample": "不能参加小组打扫时，提前和同伴换时间。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u1-q007",
+        "type": "boolean",
+        "stem": "好的班规应当清楚、合理，并且能够执行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "规则质量影响执行效果。",
+          "stepByStep": "明确具体的要求便于大家理解和遵守。",
+          "dailyExample": "约定“离开教室前检查桌椅”比“保持整洁”更清楚。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=2-23",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "advanced"
       }
     ],
     "g4-upper-morality-u2": [
@@ -122,6 +268,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q001",
+        "type": "fill",
+        "stem": "父母晚归时，可以给父母____并说明情况。",
+        "answer": "留饭",
+        "acceptedAnswers": [
+          "留饭",
+          "留好饭"
+        ],
+        "explanation": {
+          "keyPointHint": "家庭责任包括体谅和基本自理。",
+          "stepByStep": "留饭和说明情况，既照顾家人也避免浪费。",
+          "dailyExample": "家人晚归时把汤盖好并留纸条。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q002",
+        "type": "single",
+        "stem": "爸爸答应周末修自行车，却临时加班，孩子应该？",
+        "options": [
+          "A. 把自行车扔到街上",
+          "B. 偷偷弄坏爸爸的工具",
+          "C. 表达失落，理解原因并重新约定",
+          "D. 认为爸爸故意骗人，永远不原谅"
+        ],
+        "answer": "C. 表达失落，理解原因并重新约定",
+        "explanation": {
+          "keyPointHint": "理解家人不等于忽视自己的感受。",
+          "stepByStep": "可以说明失望，同时接受合理原因并协商新时间。",
+          "dailyExample": "朋友临时取消约定时，问清原因再约时间。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q003",
+        "type": "fill",
+        "stem": "做力所能及的家务，是承担____责任的表现。",
+        "answer": "家庭",
+        "acceptedAnswers": [
+          "家庭",
+          "家庭责任"
+        ],
+        "explanation": {
+          "keyPointHint": "家庭成员应共同分担家务。",
+          "stepByStep": "整理物品、洗碗等能减轻家人负担。",
+          "dailyExample": "饭后主动收拾自己的碗筷。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q004",
+        "type": "fill",
+        "stem": "分担家务要力所能及，不能耽误____。",
+        "answer": "学习",
+        "acceptedAnswers": [
+          "学习"
+        ],
+        "explanation": {
+          "keyPointHint": "分担家务要符合年龄和能力。",
+          "stepByStep": "学生既要学习，也要承担力所能及的家务。",
+          "dailyExample": "小学生可以整理书包、倒垃圾，不必做危险家务。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q005",
+        "type": "single",
+        "stem": "妈妈身体不舒服，哪种做法更体贴？",
+        "options": [
+          "A. 大声播放音乐",
+          "B. 轻声活动，留意她的需要",
+          "C. 为了让她高兴，在床边一直大声播放热闹节目",
+          "D. 假装没看见"
+        ],
+        "answer": "B. 轻声活动，留意她的需要",
+        "explanation": {
+          "keyPointHint": "关心家人要考虑其身体状况。",
+          "stepByStep": "降低打扰并及时告知可信任的家人，是实际帮助。",
+          "dailyExample": "爸爸感冒时，提醒他按时吃药。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q006",
+        "type": "single",
+        "stem": "奶奶不会使用手机挂号，你可以？",
+        "options": [
+          "A. 耐心指导，保护隐私",
+          "B. 把奶奶的证件发到公开群里，请谁有空谁代办",
+          "C. 嘲笑她落后",
+          "D. 让她以后都不要去医院"
+        ],
+        "answer": "A. 耐心指导，保护隐私",
+        "explanation": {
+          "keyPointHint": "数字时代的家庭互助需要耐心和安全意识。",
+          "stepByStep": "教操作时不要索取或泄露隐私信息。",
+          "dailyExample": "帮长辈设置紧急联系人，但不代管支付密码。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u2-q007",
+        "type": "boolean",
+        "stem": "家人之间意见不同时，可以冷静表达理由，并一起商量。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "平等沟通有助于家庭和睦。",
+          "stepByStep": "倾听和协商比争吵更能解决问题。",
+          "dailyExample": "选择家庭聚餐地点时，先听取每个人的意见。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=24-45",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
       }
     ],
     "g4-upper-morality-u3": [
@@ -182,6 +473,152 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q001",
+        "type": "fill",
+        "stem": "收到陌生领取皮肤链接，应不____并告诉家长。",
+        "answer": "点击",
+        "acceptedAnswers": [
+          "点击",
+          "随意点击"
+        ],
+        "explanation": {
+          "keyPointHint": "网络信息可能包含诈骗风险。",
+          "stepByStep": "陌生链接不要点，涉及账号和金钱要谨慎。",
+          "dailyExample": "收到中奖消息时先通过官方渠道核实。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q002",
+        "type": "single",
+        "stem": "在班级群看到未经证实的同学照片被嘲笑，你应该？",
+        "options": [
+          "A. 跟着转发",
+          "B. 把原图发给更多人，请大家评分决定该不该笑",
+          "C. 添油加醋",
+          "D. 停止转发，告诉老师"
+        ],
+        "answer": "D. 停止转发，告诉老师",
+        "explanation": {
+          "keyPointHint": "网络行为也要尊重他人人格。",
+          "stepByStep": "不传播可避免伤害扩大，报告有助于处理。",
+          "dailyExample": "看到同学被恶意P图时，保存证据请成人帮助。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q003",
+        "type": "fill",
+        "stem": "设置网络账号密码时，不要使用生日等容易被猜到的信息，应增强____意识。",
+        "answer": "安全",
+        "acceptedAnswers": [
+          "安全",
+          "信息保护"
+        ],
+        "explanation": {
+          "keyPointHint": "账号安全需要主动防护。",
+          "stepByStep": "强密码和验证码保护能降低盗号风险。",
+          "dailyExample": "不把验证码告诉自称客服的陌生人。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q004",
+        "type": "fill",
+        "stem": "网络言行也要遵守____和道德。",
+        "answer": "法律",
+        "acceptedAnswers": [
+          "法律",
+          "法律法规"
+        ],
+        "explanation": {
+          "keyPointHint": "网络空间不是法外之地。",
+          "stepByStep": "网络言行同样可能侵犯他人权利并承担责任。",
+          "dailyExample": "发帖前想一想是否愿意对自己的话负责。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q005",
+        "type": "single",
+        "stem": "朋友约你周末去陌生网友家见面，你应该？",
+        "options": [
+          "A. 独自偷偷前往",
+          "B. 不告诉家人具体地址，只请同学帮忙记下回程路线",
+          "C. 带很多现金赴约",
+          "D. 拒绝前往并告诉家长"
+        ],
+        "answer": "D. 拒绝前往并告诉家长",
+        "explanation": {
+          "keyPointHint": "网友见面存在安全风险。",
+          "stepByStep": "不独自见陌生网友，告知可信任的成年人更安全。",
+          "dailyExample": "有网友约地点时，先告诉父母并征求建议。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q006",
+        "type": "single",
+        "stem": "上网查资料时，怎样判断信息更可靠？",
+        "options": [
+          "A. 先看点赞的多少，把最热门的一条认作事实",
+          "B. 只看标题吓不吓人",
+          "C. 核对来源和证据",
+          "D. 凡是朋友说的都信"
+        ],
+        "answer": "C. 核对来源和证据",
+        "explanation": {
+          "keyPointHint": "信息辨识需要核查来源和证据。",
+          "stepByStep": "权威来源、完整证据和多方印证能提高可靠性。",
+          "dailyExample": "看到健康偏方时，查正规医疗机构的信息。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u3-q007",
+        "type": "boolean",
+        "stem": "使用网络应控制时间，保护眼睛并保证休息。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "健康上网需要自我管理。",
+          "stepByStep": "合理安排线上学习与线下活动，有助于身心健康。",
+          "dailyExample": "每使用二十分钟屏幕，就远眺一会儿。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=46-67",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
       }
     ],
     "g4-upper-morality-u4": [
@@ -242,6 +679,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q001",
+        "type": "fill",
+        "stem": "低碳生活要做到人走灯____，白天充分利用自然光。",
+        "answer": "灭",
+        "acceptedAnswers": [
+          "灭",
+          "熄灭"
+        ],
+        "explanation": {
+          "keyPointHint": "低碳生活从节约能源开始。",
+          "stepByStep": "随手关灯能减少能源消耗。",
+          "dailyExample": "白天阅读不需要开灯时关掉台灯。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q002",
+        "type": "single",
+        "stem": "上学可以步行或骑车，但距离较远，更合适的绿色出行方式是？",
+        "options": [
+          "A. 和家人拼车或乘公共交通",
+          "B. 每人单独开车",
+          "C. 把车停在校门口堵住通道",
+          "D. 让父亲绕远路接送"
+        ],
+        "answer": "A. 和家人拼车或乘公共交通",
+        "explanation": {
+          "keyPointHint": "绿色出行要结合实际情况。",
+          "stepByStep": "公共交通和拼车能减少单位出行的能耗。",
+          "dailyExample": "周末全家一起乘地铁去博物馆。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q003",
+        "type": "fill",
+        "stem": "购物时自带环保袋，可以减少一次性____用品。",
+        "answer": "塑料",
+        "acceptedAnswers": [
+          "塑料"
+        ],
+        "explanation": {
+          "keyPointHint": "重复使用是减量生活。",
+          "stepByStep": "少用一次性用品能减少垃圾和资源消耗。",
+          "dailyExample": "外出就餐自带水杯，不用一次性纸杯。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q004",
+        "type": "boolean",
+        "stem": "天气很热时，空调开得越低越低碳。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "空调温度过低会增加能耗。",
+          "stepByStep": "合理设定温度并定期清洁滤网更节能。",
+          "dailyExample": "夏天把空调设为二十六摄氏度左右。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q005",
+        "type": "single",
+        "stem": "班级开展“旧物改造”，最有意义的做法是？",
+        "options": [
+          "A. 把还能用的旧物做成实用新物品",
+          "B. 把旧物全部扔掉买新的",
+          "C. 用有毒材料做手工",
+          "D. 只拍照不行动"
+        ],
+        "answer": "A. 把还能用的旧物做成实用新物品",
+        "explanation": {
+          "keyPointHint": "再利用能延长物品寿命。",
+          "stepByStep": "在安全前提下改造旧物，可以减少浪费。",
+          "dailyExample": "用干净纸盒做笔筒。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q006",
+        "type": "single",
+        "stem": "发现学校水龙头漏水，最积极的做法是？",
+        "options": [
+          "A. 让水继续流",
+          "B. 用石头堵住",
+          "C. 报告老师维修，并提醒大家节约用水",
+          "D. 把水引到教室里玩"
+        ],
+        "answer": "C. 报告老师维修，并提醒大家节约用水",
+        "explanation": {
+          "keyPointHint": "低碳行动也包括及时修复浪费。",
+          "stepByStep": "漏水持续会造成资源损失，应尽快报告。",
+          "dailyExample": "在家发现马桶漏水，告诉家人请人维修。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-upper-morality-u4-q007",
+        "type": "boolean",
+        "stem": "保护环境会降低生活质量，所以不必减少浪费。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "绿色生活有利于长期健康。",
+          "stepByStep": "节约资源不是降低舒适，而是避免不必要的消耗。",
+          "dailyExample": "把洗菜水用于浇花，既节水又养护植物。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书道德与法治四年级上册.pdf#page=68-89",
+        "freePepBookId": "1284001401261",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001401261/",
+        "difficulty": "basic"
       }
     ],
     "g4-lower-morality-u1": [
@@ -302,6 +884,152 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q001",
+        "type": "fill",
+        "stem": "答应朋友练琴后收到其他邀请，应遵守原____。",
+        "answer": "约定",
+        "acceptedAnswers": [
+          "约定",
+          "承诺"
+        ],
+        "explanation": {
+          "keyPointHint": "守信需要认真对待已有约定。",
+          "stepByStep": "若确实无法履行，应提前说明并协商补救。",
+          "dailyExample": "不能参加小组活动时尽早告诉同伴。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q002",
+        "type": "single",
+        "stem": "朋友把你告诉他的烦恼告诉了别人，修复关系的第一步是？",
+        "options": [
+          "A. 表达受伤，并讨论如何重建信任",
+          "B. 在背后辱骂他",
+          "C. 把他的所有秘密公开",
+          "D. 找人威胁他"
+        ],
+        "answer": "A. 表达受伤，并讨论如何重建信任",
+        "explanation": {
+          "keyPointHint": "信任受损需要真诚沟通。",
+          "stepByStep": "说清边界和感受，比报复更能解决问题。",
+          "dailyExample": "朋友借书弄丢后，先沟通赔偿和保管办法。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q003",
+        "type": "fill",
+        "stem": "答应别人的事情，要尽量按时____。",
+        "answer": "做到",
+        "acceptedAnswers": [
+          "做到",
+          "完成"
+        ],
+        "explanation": {
+          "keyPointHint": "承诺需要用行动兑现。",
+          "stepByStep": "估计自己能力后再承诺，更容易守信。",
+          "dailyExample": "答应帮同学带书，就提前放到他桌上。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q004",
+        "type": "boolean",
+        "stem": "为了不得罪朋友，即使不同意他的做法也要装作赞成。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "真诚友谊可以包含不同意见。",
+          "stepByStep": "尊重地表达反对，比虚伪附和更可靠。",
+          "dailyExample": "朋友想逃课时，明确说这不合适并劝他回班。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q005",
+        "type": "single",
+        "stem": "同伴想抄你的作业，你应该？",
+        "options": [
+          "A. 直接把作业递给他",
+          "B. 收钱给他抄",
+          "C. 说明可以讲思路，但不能直接抄",
+          "D. 偷偷把答案改成错的"
+        ],
+        "answer": "C. 说明可以讲思路，但不能直接抄",
+        "explanation": {
+          "keyPointHint": "帮助朋友不能损害学习规则。",
+          "stepByStep": "讲解方法能真正帮助他，抄袭则失去练习意义。",
+          "dailyExample": "给同学讲题时，让他先说出自己的思路。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q006",
+        "type": "single",
+        "stem": "发现朋友被误会，你可以？",
+        "options": [
+          "A. 让朋友以暴制暴",
+          "B. 先了解情况，再提供合适帮助",
+          "C. 不问青红皂白帮他吵架",
+          "D. 编造证据骗老师"
+        ],
+        "answer": "B. 先了解情况，再提供合适帮助",
+        "explanation": {
+          "keyPointHint": "友谊需要理性判断。",
+          "stepByStep": "了解事实、遵守规则，才是对朋友负责。",
+          "dailyExample": "看到同学被错怪，劝他先向老师说明情况。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u1-q007",
+        "type": "boolean",
+        "stem": "真诚的友谊经得起不同意见，也经得起时间考验。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "友谊需要尊重、信任和坚持。",
+          "stepByStep": "遇到分歧仍能沟通，友谊会更加稳固。",
+          "dailyExample": "和朋友因游戏规则争论后，一起找到双方都能接受的办法。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=2-23",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
       }
     ],
     "g4-lower-morality-u2": [
@@ -362,6 +1090,153 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q001",
+        "type": "fill",
+        "stem": "购物时，除价格外，还应关注商品的____和保质期。",
+        "explanation": {
+          "keyPointHint": "消费要比较信息，不被促销牵着走。",
+          "stepByStep": "需要、价格、质量共同决定是否购买。",
+          "dailyExample": "买文具时比较单价和耐用程度。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "advanced",
+        "answer": "质量",
+        "acceptedAnswers": [
+          "质量",
+          "品质"
+        ]
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q002",
+        "type": "single",
+        "stem": "网购商品与描述明显不符，首先应该？",
+        "options": [
+          "A. 公开商家个人信息",
+          "B. 马上辱骂商家",
+          "C. 随意给差评并索要钱财",
+          "D. 保存订单和聊天记录，通过平台正规渠道维权"
+        ],
+        "answer": "D. 保存订单和聊天记录，通过平台正规渠道维权",
+        "explanation": {
+          "keyPointHint": "消费者维权要保留证据。",
+          "stepByStep": "订单、照片和沟通记录是协商和投诉的依据。",
+          "dailyExample": "收到的书缺页时，先拍照记录再联系客服。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q003",
+        "type": "fill",
+        "stem": "购物后保留好____，出现问题时便于维权。",
+        "answer": "小票",
+        "acceptedAnswers": [
+          "小票",
+          "发票",
+          "购物凭证"
+        ],
+        "explanation": {
+          "keyPointHint": "购物凭证是消费维权的重要证据。",
+          "stepByStep": "凭证能证明交易内容和时间。",
+          "dailyExample": "网购后保存订单页面和快递单号。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q004",
+        "type": "boolean",
+        "stem": "只要商品便宜，即使是三无产品也可以买。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "价格不能代替质量和安全。",
+          "stepByStep": "三无产品难以追溯，可能存在质量风险。",
+          "dailyExample": "买食品时查看生产日期和厂家信息。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q005",
+        "type": "single",
+        "stem": "同学劝你用自己的零花钱买整套盲盒，最理性的做法是？",
+        "options": [
+          "A. 嘲笑不买的人",
+          "B. 设定预算，想清楚是否真的需要",
+          "C. 借钱也要买齐",
+          "D. 偷偷拿家里的钱买"
+        ],
+        "answer": "B. 设定预算，想清楚是否真的需要",
+        "explanation": {
+          "keyPointHint": "理性消费需要预算和自我控制。",
+          "stepByStep": "区分需要和想要，能避免冲动消费。",
+          "dailyExample": "购物前列清单，不买清单外的玩具。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q006",
+        "type": "single",
+        "stem": "发现商家短斤缺两，可以？",
+        "options": [
+          "A. 直接把摊位砸了",
+          "B. 以后欺骗其他顾客",
+          "C. 要求按实际重量结算，必要时投诉",
+          "D. 拿走更多商品补偿"
+        ],
+        "answer": "C. 要求按实际重量结算，必要时投诉",
+        "explanation": {
+          "keyPointHint": "消费者有权获得公平交易。",
+          "stepByStep": "复称取证并通过市场管理渠道投诉是合法方式。",
+          "dailyExample": "买水果时发现重量不对，请负责人现场复称。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u2-q007",
+        "type": "boolean",
+        "stem": "购买商品时比较几家价格，是精明消费的表现。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "比较信息有助于做出合理选择。",
+          "stepByStep": "在质量相近时比较价格，可以节约开支。",
+          "dailyExample": "买笔记本前，先看看不同规格的单价。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=24-45",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
       }
     ],
     "g4-lower-morality-u3": [
@@ -422,6 +1297,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q001",
+        "type": "fill",
+        "stem": "尊重劳动，就要珍惜他人成果，不乱扔____。",
+        "answer": "垃圾",
+        "acceptedAnswers": [
+          "垃圾"
+        ],
+        "explanation": {
+          "keyPointHint": "劳动没有高低贵贱之分。",
+          "stepByStep": "不乱扔垃圾是对劳动者成果的尊重。",
+          "dailyExample": "在食堂用餐后把餐盘送到回收处。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q002",
+        "type": "single",
+        "stem": "学校请保安叔叔讲工作经历，最合适的倾听方式是？",
+        "options": [
+          "A. 嘲笑他的工作服",
+          "B. 认真听，并关心他的安全",
+          "C. 认为这与自己无关",
+          "D. 偷偷录音取笑"
+        ],
+        "answer": "B. 认真听，并关心他的安全",
+        "explanation": {
+          "keyPointHint": "每种职业都值得尊重。",
+          "stepByStep": "了解不同劳动的辛苦，能学会珍惜和尊重。",
+          "dailyExample": "向快递员说谢谢，不把包裹乱丢。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q003",
+        "type": "fill",
+        "stem": "一碗米饭要经过种植、收获、运输和____等环节。",
+        "answer": "烹饪",
+        "acceptedAnswers": [
+          "烹饪",
+          "加工"
+        ],
+        "explanation": {
+          "keyPointHint": "劳动创造美好生活。",
+          "stepByStep": "许多普通劳动者共同保障我们的生活。",
+          "dailyExample": "吃饭时不挑食、不浪费。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q004",
+        "type": "boolean",
+        "stem": "农民种粮食很辛苦，所以我们可以随意浪费。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "珍惜粮食是对劳动的尊重。",
+          "stepByStep": "按需取餐，能减少不必要的浪费。",
+          "dailyExample": "在餐厅点餐时，不够再添。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q005",
+        "type": "single",
+        "stem": "发现校园里的植物总是枯死，可以？",
+        "options": [
+          "A. 和同学调查浇水、光照情况并请教",
+          "B. 怪园丁不认真",
+          "C. 往花坛里倒热水",
+          "D. 把植物全部拔掉"
+        ],
+        "answer": "A. 和同学调查浇水、光照情况并请教",
+        "explanation": {
+          "keyPointHint": "尊重劳动也要理解劳动方法。",
+          "stepByStep": "调查原因并请教专业人员，比指责更有帮助。",
+          "dailyExample": "家里的盆栽黄叶时，先查浇水频率。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q006",
+        "type": "single",
+        "stem": "班级组织“职业体验”，最应遵守的是？",
+        "options": [
+          "A. 随意操作机器",
+          "B. 只选看起来轻松的职业",
+          "C. 中途擅离岗位",
+          "D. 尊重指导人员，遵守安全规则"
+        ],
+        "answer": "D. 尊重指导人员，遵守安全规则",
+        "explanation": {
+          "keyPointHint": "职业体验需要安全和尊重。",
+          "stepByStep": "听从指导、不擅自操作，才能安全学习。",
+          "dailyExample": "在面包店体验时，先洗手再按师傅要求操作。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u3-q007",
+        "type": "boolean",
+        "stem": "尊重劳动者，就要尊重他们的劳动成果和人格。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "劳动尊严体现在日常态度中。",
+          "stepByStep": "不贬低职业、不浪费成果，是最基本的尊重。",
+          "dailyExample": "看完图书后把书放回原处，方便下一位读者。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=46-67",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
       }
     ],
     "g4-lower-morality-u4": [
@@ -482,6 +1502,152 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q001",
+        "type": "fill",
+        "stem": "家乡古镇修缮应尊重其____价值，在保护基础上改善生活。",
+        "answer": "历史",
+        "acceptedAnswers": [
+          "历史",
+          "历史文化"
+        ],
+        "explanation": {
+          "keyPointHint": "家乡文化保护要兼顾传承和生活。",
+          "stepByStep": "尊重历史风貌并改善设施，能让文化持续存在。",
+          "dailyExample": "参观老宅时不钉钉子、不触摸脆弱构件。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q002",
+        "type": "single",
+        "stem": "学校邀请老人讲家乡传说，你可以？",
+        "options": [
+          "A. 认为只有课本知识有用",
+          "B. 认真记录并了解其中的文化记忆",
+          "C. 随便篡改后传播",
+          "D. 嘲笑故事太土"
+        ],
+        "answer": "B. 认真记录并了解其中的文化记忆",
+        "explanation": {
+          "keyPointHint": "口述传统也是家乡文化的一部分。",
+          "stepByStep": "倾听和记录能保存地方记忆。",
+          "dailyExample": "请家人讲老街名字的来历。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q003",
+        "type": "fill",
+        "stem": "保护家乡文化，我们可以参观博物馆、阅读地方志，也可以学习传统____。",
+        "answer": "技艺",
+        "acceptedAnswers": [
+          "技艺",
+          "手工艺"
+        ],
+        "explanation": {
+          "keyPointHint": "了解文化需要多种途径。",
+          "stepByStep": "学习技艺能体会其中的智慧和审美。",
+          "dailyExample": "向手艺人请教剪纸的基本折法。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q004",
+        "type": "boolean",
+        "stem": "家乡文化只有古老的东西，新变化不算文化。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "文化在实践中不断发展。",
+          "stepByStep": "传统与创新可以共同构成地方文化。",
+          "dailyExample": "老茶馆使用电子点单，也保留着待客礼仪。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q005",
+        "type": "single",
+        "stem": "开发家乡旅游时，哪种做法更负责任？",
+        "options": [
+          "A. 制造大量一次性垃圾",
+          "B. 设置保护标识并做好文明引导",
+          "C. 砍掉古树建停车场",
+          "D. 让游客随意攀爬古建筑"
+        ],
+        "answer": "B. 设置保护标识并做好文明引导",
+        "explanation": {
+          "keyPointHint": "文化保护需要规则和引导。",
+          "stepByStep": "保护优先、文明旅游，才能实现持续发展。",
+          "dailyExample": "在景区参观时，不越过围栏拍照。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q006",
+        "type": "single",
+        "stem": "家乡举办非遗展演，观众应该？",
+        "options": [
+          "A. 网上辱骂表演者",
+          "B. 冲上台抢道具",
+          "C. 随意打断演员",
+          "D. 尊重展演规则，热烈而文明地观看"
+        ],
+        "answer": "D. 尊重展演规则，热烈而文明地观看",
+        "explanation": {
+          "keyPointHint": "欣赏传统文化也要有公共礼仪。",
+          "stepByStep": "安静观看、适时鼓掌，是对传承人的尊重。",
+          "dailyExample": "观看校园戏曲表演时，在合适段落鼓掌。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g4-lower-morality-u4-q007",
+        "type": "boolean",
+        "stem": "热爱家乡文化，也可以向更多人介绍家乡的美好。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "文化自信来自了解和分享。",
+          "stepByStep": "客观、生动地讲述家乡，能增进他人理解。",
+          "dailyExample": "为外地同学制作一张家乡美食地图。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/四年级/义务教育教科书 道德与法治 四年级下册.pdf#page=68-89",
+        "freePepBookId": "1284001402191",
+        "freePepReaderUrl": "https://book.pep.com.cn/1284001402191/",
+        "difficulty": "advanced"
       }
     ]
   }

@@ -62,6 +62,213 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "校园里发现一片陌生叶子，想弄清楚它的形状，最直接的办法是？",
+        "options": [
+          "A. 只凭叶片大小猜种类",
+          "B. 把它揉碎后闻气味",
+          "C. 让同学说出叶子的名字，我只记这个名字",
+          "D. 观察并画下轮廓"
+        ],
+        "answer": "D. 观察并画下轮廓",
+        "explanation": {
+          "keyPointHint": "观察要围绕可感知的特征，并如实记录。",
+          "stepByStep": "观察叶形、叶缘等特征，比主观猜测更可靠。",
+          "dailyExample": "周末画一片银杏叶，能发现它像一把小扇子。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小组想比较两支铅笔哪支长，下列做法最公平的是？",
+        "options": [
+          "A. 先看哪支笔颜色漂亮",
+          "B. 让铅笔任意摆放再看",
+          "C. 把两端对齐后比较",
+          "D. 斜着拿在手里估一估"
+        ],
+        "answer": "C. 把两端对齐后比较",
+        "explanation": {
+          "keyPointHint": "比较长度需要统一起点和方向。",
+          "stepByStep": "两端对齐可排除斜放造成的视觉误差。",
+          "dailyExample": "量身高时脚后跟贴齐墙，读数才准确。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小明说“今天很热”，怎样记录能让别人看明白？",
+        "options": [
+          "A. 写别人也说热",
+          "B. 记下何时、何地和几度",
+          "C. 用很多个“热”字，表示自己当时感觉特别热",
+          "D. 写自己穿了短袖"
+        ],
+        "answer": "B. 记下何时、何地和几度",
+        "explanation": {
+          "keyPointHint": "科学记录应具体、可核对。",
+          "stepByStep": "时间、地点和测量值使观察具有可比性。",
+          "dailyExample": "气象记录若只有“热”，第二天就难比较变化。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "观察物体时，除了看和摸，我们还常用____来闻气味。",
+        "answer": "鼻子",
+        "acceptedAnswers": [
+          "鼻子"
+        ],
+        "explanation": {
+          "keyPointHint": "人体感觉器官可用于观察，但使用时要确保安全。",
+          "stepByStep": "闻不明气体应扇闻，不能直接把鼻子凑近。",
+          "dailyExample": "厨房里辨别醋和酱油，可轻轻扇闻气味。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "把同品种黄豆按大小分开，依据的是豆子的____特征。",
+        "answer": "形态",
+        "acceptedAnswers": [
+          "形态"
+        ],
+        "explanation": {
+          "keyPointHint": "分类可依据形状、大小、颜色等特征。",
+          "stepByStep": "大小是可直接观察和比较的形态特征。",
+          "dailyExample": "整理纽扣时按直径分格就是分类。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "科学记录应尊重客观____，不能随意涂改实验数据。",
+        "answer": "事实",
+        "acceptedAnswers": [
+          "事实"
+        ],
+        "explanation": {
+          "keyPointHint": "科学记录必须真实。",
+          "stepByStep": "证据可能不符合猜想，但不能修改。",
+          "dailyExample": "记账也要如实填写，不能为了平衡改数字。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "观察未知白色粉末时，可以直接取少量放进嘴里品尝。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "未知物品不能入口，安全先于观察。",
+          "stepByStep": "品尝可能带来中毒风险，应请成人用安全方法辨别。",
+          "dailyExample": "看见彩色糖果可以吃，但实验室粉末绝不能尝试。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "只改变一个条件、其他条件保持相同的对比实验，更容易说明变化原因。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "控制变量能提高实验结论的可靠性。",
+          "stepByStep": "只改变一个条件后，结果差异更可能来自该条件。",
+          "dailyExample": "比较两种花盆时，应保持土壤和浇水量相同。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "四个发现中，最适合提出科学问题的是？",
+        "options": [
+          "A. 浇水多少会影响长势吗",
+          "B. 这盆花真漂亮",
+          "C. 我喜欢绿色",
+          "D. 学校花坛里，哪一种花应该评为最漂亮的花"
+        ],
+        "answer": "A. 浇水多少会影响长势吗",
+        "explanation": {
+          "keyPointHint": "科学问题应能通过观察或实验寻找证据。",
+          "stepByStep": "“浇水多少”和“长势”都可被观察或测量。",
+          "dailyExample": "想弄明白为什么阳台上的苗徒长，就能提出可研究的问题。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u1-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较两种纸的吸水性时，下列设计最严谨的是？",
+        "options": [
+          "A. 用一种纸滴一滴，另一种滴十滴",
+          "B. 把两种纸同时泡到完全透明",
+          "C. 只摸干纸的厚薄判断吸水性",
+          "D. 纸片大小相同，分别滴入等量水"
+        ],
+        "answer": "D. 纸片大小相同，分别滴入等量水",
+        "explanation": {
+          "keyPointHint": "吸水实验要控制纸片大小和水量。",
+          "stepByStep": "只改变纸的种类，才能比较吸水差异。",
+          "dailyExample": "厨房纸和普通纸同时接等量泼洒的水，就能看出差别。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=2-17",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
       }
     ],
     "g1-upper-science-u2": [
@@ -122,6 +329,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "观察金鱼时，想让它在水中游动又能减少惊扰，应怎样做？",
+        "options": [
+          "A. 在玻璃上敲几下，让鱼每次都游到眼前",
+          "B. 反复敲击鱼缸",
+          "C. 隔着缸壁安静看",
+          "D. 用手快速搅动水"
+        ],
+        "answer": "C. 隔着缸壁安静看",
+        "explanation": {
+          "keyPointHint": "动物观察应以不伤害、不惊扰为前提。",
+          "stepByStep": "安静观察能获得自然行为，也保护动物。",
+          "dailyExample": "去水族馆隔着玻璃看鱼，比敲玻璃更合适。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "猫和兔都能在家生活，给它们准备住处时首先要考虑？",
+        "options": [
+          "A. 先挑外表好看的窝，再看它能不能转身",
+          "B. 安全、干燥、有活动空间",
+          "C. 颜色越鲜艳越好",
+          "D. 只铺光滑塑料布"
+        ],
+        "answer": "B. 安全、干燥、有活动空间",
+        "explanation": {
+          "keyPointHint": "动物生活需要安全、适宜的栖息环境。",
+          "stepByStep": "住所应避免危险并满足基本活动需要。",
+          "dailyExample": "兔窝需要防滑垫面，否则容易扭伤脚。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "记录小狗一天的活动，最有用的方法是？",
+        "options": [
+          "A. 按时段记下它做的事",
+          "B. 只记它跑得最快的一次，用来代表整天的活动",
+          "C. 把它整天关起来不看",
+          "D. 只记录吃饭不记录活动"
+        ],
+        "answer": "A. 按时段记下它做的事",
+        "explanation": {
+          "keyPointHint": "连续、分时段记录能反映动物行为规律。",
+          "stepByStep": "时间、行为和次数让记录可以比较。",
+          "dailyExample": "用作息表记录宠物睡眠，可发现它午后最安静。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "金鱼生活在水中，用____呼吸。",
+        "answer": "鳃",
+        "acceptedAnswers": [
+          "鳃"
+        ],
+        "explanation": {
+          "keyPointHint": "不同动物有适应其环境的呼吸结构。",
+          "stepByStep": "鳃能从水中获取溶解氧。",
+          "dailyExample": "鱼缸增氧泵冒泡，可帮助增加水中氧气。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "猫和兔身体表面都有____，可以保温。",
+        "answer": "毛",
+        "acceptedAnswers": [
+          "毛"
+        ],
+        "explanation": {
+          "keyPointHint": "毛是哺乳动物体表的重要特征。",
+          "stepByStep": "体毛形成保温层，减少热量散失。",
+          "dailyExample": "冬天摸一摸猫背，能感到毛发蓬松保暖。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "照顾家养动物应提供适宜的____、食物和水。",
+        "answer": "环境",
+        "acceptedAnswers": [
+          "环境"
+        ],
+        "explanation": {
+          "keyPointHint": "动物需要安全适宜的栖息环境。",
+          "stepByStep": "环境、食物和水都是基本需要。",
+          "dailyExample": "宠物窝应干燥通风并避免危险。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "观察动物时不追赶、不拉扯，可以减少动物受伤。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "友好观察应尊重动物的安全和意愿。",
+          "stepByStep": "动物受惊时可能逃跑或反击，保持距离更安全。",
+          "dailyExample": "在公园看到猫，蹲下安静看比追着跑更好。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "不同动物的腿和身体形状不同，但它们都可能有各自适应环境的特点。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "动物结构与其生活方式密切相关。",
+          "stepByStep": "观察腿长、体型等，可理解其活动方式。",
+          "dailyExample": "鸭子的蹼足适合划水，猫的利爪适合攀抓。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "想了解蚂蚁喜欢什么环境，哪种观察地点最合适？",
+        "options": [
+          "A. 把蚂蚁放在火上烤",
+          "B. 用手捏住蚂蚁不放",
+          "C. 专挑从来没见过蚂蚁的地面，用一次观察下结论",
+          "D. 去蚁群常出现处静看"
+        ],
+        "answer": "D. 去蚁群常出现处静看",
+        "explanation": {
+          "keyPointHint": "研究动物行为要选择自然环境并保护动物。",
+          "stepByStep": "真实观察才能发现其活动与环境的关系。",
+          "dailyExample": "在墙角发现蚂蚁路线后，可蹲在远处记录。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=18-33",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
       }
     ],
     "g1-upper-science-u3": [
@@ -182,6 +574,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "想知道书包带是什么材料，最可靠的判断依据是？",
+        "options": [
+          "A. 只闻书包装的书",
+          "B. 观察材料并查看说明",
+          "C. 用书包带的颜色来决定它是棉布还是尼龙",
+          "D. 只摸带子温度"
+        ],
+        "answer": "B. 观察材料并查看说明",
+        "explanation": {
+          "keyPointHint": "材料可从外观、触感、性能等多方面辨认。",
+          "stepByStep": "综合多种特征比单一猜测更可靠。",
+          "dailyExample": "雨衣标签会写明防水材料，选购时可查看。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列物品中，通常主要由金属制成的是？",
+        "options": [
+          "A. 不锈钢汤勺",
+          "B. 玻璃杯",
+          "C. 木筷子",
+          "D. 橡皮"
+        ],
+        "answer": "A. 不锈钢汤勺",
+        "explanation": {
+          "keyPointHint": "金属常具有光泽、导热等特征。",
+          "stepByStep": "汤勺常用不锈钢，是金属材料。",
+          "dailyExample": "金属锅传热快，拿取时要垫隔热布。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "纸杯装冷水后仍能保持较完整，主要利用了纸的哪种特点？",
+        "options": [
+          "A. 纸遇水立即变成金属",
+          "B. 纸能像磁铁吸住水",
+          "C. 纸永远不会吸水",
+          "D. 纤维结构使湿纸暂时不易破"
+        ],
+        "answer": "D. 纤维结构使湿纸暂时不易破",
+        "explanation": {
+          "keyPointHint": "纸由植物纤维构成，具有一定强度和吸水后的暂时支撑性。",
+          "stepByStep": "纤维交织成网，使纸杯短时间能盛水。",
+          "dailyExample": "报纸吸水快，但纸杯有内衬可减缓渗水。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "玻璃杯打碎后会出现许多小片，说明玻璃比较____。",
+        "answer": "脆",
+        "acceptedAnswers": [
+          "脆"
+        ],
+        "explanation": {
+          "keyPointHint": "脆性材料受撞击容易破碎。",
+          "stepByStep": "玻璃硬但韧性差，破碎后边缘锋利。",
+          "dailyExample": "端玻璃杯时应握稳，不能碰撞桌角。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "橡胶擦能擦掉铅笔字，是因为橡皮与纸摩擦时会留下____。",
+        "answer": "碎屑",
+        "acceptedAnswers": [
+          "碎屑"
+        ],
+        "explanation": {
+          "keyPointHint": "橡皮摩擦纸张产生碎屑并带走石墨。",
+          "stepByStep": "石墨颗粒黏在橡皮碎屑上随其离开纸面。",
+          "dailyExample": "擦错字后桌面的小黑条就是橡皮屑。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "塑料既有硬质材料，也有____材料。",
+        "answer": "柔软",
+        "acceptedAnswers": [
+          "柔软"
+        ],
+        "explanation": {
+          "keyPointHint": "不同塑料硬度和韧性不同。",
+          "stepByStep": "不能把所有塑料都当成一种。",
+          "dailyExample": "保鲜膜柔软，收纳箱较硬。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "金属汤匙和木汤匙摸起来冷热不同，可能因为它们导热快慢不同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "材料导热性影响触摸时的冷热感觉。",
+          "stepByStep": "金属通常导热快，会更快带走手上热量。",
+          "dailyExample": "冬天金属门把比木门把更冰手。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "用过的纸只要看起来干净，就一定能直接回收成新纸。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "回收还要看纤维状况和污染程度。",
+          "stepByStep": "油污、复合材料等会影响回收质量。",
+          "dailyExample": "沾满油渍的纸巾通常不能混入废纸回收。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要比较毛巾和棉布的吸水速度，最合理的操作是？",
+        "options": [
+          "A. 毛巾泡一小时，棉布泡一分钟",
+          "B. 只比较两条布的颜色",
+          "C. 剪成同样大小，同时放入等量水中",
+          "D. 把毛巾揉成一团，棉布铺开"
+        ],
+        "answer": "C. 剪成同样大小，同时放入等量水中",
+        "explanation": {
+          "keyPointHint": "吸水速度实验需控制大小、水量和时间。",
+          "stepByStep": "同时操作并统一条件，差异才可比较。",
+          "dailyExample": "抹洒在桌上的水时，可同样大小比较哪种布先吸干。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=34-49",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
       }
     ],
     "g1-upper-science-u4": [
@@ -242,6 +819,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "要把一张纸固定在展示板上，下列工具最合适的是？",
+        "options": [
+          "A. 圆头安全剪刀和胶带",
+          "B. 针和锥子",
+          "C. 火柴和打火机",
+          "D. 锤子和铁钉"
+        ],
+        "answer": "A. 圆头安全剪刀和胶带",
+        "explanation": {
+          "keyPointHint": "低年级制作应优先选择安全工具。",
+          "stepByStep": "圆头剪刀便于裁剪，胶带可固定纸张。",
+          "dailyExample": "做手抄报边框时，胶带比铁钉更安全。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "用剪刀剪纸时，哪种握法更稳？",
+        "options": [
+          "A. 把脸凑近剪刀尖",
+          "B. 拿剪刀边跑边剪",
+          "C. 把剪刀当尺子敲打",
+          "D. 手指远离刀口并缓慢开合"
+        ],
+        "answer": "D. 手指远离刀口并缓慢开合",
+        "explanation": {
+          "keyPointHint": "安全使用剪刀要控制距离和动作。",
+          "stepByStep": "稳握剪刀、集中注意能减少受伤。",
+          "dailyExample": "剪布料前先铺平桌面，手指不要挡在刀刃前。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "笔筒做好后总倒，最先可以尝试？",
+        "options": [
+          "A. 把铅笔削得更尖",
+          "B. 换一种无关的盒盖颜色",
+          "C. 扩大底部接触面积或增加配重",
+          "D. 把笔筒画得更花"
+        ],
+        "answer": "C. 扩大底部接触面积或增加配重",
+        "explanation": {
+          "keyPointHint": "稳定性与底部面积和重心有关。",
+          "stepByStep": "底部更宽、重心更低时更不容易倒。",
+          "dailyExample": "桌面杯垫比小瓶底宽，放饮料更稳。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "制作笔筒时，剪刀的主要作用是____材料。",
+        "answer": "裁剪",
+        "acceptedAnswers": [
+          "裁剪"
+        ],
+        "explanation": {
+          "keyPointHint": "剪刀可用于裁剪纸张等薄材料。",
+          "stepByStep": "沿画好的线裁剪能得到所需形状。",
+          "dailyExample": "做纸花时先用剪刀裁出花瓣。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "胶水干后能把两张纸粘在一起，这种现象叫做____。",
+        "answer": "黏合",
+        "acceptedAnswers": [
+          "黏合"
+        ],
+        "explanation": {
+          "keyPointHint": "胶水通过黏结作用连接材料。",
+          "stepByStep": "胶水填充接触面并固化形成连接。",
+          "dailyExample": "贴邮票背面刷少量胶水就能固定。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "使用工具前应请____检查并遵守操作规范。",
+        "answer": "成人",
+        "acceptedAnswers": [
+          "成人"
+        ],
+        "explanation": {
+          "keyPointHint": "工具使用要注意安全。",
+          "stepByStep": "成人检查可排除损坏和不适用。",
+          "dailyExample": "用美工刀时请家长指导更安全。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "作品第一次失败，就说明以后也一定做不好。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "制作通常需要测试和改进。",
+          "stepByStep": "失败结果能提示结构和材料的问题。",
+          "dailyExample": "小船进水后加高船帮，就可能比第一次稳。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "展示作品时说清用了什么材料和怎样改进，能帮助别人理解。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "交流制作过程是技术学习的重要环节。",
+          "stepByStep": "说明材料和改进依据可促进相互学习。",
+          "dailyExample": "班级展示时讲清“为什么加宽底座”比只说“好看”更有价值。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
+      },
+      {
+        "id": "original-batch-science-g1-upper-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两位同学合作做笔筒，最合理的分工是？",
+        "options": [
+          "A. 把工具藏起来轮流猜",
+          "B. 一人固定材料，一人安全裁剪并互相提醒",
+          "C. 两人同时抢同一把剪刀",
+          "D. 一人做所有事，另一人捣乱"
+        ],
+        "answer": "B. 一人固定材料，一人安全裁剪并互相提醒",
+        "explanation": {
+          "keyPointHint": "合作要明确任务并注意工具安全。",
+          "stepByStep": "相互配合、提醒能提高效率并减少风险。",
+          "dailyExample": "家里一起包礼物时，一人扶纸一人剪胶带就很顺畅。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书科学一年级上册.pdf#page=50-65",
+        "freePepBookId": "1244001101241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001101241/"
       }
     ],
     "g1-lower-science-u1": [
@@ -302,6 +1064,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "观察两种叶子时，想找出它们的不同，最应该比较？",
+        "options": [
+          "A. 叶子旁边的鞋子颜色",
+          "B. 拿叶子的人身高",
+          "C. 今天星期几",
+          "D. 叶形、叶缘和排列方式"
+        ],
+        "answer": "D. 叶形、叶缘和排列方式",
+        "explanation": {
+          "keyPointHint": "植物观察应聚焦可比较的形态特征。",
+          "stepByStep": "叶形、叶缘等差异能帮助区分植物。",
+          "dailyExample": "枫叶和银杏叶的轮廓差别很明显。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "记录校园植物时，哪种信息最有助于下次找到同一株？",
+        "options": [
+          "A. 只写“我喜欢”",
+          "B. 随便画一个圆",
+          "C. 位置、周围标志和简图",
+          "D. 只写“很绿”"
+        ],
+        "answer": "C. 位置、周围标志和简图",
+        "explanation": {
+          "keyPointHint": "位置和参照物能提高观察记录的可复访性。",
+          "stepByStep": "记录花坛位置和邻近树木便于再次寻找。",
+          "dailyExample": "在小区给一棵树拍照，同时记下垃圾箱的位置。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "数花朵花瓣时，不小心碰落一片花瓣，应该？",
+        "options": [
+          "A. 随手把花瓣丢掉不记录",
+          "B. 如实记录并继续小心观察",
+          "C. 假装花朵本来就没有这片花瓣",
+          "D. 把整朵花摘走带回家"
+        ],
+        "answer": "B. 如实记录并继续小心观察",
+        "explanation": {
+          "keyPointHint": "观察记录要真实，并尽量减少对植物的损伤。",
+          "stepByStep": "记录变化原因比掩盖变化更科学。",
+          "dailyExample": "拍照记录花朵时，不采摘也能保存资料。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "许多植物的叶子是绿色的，主要是因为叶子里含有____。",
+        "answer": "叶绿素",
+        "acceptedAnswers": [
+          "叶绿素"
+        ],
+        "explanation": {
+          "keyPointHint": "叶绿素使叶片呈现绿色并参与光合作用。",
+          "stepByStep": "叶绿素能吸收光能，是光合作用的重要色素。",
+          "dailyExample": "秋天的银杏叶绿色减退，黄色就显现出来。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "凤仙花通常先长叶再开花，花谢后可能结出____和种子。",
+        "answer": "果实",
+        "acceptedAnswers": [
+          "果实"
+        ],
+        "explanation": {
+          "keyPointHint": "果实由花发育而来，里面常有种子。",
+          "stepByStep": "传粉受精后，花的子房等结构发育成果实。",
+          "dailyExample": "吃完苹果后果核里有种子，那就是果实的一部分。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "观察植物时应记录____，便于比较不同季节的变化。",
+        "answer": "日期",
+        "acceptedAnswers": [
+          "日期"
+        ],
+        "explanation": {
+          "keyPointHint": "时间信息有助于解释植物变化。",
+          "stepByStep": "相同植物在不同季节形态不同。",
+          "dailyExample": "给开花照片标注日期很方便回看。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "为了让植物长得好看，可以随意把校园里的花和叶都摘下来。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "观察植物不应破坏其生长。",
+          "stepByStep": "摘花摘叶会影响植物繁殖和健康。",
+          "dailyExample": "用图画或照片记录比采摘更友好。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "植物标本上的标签可以只写名字，不必记录采集地点和时间。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "完整标签有助于研究植物分布和生长环境。",
+          "stepByStep": "地点和时间提供重要背景信息。",
+          "dailyExample": "记录山坡朝向和采集月份，能帮助判断生境。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较三种植物的叶，最规范的做法是？",
+        "options": [
+          "A. 分别画出叶形并标注观察日期",
+          "B. 只看哪片最大就下结论",
+          "C. 把三种植物的叶混在一起猜",
+          "D. 只比较叶片气味"
+        ],
+        "answer": "A. 分别画出叶形并标注观察日期",
+        "explanation": {
+          "keyPointHint": "规范比较要有统一指标和记录。",
+          "stepByStep": "按叶形等统一指标比较，结果更清楚。",
+          "dailyExample": "做植物图鉴时，统一画叶形便于查阅。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=2-17",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
       }
     ],
     "g1-lower-science-u2": [
@@ -362,6 +1309,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早晨面对太阳，你的前方大致是？",
+        "options": [
+          "A. 南",
+          "B. 北",
+          "C. 东",
+          "D. 西"
+        ],
+        "answer": "C. 东",
+        "explanation": {
+          "keyPointHint": "太阳通常从东方升起。",
+          "stepByStep": "面对日出方向即为东方。",
+          "dailyExample": "清晨看太阳可帮助判断方向，但不要直视太阳。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "面朝北方时，你的右手边大致是？",
+        "options": [
+          "A. 北",
+          "B. 东",
+          "C. 西",
+          "D. 南"
+        ],
+        "answer": "B. 东",
+        "explanation": {
+          "keyPointHint": "方向可按“上北下南左西右东”判断。",
+          "stepByStep": "面北站立，右侧为东。",
+          "dailyExample": "看地图时先找指北针方向再判断左右。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小明在教室门口回头看见黑板，他最可能面向？",
+        "options": [
+          "A. 教室里面",
+          "B. 教室外面的走廊",
+          "C. 天花板",
+          "D. 自己的书包里面"
+        ],
+        "answer": "A. 教室里面",
+        "explanation": {
+          "keyPointHint": "回头看见原前方目标，说明方向发生了改变。",
+          "stepByStep": "以周围固定物体作参照可判断朝向。",
+          "dailyExample": "进商场后回头看入口，能知道自己朝哪走。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "地图上通常用箭头或字母____表示北方。",
+        "answer": "N",
+        "acceptedAnswers": [
+          "N"
+        ],
+        "explanation": {
+          "keyPointHint": "地图常用 N 表示 North（北）。",
+          "stepByStep": "先确定北方，其他方向才能依次推定。",
+          "dailyExample": "户外地图角落的指北针常标着 N。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用自己的左手指向西方，背对北方站立时，左方是____。",
+        "answer": "西",
+        "acceptedAnswers": [
+          "西"
+        ],
+        "explanation": {
+          "keyPointHint": "方向判断要统一身体朝向。",
+          "stepByStep": "面北时左西右东，是常用定位方法。",
+          "dailyExample": "问路时先确认自己面朝哪里，再听左右。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "描述位置时，说清____和方向会更准确。",
+        "answer": "参照物",
+        "acceptedAnswers": [
+          "参照物"
+        ],
+        "explanation": {
+          "keyPointHint": "位置描述需要参照。",
+          "stepByStep": "明确参照物才能判断方向。",
+          "dailyExample": "“东门第二棵树”比“那里”更清楚。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "在操场玩寻宝游戏时，方向和步数可以帮助记录路线。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "路线由方向与距离共同确定。",
+          "stepByStep": "知道方向但没距离，仍难确定终点。",
+          "dailyExample": "导航不仅告诉你转弯，还告诉你走多远。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "太阳在天空中的位置一天中看起来会变化，所以不能总用它判断早晨方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "太阳视位置随一天时间改变。",
+          "stepByStep": "不同时段太阳方向不同，判断需结合时间。",
+          "dailyExample": "傍晚太阳在西边，早晨却在东边。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "从图书馆出发向东走到花坛，图书馆在花坛的？",
+        "options": [
+          "A. 东边",
+          "B. 南边",
+          "C. 北边",
+          "D. 西边"
+        ],
+        "answer": "D. 西边",
+        "explanation": {
+          "keyPointHint": "两地方向关系互为相反。",
+          "stepByStep": "花坛在图书馆东边，则图书馆在花坛西边。",
+          "dailyExample": "学校在校门东边，校门就在学校西边。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=18-33",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
       }
     ],
     "g1-lower-science-u3": [
@@ -422,6 +1554,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把磁铁靠近回形针，回形针被吸住，说明磁铁能？",
+        "options": [
+          "A. 吸引玻璃杯",
+          "B. 吸引某些金属",
+          "C. 吸引所有塑料",
+          "D. 吸引所有木头"
+        ],
+        "answer": "B. 吸引某些金属",
+        "explanation": {
+          "keyPointHint": "磁铁可吸引铁、镍等材料。",
+          "stepByStep": "回形针多为铁制成，所以会被吸引。",
+          "dailyExample": "磁铁能吸起冰箱贴，却吸不起木勺。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把磁铁包进塑料袋后靠近回形针，结果通常？",
+        "options": [
+          "A. 仍能吸引，因为隔着薄塑料袋也能作用",
+          "B. 完全失去磁性",
+          "C. 把塑料袋变成铁",
+          "D. 只能吸引纸屑"
+        ],
+        "answer": "A. 仍能吸引，因为隔着薄塑料袋也能作用",
+        "explanation": {
+          "keyPointHint": "磁力可穿过纸、塑料等非磁性薄材料。",
+          "stepByStep": "包装没有阻断磁场对回形针的作用。",
+          "dailyExample": "包着保鲜膜的磁铁仍能吸住铁盒盖。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一块条形磁铁断裂成两段后，每一段通常？",
+        "options": [
+          "A. 只剩一个磁极",
+          "B. 完全没有磁性",
+          "C. 变成三个磁极",
+          "D. 仍有两个磁极"
+        ],
+        "answer": "D. 仍有两个磁极",
+        "explanation": {
+          "keyPointHint": "磁体断裂后每段仍成对出现南北极。",
+          "stepByStep": "不能得到只有一个磁极的磁体。",
+          "dailyExample": "断成两截的磁铁，每截都能吸铁屑。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "磁铁上磁性最强的部位通常在两个____。",
+        "answer": "磁极",
+        "acceptedAnswers": [
+          "磁极"
+        ],
+        "explanation": {
+          "keyPointHint": "条形磁铁两端磁性强，中间较弱。",
+          "stepByStep": "两端磁场更集中，吸引起更多铁屑。",
+          "dailyExample": "用磁铁吸散落图钉时，两端往往一下吸起多个。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "两个磁铁的北极靠近时，会互相____。",
+        "answer": "排斥",
+        "acceptedAnswers": [
+          "排斥"
+        ],
+        "explanation": {
+          "keyPointHint": "同名磁极相互排斥。",
+          "stepByStep": "N 与 N 靠近会产生推斥作用。",
+          "dailyExample": "把两块磁铁同极相对，会感到一股向外的力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "磁铁能吸引铁，但不能吸引所有____。",
+        "answer": "金属",
+        "acceptedAnswers": [
+          "金属"
+        ],
+        "explanation": {
+          "keyPointHint": "磁力有特定作用对象。",
+          "stepByStep": "铜、铝等通常不被磁铁吸引。",
+          "dailyExample": "用磁铁吸硬币时要注意材质。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "磁铁靠近指南针时，可能使指针发生偏转。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "磁铁产生的磁场会影响指南针。",
+          "stepByStep": "指针本身就是小磁体，会响应附近磁场。",
+          "dailyExample": "使用指南针时应远离扬声器等磁体。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "把磁铁摔碎后，碎片就再也不能吸引铁钉了。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "碎片通常仍保留磁性。",
+          "stepByStep": "磁体断裂后各段仍有两极。",
+          "dailyExample": "吸铁石碎块也能吸起细小铁屑。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "想知道木棍里有没有铁钉，最合适的方法是？",
+        "options": [
+          "A. 用舌头舔木棍",
+          "B. 只比较木棍颜色",
+          "C. 用磁铁靠近木棍观察是否吸引",
+          "D. 把木棍点燃烧掉"
+        ],
+        "answer": "C. 用磁铁靠近木棍观察是否吸引",
+        "explanation": {
+          "keyPointHint": "磁铁可用于检测铁磁性材料。",
+          "stepByStep": "若木棍内有铁钉，磁铁可能显示吸引现象。",
+          "dailyExample": "检查沙发缝里的螺丝时，磁铁比翻找更高效。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=34-49",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
       }
     ],
     "g1-lower-science-u4": [
@@ -482,6 +1799,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "指南针静止后，红色指针通常指向？",
+        "options": [
+          "A. 北方",
+          "B. 南方",
+          "C. 东方",
+          "D. 西方"
+        ],
+        "answer": "A. 北方",
+        "explanation": {
+          "keyPointHint": "指南针利用磁针指示南北方向。",
+          "stepByStep": "指南针红端常标 N，指向北方。",
+          "dailyExample": "徒步时先看指北针确定地图方向。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "使用指南针时，下列做法正确的是？",
+        "options": [
+          "A. 边跑边读",
+          "B. 靠近大铁块读",
+          "C. 用手强压指针",
+          "D. 放平并等指针稳定后读数"
+        ],
+        "answer": "D. 放平并等指针稳定后读数",
+        "explanation": {
+          "keyPointHint": "指南针需保持平稳并避开强磁干扰。",
+          "stepByStep": "指针稳定后的方向更可靠。",
+          "dailyExample": "看指南针时应站在空旷处，远离铁栏杆。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "自制磁针时，把钢针在磁铁上沿同一方向摩擦，是为了？",
+        "options": [
+          "A. 改变钢针的颜色",
+          "B. 使钢针变得更容易折断",
+          "C. 使钢针获得较稳定的磁性",
+          "D. 增加钢针的弹性"
+        ],
+        "answer": "C. 使钢针获得较稳定的磁性",
+        "explanation": {
+          "keyPointHint": "磁化可使钢针成为小磁体。",
+          "stepByStep": "沿同一方向摩擦有助于磁畴排列。",
+          "dailyExample": "没有指南针时，磁化钢针可帮助辨别方向。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "指南针能指示方向，主要是因为内部有能自由转动的小____。",
+        "answer": "磁针",
+        "acceptedAnswers": [
+          "磁针"
+        ],
+        "explanation": {
+          "keyPointHint": "磁针受地磁场作用而转向。",
+          "stepByStep": "小磁体可在地磁场中转动并沿南北方向稳定。",
+          "dailyExample": "旧式指南针里能看到一根细长磁针。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "指南针应远离铁制品和电器，是为了避免受到____干扰。",
+        "answer": "磁场",
+        "acceptedAnswers": [
+          "磁场"
+        ],
+        "explanation": {
+          "keyPointHint": "外部磁场会影响磁针方向。",
+          "stepByStep": "铁制品和电器附近磁场复杂，读数可能偏差。",
+          "dailyExample": "把指南针放在音箱旁，指针可能乱转。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "指南针应远离铁制品和电器，避免____干扰。",
+        "answer": "磁场",
+        "acceptedAnswers": [
+          "磁场"
+        ],
+        "explanation": {
+          "keyPointHint": "外部磁场会影响磁针。",
+          "stepByStep": "远离干扰后读数更可靠。",
+          "dailyExample": "音箱旁的指南针可能不准。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "自制指南针漂浮在水面时，容器要平稳，磁针才能较好转动。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "稳定支撑有利于磁针自由定向。",
+          "stepByStep": "水面晃动会使磁针难以稳定。",
+          "dailyExample": "用浅盘装水并放在水平桌面上效果更好。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "指南针的指针静止后，两端指向大致相同的方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "磁针两端分别指向南北。",
+          "stepByStep": "磁针沿南北方向排列，两端相反。",
+          "dailyExample": "指北针标 N 的一端朝北，另一端朝南。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
+      },
+      {
+        "id": "original-batch-science-g1-lower-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "在树林里辨向，发现指南针读数摇摆，最合理的处理是？",
+        "options": [
+          "A. 把指南针浸湿",
+          "B. 移到空旷平稳处，远离金属后重新测量",
+          "C. 随便取一个方向继续走",
+          "D. 用力按住指针读数"
+        ],
+        "answer": "B. 移到空旷平稳处，远离金属后重新测量",
+        "explanation": {
+          "keyPointHint": "环境干扰会降低指南针可靠性。",
+          "stepByStep": "排除干扰后复测比强行读数更准确。",
+          "dailyExample": "在停车场边导航不准，可走到人行道空旷处再测。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/一年级/义务教育教科书 科学 一年级下册.pdf#page=50-65",
+        "freePepBookId": "1244001102241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001102241/"
       }
     ]
   }

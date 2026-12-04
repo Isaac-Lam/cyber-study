@@ -187,6 +187,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "天晴了，地上的小水洼渐渐干了，水变成水蒸气到了空气中。\n小水洼里的水去了哪里？",
+        "answer": "A. 空气中",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“天晴了，地上的小水洼渐渐干了，水变成水蒸气到了空气中。”答案是“空气中”。",
+          "dailyExample": "晒在阳台的湿毛巾也会慢慢变干。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 空气中",
+          "B. 石头里",
+          "C. 沙发上"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "天晴了，地上的小水洼渐渐干了，水变成水蒸气到了空气中。\n哪个词说明水洼不是一下子变干的？",
+        "answer": "B. 渐渐",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“渐渐”。",
+          "dailyExample": "晒在阳台的湿毛巾也会慢慢变干。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 地上",
+          "B. 渐渐",
+          "C. 到了"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "天晴了，地上的小水洼渐渐干了，水变成水蒸气到了空气中。\n这句话说得对吗？水洼在慢慢变小。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“天晴了，地上的小水洼渐渐干了，水变成水蒸气到了空气中。”",
+          "dailyExample": "晒在阳台的湿毛巾也会慢慢变干。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "早上草叶上有水珠，午后不见了。哪个词最适合写这个过程？",
+        "answer": "A. 变化",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“变化”。",
+          "dailyExample": "晒在阳台的湿毛巾也会慢慢变干。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "A. 变化",
+          "B. 味道",
+          "C. 声音"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=2-15",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u2": [
@@ -354,6 +437,89 @@
           "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
         },
         "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "爷爷带来一筐苹果。我拿出一个，放在一张小桌上。\n“一筐苹果”中哪个字表示装苹果的量？",
+        "answer": "A. 筐",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“爷爷带来一筐苹果。我拿出一个，放在一张小桌上。”答案是“筐”。",
+          "dailyExample": "给树、纸和小河各找一个合适的量词。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 筐",
+          "B. 果",
+          "C. 苹"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "爷爷带来一筐苹果。我拿出一个，放在一张小桌上。\n给“小桌”配上合适的量词，应选哪个？",
+        "answer": "A. 张",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“张”。",
+          "dailyExample": "给树、纸和小河各找一个合适的量词。"
+        },
+        "knowledgeTag": "CH-CHAR-BASIC",
+        "options": [
+          "A. 张",
+          "B. 棵",
+          "C. 条"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "爷爷带来一筐苹果。我拿出一个，放在一张小桌上。\n这句话说得对吗？“一张小桌”能换成“一棵小桌”。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“爷爷带来一筐苹果。我拿出一个，放在一张小桌上。”",
+          "dailyExample": "给树、纸和小河各找一个合适的量词。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "书上画着三____小河，空格应选哪个量词？",
+        "answer": "A. 条",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“条”。",
+          "dailyExample": "给树、纸和小河各找一个合适的量词。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 条",
+          "B. 张",
+          "C. 朵"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=16-29",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -540,6 +706,89 @@
           "dailyExample": "晴朗的夜晚抬头找一找北斗七星，像张衡一样保持对自然的好奇心！"
         },
         "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小东每晚在同一扇窗前看月亮，画下它的样子。几天后，细弯的月牙胖了一点。\n小东怎样留下月亮的样子？",
+        "answer": "B. 画下来",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小东每晚在同一扇窗前看月亮，画下它的样子。几天后，细弯的月牙胖了一点。”答案是“画下来”。",
+          "dailyExample": "每天看一眼同一棵豆苗，也可以画下变化。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "A. 折起来",
+          "B. 画下来",
+          "C. 唱出来"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小东每晚在同一扇窗前看月亮，画下它的样子。几天后，细弯的月牙胖了一点。\n要找出月亮的变化，最好怎样做？",
+        "answer": "C. 把几天的画放在一起比",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“把几天的画放在一起比”。",
+          "dailyExample": "每天看一眼同一棵豆苗，也可以画下变化。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 把日期全擦掉",
+          "B. 只看第一天的画",
+          "C. 把几天的画放在一起比"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小东每晚在同一扇窗前看月亮，画下它的样子。几天后，细弯的月牙胖了一点。\n这句话说得对吗？小东只看了一次月亮。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小东每晚在同一扇窗前看月亮，画下它的样子。几天后，细弯的月牙胖了一点。”",
+          "dailyExample": "每天看一眼同一棵豆苗，也可以画下变化。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小林记录三天的影子，怎样记下更容易比较？",
+        "answer": "C. 每天同一时刻画下来",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“每天同一时刻画下来”。",
+          "dailyExample": "每天看一眼同一棵豆苗，也可以画下变化。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 只画自己最喜欢的一次",
+          "B. 每次换一棵树去画",
+          "C. 每天同一时刻画下来"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=30-43",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -737,6 +986,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "雾散了，山顶一块像小船的石头露了出来。\n石头像什么？",
+        "answer": "A. 小船",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“雾散了，山顶一块像小船的石头露了出来。”答案是“小船”。",
+          "dailyExample": "下雨前后看看窗外，同一座山会有不同样子。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "A. 小船",
+          "B. 小屋",
+          "C. 小鸟"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "雾散了，山顶一块像小船的石头露了出来。\n什么时候石头看得更清楚？",
+        "answer": "B. 雾散以后",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“雾散以后”。",
+          "dailyExample": "下雨前后看看窗外，同一座山会有不同样子。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 大雾最浓时",
+          "B. 雾散以后",
+          "C. 还没上山时"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "雾散了，山顶一块像小船的石头露了出来。\n这句话说得对吗？“露了出来”说明石头先前被雾遮着。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“雾散了，山顶一块像小船的石头露了出来。”",
+          "dailyExample": "下雨前后看看窗外，同一座山会有不同样子。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "哪一句写的是山间景物？",
+        "answer": "C. 溪边的岩石长满青苔",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“溪边的岩石长满青苔”。",
+          "dailyExample": "下雨前后看看窗外，同一座山会有不同样子。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "A. 阿姨在收银台数零钱",
+          "B. 妹妹在桌边写下名字",
+          "C. 溪边的岩石长满青苔"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=44-59",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u5": [
@@ -903,6 +1235,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小青蛙只从井口看天，认定天就井口那么大。它跳出去，愣住了。\n青蛙起初从哪里看天？",
+        "answer": "A. 井底",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小青蛙只从井口看天，认定天就井口那么大。它跳出去，愣住了。”答案是“井底”。",
+          "dailyExample": "从门缝看操场，再打开门看一看。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 井底",
+          "B. 树梢",
+          "C. 山顶"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小青蛙只从井口看天，认定天就井口那么大。它跳出去，愣住了。\n这件事提醒我们什么？",
+        "answer": "A. 多去看看再下结论",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“多去看看再下结论”。",
+          "dailyExample": "从门缝看操场，再打开门看一看。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "A. 多去看看再下结论",
+          "B. 声音大就说得对",
+          "C. 认准了便不用再看"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "小青蛙只从井口看天，认定天就井口那么大。它跳出去，愣住了。\n这句话说得对吗？跳出井口，青蛙能看到更广的天空。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“小青蛙只从井口看天，认定天就井口那么大。它跳出去，愣住了。”",
+          "dailyExample": "从门缝看操场，再打开门看一看。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小猫只从门缝看院子，就说院子里只有一朵花。怎样判断它说得对不对？",
+        "answer": "B. 打开门看看整个院子",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“打开门看看整个院子”。",
+          "dailyExample": "从门缝看操场，再打开门看一看。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 重复一遍小猫的话",
+          "B. 打开门看看整个院子",
+          "C. 把门缝再关小一点"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=60-73",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
       }
     ],
     "g2-upper-chinese-u6": [
@@ -1064,6 +1479,89 @@
           "dailyExample": "和爸妈聊天说“我放假(jià)了，要背(bèi)一首诗”，在句子里大声读出来，多音字就不会读混啦！"
         },
         "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "送水路上水壶漏了，阿宁先把剩下的水送给干活的人，自己最后才喝。\n谁先喝到了水？",
+        "answer": "C. 干活的人",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“送水路上水壶漏了，阿宁先把剩下的水送给干活的人，自己最后才喝。”答案是“干活的人”。",
+          "dailyExample": "读人物故事，可以从他把什么留给别人来认识他。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "A. 阿宁自己",
+          "B. 路旁的小狗",
+          "C. 干活的人"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "送水路上水壶漏了，阿宁先把剩下的水送给干活的人，自己最后才喝。\n这件事写出了阿宁怎样的品质？",
+        "answer": "A. 为别人着想",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“为别人着想”。",
+          "dailyExample": "读人物故事，可以从他把什么留给别人来认识他。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 为别人着想",
+          "B. 急着争第一",
+          "C. 遇事爱推开"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "送水路上水壶漏了，阿宁先把剩下的水送给干活的人，自己最后才喝。\n这句话说得对吗？阿宁只顾自己解渴。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“送水路上水壶漏了，阿宁先把剩下的水送给干活的人，自己最后才喝。”",
+          "dailyExample": "读人物故事，可以从他把什么留给别人来认识他。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u6-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "“他把唯一的雨衣让给同伴。”从哪个词看出他原本没有多余的雨衣？",
+        "answer": "A. 唯一",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“唯一”。",
+          "dailyExample": "读人物故事，可以从他把什么留给别人来认识他。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 唯一",
+          "B. 同伴",
+          "C. 让给"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=74-89",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
@@ -1253,6 +1751,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "雪花飘落，小晴说：“一群白蝴蝶飞进院子啦！”\n小晴把雪花想成了什么？",
+        "answer": "B. 白蝴蝶",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“雪花飘落，小晴说：“一群白蝴蝶飞进院子啦！””答案是“白蝴蝶”。",
+          "dailyExample": "看白云的形状，想想它像哪种小动物。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 白石头",
+          "B. 白蝴蝶",
+          "C. 白风筝"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "雪花飘落，小晴说：“一群白蝴蝶飞进院子啦！”\n它们哪里相像？",
+        "answer": "B. 都轻轻飘动",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“都轻轻飘动”。",
+          "dailyExample": "看白云的形状，想想它像哪种小动物。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 都长着六条腿",
+          "B. 都轻轻飘动",
+          "C. 都在花里采蜜"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "雪花飘落，小晴说：“一群白蝴蝶飞进院子啦！”\n这句话说得对吗？院子里真的来了很多蝴蝶。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“雪花飘落，小晴说：“一群白蝴蝶飞进院子啦！””",
+          "dailyExample": "看白云的形状，想想它像哪种小动物。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u7-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "哪一句也用了想象来写云？",
+        "answer": "C. 白云是一群散步的小羊",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“白云是一群散步的小羊”。",
+          "dailyExample": "看白云的形状，想想它像哪种小动物。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=90-103",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "A. 云在蓝天上慢慢移动",
+          "B. 这片云挡住了太阳",
+          "C. 白云是一群散步的小羊"
+        ]
       }
     ],
     "g2-upper-chinese-u8": [
@@ -1417,6 +1998,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
         "freePepBookId": "1211001201241",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小欢生病没上学，同桌画了张笑脸卡送给她。小欢读完笑了。\n谁送来了卡片？",
+        "answer": "C. 同桌",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小欢生病没上学，同桌画了张笑脸卡送给她。小欢读完笑了。”答案是“同桌”。",
+          "dailyExample": "朋友难过时，一句问候也能表达友谊。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 邻居",
+          "B. 医生",
+          "C. 同桌"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小欢生病没上学，同桌画了张笑脸卡送给她。小欢读完笑了。\n小欢为什么笑了？",
+        "answer": "A. 感到了朋友的关心",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“感到了朋友的关心”。",
+          "dailyExample": "朋友难过时，一句问候也能表达友谊。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 感到了朋友的关心",
+          "B. 听到了上课铃",
+          "C. 学会了画医生"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "小欢生病没上学，同桌画了张笑脸卡送给她。小欢读完笑了。\n这句话说得对吗？这张卡片让小欢觉得温暖。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“小欢生病没上学，同桌画了张笑脸卡送给她。小欢读完笑了。”",
+          "dailyExample": "朋友难过时，一句问候也能表达友谊。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/"
+      },
+      {
+        "id": "original-batch-chinese-g2-upper-chinese-u8-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "朋友转学了，哪个做法能让他感受到你的惦记？",
+        "answer": "A. 寄去亲手写的问候卡",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“寄去亲手写的问候卡”。",
+          "dailyExample": "朋友难过时，一句问候也能表达友谊。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书语文二年级上册.pdf#page=104-118",
+        "freePepBookId": "1211001201241",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001201241/",
+        "options": [
+          "A. 寄去亲手写的问候卡",
+          "B. 把他的名字擦掉",
+          "C. 藏起他的通讯地址"
+        ]
       }
     ],
     "g2-lower-chinese-u1": [
@@ -1587,6 +2251,91 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "春雨过后，土里探出嫩芽，柳枝上冒出细小的绿叶。\n哪一个词能让人想到新长出来的小植物？",
+        "answer": "B. 嫩芽",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“春雨过后，土里探出嫩芽，柳枝上冒出细小的绿叶。”答案是“嫩芽”。",
+          "dailyExample": "到公园找找刚长出来的叶子是什么颜色。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "A. 落叶",
+          "B. 嫩芽",
+          "C. 枯枝"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "看图，哪一个词最适合写柳树垂下的枝条？",
+        "answer": "C. 柔软",
+        "explanation": {
+          "keyPointHint": "看看柳枝弯下来的样子。",
+          "stepByStep": "图中柳枝细长下垂，像柔软的丝带，宜用“柔软”形容。",
+          "dailyExample": "观察树枝和树干，可以用不同的词说出它们的样子。"
+        },
+        "knowledgeTag": "CH-POEM-RECITE",
+        "options": [
+          "A. 坚硬",
+          "B. 方正",
+          "C. 柔软"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "svgPreset": "cn-spring-park",
+        "imageCaption": "公园一角"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "春雨过后，土里探出嫩芽，柳枝上冒出细小的绿叶。\n这句话说得对吗？“探出”“冒出”写出了植物正在生长。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“春雨过后，土里探出嫩芽，柳枝上冒出细小的绿叶。”",
+          "dailyExample": "到公园找找刚长出来的叶子是什么颜色。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u1-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "“新芽冒出来了”中的“冒”换成哪个字，意思比较接近？",
+        "answer": "B. 钻",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“钻”。",
+          "dailyExample": "到公园找找刚长出来的叶子是什么颜色。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=2-15",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 落",
+          "B. 钻",
+          "C. 收"
+        ]
       }
     ],
     "g2-lower-chinese-u2": [
@@ -1751,6 +2500,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "同学的脚受了伤，小田放慢脚步，陪他一起走回教室。\n小田怎样改变了脚步？",
+        "answer": "B. 慢下来",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“同学的脚受了伤，小田放慢脚步，陪他一起走回教室。”答案是“慢下来”。",
+          "dailyExample": "有人提着重物时，等一等也是一种体谅。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 绕远路",
+          "B. 慢下来",
+          "C. 跑起来"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "同学的脚受了伤，小田放慢脚步，陪他一起走回教室。\n他这样做是因为想到了什么？",
+        "answer": "B. 同学走路不方便",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“同学走路不方便”。",
+          "dailyExample": "有人提着重物时，等一等也是一种体谅。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 放学铃可能坏了",
+          "B. 同学走路不方便",
+          "C. 教室里没有座位"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "同学的脚受了伤，小田放慢脚步，陪他一起走回教室。\n这句话说得对吗？小田催同学快点跑。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“同学的脚受了伤，小田放慢脚步，陪他一起走回教室。”",
+          "dailyExample": "有人提着重物时，等一等也是一种体谅。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小林抱着一摞书走到门口，你做什么能帮到他？",
+        "answer": "B. 先把门扶住",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“先把门扶住”。",
+          "dailyExample": "有人提着重物时，等一等也是一种体谅。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=16-27",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 站在门口不动",
+          "B. 先把门扶住",
+          "C. 把门马上关上"
+        ]
       }
     ],
     "g2-lower-chinese-u3": [
@@ -1923,6 +2755,89 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "每到端午，奶奶都和家人包粽子。她说，小时候是外婆教她包的。\n一家人在哪个节日包粽子？",
+        "answer": "A. 端午节",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“每到端午，奶奶都和家人包粽子。她说，小时候是外婆教她包的。”答案是“端午节”。",
+          "dailyExample": "过年贴春联也是许多家庭的习俗。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 端午节",
+          "B. 元宵节",
+          "C. 中秋节"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "每到端午，奶奶都和家人包粽子。她说，小时候是外婆教她包的。\n哪句话最能看出这个习俗代代相传？",
+        "answer": "C. 奶奶小时候跟外婆学过包粽子",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“奶奶小时候跟外婆学过包粽子”。",
+          "dailyExample": "过年贴春联也是许多家庭的习俗。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 今天厨房开着灯",
+          "B. 盘子里有三只粽子",
+          "C. 奶奶小时候跟外婆学过包粽子"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "每到端午，奶奶都和家人包粽子。她说，小时候是外婆教她包的。\n这句话说得对吗？奶奶第一次包粽子就是今年。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“每到端午，奶奶都和家人包粽子。她说，小时候是外婆教她包的。”",
+          "dailyExample": "过年贴春联也是许多家庭的习俗。"
+        },
+        "knowledgeTag": "CH-WORD-USAGE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u3-q004",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "每年春节，爷孙俩都把写好的春联贴在什么地方最合适？",
+        "answer": "B. 门两边",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“门两边”。",
+          "dailyExample": "过年贴春联也是许多家庭的习俗。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 文具盒里",
+          "B. 门两边",
+          "C. 课桌下面"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=28-41",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u4": [
@@ -2084,6 +2999,89 @@
           "dailyExample": "参观广东科学中心看展板介绍时，展板上写的“高 600 米”“像火箭一样”就是列数字和打比方！"
         },
         "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "春风跑进院子，轻轻拍了拍小桃树的肩膀。\n句中谁“跑进院子”？",
+        "answer": "B. 春风",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“春风跑进院子，轻轻拍了拍小桃树的肩膀。”答案是“春风”。",
+          "dailyExample": "试读“花儿点点头”，看看花儿做了人的什么动作。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 桃树",
+          "B. 春风",
+          "C. 小鸟"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "春风跑进院子，轻轻拍了拍小桃树的肩膀。\n哪个动作让春风像个孩子？",
+        "answer": "A. 拍肩膀",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“拍肩膀”。",
+          "dailyExample": "试读“花儿点点头”，看看花儿做了人的什么动作。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 拍肩膀",
+          "B. 气温高",
+          "C. 有风力"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q003",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "春风跑进院子，轻轻拍了拍小桃树的肩膀。\n这句话说得对吗？这句话把春风当作人来写。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“春风跑进院子，轻轻拍了拍小桃树的肩膀。”",
+          "dailyExample": "试读“花儿点点头”，看看花儿做了人的什么动作。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u4-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "哪句话把小动物写得像人？",
+        "answer": "C. 小鸟向我说早安",
+        "explanation": {
+          "keyPointHint": "读完题目再选一项。",
+          "stepByStep": "结合题目中的字词和事情，可以选出“小鸟向我说早安”。",
+          "dailyExample": "试读“花儿点点头”，看看花儿做了人的什么动作。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "options": [
+          "A. 小鸟有一对翅膀",
+          "B. 小鸟停在树枝上",
+          "C. 小鸟向我说早安"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=42-57",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
@@ -2314,6 +3312,68 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "小马听说河很深，又听说河很浅。它找来大人陪着，在安全的浅水处试了试。\n小马听到的两种说法怎样？",
+        "answer": "B. 不同",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小马听说河很深，又听说河很浅。它找来大人陪着，在安全的浅水处试了试。”答案是“不同”。",
+          "dailyExample": "学系鞋带时，听完方法还要自己动手试。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 一样",
+          "B. 不同",
+          "C. 没人说"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u5-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "小马听说河很深，又听说河很浅。它找来大人陪着，在安全的浅水处试了试。\n小马后来怎样弄清了水深？",
+        "answer": "C. 在大人陪同下亲自试",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“在大人陪同下亲自试”。",
+          "dailyExample": "学系鞋带时，听完方法还要自己动手试。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 请两个人比嗓门",
+          "B. 一直站着猜",
+          "C. 在大人陪同下亲自试"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u5-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小马听说河很深，又听说河很浅。它找来大人陪着，在安全的浅水处试了试。\n这句话说得对吗？只比较谁的声音大，就能知道河多深。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小马听说河很深，又听说河很浅。它找来大人陪着，在安全的浅水处试了试。”",
+          "dailyExample": "学系鞋带时，听完方法还要自己动手试。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=58-71",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u6": [
@@ -2484,6 +3544,68 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "天色发暗，风里带着水汽。小叶看到燕子贴近地面飞，赶紧收起晒着的书。\n文中燕子飞得怎样？",
+        "answer": "C. 低",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“天色发暗，风里带着水汽。小叶看到燕子贴近地面飞，赶紧收起晒着的书。”答案是“低”。",
+          "dailyExample": "出门前看看云和天色，也能找到天气变化的线索。"
+        },
+        "knowledgeTag": "CH-EXPLAIN-METHOD",
+        "options": [
+          "A. 远",
+          "B. 高",
+          "C. 低"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u6-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "天色发暗，风里带着水汽。小叶看到燕子贴近地面飞，赶紧收起晒着的书。\n小叶收书最可能是担心什么？",
+        "answer": "A. 可能快下雨",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“可能快下雨”。",
+          "dailyExample": "出门前看看云和天色，也能找到天气变化的线索。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 可能快下雨",
+          "B. 书页太新了",
+          "C. 燕子要读书"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u6-q003",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "天色发暗，风里带着水汽。小叶看到燕子贴近地面飞，赶紧收起晒着的书。\n这句话说得对吗？小叶是在雨点落下前收书的。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“天色发暗，风里带着水汽。小叶看到燕子贴近地面飞，赶紧收起晒着的书。”",
+          "dailyExample": "出门前看看云和天色，也能找到天气变化的线索。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=72-87",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g2-lower-chinese-u7": [
@@ -2669,6 +3791,68 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u7-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小虫吐丝结了茧。过了一段时间，一只蛾从茧里出来，慢慢展开翅膀。\n先发生了哪件事？",
+        "answer": "B. 吐丝结茧",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“小虫吐丝结了茧。过了一段时间，一只蛾从茧里出来，慢慢展开翅膀。”答案是“吐丝结茧”。",
+          "dailyExample": "观察豆芽，也能看到它一天一天慢慢长大。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "A. 展开翅膀",
+          "B. 吐丝结茧",
+          "C. 飞到花丛"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u7-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小虫吐丝结了茧。过了一段时间，一只蛾从茧里出来，慢慢展开翅膀。\n“过了一段时间”告诉我们什么？",
+        "answer": "A. 变化需要时间",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“变化需要时间”。",
+          "dailyExample": "观察豆芽，也能看到它一天一天慢慢长大。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 变化需要时间",
+          "B. 小虫能立刻飞",
+          "C. 翅膀一直很大"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u7-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "小虫吐丝结了茧。过了一段时间，一只蛾从茧里出来，慢慢展开翅膀。\n这句话说得对吗？蛾先展开翅膀，再从茧里出来。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是错误的。再看看文中的线索：“小虫吐丝结了茧。过了一段时间，一只蛾从茧里出来，慢慢展开翅膀。”",
+          "dailyExample": "观察豆芽，也能看到它一天一天慢慢长大。"
+        },
+        "knowledgeTag": "CH-READ-CENTRAL",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=88-103",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
       }
     ],
     "g2-lower-chinese-u8": [
@@ -2838,6 +4022,68 @@
           "dailyExample": "每年端午去猎德涌看龙舟赛、吃咸肉粽，把书本里的传统节日和生活体验连起来，记忆最深刻！"
         },
         "knowledgeTag": "CH-CULTURE-FABLE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u8-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "中秋夜，奶奶讲起嫦娥奔月的故事。她小时候，也听自己的奶奶讲过。\n故事里谁奔向了月亮？",
+        "answer": "B. 嫦娥",
+        "explanation": {
+          "keyPointHint": "读一读，找出和问题有关的地方。",
+          "stepByStep": "再读这句话：“中秋夜，奶奶讲起嫦娥奔月的故事。她小时候，也听自己的奶奶讲过。”答案是“嫦娥”。",
+          "dailyExample": "还可以问长辈，他们小时候听过哪些传说。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "A. 织女",
+          "B. 嫦娥",
+          "C. 女娲"
+        ],
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u8-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "中秋夜，奶奶讲起嫦娥奔月的故事。她小时候，也听自己的奶奶讲过。\n从哪件事看出故事流传了很久？",
+        "answer": "B. 两代人都听长辈讲过",
+        "explanation": {
+          "keyPointHint": "先读句子，再把选项放回句子想一想。",
+          "stepByStep": "从句子里的意思可以看出，应选“两代人都听长辈讲过”。",
+          "dailyExample": "还可以问长辈，他们小时候听过哪些传说。"
+        },
+        "knowledgeTag": "CH-RHETORIC-SENTENCE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
+        "freePepBookId": "1211001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/",
+        "options": [
+          "A. 奶奶讲故事声音轻",
+          "B. 两代人都听长辈讲过",
+          "C. 月亮今天特别明亮"
+        ]
+      },
+      {
+        "id": "original-batch-chinese-g2-lower-chinese-u8-q003",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "中秋夜，奶奶讲起嫦娥奔月的故事。她小时候，也听自己的奶奶讲过。\n这句话说得对吗？文中写的是代代讲述的故事。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "把说法和上面的小故事比一比。",
+          "stepByStep": "这个说法是正确的。再看看文中的线索：“中秋夜，奶奶讲起嫦娥奔月的故事。她小时候，也听自己的奶奶讲过。”",
+          "dailyExample": "还可以问长辈，他们小时候听过哪些传说。"
+        },
+        "knowledgeTag": "CH-CULTURE-FABLE",
+        "options": [
+          "正确",
+          "错误"
+        ],
         "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 语文 二年级下册.pdf#page=104-118",
         "freePepBookId": "1211001202251",
         "freePepReaderUrl": "https://book.pep.com.cn/1211001202251/"

@@ -62,6 +62,489 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "扩散现象说明？",
+        "answer": "A. 分子在不停地做无规则运动",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。扩散是分子热运动的宏观表现。",
+          "stepByStep": "不同物质的分子彼此进入对方，说明分子在运动且有空隙。",
+          "dailyExample": "打开香水瓶后，远处也能闻到香味。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 分子在不停地做无规则运动",
+          "B. 分子间没有空隙",
+          "C. 分子静止不动",
+          "D. 物体内没有能量"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "温度越高，分子的无规则运动通常？",
+        "answer": "D. 越剧烈",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。温度是分子热运动剧烈程度的标志。",
+          "stepByStep": "温度升高时分子平均动能增大。",
+          "dailyExample": "热水中糖溶解更快，与分子运动更剧烈有关。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 越缓慢",
+          "B. 完全停止",
+          "C. 只改变方向不改变速率",
+          "D. 越剧烈"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于温度、热量和内能，下列说法正确的是？",
+        "answer": "C. 物体内能改变可能由做功或热传递引起",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。温度、内能、热量含义不同。",
+          "stepByStep": "任何物体都有内能；热量是热传递中转移的能量，不是物体“含有”的量。",
+          "dailyExample": "冰镇饮料温度低，但仍有内能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 0 ℃物体没有内能",
+          "B. 热量是物体固有的属性",
+          "C. 物体内能改变可能由做功或热传递引起",
+          "D. 温度高的物体含有的热量一定多"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "质量相同的水和煤油，升高相同温度，吸收热量较多的是？（c水>c煤油）",
+        "answer": "B. 水",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。Q吸=cmΔt。",
+          "stepByStep": "m和Δt相同时，比热容越大，吸收热量越多。",
+          "dailyExample": "同样质量的水和油加热，水通常需要更长时间才达到相同温升。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 无法判断",
+          "B. 水",
+          "C. 煤油",
+          "D. 一样多"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "水的比热容较大，因此沿海地区昼夜温差通常比内陆？",
+        "answer": "A. 小",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。比热容大意味着温度不易改变。",
+          "stepByStep": "水吸放热时温度变化较小，可调节周围气温。",
+          "dailyExample": "夏天海边比同纬度沙漠凉爽，与海水比热容大有关。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 小",
+          "B. 大",
+          "C. 完全相同",
+          "D. 先大后小"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列实例中，通过做功改变物体内能的是？",
+        "answer": "D. 用砂轮磨刀，刀片发热",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。机械摩擦可转化为内能。",
+          "stepByStep": "砂轮对刀片做功，机械能转化为内能，温度升高。",
+          "dailyExample": "打气筒用久了筒壁发热，也包含做功因素。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 用热水袋暖手",
+          "B. 把饮料放入冰箱",
+          "C. 用炉灶烧水",
+          "D. 用砂轮磨刀，刀片发热"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "晶体熔化时，温度不变但内能通常？",
+        "answer": "C. 增大",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。熔化吸热增加内能。",
+          "stepByStep": "吸收的热量用于改变物质结构，内能增加而温度不变。",
+          "dailyExample": "冰在0 ℃融化时仍需持续吸热。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 不变",
+          "B. 变为零",
+          "C. 增大",
+          "D. 减小"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "闻到花香属于扩散现象，它说明？",
+        "answer": "B. 分子在永不停息地做无规则运动",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。扩散现象的本质。",
+          "stepByStep": "花香分子进入空气并运动到鼻腔，使人闻到气味。",
+          "dailyExample": "墨水在水中逐渐散开也是扩散。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 空气没有质量",
+          "B. 分子在永不停息地做无规则运动",
+          "C. 分子间只有引力",
+          "D. 花香分子不会运动"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "质量0.5 kg的水从20 ℃升高到70 ℃，吸收热量为？（c水=4.2×10³ J/(kg·℃)）",
+        "answer": "A. 105000 J",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。用Q吸=cm(t-t0)。",
+          "stepByStep": "Δt=50 ℃，Q=4200×0.5×50=105000 J；验算105000÷(4200×0.5)=50。",
+          "dailyExample": "电热水器加热同样多的水，升温越多耗电越多。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 105000 J",
+          "B. 21000 J",
+          "C. 42000 J",
+          "D. 210000 J"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "质量相同的水和酒精，吸收相同热量后，水升温较小，这是因为？",
+        "answer": "D. 水的比热容较大",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。比热容反映物质吸放热能力。",
+          "stepByStep": "Q=cmΔt，Q和m相同时c越大，Δt越小。",
+          "dailyExample": "汽车用水冷却发动机，正是利用水比热容大。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 水的密度较小",
+          "B. 酒精没有内能",
+          "C. 水不发生热传递",
+          "D. 水的比热容较大"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "分子热运动的剧烈程度与____有关。",
+        "answer": "温度",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。温度是分子热运动剧烈程度的宏观标志。",
+          "stepByStep": "温度越高，分子无规则运动通常越剧烈。",
+          "dailyExample": "热水中墨水扩散比冷水中更快。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "温度",
+          "物体温度"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "质量2 kg的水温度升高10 ℃，吸收热量为____J（c水=4.2×10³ J/(kg·℃)）。",
+        "answer": "84000",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。用Q吸=cmΔt。",
+          "stepByStep": "Q=4200×2×10=84000 J；验算84000÷(4200×2)=10。",
+          "dailyExample": "太阳能热水器吸热多少与水量和温升有关。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "84000",
+          "84000J",
+          "8.4×10⁴"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "一定质量的水凝固成冰，温度保持不变，但会____热量。",
+        "answer": "放出",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。凝固是放热过程。",
+          "stepByStep": "水凝固时向环境放热，内能减少。",
+          "dailyExample": "冷冻食品周围放冰袋，可利用冰熔化吸热。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "放出",
+          "释放"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "物体内部所有分子热运动的动能与分子势能的总和叫____。",
+        "answer": "内能",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。内能定义。",
+          "stepByStep": "内能是物体内部能量，不是物体整体的机械能。",
+          "dailyExample": "行驶的汽车既有机械能，也有内能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "内能",
+          "内 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "1个标准大气压下，水的比热容是____J/(kg·℃)。",
+        "answer": "4200",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。记住水的比热容。",
+          "stepByStep": "水的比热容为4.2×10³ J/(kg·℃)，较大。",
+          "dailyExample": "湿地比热容较大，能缓和气温变化。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "4200",
+          "4.2×10³",
+          "4200J/(kg·℃)"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "质量1 kg的水从20 ℃升至沸腾，标准大气压下至少吸收____J。",
+        "answer": "336000",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。Q=cmΔt，Δt=80 ℃。",
+          "stepByStep": "Q=4200×1×80=336000 J；验算336000÷(4200×1)=80。",
+          "dailyExample": "烧开1 kg水所需热量很大，因此燃气用量不能忽略。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "336000",
+          "3.36×10⁵",
+          "336000J"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "500 J热量被质量0.1 kg、比热容为1000 J/(kg·℃)的液体吸收，若初温20 ℃，末温为____℃。",
+        "answer": "25",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。由Δt=Q/(cm)求末温。",
+          "stepByStep": "Δt=500÷(1000×0.1)=5 ℃，末温20+5=25 ℃；验算1000×0.1×5=500。",
+          "dailyExample": "给少量液体加热时，同样热量能造成更大温升。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "25",
+          "25℃"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "0 ℃的物体仍然具有内能。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。一切物体都有内能。",
+          "stepByStep": "分子仍在运动，分子间仍有相互作用，因此内能不为零。",
+          "dailyExample": "冰在0 ℃时仍能从环境吸热融化。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "扩散现象说明分子在不停地做无规则运动。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。分子热运动。",
+          "stepByStep": "不同物质的分子彼此进入对方，形成扩散。",
+          "dailyExample": "香水味能在室内逐渐散开。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "热量可以从高温物体传向低温物体。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。热传递方向。",
+          "stepByStep": "温度差是热传递的条件，热量自发由高温传向低温。",
+          "dailyExample": "热汤中的勺子勺柄也会逐渐变热。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "物体的温度越高，含有的热量越多。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。热量不是状态量。",
+          "stepByStep": "热量只在热传递过程中出现，不能说物体“含有”多少热量。",
+          "dailyExample": "描述物体能量应说内能，而不是热量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "1 kg水与2 kg水升高相同温度，所需热量相同。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。Q=cmΔt与质量成正比。",
+          "stepByStep": "比热容和温升相同，质量越大吸热越多。",
+          "dailyExample": "烧开两壶水比烧开一壶水需要更多热量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u1-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "物体吸收热量时，温度一定升高。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查内能与比热容。晶体熔化等过程吸热但温度不变。",
+          "stepByStep": "热量可用于改变物态，不一定提高温度。",
+          "dailyExample": "冰在熔点持续吸热融化，温度仍约0 ℃。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=2-21",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-physics-u2": [
@@ -122,6 +605,486 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "能量守恒定律的内容是？",
+        "answer": "A. 能量既不会凭空产生，也不会凭空消失",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。能量守恒是自然界基本规律。",
+          "stepByStep": "能量可从一种形式转化为另一种形式，或从一个物体转移到另一个物体，总量不变。",
+          "dailyExample": "电灯把电能转化为光能和内能，总能量没有消失。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 能量既不会凭空产生，也不会凭空消失",
+          "B. 能量可以随意创造",
+          "C. 能量只能增加",
+          "D. 能量只存在于机械运动"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "热机工作中，燃料的化学能最终主要转化为？",
+        "answer": "D. 机械能和内能",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。热机通过做功和散热实现能量转化。",
+          "stepByStep": "燃料燃烧释放内能，一部分推动活塞做功，另有热量散失。",
+          "dailyExample": "汽车发动机并未把全部燃料能量变成前进动力。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 只转化为机械能",
+          "B. 全部转化为电能",
+          "C. 只转化为化学能",
+          "D. 机械能和内能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "热机的效率通常？",
+        "answer": "C. 小于100%",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。热机存在散热和摩擦等损失。",
+          "stepByStep": "燃料能量不能全部转化为有用机械能。",
+          "dailyExample": "汽车散热器不断排热，就是能量损失的一种表现。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 一定等于100%",
+          "B. 与燃料无关",
+          "C. 小于100%",
+          "D. 大于100%"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列能源中，属于可再生能源的是？",
+        "answer": "B. 风能",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。风能可自然不断补充。",
+          "stepByStep": "化石能源形成周期极长，短期内不可再生。",
+          "dailyExample": "风力发电机利用流动空气的动能发电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 天然气",
+          "B. 风能",
+          "C. 煤",
+          "D. 石油"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列能源中，属于一次能源的是？",
+        "answer": "A. 太阳能",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。一次能源可直接从自然界获取。",
+          "stepByStep": "电能、焦炭等需要加工转换，属于二次能源。",
+          "dailyExample": "阳光可以直接用于加热或发电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 太阳能",
+          "B. 电能",
+          "C. 焦炭",
+          "D. 汽油"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "提高热机效率的可行途径是？",
+        "answer": "D. 减少热量损失和摩擦",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。效率取决于有用能量占比。",
+          "stepByStep": "减少额外能量损耗，可提高有用功在总能量中的比例。",
+          "dailyExample": "给机器加保温层、润滑部件都有助于提高效率。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 增加燃料用量但不做功",
+          "B. 让机器温度无限升高",
+          "C. 消除能量守恒定律",
+          "D. 减少热量损失和摩擦"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列做法中，符合节能理念的是？",
+        "answer": "C. 离开房间及时关灯",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。节约能源可减少资源消耗和污染。",
+          "stepByStep": "减少不必要用电和用水，可降低总能量需求。",
+          "dailyExample": "白天利用自然光阅读，既护眼又节能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 空调开得很低还开窗",
+          "B. 用长流水洗漱",
+          "C. 离开房间及时关灯",
+          "D. 让电器长期待机"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "能量转化具有方向性，因此？",
+        "answer": "B. 应节约能源并提高利用效率",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。能量利用中存在耗散。",
+          "stepByStep": "能量总量守恒，但可利用程度会降低，所以仍要节能。",
+          "dailyExample": "热水冷却后内能散失到环境，不能自动全部聚回。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 无需开发新能源",
+          "B. 应节约能源并提高利用效率",
+          "C. 可以无限循环利用所有能量",
+          "D. 能量会越来越多"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "某热机每吸收1000 J热量，对外做250 J有用功，效率为？",
+        "answer": "A. 25%",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。η=W有/Q吸。",
+          "stepByStep": "η=250÷1000=25%；验算1000×25%=250。",
+          "dailyExample": "汽车发动机效率不高，意味着相当多能量变成热散失。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 25%",
+          "B. 2.5%",
+          "C. 40%",
+          "D. 75%"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两台热机吸收相同热量，甲对外做功更多，则？",
+        "answer": "D. 甲效率更高",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。效率由有用功占吸收热量的比例决定。",
+          "stepByStep": "Q吸相同时，W有越大，η越大。",
+          "dailyExample": "同样一箱油，行驶更远的车通常能量利用效率更高。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 乙效率更高",
+          "B. 两者效率必相同",
+          "C. 甲违反能量守恒",
+          "D. 甲效率更高"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "能量既不会凭空产生，也不会凭空消失，这叫能量____定律。",
+        "answer": "守恒",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。能量守恒定律。",
+          "stepByStep": "能量只能转化或转移，总量保持不变。",
+          "dailyExample": "发电机把机械能转化为电能，并没有创造能量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "守恒",
+          "守恒 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "热机是把____能转化为机械能的装置。",
+        "answer": "内",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。热机的基本能量转化。",
+          "stepByStep": "燃料释放的内能推动做功部件运动。",
+          "dailyExample": "蒸汽机和内燃机都是热机。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "内",
+          "内能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "热机效率总小于100%，主要因为存在____和摩擦等损失。",
+        "answer": "散热",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。热机能量损失来源。",
+          "stepByStep": "部分热量散到环境中，未被转化为有用机械能。",
+          "dailyExample": "发动机冷却系统排热就是典型损失。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "散热",
+          "热量损失"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "燃料燃烧时将____能转化为内能。",
+        "answer": "化学",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。燃料具有化学能。",
+          "stepByStep": "燃烧是化学反应，释放能量并升高温度。",
+          "dailyExample": "天然气灶加热锅中的水，首先释放化学能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "化学",
+          "化学 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "风能、太阳能可以源源不断地从自然界获得，属于____能源。",
+        "answer": "可再生",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。可再生能源定义。",
+          "stepByStep": "它们可在自然过程中不断补充。",
+          "dailyExample": "屋顶光伏和风力发电都是利用可再生能源。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "可再生",
+          "可再生 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某热机吸收2000 J热量，对外做功600 J，效率为____%。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。η=W/Q。",
+          "stepByStep": "η=600÷2000=30%；验算2000×30%=600。",
+          "dailyExample": "提高热机效率可减少燃料消耗。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "30",
+          "30%"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某热机效率25%，要对外做功500 J，需吸收热量____J。",
+        "answer": "2000",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。由η=W/Q得Q=W/η。",
+          "stepByStep": "Q=500÷0.25=2000 J；验算2000×25%=500。",
+          "dailyExample": "效率越低，做同样有用功需要输入越多能量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "2000",
+          "2000J"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "能量守恒定律说明永动机不可能实现。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。永动机违背能量守恒。",
+          "stepByStep": "不消耗能量却持续对外做功的永动机无法存在。",
+          "dailyExample": "所谓“免费能源”装置不能违背能量守恒。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "热机可以把吸收的热量全部转化为机械能。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。热机效率小于100%。",
+          "stepByStep": "必有散热、摩擦等损失。",
+          "dailyExample": "汽车发动机需要散热器带走大量热量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "电能是可直接从自然界获取的一次能源。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。电能通常由一次能源转化而来。",
+          "stepByStep": "发电厂把水能、风能、化学能等转化为电能。",
+          "dailyExample": "手机电池里的电能也来自充电过程。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "虽然能量总量守恒，日常生活中仍需节约能源。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。能量利用有方向性和品质差异。",
+          "stepByStep": "能源资源有限，耗散后的能量不便重新利用。",
+          "dailyExample": "随手关灯可减少发电资源消耗和污染。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "太阳能属于可再生能源。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。太阳能可持续获得。",
+          "stepByStep": "太阳辐射可长期提供能量。",
+          "dailyExample": "分布式光伏发电利用的就是太阳能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u2-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "热机效率越高，表示相同有用功所需吸收的热量越少。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查热机与能量。由η=W/Q可知。",
+          "stepByStep": "η越大，单位有用功对应的热量输入越少。",
+          "dailyExample": "高效发动机能让同样燃油行驶更远。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=22-39",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-physics-u3": [
@@ -182,6 +1145,493 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "自然界中只有两种电荷，分别是？",
+        "answer": "A. 正电荷和负电荷",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电荷有两种。",
+          "stepByStep": "同种电荷相斥，异种电荷相吸。",
+          "dailyExample": "梳过头发的塑料梳能吸引小纸屑。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 正电荷和负电荷",
+          "B. 正电荷和中子",
+          "C. 电子和质子",
+          "D. 负电荷和中子"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电荷的定向移动形成？",
+        "answer": "D. 电流",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电流定义。",
+          "stepByStep": "金属导体中自由电子定向移动形成电流。",
+          "dailyExample": "闭合开关后灯泡发光，是电流通过灯丝。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电压",
+          "B. 电阻",
+          "C. 磁场",
+          "D. 电流"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电流的国际单位是？",
+        "answer": "C. A",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电流单位是安培。",
+          "stepByStep": "常用单位还有mA、μA。",
+          "dailyExample": "电器铭牌上的A通常表示电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. Ω",
+          "B. W",
+          "C. A",
+          "D. V"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电流表应如何接入电路？",
+        "answer": "B. 串联在被测电路中",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电流表内阻很小，应串联。",
+          "stepByStep": "让被测电流流过电流表，并注意正负接线柱和量程。",
+          "dailyExample": "维修时用钳形电流表夹住单根导线即可测电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 只接触导线外壳",
+          "B. 串联在被测电路中",
+          "C. 并联在用电器两端",
+          "D. 直接接在电源两极"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "用毛皮摩擦橡胶棒，橡胶棒带？",
+        "answer": "A. 负电",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。摩擦起电的实质是电子转移。",
+          "stepByStep": "橡胶棒得到电子，电子带负电，因此棒带负电。",
+          "dailyExample": "干燥天气脱毛衣时出现小火花，也是电荷转移和放电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 负电",
+          "B. 正电",
+          "C. 不带电",
+          "D. 同时带两种电荷"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "验电器金属箔张开，说明验电器？",
+        "answer": "D. 带了同种电荷",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。同种电荷相互排斥。",
+          "stepByStep": "两箔片带同种电荷，互相排斥而张开。",
+          "dailyExample": "用摩擦过的气球靠近墙能粘住，涉及电荷作用。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 带异种电荷",
+          "B. 不带任何电荷",
+          "C. 失去了原子核",
+          "D. 带了同种电荷"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "导体容易导电，是因为内部有？",
+        "answer": "C. 大量可自由移动的电荷",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。金属中有自由电子。",
+          "stepByStep": "自由电子在电场作用下定向移动形成电流。",
+          "dailyExample": "铜导线内部有自由电子，所以能导电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 只有原子核",
+          "B. 不能移动的正电荷",
+          "C. 大量可自由移动的电荷",
+          "D. 完全没有电荷"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "看图，闭合开关 S 后，电流经过 L1 再经过 L2。比较两盏灯中的电流，哪项正确？",
+        "answer": "B. 电流处处相等",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。串联电路只有一条电流路径。",
+          "stepByStep": "图中电源和两灯之间只有一条通路，串联电路各处电流相等。",
+          "dailyExample": "旧式节日彩灯串联时，一个损坏可能导致整串熄灭。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电流会随机分流",
+          "B. 电流处处相等",
+          "C. 各支路电压相等",
+          "D. 一条支路断开不影响其他支路"
+        ],
+        "svgPreset": "phy-circuit-series",
+        "imageCaption": "两盏灯和开关的连接图"
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "并联电路的基本特点是？",
+        "answer": "A. 各支路两端电压相等",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。并联各支路接在相同两点之间。",
+          "stepByStep": "各支路电压相同，干路电流等于各支路电流之和。",
+          "dailyExample": "家庭中各用电器通常并联，可独立通断。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 各支路两端电压相等",
+          "B. 各支路电流一定相等",
+          "C. 干路电流小于支路电流",
+          "D. 一条支路断开会使所有支路断开"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "串联电路中各电阻两端电压之比为？",
+        "answer": "D. 电阻之比",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。串联电流相等，U=IR。",
+          "stepByStep": "U1/U2=R1/R2。",
+          "dailyExample": "两个相同灯泡串联时，电压基本平均分配。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电流之比",
+          "B. 电阻反比",
+          "C. 功率反比",
+          "D. 电阻之比"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q011",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "并联电路中各支路电流之比为？",
+        "answer": "C. 电阻反比",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。并联电压相等，I=U/R。",
+          "stepByStep": "I1/I2=R2/R1。",
+          "dailyExample": "电阻小的支路电流更大。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电压正比",
+          "B. 功率反比",
+          "C. 电阻反比",
+          "D. 电阻正比"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电荷的____移动形成电流。",
+        "answer": "定向",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电流定义。",
+          "stepByStep": "电荷定向移动是电流的微观本质。",
+          "dailyExample": "导线中自由电子定向移动形成电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "定向",
+          "定向移动"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电流的单位是____。",
+        "answer": "A",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电流单位。",
+          "stepByStep": "A读作安培，1 A=1000 mA。",
+          "dailyExample": "充电器铭牌上的输出电流常用A或mA表示。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "A",
+          "安",
+          "安培"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "物理学规定，正电荷定向移动的方向为电流____。",
+        "answer": "方向",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电流方向规定。",
+          "stepByStep": "金属导体中实际电子运动方向与规定电流方向相反。",
+          "dailyExample": "电路图上的电流箭头按正电荷移动方向标注。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "方向",
+          "方向 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "串联电路中，通过各用电器的电流____。",
+        "answer": "相等",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。串联电路电流规律。",
+          "stepByStep": "只有一条电流路径，电荷不会在某处累积。",
+          "dailyExample": "串联彩灯各灯处电流相同。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "相等",
+          "一样",
+          "相同"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q016",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "并联电路中，干路电流等于各支路电流之____。",
+        "answer": "和",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。并联电路电流规律。",
+          "stepByStep": "I=I1+I2+…。",
+          "dailyExample": "家庭总电流可近似等于各用电器电流之和。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "和",
+          "总"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "电流表应____联在电路中，电压表应____联在电路中。",
+        "answer": "串；并",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电表连接方式。",
+          "stepByStep": "电流表测电流需串联，电压表测电压需并联。",
+          "dailyExample": "接错电表可能损坏仪表，操作前要看清接线柱。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "串；并",
+          "串,并",
+          "串联；并联"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q018",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "两个电阻R1=5 Ω、R2=10 Ω串联，总电阻为____Ω。",
+        "answer": "15",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。串联电阻相加。",
+          "stepByStep": "R=R1+R2=5+10=15 Ω；验算15-5=10。",
+          "dailyExample": "节日彩灯串联后总电阻通常大于单个灯的电阻。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "15",
+          "15Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "摩擦起电创造了电荷。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。摩擦起电是电子转移。",
+          "stepByStep": "摩擦没有创造电荷，只是使电子从一个物体转移到另一个物体。",
+          "dailyExample": "梳子与头发摩擦后，一个失去电子，一个得到电子。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "同种电荷相互排斥，异种电荷相互吸引。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。电荷间相互作用规律。",
+          "stepByStep": "这是判断带电体作用的基本依据。",
+          "dailyExample": "两个带负电的气球会互相推开。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "串联电路中一处断开，整个电路通常就没有电流。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。串联只有一条路径。",
+          "stepByStep": "断路后电荷无法形成闭合回路。",
+          "dailyExample": "老式串联灯绳开关断开，整串灯都熄灭。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "并联电路中一条支路断开，其他支路仍可能正常工作。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。并联支路相互独立。",
+          "stepByStep": "各支路有独立通路，干路仍闭合时其他支路可有电流。",
+          "dailyExample": "家中一台灯关闭，不会影响电视工作。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u3-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "串联电阻的总电阻小于其中任何一个电阻。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电流与电路。串联总电阻等于各电阻之和。",
+          "stepByStep": "R总=R1+R2+…，所以总电阻更大。",
+          "dailyExample": "两个5 Ω电阻串联为10 Ω。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=40-63",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-physics-u4": [
@@ -242,6 +1692,467 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电压的国际单位是？",
+        "answer": "A. V",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电压单位是伏特。",
+          "stepByStep": "电压是形成电流的原因之一。",
+          "dailyExample": "干电池标称1.5 V中的V就是伏特。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. V",
+          "B. A",
+          "C. Ω",
+          "D. C"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电压表应如何连接在被测电路两端？",
+        "answer": "D. 并联",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电压表内阻很大，应并联。",
+          "stepByStep": "并联后电压表与被测部分承受相同电压。",
+          "dailyExample": "测小灯泡两端电压时，两表笔分别接灯泡两侧。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 串联",
+          "B. 短路连接",
+          "C. 只接负极",
+          "D. 并联"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列因素中，不属于导体电阻大小因素的是？",
+        "answer": "C. 导体两端电压",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电阻是导体本身性质。",
+          "stepByStep": "电阻主要由材料、长度、横截面积和温度决定，不随电压直接改变。",
+          "dailyExample": "同样一根导线，接不同电压其电阻通常不变。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 横截面积",
+          "B. 材料",
+          "C. 导体两端电压",
+          "D. 导体长度"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "其他条件相同时，导体越长，电阻通常？",
+        "answer": "B. 越大",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电阻与长度成正比。",
+          "stepByStep": "R=ρL/S，L增大则R增大。",
+          "dailyExample": "同样粗细的铜线，长线电阻更大。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 为零",
+          "B. 越大",
+          "C. 越小",
+          "D. 不变"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "其他条件相同时，导体横截面积越大，电阻？",
+        "answer": "A. 越小",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电阻与横截面积成反比。",
+          "stepByStep": "S增大时，R=ρL/S减小。",
+          "dailyExample": "粗导线电阻小，适合通过较大电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 越小",
+          "B. 越大",
+          "C. 不变",
+          "D. 先增后减"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "滑动变阻器是通过改变接入电路的什么来改变电阻？",
+        "answer": "D. 电阻丝长度",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。滑动变阻器的工作原理。",
+          "stepByStep": "滑片移动改变接入电路的电阻丝长度。",
+          "dailyExample": "调光台灯可近似看作通过变阻改变电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 材料种类",
+          "B. 温度到绝对零度",
+          "C. 电荷数量",
+          "D. 电阻丝长度"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "把滑动变阻器接入电路时，应“一上一下”接线，是为了？",
+        "answer": "C. 能改变电阻且不至于断路",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。滑动变阻器接法。",
+          "stepByStep": "选下端一个接线柱和上端一个接线柱，移动滑片可改变有效长度。",
+          "dailyExample": "做灯泡亮度实验时，这样连接才能连续调节。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 让电流表短路",
+          "B. 增加电源电压",
+          "C. 能改变电阻且不至于断路",
+          "D. 让电阻始终为零"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "超导现象是指某些材料在极低温度下电阻？",
+        "answer": "B. 变为零",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。超导基本现象。",
+          "stepByStep": "电阻为零时电流通过不会产生焦耳热损耗。",
+          "dailyExample": "磁悬浮和强磁体装置可能用到超导技术。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 只变为一半",
+          "B. 变为零",
+          "C. 变为无穷大",
+          "D. 随温度升高"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一段导体两端电压为6 V时电流为0.3 A，其电阻为？",
+        "answer": "A. 20 Ω",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。用R=U/I。",
+          "stepByStep": "R=6÷0.3=20 Ω；验算20×0.3=6。",
+          "dailyExample": "用电压表和电流表可测未知电阻。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 20 Ω",
+          "B. 0.05 Ω",
+          "C. 1.8 Ω",
+          "D. 180 Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "导体电阻不随电压改变，若电压减半，电流将？",
+        "answer": "D. 减半",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。欧姆定律I=U/R。",
+          "stepByStep": "R不变时，I与U成正比。",
+          "dailyExample": "调低灯具两端电压，通常会使电流减小。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 不变",
+          "B. 加倍",
+          "C. 变为零",
+          "D. 减半"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电压的单位是____。",
+        "answer": "V",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电压单位。",
+          "stepByStep": "V读作伏特。",
+          "dailyExample": "手机充电器输出电压常标注为5 V或9 V。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "V",
+          "伏",
+          "伏特"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "一节干电池的电压通常为____V。",
+        "answer": "1.5",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。常见电源电压。",
+          "stepByStep": "普通干电池标称电压约1.5 V。",
+          "dailyExample": "两节干电池串联可得到约3 V电压。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "1.5",
+          "1.5V"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "导体电阻的大小与导体的材料、长度、横截面积和____有关。",
+        "answer": "温度",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电阻影响因素。",
+          "stepByStep": "温度变化会改变导体电阻，金属温度升高电阻通常增大。",
+          "dailyExample": "白炽灯丝温度很高时，电阻比冷态大很多。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "温度",
+          "温度 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "滑动变阻器通过改变接入电路的电阻丝____来改变电阻。",
+        "answer": "长度",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。滑动变阻器原理。",
+          "stepByStep": "滑片移动改变有效电阻丝长度。",
+          "dailyExample": "调节音箱音量可涉及变阻原理。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "长度",
+          "有效长度"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "某导体两端电压为4 V，通过电流为0.2 A，电阻为____Ω。",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。用R=U/I。",
+          "stepByStep": "R=4÷0.2=20 Ω；验算20×0.2=4。",
+          "dailyExample": "伏安法测电阻要同时记录电压和电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "20",
+          "20Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "滑动变阻器铭牌“20 Ω 1 A”中，1 A表示允许通过的____电流。",
+        "answer": "最大",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。变阻器参数含义。",
+          "stepByStep": "超过允许电流可能过热损坏。",
+          "dailyExample": "选用变阻器时既要看阻值范围，也要看电流额定值。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "最大",
+          "最大 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "电压是形成电流的原因之一。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电压推动电荷定向移动。",
+          "stepByStep": "闭合电路中，电压可使自由电荷定向移动形成电流。",
+          "dailyExample": "电池提供电压，驱动手电筒电路工作。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "导体电阻随两端电压增大而增大。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电阻是导体本身性质。",
+          "stepByStep": "对一定温度下的导体，U增大时I同比增大，R不变。",
+          "dailyExample": "同一只定值电阻不会因接更高电压就自动变值。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "滑动变阻器可以改变接入电路的电阻。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。滑动变阻器作用。",
+          "stepByStep": "移动滑片改变有效电阻丝长度。",
+          "dailyExample": "灯泡亮度实验常用它调节电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "电压表应串联在电路中测量电压。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。电压表应并联。",
+          "stepByStep": "串联会阻碍电流且读数不是被测部分电压。",
+          "dailyExample": "测电池电压时电压表直接并在两极。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "半导体和二极管的导电特性可用于信息处理。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。半导体材料特性。",
+          "stepByStep": "二极管单向导电等特性广泛用于电子电路。",
+          "dailyExample": "手机充电器中的整流元件就利用二极管。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u4-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "超导材料在临界温度以下电阻为零。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电压电阻。超导现象。",
+          "stepByStep": "在特定条件下，材料电阻突然降为零。",
+          "dailyExample": "超导磁悬浮列车利用超导电磁铁产生强磁场。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=64-85",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-upper-physics-u5": [
@@ -302,6 +2213,486 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "欧姆定律的表达式是？",
+        "answer": "B. I=U/R",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。欧姆定律I=U/R。",
+          "stepByStep": "通过导体的电流与两端电压成正比，与电阻成反比。",
+          "dailyExample": "用电压和电阻可估算电器工作电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. I=UR",
+          "B. I=U/R",
+          "C. U=I/R",
+          "D. R=IU"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "伏安法测电阻需要的测量仪器是？",
+        "answer": "A. 电压表和电流表",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。分别测量U和I后由R=U/I求电阻。",
+          "stepByStep": "电压表测电阻两端电压，电流表测通过电阻的电流。",
+          "dailyExample": "检修电路板时常用万用表测电压、电流和电阻。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电压表和电流表",
+          "B. 天平和量筒",
+          "C. 刻度尺和秒表",
+          "D. 温度计和弹簧测力计"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "定值电阻两端电压增大时，若温度不变，电流将？",
+        "answer": "D. 增大",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。欧姆定律。",
+          "stepByStep": "R一定时，I与U成正比。",
+          "dailyExample": "调高白炽灯两端电压，电流会增大。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 减小",
+          "B. 不变",
+          "C. 先减后增",
+          "D. 增大"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一段导体电阻为10 Ω，两端电压为5 V，电流为？",
+        "answer": "C. 0.5 A",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。用I=U/R。",
+          "stepByStep": "I=5÷10=0.5 A；验算0.5×10=5。",
+          "dailyExample": "充电器输出电流也可用电压除以等效电阻估算。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 2 A",
+          "B. 50 A",
+          "C. 0.5 A",
+          "D. 0.2 A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "串联电阻的等效电阻等于？",
+        "answer": "B. 各电阻之和",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。串联电阻规律。",
+          "stepByStep": "R=R1+R2+…。",
+          "dailyExample": "两个10 Ω电阻串联为20 Ω。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 各电阻平均值",
+          "B. 各电阻之和",
+          "C. 各电阻倒数之和",
+          "D. 各电阻之积"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "并联电阻的等效电阻通常？",
+        "answer": "A. 小于任一支路电阻",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。并联总电阻倒数关系。",
+          "stepByStep": "1/R=1/R1+1/R2+…，多一条支路相当于增加导电通路。",
+          "dailyExample": "家庭用电器越多，总电阻通常越小。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 小于任一支路电阻",
+          "B. 大于任一支路电阻",
+          "C. 等于各电阻之和",
+          "D. 等于各电阻之积"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "伏安法测电阻时，为减小误差可？",
+        "answer": "D. 多次测量取平均",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。多次测量可减小偶然误差。",
+          "stepByStep": "改变电压测多组U、I，计算R后取平均。",
+          "dailyExample": "称量物体多次取平均也是相似思路。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 只测一次",
+          "B. 把电流表并联",
+          "C. 故意改变电阻材料",
+          "D. 多次测量取平均"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "用电压表测某电阻两端电压时，若指针反偏，应首先？",
+        "answer": "C. 检查并交换正负接线柱",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。电流应从电表正接线柱流入。",
+          "stepByStep": "反偏说明接线柱接反，应断开电路后交换。",
+          "dailyExample": "使用电池供电的万用表时同样要注意表笔极性。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 增大电阻",
+          "B. 把电压表串联",
+          "C. 检查并交换正负接线柱",
+          "D. 继续读数"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两电阻6 Ω和3 Ω串联接在9 V电源上，电流为？",
+        "answer": "B. 1 A",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。先求总电阻再用欧姆定律。",
+          "stepByStep": "R=6+3=9 Ω，I=9÷9=1 A；验算1×9=9。",
+          "dailyExample": "节日彩灯串联后可据此估算电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 3 A",
+          "B. 1 A",
+          "C. 0.5 A",
+          "D. 2 A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "两电阻4 Ω和6 Ω并联接在12 V电源上，干路电流为？",
+        "answer": "A. 5 A",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。并联各支路电压相同，分别求支路电流。",
+          "stepByStep": "I1=12/4=3 A，I2=12/6=2 A，I=3+2=5 A；验算12/(5)=2.4 Ω为等效电阻。",
+          "dailyExample": "家庭多电器同时工作时，总电流是各支路电流之和。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 5 A",
+          "B. 1.2 A",
+          "C. 2 A",
+          "D. 3 A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q011",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "欧姆定律表达式为I=____。",
+        "answer": "U/R",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。欧姆定律。",
+          "stepByStep": "电流等于电压除以电阻。",
+          "dailyExample": "已知电压和电阻可估算电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "U/R",
+          "U÷R"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "某电阻两端电压为8 V，电流为0.4 A，则电阻为____Ω。",
+        "answer": "20",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。用R=U/I。",
+          "stepByStep": "R=8÷0.4=20 Ω；验算20×0.4=8。",
+          "dailyExample": "伏安法测电阻的核心就是此式。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "20",
+          "20Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "电阻为15 Ω的导体通过0.2 A电流，两端电压为____V。",
+        "answer": "3",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。用U=IR。",
+          "stepByStep": "U=0.2×15=3 V；验算3÷15=0.2。",
+          "dailyExample": "导线压降也可用此式估算。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "3",
+          "3V"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "两电阻10 Ω和20 Ω串联，总电阻为____Ω。",
+        "answer": "30",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。串联电阻相加。",
+          "stepByStep": "R=10+20=30 Ω；验算30-20=10。",
+          "dailyExample": "串联电路中每增加一个电阻，总电阻增大。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "30",
+          "30Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "两电阻6 Ω和3 Ω并联，总电阻为____Ω。",
+        "answer": "2",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。并联电阻倒数关系。",
+          "stepByStep": "1/R=1/6+1/3=1/2，R=2 Ω；验算1/2=1/6+1/3。",
+          "dailyExample": "并联电路增加支路会减小总电阻。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "2",
+          "2Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "伏安法测电阻需要测量的两个物理量是____和电流。",
+        "answer": "电压",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。测U和I。",
+          "stepByStep": "由R=U/I计算电阻。",
+          "dailyExample": "数字万用表可在不同档位完成这些测量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "电压",
+          "电压 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "导体两端电压为6 V，电阻为12 Ω，通过它的电流为____A。",
+        "answer": "0.5",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。用I=U/R。",
+          "stepByStep": "I=6÷12=0.5 A；验算0.5×12=6。",
+          "dailyExample": "已知电压和电阻可估算用电器工作电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "0.5",
+          "0.5A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q018",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某电阻为25 Ω，两端电压为10 V，电流为____A。",
+        "answer": "0.4",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。用I=U/R。",
+          "stepByStep": "I=10÷25=0.4 A；验算0.4×25=10。",
+          "dailyExample": "小家电工作电流常不足1 A。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "0.4",
+          "0.4A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "欧姆定律适用于金属导体等纯电阻电路。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。欧姆定律适用条件。",
+          "stepByStep": "金属导体温度不变时，电流与电压成正比。",
+          "dailyExample": "定值电阻实验可验证这一关系。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "伏安法测电阻时，电流表应并联在待测电阻两端。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。电流表应串联。",
+          "stepByStep": "电流表要测量通过电阻的电流，必须串联。",
+          "dailyExample": "电压表才并联在电阻两端测电压。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "串联电路的总电阻等于各串联电阻之和。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。串联电阻规律。",
+          "stepByStep": "R总=R1+R2+…。",
+          "dailyExample": "两个相同电阻串联，总电阻是单个的两倍。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "并联电路的总电阻小于任一支路电阻。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。并联等效电阻。",
+          "stepByStep": "并联增加导电通路，等效电阻减小。",
+          "dailyExample": "两个10 Ω电阻并联为5 Ω。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-upper-physics-u5-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "伏安法测电阻时，多次改变电压取平均可减小偶然误差。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查欧姆定律。减小测量误差。",
+          "stepByStep": "多组数据平均可削弱单次读数波动。",
+          "dailyExample": "实验课常要求至少测三组数据再求平均电阻。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=86-109",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-physics-u1": [
@@ -362,6 +2753,487 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电功率表示电流做功的？",
+        "answer": "B. 快慢",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。电功率P=W/t。",
+          "stepByStep": "功率越大，相同时间内消耗电能越多。",
+          "dailyExample": "空调功率大，工作时耗电比小风扇快。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 时间",
+          "B. 快慢",
+          "C. 多少",
+          "D. 方向"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "日常生活中，电能的常用单位是？",
+        "answer": "A. kW·h",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。电能与功率单位不同。",
+          "stepByStep": "1 kW·h俗称1度，功率1 kW的电器工作1 h消耗1度电。",
+          "dailyExample": "电费单常用kW·h记录家庭用电量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. kW·h",
+          "B. W",
+          "C. A",
+          "D. Ω"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电功率的基本计算式是？",
+        "answer": "D. P=UI",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。电流做功功率等于电压与电流乘积。",
+          "stepByStep": "对纯电阻电路还可使用P=I²R和P=U²/R。",
+          "dailyExample": "用电压和电流可估算电器功率。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. P=U/I",
+          "B. P=I/R",
+          "C. P=UR",
+          "D. P=UI"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "额定电压是指用电器？",
+        "answer": "C. 正常工作时规定的电压",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用电器铭牌参数含义。",
+          "stepByStep": "在额定电压下，用电器按设计状态工作。",
+          "dailyExample": "买电器前要确认家庭电路电压与额定电压是否匹配。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 零电阻时电压",
+          "B. 任意时刻的电压",
+          "C. 正常工作时规定的电压",
+          "D. 最高可能电压"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "额定功率是指用电器在？",
+        "answer": "B. 额定电压下工作时的功率",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。额定功率是设计工作点。",
+          "stepByStep": "实际电压改变时，实际功率也会改变。",
+          "dailyExample": "灯泡上“220 V 60 W”表示额定电压和额定功率。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 最短时间内的功率",
+          "B. 额定电压下工作时的功率",
+          "C. 任何电压下的功率",
+          "D. 断路时的功率"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "焦耳定律表达式为？",
+        "answer": "A. Q=I²Rt",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。电流热效应。",
+          "stepByStep": "电流通过导体产生的热量与电流平方、电阻和通电时间成正比。",
+          "dailyExample": "电炉丝电阻大，通电后容易发热。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. Q=I²Rt",
+          "B. Q=UIt",
+          "C. Q=I²/R",
+          "D. Q=UR"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "电热器的主要工作部件通常具有？",
+        "answer": "D. 较大的电阻",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。焦耳定律Q=I²Rt。",
+          "stepByStep": "在电流和时间相同时，电阻越大，产生热量越多。",
+          "dailyExample": "电饭锅发热盘利用电阻产生热量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 为零的电阻",
+          "B. 极大的电压降",
+          "C. 不导电的特性",
+          "D. 较大的电阻"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "灯泡的明暗程度主要由什么决定？",
+        "answer": "C. 实际功率",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。实际功率决定单位时间能量转化。",
+          "stepByStep": "实际功率越大，电能转化为光能和内能越快，通常越亮。",
+          "dailyExample": "调光台灯改变实际电压，从而改变实际功率。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 灯丝材料颜色",
+          "B. 灯泡外形",
+          "C. 实际功率",
+          "D. 额定电压"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "一盏灯标有“220 V 100 W”，正常工作时电流约为？",
+        "answer": "B. 0.45 A",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用I=P/U。",
+          "stepByStep": "I=100÷220≈0.455 A，约为0.45 A；验算220×0.455≈100。",
+          "dailyExample": "选择导线时，要知道电器正常工作电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 220 A",
+          "B. 0.45 A",
+          "C. 2.2 A",
+          "D. 22 A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "1000 W的电热水壶正常工作0.5 h，消耗电能为？",
+        "answer": "A. 0.5 kW·h",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用W=Pt，单位统一。",
+          "stepByStep": "P=1 kW，W=1×0.5=0.5 kW·h；验算0.5÷1=0.5 h。",
+          "dailyExample": "电费单上的度数就是kW·h。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 0.5 kW·h",
+          "B. 0.05 kW·h",
+          "C. 2 kW·h",
+          "D. 500 kW·h"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "表示电流做功____的物理量叫电功率。",
+        "answer": "快慢",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。功率含义。",
+          "stepByStep": "功率是单位时间所做的功。",
+          "dailyExample": "两台电器耗电快慢不同，首先体现在功率不同。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "快慢",
+          "快慢 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电功率P=UI中，若U=12 V、I=0.5 A，则P=____W。",
+        "answer": "6",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用P=UI。",
+          "stepByStep": "P=12×0.5=6 W；验算6÷0.5=12。",
+          "dailyExample": "小电器功率可用铭牌电压电流估算。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "6",
+          "6W"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "800 W电器正常工作2 h，消耗电能____kW·h。",
+        "answer": "1.6",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。先换成功率单位kW。",
+          "stepByStep": "P=0.8 kW，W=0.8×2=1.6 kW·h；验算1.6÷0.8=2。",
+          "dailyExample": "电费按kW·h计费，使用时间越长费用越高。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "1.6",
+          "1.6kW·h",
+          "1.6度"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电流为2 A的电阻丝电阻为10 Ω，通电10 s产生热量____J。",
+        "answer": "400",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用Q=I²Rt。",
+          "stepByStep": "Q=2²×10×10=400 J；验算400÷(10×10)=4。",
+          "dailyExample": "电热毯通电发热可用焦耳定律解释。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "400",
+          "400J"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "标有“220 V 40 W”的灯泡正常工作时电流约为____A。",
+        "answer": "0.18",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用I=P/U。",
+          "stepByStep": "I=40÷220≈0.182 A；验算220×0.182≈40。",
+          "dailyExample": "LED灯功率较低，在相同亮度下通常更省电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "0.18",
+          "0.18A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某电热水壶电阻为48.4 Ω，接在220 V电路中，正常工作功率为____W。",
+        "answer": "1000",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。用P=U²/R。",
+          "stepByStep": "P=220²÷48.4=1000 W；验算1000×48.4=48400=220²。",
+          "dailyExample": "纯电阻电器的功率可用电压平方除以电阻计算。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "1000",
+          "1000W"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "电阻20 Ω中通过0.5 A电流，通电40 s产生热量____J。",
+        "answer": "200",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。Q=I²Rt。",
+          "stepByStep": "Q=0.5²×20×40=200 J；验算200÷(20×40)=0.25。",
+          "dailyExample": "电流加倍时，相同电阻产生的热量会变为四倍。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "200",
+          "200J"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "1 kW·h等于3.6×10^6 J。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。电能单位换算。",
+          "stepByStep": "1 kW·h=1000 W×3600 s=3.6×10^6 J。",
+          "dailyExample": "电费单上的1度电就是这个能量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "用电器的实际功率总等于额定功率。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。实际功率随实际电压改变。",
+          "stepByStep": "只有正常工作时实际功率才等于额定功率。",
+          "dailyExample": "电压偏低时灯泡会比正常暗。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "电功率越大，用电器消耗电能越快。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。功率是耗能快慢。",
+          "stepByStep": "P=W/t，功率大表示单位时间耗能多。",
+          "dailyExample": "空调通常比台灯耗电快。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "电流通过导体产生的热量与电流平方成正比。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。焦耳定律。",
+          "stepByStep": "Q=I²Rt，电阻和时间一定时，电流加倍热量变四倍。",
+          "dailyExample": "插座接触不良会发热，就是电流热效应的风险。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "灯泡亮度只由额定功率决定。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。亮度主要由实际功率决定。",
+          "stepByStep": "同一灯泡在不同电压下亮度不同。",
+          "dailyExample": "可调灯能通过改变实际功率调节明暗。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u1-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "在纯电阻电路中，P=UI、P=I²R和P=U²/R可以等价使用。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电功率与焦耳定律。纯电阻电路能量全部转化为内能。",
+          "stepByStep": "由U=IR可推出各表达式。",
+          "dailyExample": "电炉、电热水壶可近似按纯电阻处理。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=110-135",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-physics-u2": [
@@ -422,6 +3294,487 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "我国家庭电路的标准电压是？",
+        "answer": "B. 220 V",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。家庭电路电压。",
+          "stepByStep": "我国家庭照明电路通常为220 V。",
+          "dailyExample": "购买国内电器要确认额定电压为220 V。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 380 V",
+          "B. 220 V",
+          "C. 110 V",
+          "D. 36 V"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "家庭电路中，火线与零线之间的电压通常为？",
+        "answer": "A. 220 V",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。市电电压。",
+          "stepByStep": "火线与零线间为220 V，火线与大地间也约220 V。",
+          "dailyExample": "测电笔接触火线时通常氖管发光。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 220 V",
+          "B. 0 V",
+          "C. 36 V",
+          "D. 6 V"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "家庭电路中，用电器之间通常采用？",
+        "answer": "D. 并联",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。用电器需独立工作。",
+          "stepByStep": "并联使各用电器都能在额定电压下独立通断。",
+          "dailyExample": "关闭一盏灯不会影响冰箱运行。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 串联",
+          "B. 混联后必断路",
+          "C. 直接短路",
+          "D. 并联"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "保险丝应串联在电路中的？",
+        "answer": "C. 火线上",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。保险丝在过流时熔断保护。",
+          "stepByStep": "串联在火线上可在故障时切断电源，避免触电。",
+          "dailyExample": "老式闸刀开关下方常装保险丝。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 地线上",
+          "B. 任何位置都不需要",
+          "C. 火线上",
+          "D. 零线上"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "空气开关跳闸后，正确做法是？",
+        "answer": "B. 先排查过载或短路再复位",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。安全用电。",
+          "stepByStep": "跳闸说明电流过大，应先排除故障。",
+          "dailyExample": "多个大功率电器同时使用可能造成过载跳闸。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 用手触摸裸露触点",
+          "B. 先排查过载或短路再复位",
+          "C. 直接用铜丝代替保险丝",
+          "D. 长期强制闭合"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "有金属外壳的用电器通常使用三脚插头，第三只脚连接？",
+        "answer": "A. 大地",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。金属外壳接地保护。",
+          "stepByStep": "外壳带电时，电流优先通过地线，降低触电风险。",
+          "dailyExample": "冰箱、洗衣机等金属外壳电器需要可靠接地。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 大地",
+          "B. 火线",
+          "C. 零线",
+          "D. 开关"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "站在干燥木凳上接触火线仍可能危险，因为？",
+        "answer": "D. 人体可能形成通向大地的回路",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。触电需要电流通过人体。",
+          "stepByStep": "若另一只手接触零线或接地导体，电流可流过人体。",
+          "dailyExample": "安全操作应先断电，不能只靠站在绝缘物上冒险。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 木凳能产生电流",
+          "B. 人体电阻为零",
+          "C. 火线没有电压",
+          "D. 人体可能形成通向大地的回路"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "发现有人触电，首先应？",
+        "answer": "C. 迅速切断电源",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。触电急救先脱离电源。",
+          "stepByStep": "切断电源或用绝缘物使触电者脱离带电体，再呼救和施救。",
+          "dailyExample": "救援者也要防止自身触电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 用湿木棍挑电线",
+          "B. 继续通电等待",
+          "C. 迅速切断电源",
+          "D. 直接用手拉人"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "家庭电路总功率过大时，干路电流会？",
+        "answer": "B. 增大",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。I=P/U。",
+          "stepByStep": "电压220 V一定，总功率越大，干路电流越大。",
+          "dailyExample": "同时使用电热水器和电磁炉容易超过线路载流量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 变为零",
+          "B. 增大",
+          "C. 减小",
+          "D. 不变"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "某家庭同时工作的用电器总功率为2200 W，干路电流约为？",
+        "answer": "A. 10 A",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。用I=P/U。",
+          "stepByStep": "I=2200÷220=10 A；验算10×220=2200。",
+          "dailyExample": "选择电表时要考虑家庭可能的最大总功率。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 10 A",
+          "B. 1 A",
+          "C. 2.2 A",
+          "D. 100 A"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "我国家庭电路的电压为____V。",
+        "answer": "220",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。家庭电路电压。",
+          "stepByStep": "火线与零线之间通常为220 V。",
+          "dailyExample": "国内灯具铭牌常标220 V。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "220",
+          "220V"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "家庭电路中，保险丝应串联在____线上。",
+        "answer": "火",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。保险丝接火线。",
+          "stepByStep": "故障时切断火线可使用电器脱离电源。",
+          "dailyExample": "安装维修必须断电并由专业人员操作。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "火",
+          "火线"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "有金属外壳的用电器，外壳应可靠____。",
+        "answer": "接地",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。接地保护。",
+          "stepByStep": "地线可在外壳意外带电时提供保护。",
+          "dailyExample": "洗衣机插座中的地线不能随意省略。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "接地",
+          "接地保护"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "家庭电路中，各用电器通常____联。",
+        "answer": "并",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。用电器独立工作。",
+          "stepByStep": "并联使各用电器两端电压相同且可独立通断。",
+          "dailyExample": "多台电脑可同时工作，互不串联影响。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "并",
+          "并联"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "闸刀开关应安装在家庭电路的____线上。",
+        "answer": "火",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。控制火线才能有效断电。",
+          "stepByStep": "断开后可使后续用电器与火线隔离。",
+          "dailyExample": "检修前应关闭对应开关并验电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "火",
+          "火线"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "测电笔接触火线时，氖管通常____（选填“发光”或“不发光”）。",
+        "answer": "发光",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。测电笔判别火线。",
+          "stepByStep": "火线使氖管形成微弱电流而发光。",
+          "dailyExample": "使用测电笔时手要接触笔尾金属体。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "发光",
+          "发光 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某家庭电路电压220 V，允许干路最大电流20 A，则总功率不能超过____W。",
+        "answer": "4400",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。用P=UI。",
+          "stepByStep": "P=220×20=4400 W；验算4400÷220=20。",
+          "dailyExample": "大功率电器应分开使用，避免超过线路容量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "4400",
+          "4400W",
+          "4.4×10³"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "家庭电路中的用电器通常并联，便于独立控制。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。家庭电路连接方式。",
+          "stepByStep": "各用电器可独立通断且获得额定电压。",
+          "dailyExample": "开灯不会让冰箱停止工作。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "保险丝可以用粗铜丝代替，越粗越安全。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。铜丝不易在过流时熔断。",
+          "stepByStep": "替代后可能失去保护，引发线路过热。",
+          "dailyExample": "应按规格更换保险丝或使用合适空气开关。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "金属外壳用电器应接地，以防外壳带电造成触电。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。接地保护。",
+          "stepByStep": "地线提供安全电流通路。",
+          "dailyExample": "洗衣机、电热水器尤其需要可靠接地。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "发现有人触电，可以直接用手将其拉开。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。救援者可能同时触电。",
+          "stepByStep": "应先切断电源或用绝缘物使其脱离电源。",
+          "dailyExample": "救助触电者也要确保自身处于安全位置。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "在电压一定时，家庭同时使用的用电器越多，干路电流通常越大。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。P=UI，并联总功率增大。",
+          "stepByStep": "总功率增加会使总电流增加。",
+          "dailyExample": "线路和电表都有允许电流上限。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u2-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "家庭电路过载时，及时减小总功率可降低干路电流。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查家庭电路。I=P/U。",
+          "stepByStep": "电压一定时，总功率减小，电流随之减小。",
+          "dailyExample": "避免多个大功率电器同时使用可减少过载。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=136-153",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-physics-u3": [
@@ -482,6 +3835,467 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "磁极间相互作用规律是？",
+        "answer": "B. 同名磁极相斥，异名磁极相吸",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。磁极间作用。",
+          "stepByStep": "可由磁感线分布和磁场方向判断磁极作用。",
+          "dailyExample": "指南针的N极会指向地理北方附近。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 磁极不产生作用",
+          "B. 同名磁极相斥，异名磁极相吸",
+          "C. 同名相吸，异名相斥",
+          "D. 所有磁极都相吸"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "首先发现电流周围存在磁场的科学家是？",
+        "answer": "A. 奥斯特",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。电流磁效应。",
+          "stepByStep": "奥斯特实验说明通电导线周围存在磁场。",
+          "dailyExample": "电磁铁就是电流磁效应的应用。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 奥斯特",
+          "B. 牛顿",
+          "C. 焦耳",
+          "D. 阿基米德"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "要改变通电螺线管的磁极，可以？",
+        "answer": "D. 改变电流方向",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。磁极方向与电流方向有关。",
+          "stepByStep": "电流反向，螺线管N、S极互换。",
+          "dailyExample": "把通电螺线管的电流反向，它两端的N、S极也会互换。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 只改变外壳颜色",
+          "B. 增加导线长度但不通电",
+          "C. 把线圈放在真空中",
+          "D. 改变电流方向"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q004",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "电磁继电器的主要作用是？",
+        "answer": "C. 用低电压控制电路间接控制高电压电路",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。继电器实现自动控制和隔离。",
+          "stepByStep": "电磁铁通断带动触点，可控制另一电路。",
+          "dailyExample": "电冰箱温控开关可用继电器控制压缩机。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 消除所有电阻",
+          "B. 让声音在真空传播",
+          "C. 用低电压控制电路间接控制高电压电路",
+          "D. 把机械能转化为核能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "通电螺线管内部插入铁芯后，磁性通常会？",
+        "answer": "B. 增强",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。铁芯可增强磁场。",
+          "stepByStep": "铁芯被磁化后增强螺线管磁场。",
+          "dailyExample": "电磁铁吸起废铁时，铁芯能明显提高吸持能力。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 变为零",
+          "B. 增强",
+          "C. 减弱",
+          "D. 完全消失"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "电磁铁线圈匝数越多，其他条件相同时，磁性通常？",
+        "answer": "A. 越强",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。匝数影响磁性。",
+          "stepByStep": "匝数增加使磁场叠加更明显。",
+          "dailyExample": "绕更多圈的电磁铁可吸起更重铁件。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 越强",
+          "B. 越弱",
+          "C. 不变",
+          "D. 必为零"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "电动机中，使线圈持续转动的关键装置之一是？",
+        "answer": "D. 换向器",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。换向器及时改变线圈电流方向。",
+          "stepByStep": "换向器使线圈越过平衡位置后继续受转动力矩。",
+          "dailyExample": "电动玩具车能持续前进，离不开换向器。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 保险丝",
+          "B. 温度计",
+          "C. 电压表",
+          "D. 换向器"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "发电机与外电路接通时，产生的电能来自？",
+        "answer": "C. 机械做功",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。能量转化与守恒。",
+          "stepByStep": "外力克服磁场力做功，把机械能转化为电能。",
+          "dailyExample": "踩自行车发电花板需要持续用力。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 空气内能自动产生",
+          "B. 电荷无限增殖",
+          "C. 机械做功",
+          "D. 磁场凭空创造"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "闭合电路的一部分导体在磁场中做切割磁感线运动时，产生的电流叫？",
+        "answer": "B. 感应电流",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。电磁感应现象。",
+          "stepByStep": "机械能转化为电能，产生感应电流。",
+          "dailyExample": "自行车发电花鼓转动时可为车灯供电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 热电流",
+          "B. 感应电流",
+          "C. 恒定电流",
+          "D. 直流励磁电流"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "磁铁能吸引铁钉，说明磁体周围存在？",
+        "answer": "A. 磁场",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。磁场是磁力作用的物质。",
+          "stepByStep": "磁场对放入其中的磁体产生力的作用。",
+          "dailyExample": "指南针在磁铁附近偏转，就是磁场作用的证据。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 磁场",
+          "B. 电流",
+          "C. 电压",
+          "D. 热量"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "磁体周围存在____。",
+        "answer": "磁场",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。磁场概念。",
+          "stepByStep": "磁场是传递磁力作用的特殊物质。",
+          "dailyExample": "指南针能指示方向，就是受到地磁场作用。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "磁场",
+          "磁场 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q012",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "奥斯特实验说明，通电导线周围存在____。",
+        "answer": "磁场",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。电流磁效应。",
+          "stepByStep": "电流周围会产生磁场。",
+          "dailyExample": "通电螺线管能吸引铁钉。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "磁场",
+          "磁场 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q013",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "电磁铁的磁性强弱可以通过改变____大小来调节。",
+        "answer": "电流",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。影响电磁铁磁性因素。",
+          "stepByStep": "电流越大，磁性通常越强。",
+          "dailyExample": "继电器可通过调节电流改变吸合能力。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "电流",
+          "电流 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "发电机工作时，主要把____能转化为电能。",
+        "answer": "机械",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。发电机能量转化。",
+          "stepByStep": "导体切割磁感线产生感应电流。",
+          "dailyExample": "风力发电把空气流动的机械能转化为电能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "机械",
+          "机械能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "闭合电路的一部分导体在磁场中做____磁感线运动时，可产生感应电流。",
+        "answer": "切割",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。产生感应电流条件。",
+          "stepByStep": "需闭合电路、部分导体、切割磁感线三个条件。",
+          "dailyExample": "发电机线圈转动时不断切割磁感线。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "切割",
+          "切割 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "电磁继电器中，电磁铁实际上控制____的通断。",
+        "answer": "工作电路",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。继电器结构。",
+          "stepByStep": "衔铁被吸合或释放，使工作电路触点改变状态。",
+          "dailyExample": "自动门和温控设备可用继电器间接控制较大电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "触点",
+          "工作电路",
+          "开关"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q017",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "磁场对放入其中的磁体有力的作用。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。磁场基本性质。",
+          "stepByStep": "磁体间不接触也能相互作用，正是通过磁场。",
+          "dailyExample": "两块磁铁隔空相吸或相斥。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q018",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "改变电流方向可以改变通电螺线管的磁极。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。电流方向影响磁极。",
+          "stepByStep": "电流反向，N、S极互换。",
+          "dailyExample": "继电器可通过电流方向控制触点动作。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q019",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "电磁铁的磁性强弱可以通过改变电流大小和线圈匝数来调节。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。影响电磁铁磁性的因素。",
+          "stepByStep": "电流越大、匝数越多，磁性通常越强。",
+          "dailyExample": "电磁起重机可通过调节电流控制吸力。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "电动机在工作时主要把电能转化为机械能。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。电动机能量转化。",
+          "stepByStep": "通电导体在磁场中受力转动。",
+          "dailyExample": "电风扇通电后扇叶旋转。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "发电机工作时必须借助外部机械做功。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。机械能转化为电能。",
+          "stepByStep": "线圈切割磁感线需要机械驱动。",
+          "dailyExample": "风力发电机由风推动叶片旋转。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u3-q022",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "只要导体在磁场中运动，就一定会产生感应电流。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电磁现象。产生电流还需闭合回路和切割磁感线。",
+          "stepByStep": "三个条件缺一不可。",
+          "dailyExample": "断开的线圈在磁场中转动也不会产生持续电流。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=154-179",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-physics-u4": [
@@ -542,6 +4356,490 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电磁波在真空中的传播速度约为？",
+        "answer": "C. 3×10^8 m/s",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波速度等于光速。",
+          "stepByStep": "光是一种电磁波，在真空中速度约3×10^8 m/s。",
+          "dailyExample": "无线电信号从发射塔到手机只需极短时间。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 340 m/s",
+          "B. 1.5×10^8 m/s",
+          "C. 3×10^8 m/s",
+          "D. 3×10^6 m/s"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "无线电广播、电视广播和移动通信主要利用？",
+        "answer": "B. 电磁波",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。信息传递方式。",
+          "stepByStep": "电磁波可在真空中传播，适合远距离通信。",
+          "dailyExample": "卫星电视信号通过电磁波从卫星传到地面天线。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 超声波",
+          "B. 电磁波",
+          "C. 声波",
+          "D. 机械波"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "电磁波在真空中传播时，不需要？",
+        "answer": "A. 介质",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波可在真空传播。",
+          "stepByStep": "太阳光能穿过真空到达地球就是例证。",
+          "dailyExample": "航天员在舱外通过无线电通信。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 介质",
+          "B. 电源",
+          "C. 天线",
+          "D. 能量"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "光纤通信主要利用光在光纤中发生？",
+        "answer": "D. 全反射",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。光纤传光原理。",
+          "stepByStep": "光在纤芯与包层界面发生全反射，沿光纤传播。",
+          "dailyExample": "家庭宽带常通过光纤把光信号送入小区。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 镜面反射一次",
+          "B. 声波共振",
+          "C. 电磁感应",
+          "D. 全反射"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q005",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "无线电波属于？",
+        "answer": "C. 电磁波",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波谱。",
+          "stepByStep": "无线电波和可见光都属于电磁波。",
+          "dailyExample": "收音机通过接收无线电波收听广播。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 机械波",
+          "B. 超声波",
+          "C. 电磁波",
+          "D. 声波"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "可见光在真空中传播时，速度约为？",
+        "answer": "B. 3×10^8 m/s",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。光速。",
+          "stepByStep": "可见光是电磁波，在真空中以光速传播。",
+          "dailyExample": "阳光约8分钟到达地球。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 0 m/s",
+          "B. 3×10^8 m/s",
+          "C. 340 m/s",
+          "D. 3×10^6 m/s"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q007",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "移动通信基站与手机之间主要传递？",
+        "answer": "A. 电磁波信号",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。无线通信方式。",
+          "stepByStep": "电磁波可在空间中传递信息。",
+          "dailyExample": "地铁里手机信号通过基站电磁波接入网络。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电磁波信号",
+          "B. 机械振动",
+          "C. 声波",
+          "D. 水流"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列电磁波中，波长最长的是？",
+        "answer": "D. 无线电波",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波谱顺序。",
+          "stepByStep": "无线电波波长最长、频率最低。",
+          "dailyExample": "收音机使用无线电波接收广播。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 可见光",
+          "B. X射线",
+          "C. γ射线",
+          "D. 无线电波"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q009",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "微波炉加热食物主要利用微波使？",
+        "answer": "C. 水分子快速振动产生热",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。微波热效应。",
+          "stepByStep": "微波使食物中水分子等极性分子运动加剧，产生热。",
+          "dailyExample": "加热含水分较多的食物通常效果更明显。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 空气燃烧",
+          "B. 核反应",
+          "C. 水分子快速振动产生热",
+          "D. 食物质量消失"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "某广播电台频率为100 MHz，其电磁波波长约为？（真空中c=3×10^8 m/s）",
+        "answer": "B. 3 m",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。用c=λf。",
+          "stepByStep": "100 MHz=10^8 Hz，λ=3×10^8÷10^8=3 m；验算3×10^8=3×10^8。",
+          "dailyExample": "不同广播电台使用不同频率，因此天线可调谐接收。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 300 m",
+          "B. 3 m",
+          "C. 0.3 m",
+          "D. 30 m"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q011",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "电磁波从地面到距地3.6×10^7 m的同步卫星再返回地面，往返传播时间约为？",
+        "answer": "A. 0.24 s",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。往返路程是2倍单程距离。",
+          "stepByStep": "s=2×3.6×10^7=7.2×10^7 m，t=s/c=7.2×10^7÷3×10^8=0.24 s。",
+          "dailyExample": "卫星电视通话存在可感知的延迟。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 0.24 s",
+          "B. 0.024 s",
+          "C. 2.4 s",
+          "D. 24 s"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电磁波在真空中的传播速度约为____m/s。",
+        "answer": "300000000",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波速度。",
+          "stepByStep": "与真空光速相同。",
+          "dailyExample": "太阳光到达地球约需8分钟。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "300000000",
+          "3×10^8",
+          "3e8"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "光和____波都属于电磁波。",
+        "answer": "无线电",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波谱。",
+          "stepByStep": "可见光、无线电波、X射线等都是电磁波。",
+          "dailyExample": "收音机和眼睛分别接收不同波段。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "无线电",
+          "无线电 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q014",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "光纤通信利用光在光纤内的____反射传递信息。",
+        "answer": "全",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。光纤原理。",
+          "stepByStep": "光在纤芯与包层界面发生全反射。",
+          "dailyExample": "家庭宽带的光纤可高速传输数据。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "全",
+          "全反射"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q015",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "电磁波波长、波速和频率的关系式为____。",
+        "answer": "c=λf",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。波速关系。",
+          "stepByStep": "波速等于波长乘频率。",
+          "dailyExample": "频率越高，在真空中波长越短。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "c=λf",
+          "v=λf",
+          "λ=c/f"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q016",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "卫星通信中，同步卫星主要作为____站转发信号。",
+        "answer": "中继",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。卫星通信作用。",
+          "stepByStep": "卫星接收并转发无线电信号。",
+          "dailyExample": "同步卫星可覆盖较大区域。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "中继",
+          "中继 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q017",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "微波炉利用微波使食物中的____分子运动加剧，从而产生热。",
+        "answer": "水",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。微波加热原理。",
+          "stepByStep": "水分子吸收微波能量，热运动加剧。",
+          "dailyExample": "加热汤比加热干燥食物通常更明显。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "水",
+          "水 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q018",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "真空中频率为2×10^8 Hz的电磁波，波长为____m。",
+        "answer": "1.5",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。用λ=c/f。",
+          "stepByStep": "λ=3×10^8÷2×10^8=1.5 m；验算1.5×2×10^8=3×10^8。",
+          "dailyExample": "不同频段波长不同，适合不同天线尺寸。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "1.5",
+          "1.5m"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "电磁波可以在真空中传播。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。电磁波传播不需要介质。",
+          "stepByStep": "太阳光穿过太空到达地球就是例证。",
+          "dailyExample": "航天器可通过无线电与地面通信。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q020",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "光是电磁波。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。光的电磁波本质。",
+          "stepByStep": "可见光只是电磁波谱中的一部分。",
+          "dailyExample": "光纤通信就是利用光传递信息。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q021",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "电磁波在真空中的传播速度与频率无关。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。真空中各频率电磁波速度相同。",
+          "stepByStep": "速度由介质决定，频率影响波长。",
+          "dailyExample": "无线电波和可见光在真空中速度相同。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "卫星通信只能单向传递信息。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。卫星可接收并转发双向信号。",
+          "stepByStep": "地面站可向卫星上传信号，也可接收下行信号。",
+          "dailyExample": "卫星电话支持双向通话。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u4-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "同步卫星绕地球转动一周的时间与地球自转一周相同。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查电磁波通信。同步卫星特点。",
+          "stepByStep": "因此相对地面某点位置近似固定。",
+          "dailyExample": "卫星电视天线可固定朝向一颗同步卫星。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=180-195",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ],
     "g9-lower-physics-u5": [
@@ -602,6 +4900,486 @@
           "dailyExample": "物理计算别忘了带单位换算成国际单位制！"
         },
         "knowledgeTag": "PH-ELEC-ENERGY"
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列能源中，属于化石能源的是？",
+        "answer": "C. 煤",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。化石能源分类。",
+          "stepByStep": "煤、石油、天然气由古代生物遗骸长期形成。",
+          "dailyExample": "燃煤发电释放储存的化学能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 太阳能",
+          "B. 水能",
+          "C. 煤",
+          "D. 风能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "核电站发电主要利用？",
+        "answer": "B. 核裂变",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。当前核电站主要原理。",
+          "stepByStep": "重核裂变释放能量，再转化为热能发电。",
+          "dailyExample": "核电机组需要严密控制和冷却系统。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 化学反应",
+          "B. 核裂变",
+          "C. 核聚变",
+          "D. 摩擦生热"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "太阳能电池板把太阳能主要转化为？",
+        "answer": "A. 电能",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。光伏效应。",
+          "stepByStep": "太阳电池把光能转化为电能。",
+          "dailyExample": "屋顶光伏组件可为家庭供电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电能",
+          "B. 化学能",
+          "C. 核能",
+          "D. 机械能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q004",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "风力发电把空气的？",
+        "answer": "D. 动能转化为电能",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。风能利用。",
+          "stepByStep": "风推动叶片旋转，带动发电机发电。",
+          "dailyExample": "沿海风电场可大规模利用风能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电能转化为动能",
+          "B. 核能转化为内能",
+          "C. 化学能转化为光能",
+          "D. 动能转化为电能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q005",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "核聚变与核裂变的主要区别是？",
+        "answer": "C. 聚变是轻核结合，裂变是重核分裂",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。核反应类型。",
+          "stepByStep": "太阳能量主要来自轻核聚变，现有核电站主要用裂变。",
+          "dailyExample": "太阳持续发光发热的能量来源与裂变堆不同。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 聚变只发生在化学电池中",
+          "B. 裂变不需要质量变化",
+          "C. 聚变是轻核结合，裂变是重核分裂",
+          "D. 两者完全相同"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q006",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "下列做法中最有利于节约能源的是？",
+        "answer": "B. 使用高效节能电器并减少待机时间",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。节能生活方式。",
+          "stepByStep": "提高效率、减少无效能耗可降低总需求。",
+          "dailyExample": "离开房间关闭不用的灯和电器。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 用长流水洗漱",
+          "B. 使用高效节能电器并减少待机时间",
+          "C. 空调温度调得很低还开窗",
+          "D. 让电器长期空转"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q007",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "关于能源可持续发展，合理的是？",
+        "answer": "A. 因地制宜开发可再生能源并提高能效",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。能源可持续发展。",
+          "stepByStep": "需兼顾供给、环境、效率和资源保护。",
+          "dailyExample": "太阳能资源丰富地区可优先发展分布式光伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 因地制宜开发可再生能源并提高能效",
+          "B. 无限制开采化石能源",
+          "C. 完全停止使用所有能源",
+          "D. 只增加高耗能产业"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q008",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "水力发电的能量转化顺序主要是？",
+        "answer": "D. 水的机械能→电能",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。水电能量转化。",
+          "stepByStep": "水流推动水轮机旋转，带动发电机。",
+          "dailyExample": "抽水蓄能电站则反向用把水抽到高处储能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 电能→水的机械能",
+          "B. 核能→化学能",
+          "C. 太阳能→核能",
+          "D. 水的机械能→电能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "某风力发电机一天发电2.4×10^5 kW·h，平均功率为？",
+        "answer": "C. 10000 kW",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。用P=W/t，时间统一。",
+          "stepByStep": "t=24 h，P=2.4×10^5÷24=1×10^4 kW；验算10000×24=240000。",
+          "dailyExample": "风电功率随风速变化，日均功率反映发电水平。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 1000 kW",
+          "B. 100000 kW",
+          "C. 10000 kW",
+          "D. 100 kW"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "用效率80%的太阳能系统把太阳能转化为电能，若接收太阳能2×10^5 kJ，获得电能为？",
+        "answer": "B. 160000 kJ",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。效率是有用输出占总输入比例。",
+          "stepByStep": "W=0.8×2×10^5=1.6×10^5 kJ；验算160000÷200000=0.8。",
+          "dailyExample": "光伏组件效率提升可减少同样发电量所需面积。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "A. 800000 kJ",
+          "B. 160000 kJ",
+          "C. 40000 kJ",
+          "D. 200000 kJ"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q011",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "煤、石油、天然气属于____能源。",
+        "answer": "化石",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。能源分类。",
+          "stepByStep": "它们由古代生物遗骸长期形成。",
+          "dailyExample": "化石能源燃烧会产生二氧化碳等排放。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "化石",
+          "化石 "
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q012",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "太阳能电池把太阳能转化为____能。",
+        "answer": "电",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。光伏能量转化。",
+          "stepByStep": "太阳电池直接把光能转化为电能。",
+          "dailyExample": "计算器上的小型太阳能电池可在光下工作。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "电",
+          "电能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q013",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "风能属于可____能源。",
+        "answer": "再生",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。可再生能源。",
+          "stepByStep": "风由自然过程不断形成，可持续利用。",
+          "dailyExample": "风电场不需像煤那样持续运输燃料。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "再生",
+          "再生的"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q014",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "节能的核心是减少不必要的能量____，提高利用效率。",
+        "answer": "消耗",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。节能含义。",
+          "stepByStep": "减少待机、保温、泄漏等无效损耗。",
+          "dailyExample": "关掉不用的电器既省电也减少安全隐患。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "消耗",
+          "浪费"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q015",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "水从高处流向低处推动水轮机，是把____能转化为电能。",
+        "answer": "机械",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。水电能量转化。",
+          "stepByStep": "水流的机械能推动水轮机旋转。",
+          "dailyExample": "水电站利用水位差获得能量。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "机械",
+          "机械能"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q016",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某能源系统输入能量5000 kJ，有效输出3000 kJ，效率为____%。",
+        "answer": "60",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。效率计算。",
+          "stepByStep": "η=3000÷5000=60%；验算5000×60%=3000。",
+          "dailyExample": "保温、隔热和高效设备都能提高系统效率。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "60",
+          "60%"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q017",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "某光伏电站一天发电1.2×10^5 kW·h，平均功率为____kW。",
+        "answer": "5000",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。用P=W/t。",
+          "stepByStep": "P=1.2×10^5÷24=5000 kW；验算5000×24=120000。",
+          "dailyExample": "日均功率是衡量电站发电水平的重要指标。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "acceptedAnswers": [
+          "5000",
+          "5000kW"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q018",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "煤、石油和天然气属于化石能源。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。化石能源分类。",
+          "stepByStep": "它们由古代生物遗骸长期形成。",
+          "dailyExample": "燃烧化石能源会释放二氧化碳。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q019",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "太阳能和风能属于可再生能源。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。可再生能源可持续获得。",
+          "stepByStep": "它们可在自然过程中不断补充。",
+          "dailyExample": "风电和光伏有助于减少化石燃料消耗。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q020",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "因地制宜开发太阳能、风能等可再生能源符合可持续发展理念。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。能源与生态协调。",
+          "stepByStep": "结合当地资源条件可降低环境压力。",
+          "dailyExample": "光照充足地区可发展屋顶光伏。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q021",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "水力发电是将水的机械能转化为电能。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。水电能量转化。",
+          "stepByStep": "水流推动水轮机，再带动发电机。",
+          "dailyExample": "抽水蓄能则可在用电高峰放水发电。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q022",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "提高能源利用效率可以减少相同服务所需的能源输入。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。效率提高的意义。",
+          "stepByStep": "高效设备用更少能量完成同样任务。",
+          "dailyExample": "LED灯比白炽灯更节能。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-physics-g9-lower-physics-u5-q023",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "核聚变是轻核结合成较重核并释放能量的过程。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题考查能源利用。核聚变定义。",
+          "stepByStep": "太阳能量主要来自聚变。",
+          "dailyExample": "受控聚变研究旨在获得清洁能源。"
+        },
+        "knowledgeTag": "PH-ELEC-ENERGY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/九年级/义务教育教科书物理九年级全一册.pdf#page=196-212",
+        "freePepBookId": "1341001303251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1341001303251/",
+        "options": [
+          "正确",
+          "错误"
+        ]
       }
     ]
   }

@@ -455,12 +455,37 @@ export async function generateQuizQuestionsAsync(
   return generateQuizQuestions(config, customQuestions, gradePool);
 }
 
+const SUBSCRIPT_DIGIT_MAP: Readonly<Record<string, string>> = {
+  '₀': '0',
+  '₁': '1',
+  '₂': '2',
+  '₃': '3',
+  '₄': '4',
+  '₅': '5',
+  '₆': '6',
+  '₇': '7',
+  '₈': '8',
+  '₉': '9',
+};
+
+const MULTI_BLANK_SEPARATOR_RE = /[；;，,、]/u;
+const MULTI_BLANK_SPLIT_RE = /[；;，,、\s]+/u;
+const BLANK_MARKER_RE = /_{2,}|＿{2,}/g;
+
 export function normalizeAnswer(value: string): string {
   return value
+    .replace(/[₀₁₂₃₄₅₆₇₈₉]/g, (ch) => SUBSCRIPT_DIGIT_MAP[ch] ?? ch)
     .trim()
     .replace(/\s+/g, ' ')
     .replace(/。/g, '')
     .toLowerCase();
+}
+
+function normalizeMultiBlankAnswer(value: string): string {
+  return normalizeAnswer(value)
+    .split(MULTI_BLANK_SPLIT_RE)
+    .filter(Boolean)
+    .join('|');
 }
 
 export function checkQuestionAnswer(
@@ -472,9 +497,19 @@ export function checkQuestionAnswer(
     if (userAnswer.startsWith('__SPEAK_PASS__|')) return true;
   }
   const normUser = normalizeAnswer(userAnswer);
-  if (normUser === normalizeAnswer(question.answer)) return true;
-  if (question.acceptedAnswers) {
-    return question.acceptedAnswers.some((ans) => normalizeAnswer(ans) === normUser);
+  const candidates = [question.answer, ...(question.acceptedAnswers ?? [])];
+  if (candidates.some((ans) => normalizeAnswer(ans) === normUser)) {
+    return true;
+  }
+  if (question.type === 'fill') {
+    const hasMultipleBlanks = (question.stem.match(BLANK_MARKER_RE)?.length ?? 0) >= 2;
+    const multiUser = normalizeMultiBlankAnswer(userAnswer);
+    return candidates.some((ans) => {
+      if (!hasMultipleBlanks && !MULTI_BLANK_SEPARATOR_RE.test(ans)) {
+        return false;
+      }
+      return normalizeMultiBlankAnswer(ans) === multiUser;
+    });
   }
   return false;
 }

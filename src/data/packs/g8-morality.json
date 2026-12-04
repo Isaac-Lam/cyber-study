@@ -62,6 +62,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q001",
+        "type": "single",
+        "stem": "你在班级群看到一条“某品牌饮料致癌”的截图，没有来源。最合适的做法是？",
+        "options": [
+          "A. 立即转发到所有群",
+          "B. 核实来源，提醒慎转",
+          "C. 联系商家索要封口费",
+          "D. 先转发给全班，等有人澄清后再撤回"
+        ],
+        "answer": "B. 核实来源，提醒慎转",
+        "explanation": {
+          "keyPointHint": "网络信息需要理性辨别。",
+          "stepByStep": "权威来源和证据比情绪化转发更可靠。",
+          "dailyExample": "看到健康谣言时，先查正规医院或疾控部门发布。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q002",
+        "type": "single",
+        "stem": "某短视频博主为流量散布“某地粮食短缺”，造成居民抢购。这说明？",
+        "options": [
+          "A. 流量就是真理",
+          "B. 视频有足够多的点赞就说明内容真实",
+          "C. 网络言行也有边界",
+          "D. 抢购能解决问题"
+        ],
+        "answer": "C. 网络言行也有边界",
+        "explanation": {
+          "keyPointHint": "网络空间不是法外之地。",
+          "stepByStep": "编造传播谣言扰乱秩序，要承担法律责任。",
+          "dailyExample": "转发未经证实的信息前，先问来源和证据。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q003",
+        "type": "fill",
+        "stem": "网络生活的基本准则包括遵守道德和____。",
+        "answer": "法律",
+        "acceptedAnswers": [
+          "法律",
+          "法律法规"
+        ],
+        "explanation": {
+          "keyPointHint": "网络行为需要双重规范。",
+          "stepByStep": "道德引导自律，法律划定底线。",
+          "dailyExample": "在论坛讨论时，不侮辱、不造谣。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q004",
+        "type": "boolean",
+        "stem": "网络上匿名发言，就不用对自己的言论负责。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "匿名不代表没有责任。",
+          "stepByStep": "网络行为仍可追溯，违法侵权要担责。",
+          "dailyExample": "发布内容前想一想，是否愿意对自己的话负责。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q005",
+        "type": "single",
+        "stem": "班里有同学遭遇网络暴力，你作为群管理员应该？",
+        "options": [
+          "A. 组织同学反击",
+          "B. 把攻击内容转到其他群，请更多人评理",
+          "C. 留证、止传并报告",
+          "D. 把受害者移出群"
+        ],
+        "answer": "C. 留证、止传并报告",
+        "explanation": {
+          "keyPointHint": "治理网络暴力需要及时止损和依法处理。",
+          "stepByStep": "扩大传播会二次伤害，保存证据有助于追责。",
+          "dailyExample": "看到恶意剪辑视频时，不转发并告诉家长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q006",
+        "type": "single",
+        "stem": "合理安排网络学习，下列做法最恰当的是？",
+        "options": [
+          "A. 熬夜完成所有线上任务",
+          "B. 边上网课边刷短视频",
+          "C. 同时打开几个学习群，收到提示就切换",
+          "D. 定时使用，减少干扰"
+        ],
+        "answer": "D. 定时使用，减少干扰",
+        "explanation": {
+          "keyPointHint": "网络学习需要媒介素养和自我管理。",
+          "stepByStep": "减少干扰、保证休息，才能提高学习质量。",
+          "dailyExample": "使用专注模式，把手机放到另一个房间。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u1-q007",
+        "type": "fill",
+        "stem": "保护个人信息，不随意公开身份证号、家庭住址和实时位置，是____意识的表现。",
+        "answer": "安全",
+        "acceptedAnswers": [
+          "安全",
+          "信息保护"
+        ],
+        "explanation": {
+          "keyPointHint": "数字生活要增强隐私保护。",
+          "stepByStep": "信息一旦公开很难完全收回，应谨慎分享。",
+          "dailyExample": "发照片时检查背景是否暴露门牌号。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=2-27",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
       }
     ],
     "g8-upper-morality-u2": [
@@ -122,6 +270,152 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q001",
+        "type": "single",
+        "stem": "同学在图书馆占座一下午却人不在，管理员清理物品，依据是？",
+        "options": [
+          "A. 先到先得可以无限期占座",
+          "B. 图书馆不欢迎任何人",
+          "C. 谁先放下物品，就能一直保留公共座位",
+          "D. 占座妨碍他人使用"
+        ],
+        "answer": "D. 占座妨碍他人使用",
+        "explanation": {
+          "keyPointHint": "公共资源使用要遵守规则和诚信原则。",
+          "stepByStep": "长期空置会降低资源利用效率，应按规定处理。",
+          "dailyExample": "食堂座位不用书包长时间占多个位置。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q002",
+        "type": "single",
+        "stem": "行人闯红灯被交警依法处罚，这说明？",
+        "options": [
+          "A. 违法要承担责任",
+          "B. 法律只约束司机",
+          "C. 行人都不能上路",
+          "D. 只有闯红灯造成车祸才需要承担责任"
+        ],
+        "answer": "A. 违法要承担责任",
+        "explanation": {
+          "keyPointHint": "法律面前人人守法，违法行为须担责。",
+          "stepByStep": "交通秩序需要所有参与者共同维护。",
+          "dailyExample": "骑行过路口也要遵守信号灯。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q003",
+        "type": "fill",
+        "stem": "社会规则包括道德、____和规章制度等。",
+        "answer": "法律",
+        "acceptedAnswers": [
+          "法律",
+          "法律法规"
+        ],
+        "explanation": {
+          "keyPointHint": "不同规则共同维护社会秩序。",
+          "stepByStep": "法律具有强制力，道德和纪律发挥不同作用。",
+          "dailyExample": "公共场所排队既有道德要求，也可能有管理规定。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q004",
+        "type": "boolean",
+        "stem": "违反社会规则只要不被发现，就没有任何问题。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "规则意识来自自觉遵守。",
+          "stepByStep": "不被发现不等于行为正当，还可能损害他人。",
+          "dailyExample": "无人监督时也要把垃圾扔进桶内。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q005",
+        "type": "single",
+        "stem": "朋友拉你参与“免费皮肤”骗局，让你提供验证码，你应该？",
+        "options": [
+          "A. 把密码也给他",
+          "B. 拒绝泄露并举报",
+          "C. 提供一次没关系",
+          "D. 让朋友先试着领取，再决定要不要给验证码"
+        ],
+        "answer": "B. 拒绝泄露并举报",
+        "explanation": {
+          "keyPointHint": "参与诈骗也可能承担法律责任。",
+          "stepByStep": "不提供账户、不协助取款，是守住法律底线。",
+          "dailyExample": "有人让你帮忙收款再转出时，立即告诉家长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q006",
+        "type": "fill",
+        "stem": "违反规则要受到谴责，违反法律则要承担相应的____责任。",
+        "answer": "法律",
+        "acceptedAnswers": [
+          "法律",
+          "法律责任"
+        ],
+        "explanation": {
+          "keyPointHint": "法律后果具有强制性。",
+          "stepByStep": "不同违法行为对应不同责任形式。",
+          "dailyExample": "故意损坏他人财物，可能要赔偿。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u2-q007",
+        "type": "boolean",
+        "stem": "自由不是为所欲为，必须在法律允许和保障的范围内行使。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "法治与自由相互联系。",
+          "stepByStep": "边界保障每个人的自由不受他人侵害。",
+          "dailyExample": "你有唱歌的自由，也不能深夜在居民楼大声喧哗。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=28-59",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
       }
     ],
     "g8-upper-morality-u3": [
@@ -182,6 +476,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q001",
+        "type": "single",
+        "stem": "班级组织义卖，收入将捐给公益组织，最有意义的做法是？",
+        "options": [
+          "A. 明确分工并公开账目",
+          "B. 把钱用于班级聚餐",
+          "C. 强迫每人购买",
+          "D. 认为善款用途已经说清，无须记录每一笔收入"
+        ],
+        "answer": "A. 明确分工并公开账目",
+        "explanation": {
+          "keyPointHint": "服务社会需要诚信和责任感。",
+          "stepByStep": "公开透明才能让善意不被滥用。",
+          "dailyExample": "为社区募捐时保留票据并定期公布收支。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q002",
+        "type": "single",
+        "stem": "你看到有人晕倒，周围没有专业医护人员，应该？",
+        "options": [
+          "A. 立刻喂水喂药",
+          "B. 随意搬动颈部可能受伤的人",
+          "C. 判断环境安全，呼救并寻求专业帮助",
+          "D. 拍摄视频而不求助"
+        ],
+        "answer": "C. 判断环境安全，呼救并寻求专业帮助",
+        "explanation": {
+          "keyPointHint": "关爱他人要科学施救。",
+          "stepByStep": "先确保现场安全，及时呼救和拨打急救电话。",
+          "dailyExample": "遇到受伤者不随意搬动，等待专业人员。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q003",
+        "type": "fill",
+        "stem": "承担责任往往意味着付出时间和精力，也可能伴随回报和____。",
+        "answer": "成长",
+        "acceptedAnswers": [
+          "成长",
+          "锻炼"
+        ],
+        "explanation": {
+          "keyPointHint": "责任与成长相伴。",
+          "stepByStep": "在服务中锻炼能力，是责任带来的内在收获。",
+          "dailyExample": "担任图书管理员后，学会整理和沟通。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q004",
+        "type": "boolean",
+        "stem": "只有做出惊天动地的大事，才算承担责任。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "责任体现在日常角色中。",
+          "stepByStep": "完成学习任务、关心家人、参与公益都是责任。",
+          "dailyExample": "值日时认真擦净黑板，是对集体负责。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q005",
+        "type": "single",
+        "stem": "小组任务失败后，组员互相指责，最不利于解决问题。你应该？",
+        "options": [
+          "A. 找出流程中的问题",
+          "B. 先评出小组中能力最弱的人，再讨论工作流程",
+          "C. 偷偷破坏下次任务",
+          "D. 解散小组"
+        ],
+        "answer": "A. 找出流程中的问题",
+        "explanation": {
+          "keyPointHint": "负责不是推卸，而是共同面对。",
+          "stepByStep": "复盘原因并改进协作，才能避免重复失败。",
+          "dailyExample": "比赛失利后，团队一起看录像找问题。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q006",
+        "type": "single",
+        "stem": "志愿服务时，受助者提出超出你能力的要求，你应该？",
+        "options": [
+          "A. 嘲笑对方要求高",
+          "B. 说明情况并联系负责人",
+          "C. 直接离开不说明",
+          "D. 先答应所有请求，以免对方怀疑自己的热心"
+        ],
+        "answer": "B. 说明情况并联系负责人",
+        "explanation": {
+          "keyPointHint": "关爱他人也要量力而行。",
+          "stepByStep": "诚实说明能力并寻求资源，比盲目承诺更负责。",
+          "dailyExample": "同学问题超出自己理解时，陪他一起请教老师。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u3-q007",
+        "type": "boolean",
+        "stem": "积极参与志愿服务，可以促进个人价值与社会价值的统一。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "奉献社会是实现人生价值的重要途径。",
+          "stepByStep": "在帮助他人中提升能力、收获成长。",
+          "dailyExample": "参加社区环保宣传，锻炼表达也服务公众。"
+        },
+        "knowledgeTag": "MO-CIVIC-ETHICS",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=60-85",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "advanced"
       }
     ],
     "g8-upper-morality-u4": [
@@ -242,6 +684,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q001",
+        "type": "single",
+        "stem": "某人在军事基地附近擅自拍照并上传网络，正确认识是？",
+        "options": [
+          "A. 只要把自己的名字隐去，就能随意发布照片",
+          "B. 只要不发朋友圈就可以",
+          "C. 遵守保密规定",
+          "D. 只有外国人才需注意"
+        ],
+        "answer": "C. 遵守保密规定",
+        "explanation": {
+          "keyPointHint": "国家安全与每个人息息相关。",
+          "stepByStep": "军事设施和相关信息可能涉及国家秘密。",
+          "dailyExample": "遇到禁止拍照标识时，遵守规定并提醒同伴。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q002",
+        "type": "single",
+        "stem": "总体国家安全观涵盖政治、经济、文化、社会、网络等多个领域，这说明？",
+        "options": [
+          "A. 只有传统安全重要",
+          "B. 与青少年无关",
+          "C. 只要军事领域安全，其他领域就无须投入",
+          "D. 需要各领域共同维护"
+        ],
+        "answer": "D. 需要各领域共同维护",
+        "explanation": {
+          "keyPointHint": "总体国家安全观强调系统性、整体性。",
+          "stepByStep": "不同领域相互影响，需要统筹维护。",
+          "dailyExample": "保护个人信息也是维护网络安全。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q003",
+        "type": "fill",
+        "stem": "国家安全是____的重要基石，国家安全利益高于一切。",
+        "answer": "安邦定国",
+        "acceptedAnswers": [
+          "安邦定国"
+        ],
+        "explanation": {
+          "keyPointHint": "国家安全是安邦定国的重要基石。",
+          "stepByStep": "没有安全，发展和人民生活就缺乏保障。",
+          "dailyExample": "保守国家秘密是公民义务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q004",
+        "type": "boolean",
+        "stem": "发现危害国家安全的行为，可以事不关己、不管不顾。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "维护国家安全是公民基本义务。",
+          "stepByStep": "应及时向国家安全机关或有关部门报告。",
+          "dailyExample": "不传播未经核实的涉密信息。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q005",
+        "type": "single",
+        "stem": "某境外人员以高额报酬请你收集公开资料中的敏感数据，你应该？",
+        "options": [
+          "A. 拒绝并及时向国家安全机关报告",
+          "B. 帮助他隐藏行踪",
+          "C. 为了收入先收集",
+          "D. 先收钱再举报"
+        ],
+        "answer": "A. 拒绝并及时向国家安全机关报告",
+        "explanation": {
+          "keyPointHint": "防范境外渗透要增强法律意识。",
+          "stepByStep": "非法提供国家秘密、情报可能构成犯罪。",
+          "dailyExample": "不随意拍摄发送涉及国家秘密的材料。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q006",
+        "type": "fill",
+        "stem": "维护国家安全，公民应增强国家安全____，履行维护国家安全的义务。",
+        "answer": "意识",
+        "acceptedAnswers": [
+          "意识",
+          "观念"
+        ],
+        "explanation": {
+          "keyPointHint": "国家安全意识是行动前提。",
+          "stepByStep": "了解风险、遵守规定、及时报告是基本要求。",
+          "dailyExample": "参加学校国家安全教育活动。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-upper-morality-u4-q007",
+        "type": "boolean",
+        "stem": "国家的安全与个人的生活、发展紧密相连。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "个人命运与国家命运紧密相连。",
+          "stepByStep": "和平稳定的环境是人民幸福生活的前提。",
+          "dailyExample": "爱护公共设施、维护社会稳定，也是具体参与。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书道德与法治八年级上册.pdf#page=86-111",
+        "freePepBookId": "1384001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001201251/",
+        "difficulty": "standard"
       }
     ],
     "g8-lower-morality-u1": [
@@ -302,6 +889,150 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q001",
+        "type": "single",
+        "stem": "关于我国宪法，下列表述正确的是？",
+        "options": [
+          "A. 宪法只规定公民权利",
+          "B. 宪法是国家的根本法",
+          "C. 宪法与普通法律效力相同",
+          "D. 宪法可以由个人随意解释"
+        ],
+        "answer": "B. 宪法是国家的根本法",
+        "explanation": {
+          "keyPointHint": "宪法具有最高法律地位和法律效力。",
+          "stepByStep": "宪法规定国家生活中最根本的问题，是其他法律的立法基础。",
+          "dailyExample": "学习校规时，也要理解法律是更高的行为规范。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q002",
+        "type": "single",
+        "stem": "宪法规定国家的一切权力属于人民，下列最能体现这一原则的是？",
+        "options": [
+          "A. 权力不受任何约束",
+          "B. 个人只要代表多数意见就能代替机关作决定",
+          "C. 公民依法参与公共事务",
+          "D. 只有少数人参与政治"
+        ],
+        "answer": "C. 公民依法参与公共事务",
+        "explanation": {
+          "keyPointHint": "人民当家作主是宪法基本原则。",
+          "stepByStep": "人民通过人大等制度行使国家权力。",
+          "dailyExample": "参加社区议事，是基层民主生活的体现。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q003",
+        "type": "fill",
+        "stem": "宪法是党的主张和____意志相统一的集中体现。",
+        "answer": "人民",
+        "acceptedAnswers": [
+          "人民"
+        ],
+        "explanation": {
+          "keyPointHint": "宪法体现人民共同意志。",
+          "stepByStep": "宪法确认人民主体地位，保障人民根本利益。",
+          "dailyExample": "参与立法建议征集，也是表达人民意愿的方式。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q004",
+        "type": "boolean",
+        "stem": "宪法具有最高法律效力，普通法律可以与宪法相抵触。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "普通法律不得同宪法相抵触。",
+          "stepByStep": "宪法是立法活动和执法活动的根本准则。",
+          "dailyExample": "判断一项规定是否合法，要审查其是否符合宪法精神。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q005",
+        "type": "single",
+        "stem": "国家工作人员进行宪法宣誓，主要意义在于？",
+        "options": [
+          "A. 只强调个人权威",
+          "B. 维护宪法权威",
+          "C. 替代所有法律程序",
+          "D. 宣誓完成后就可以用个人承诺代替法律程序"
+        ],
+        "answer": "B. 维护宪法权威",
+        "explanation": {
+          "keyPointHint": "宪法宣誓体现对宪法的尊崇。",
+          "stepByStep": "权力行使者承诺忠于宪法、依宪履职。",
+          "dailyExample": "班级干部就职时承诺按公约履职，体现规则意识。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q006",
+        "type": "fill",
+        "stem": "坚持依法治国首先要坚持依宪治国，坚持依法执政首先要坚持依宪____。",
+        "answer": "执政",
+        "acceptedAnswers": [
+          "执政"
+        ],
+        "explanation": {
+          "keyPointHint": "宪法是治国理政的根本依据。",
+          "stepByStep": "依宪治国、依宪执政是全面依法治国的关键。",
+          "dailyExample": "制定班级制度时，要遵守学校章程和教育法律法规。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u1-q007",
+        "type": "boolean",
+        "stem": "青少年学习宪法，有助于增强宪法意识和法治观念。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "宪法学习要从小抓起。",
+          "stepByStep": "了解根本制度和公民义务，能形成规则意识。",
+          "dailyExample": "参加宪法晨读，理解公民基本权利与义务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=2-29",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
       }
     ],
     "g8-lower-morality-u2": [
@@ -362,6 +1093,151 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q001",
+        "type": "single",
+        "stem": "某企业以高薪招聘为名收集求职者身份证照片，正确做法是？",
+        "options": [
+          "A. 先核实资质再提供资料",
+          "B. 把证件放到公开讨论区，请网友辨别公司真假",
+          "C. 让同学代交原件",
+          "D. 先交身份证再考虑"
+        ],
+        "answer": "A. 先核实资质再提供资料",
+        "explanation": {
+          "keyPointHint": "人格尊严和隐私权受法律保护。",
+          "stepByStep": "求职应聘不应以无限度交出隐私为代价。",
+          "dailyExample": "投递简历时，对无关的婚育、住址等信息保持警惕。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q002",
+        "type": "single",
+        "stem": "学生在校期间受到体罚，下列认识正确的是？",
+        "options": [
+          "A. 保留证据，向学校等反映",
+          "B. 体罚越多成绩越好",
+          "C. 只要教师把体罚写进班规，就应当接受",
+          "D. 学生不能告诉家长"
+        ],
+        "answer": "A. 保留证据，向学校等反映",
+        "explanation": {
+          "keyPointHint": "未成年人的人格尊严和身心健康受保护。",
+          "stepByStep": "任何组织和个人不得对未成年人实施体罚。",
+          "dailyExample": "遇到不公正对待时，记录事实并请家长陪同沟通。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q003",
+        "type": "fill",
+        "stem": "公民依法享有监督权，可以通过合法渠道对国家机关及其工作人员提出批评和____。",
+        "answer": "建议",
+        "acceptedAnswers": [
+          "建议",
+          "意见"
+        ],
+        "explanation": {
+          "keyPointHint": "监督权是公民参与监督的重要权利。",
+          "stepByStep": "合法监督有助于规范权力运行。",
+          "dailyExample": "对公共服务不满意时，通过政务平台提出具体建议。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q004",
+        "type": "boolean",
+        "stem": "公民行使权利时可以损害国家、社会、集体和他人的合法权益。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "权利行使有法律边界。",
+          "stepByStep": "不得滥用权利损害他人和公共利益。",
+          "dailyExample": "言论自由不等于可以侮辱、诽谤他人。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q005",
+        "type": "single",
+        "stem": "小华发现小区物业公示的公共收益账目不清，最合适的是？",
+        "options": [
+          "A. 查规定，向业委会等反映",
+          "B. 直接在群里认定某位员工侵占了公共收益",
+          "C. 把公共设施砸坏",
+          "D. 强行堵住物业大门"
+        ],
+        "answer": "A. 查规定，向业委会等反映",
+        "explanation": {
+          "keyPointHint": "维护合法权益要依法有序。",
+          "stepByStep": "查账建议和正规投诉比过激行为更有效。",
+          "dailyExample": "发现收费异常时，先索要票据并咨询社区。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q006",
+        "type": "fill",
+        "stem": "公民有劳动的义务，也有依法获得劳动报酬和休息休假的____。",
+        "answer": "权利",
+        "acceptedAnswers": [
+          "权利"
+        ],
+        "explanation": {
+          "keyPointHint": "劳动权利义务相统一。",
+          "stepByStep": "劳动法保护劳动者合法权益，禁止无偿占用他人劳动。",
+          "dailyExample": "勤工俭学也要签订协议并保障安全。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u2-q007",
+        "type": "boolean",
+        "stem": "权利义务相统一，享受权利的同时也要自觉履行义务。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "公民基本权利和义务相互依存、相互促进。",
+          "stepByStep": "履行义务为权利实现提供条件。",
+          "dailyExample": "有受教育的权利，也有遵纪守法、努力学习的义务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=30-59",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
       }
     ],
     "g8-lower-morality-u3": [
@@ -422,6 +1298,150 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q001",
+        "type": "single",
+        "stem": "我国人民代表大会制度的组织原则是？",
+        "options": [
+          "A. 无政府主义",
+          "B. 个人说了算",
+          "C. 三权分立",
+          "D. 民主集中制"
+        ],
+        "answer": "D. 民主集中制",
+        "explanation": {
+          "keyPointHint": "民主集中制是人民代表大会制度的组织和活动原则。",
+          "stepByStep": "民主基础上的集中和集中指导下的民主相结合。",
+          "dailyExample": "班级讨论后按多数意见执行，同时保留意见记录。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q002",
+        "type": "single",
+        "stem": "某市召开价格听证会，邀请消费者、经营者等参加，主要体现？",
+        "options": [
+          "A. 参会个人可直接代替主管部门确定最终价格",
+          "B. 政府不需要听取民意",
+          "C. 公民参与民主决策",
+          "D. 听证会只是形式"
+        ],
+        "answer": "C. 公民参与民主决策",
+        "explanation": {
+          "keyPointHint": "民主决策需要制度化参与渠道。",
+          "stepByStep": "听证让不同利益相关方表达意见。",
+          "dailyExample": "学校制定校服方案前，向学生和家长征集意见。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q003",
+        "type": "fill",
+        "stem": "我国的根本政治制度是人民代表大会制度，基本经济制度以公有制为主体、多种所有制经济____发展。",
+        "answer": "共同",
+        "acceptedAnswers": [
+          "共同"
+        ],
+        "explanation": {
+          "keyPointHint": "基本经济制度促进各种所有制经济共同发展。",
+          "stepByStep": "坚持“两个毫不动摇”，激发市场活力。",
+          "dailyExample": "班级活动既要有统一目标，也要发挥不同成员特长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q004",
+        "type": "boolean",
+        "stem": "人民通过人民代表大会行使国家权力，人民代表大会代表人民统一行使国家权力。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "人民代表大会制度保障人民当家作主。",
+          "stepByStep": "人大代表由民主选举产生，对人民负责、受人民监督。",
+          "dailyExample": "学生代表由同学选举产生，也要如实反映同学意见。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q005",
+        "type": "single",
+        "stem": "社区推行“居民议事会”，直接意义是？",
+        "options": [
+          "A. 取代所有国家机关",
+          "B. 减少所有不同意见",
+          "C. 让居民不受法律约束",
+          "D. 方便居民参与公共事务协商"
+        ],
+        "answer": "D. 方便居民参与公共事务协商",
+        "explanation": {
+          "keyPointHint": "基层民主实践能提高公共治理参与度。",
+          "stepByStep": "协商议事有助于形成共识并解决问题。",
+          "dailyExample": "班级事务可以通过班会讨论，形成共同约定。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q006",
+        "type": "fill",
+        "stem": "我国坚持公有制为主体、多种所有制经济共同发展，这是中国特色社会主义制度的____。",
+        "answer": "重要支柱",
+        "acceptedAnswers": [
+          "重要支柱"
+        ],
+        "explanation": {
+          "keyPointHint": "基本经济制度为高质量发展提供制度保障。",
+          "stepByStep": "不同所有制经济依法平等使用生产要素、公平参与竞争。",
+          "dailyExample": "在合作学习中，既要有统一规则，也要发挥个人特长。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u3-q007",
+        "type": "boolean",
+        "stem": "人民当家作主只是抽象口号，与具体制度无关。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "人民当家作主有一整套制度保障。",
+          "stepByStep": "人民代表大会制度等把人民意志转化为国家治理。",
+          "dailyExample": "班级公约通过民主程序制定，就是规则意识的体现。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=60-89",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
       }
     ],
     "g8-lower-morality-u4": [
@@ -482,6 +1502,154 @@
           "dailyExample": "每年 12 月 4 日是国家宪法日，我们要尊法学法守法用法。"
         },
         "knowledgeTag": "MO-RULE-LAW"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q001",
+        "type": "single",
+        "stem": "同样是排队，有的人因急事获得允许提前，这说明？",
+        "options": [
+          "A. 任何人都不能特殊",
+          "B. 公平就是绝对平均",
+          "C. 只要自己认为事情紧急，就能自行更改顺序",
+          "D. 规则也应兼顾特殊情形"
+        ],
+        "answer": "D. 规则也应兼顾特殊情形",
+        "explanation": {
+          "keyPointHint": "公平包含权利、规则和机会公平。",
+          "stepByStep": "规则应一视同仁，也要依法合理考虑特殊情形。",
+          "dailyExample": "运动会为身体不适同学安排适当任务。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q002",
+        "type": "single",
+        "stem": "学校按统一标准评定助学金，却未公开认定过程，最恰当评价是？",
+        "options": [
+          "A. 公开会导致不公平",
+          "B. 程序公开不影响公平",
+          "C. 程序也需公平",
+          "D. 名额按统一标准发放，过程就可以不受监督"
+        ],
+        "answer": "C. 程序也需公平",
+        "explanation": {
+          "keyPointHint": "公平需要程序保障。",
+          "stepByStep": "公开透明可减少暗箱操作，增强信任。",
+          "dailyExample": "班级评选“阅读之星”时公开标准并接受监督。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "advanced"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q003",
+        "type": "fill",
+        "stem": "正义是法治追求的基本价值目标，要求依法保障人们的正当____。",
+        "answer": "权利",
+        "acceptedAnswers": [
+          "权利",
+          "权益"
+        ],
+        "explanation": {
+          "keyPointHint": "正义要求尊重权利、维护公平。",
+          "stepByStep": "遇到不公正现象，可以通过法律途径纠正。",
+          "dailyExample": "购买到假冒商品时依法维权。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q004",
+        "type": "boolean",
+        "stem": "自由与规则相互对立，有规则就没有自由。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "自由与规则相互联系、不可分离。",
+          "stepByStep": "规则既约束也保障自由。",
+          "dailyExample": "交通规则限制随意穿行，却保障安全通行。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q005",
+        "type": "single",
+        "stem": "法律面前人人平等，意味着？",
+        "options": [
+          "A. 法律只约束弱者",
+          "B. 任何人违法都要依法承担责任",
+          "C. 身份高的人可以违法",
+          "D. 未成年人违法不受处理"
+        ],
+        "answer": "B. 任何人违法都要依法承担责任",
+        "explanation": {
+          "keyPointHint": "平等是社会主义法律的基本属性。",
+          "stepByStep": "任何组织和个人都不得有超越宪法法律的特权。",
+          "dailyExample": "班级公约对班干部和普通同学同样适用。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "basic"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q006",
+        "type": "single",
+        "stem": "遇到不公平待遇时，下列哪种方式最符合法治精神？",
+        "options": [
+          "A. 煽动更多人围攻",
+          "B. 留证并依法维权",
+          "C. 先在网上公布对方家人信息，借舆论争取支持",
+          "D. 以暴制暴"
+        ],
+        "answer": "B. 留证并依法维权",
+        "explanation": {
+          "keyPointHint": "公平正义需要合法途径守护。",
+          "stepByStep": "法治方式能避免矛盾升级并维护程序正义。",
+          "dailyExample": "消费纠纷可先与商家协商，再向平台或消协投诉。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
+      },
+      {
+        "id": "original-batch-morality-g8-lower-morality-u4-q007",
+        "type": "boolean",
+        "stem": "守护公平正义，既要反对特权，也要学会用合法方式解决问题。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "平等和正义需要共同维护。",
+          "stepByStep": "维护自身权益时不能侵害他人合法权益。",
+          "dailyExample": "对班级评奖结果有疑问，可依据规则申请复核。"
+        },
+        "knowledgeTag": "MO-RULE-LAW",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/八年级/义务教育教科书 道德与法治 八年级下册.pdf#page=90-115",
+        "freePepBookId": "1384001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1384001202251/",
+        "difficulty": "standard"
       }
     ]
   }

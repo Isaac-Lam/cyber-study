@@ -105,6 +105,112 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
         "freePepBookId": "1212001501255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u1-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "新老师总面带微笑、待人亲切，可以说 “Our teacher is very ____.”",
+        "answer": "D. kind",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。人物外貌和性格词汇要能通过具体细节展现。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“kind”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "用英语描写家人或老师，注意礼貌和具体特征。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. lazy",
+          "B. strict",
+          "C. angry",
+          "D. kind"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u1-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "询问某人的性格，哪句正确？",
+        "answer": "D. What is he like?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。人物外貌和性格词汇要能通过具体细节展现。",
+          "stepByStep": "What be sb. like? 用来询问性格或外貌；What does sb. like? 询问喜欢什么。",
+          "dailyExample": "用英语描写家人或老师，注意礼貌和具体特征。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. How is he look like?",
+          "B. What is he? like?",
+          "C. What does he like? yes.",
+          "D. What is he like?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u1-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：Mr Li is very ____（严格的）but helpful.",
+        "answer": "strict",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。人物外貌和性格词汇要能通过具体细节展现。",
+          "stepByStep": "“严格的”是 strict；strictly 是副词，strictness 是名词。",
+          "dailyExample": "用英语描写家人或老师，注意礼貌和具体特征。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "acceptedAnswers": [
+          "strict"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u1-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“She is friendly and always ready to help.” 表现了友善的性格。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。人物外貌和性格词汇要能通过具体细节展现。",
+          "stepByStep": "friendly 和 ready to help 都描述待人的态度，属于性格特征。",
+          "dailyExample": "用英语描写家人或老师，注意礼貌和具体特征。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u1-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Tom 如何评价英语老师？",
+        "answer": "D. A little strict but funny and clear.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。人物外貌和性格词汇要能通过具体细节展现。",
+          "stepByStep": "Tom 先承认 a little strict，再用 but 转折说明 funny 和 explains clearly。",
+          "dailyExample": "用英语描写家人或老师，注意礼貌和具体特征。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=2-11",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "listeningText": "May: Is your English teacher strict?\nTom: A little, but she is very funny and explains things clearly.\nMay: She sounds great.",
+        "options": [
+          "A. Very lazy and unfriendly.",
+          "B. Funny but cannot explain.",
+          "C. Strict and never helps.",
+          "D. A little strict but funny and clear."
+        ]
       }
     ],
     "g5-upper-english-u2": [
@@ -203,6 +309,112 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
         "freePepBookId": "1212001501255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "星期五之前的那一天是 ____。",
+        "answer": "B. Thursday",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。星期、课程和一般现在时要保持主谓一致。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“Thursday”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制作一周课程表，用英语介绍课程安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. Wednesday",
+          "B. Thursday",
+          "C. Saturday",
+          "D. Monday"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u2-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "介绍课程安排时，哪句正确？",
+        "answer": "D. We have English on Mondays.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。星期、课程和一般现在时要保持主谓一致。",
+          "stepByStep": "具体星期前用 on；主语 We 后用 have 原形。",
+          "dailyExample": "制作一周课程表，用英语介绍课程安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. We have English in Monday.",
+          "B. We has English on Mondays.",
+          "C. We having English on Mondays.",
+          "D. We have English on Mondays."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u2-q003",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "补全星期名称：The first day of the school week is ____（通常）.",
+        "answer": "Monday",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。星期、课程和一般现在时要保持主谓一致。",
+          "stepByStep": "许多学校把 Monday 作为一周学习的第一天，注意拼写 M-o-n-d-a-y。",
+          "dailyExample": "制作一周课程表，用英语介绍课程安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "acceptedAnswers": [
+          "Monday"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u2-q004",
+        "type": "boolean",
+        "difficulty": "basic",
+        "stem": "“on Tuesday morning” 是错误的时间表达。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。星期、课程和一般现在时要保持主谓一致。",
+          "stepByStep": "具体某天的上午用 on，正确表达是 on Tuesday morning。",
+          "dailyExample": "制作一周课程表，用英语介绍课程安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u2-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Mark 哪天有音乐课？",
+        "answer": "D. Friday.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。星期、课程和一般现在时要保持主谓一致。",
+          "stepByStep": "Mark 明确说 music on Fridays，所以是星期五。",
+          "dailyExample": "制作一周课程表，用英语介绍课程安排。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=12-21",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "listeningText": "Lucy: Do you have art on Wednesdays?\nMark: Yes, at two. And we have music on Fridays.\nLucy: I have music on Thursdays.",
+        "options": [
+          "A. Monday.",
+          "B. Wednesday.",
+          "C. Thursday.",
+          "D. Friday."
+        ]
       }
     ],
     "g5-upper-english-u3": [
@@ -326,6 +538,134 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
         "freePepBookId": "1212001501255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u3-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "想要一些汤，应说 “I’d like some ____.”",
+        "answer": "C. soup",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。点餐时要区分 would like、some 和可数不可数名词。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“soup”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "在英语角模拟餐厅点餐，练习礼貌用语。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. soups",
+          "B. egg",
+          "C. soup",
+          "D. apple"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u3-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "礼貌点餐时，哪句正确？",
+        "answer": "A. What would you like to eat?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。点餐时要区分 would like、some 和可数不可数名词。",
+          "stepByStep": "would like to do 中 to 不能省略；疑问句将 would 提前。",
+          "dailyExample": "在英语角模拟餐厅点餐，练习礼貌用语。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. What would you like to eat?",
+          "B. What you would like to eat?",
+          "C. What would you like eat?",
+          "D. What would you likes to eat?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u3-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：I’d like some ____（牛肉）and rice.",
+        "answer": "beef",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。点餐时要区分 would like、some 和可数不可数名词。",
+          "stepByStep": "“牛肉”是不可数名词 beef，不能加-s；cow 和 pig 是动物。",
+          "dailyExample": "在英语角模拟餐厅点餐，练习礼貌用语。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "acceptedAnswers": [
+          "beef"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u3-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Would you like some water?” 可以用 “Yes, please.” 礼貌回答。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。点餐时要区分 would like、some 和可数不可数名词。",
+          "stepByStep": "Would you like...? 是礼貌邀请，Yes, please 是自然得体的接受方式。",
+          "dailyExample": "在英语角模拟餐厅点餐，练习礼貌用语。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u3-q005",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Nina 午餐想吃什么？",
+        "answer": "A. Fish and vegetables.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。点餐时要区分 would like、some 和可数不可数名词。",
+          "stepByStep": "录音中 Nina 直接回答 some fish and vegetables。",
+          "dailyExample": "在英语角模拟餐厅点餐，练习礼貌用语。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "listeningText": "Waiter: What would you like for lunch?\nNina: I’d like some fish and vegetables.\nWaiter: Anything to drink?\nNina: Some water, please.",
+        "options": [
+          "A. Fish and vegetables.",
+          "B. Chicken and noodles.",
+          "C. Rice and eggs only.",
+          "D. Beef and soup."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u3-q006",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "餐厅里你想再要一些土豆，哪句最自然？",
+        "answer": "C. Could I have some more potatoes, please?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。点餐时要区分 would like、some 和可数不可数名词。",
+          "stepByStep": "Could I have...? 中 have 用原形；some more 后接可数名词复数 potatoes。",
+          "dailyExample": "在英语角模拟餐厅点餐，练习礼貌用语。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=22-31",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. Could I have some more potato, please?",
+          "B. Could I having more potatoes, please?",
+          "C. Could I have some more potatoes, please?",
+          "D. Could I has some more potatoes, please?"
+        ]
       }
     ],
     "g5-upper-english-u4": [
@@ -429,6 +769,106 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
         "freePepBookId": "1212001501255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/"
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u4-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "会弹钢琴，应说 “I can ____ the piano.”",
+        "answer": "D. play",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。can 用于表达能力和请求，后接动词原形。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“play”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "参加才艺展示，用英语介绍自己会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. to play",
+          "B. playing",
+          "C. plays",
+          "D. play"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u4-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "表达能力时，哪句正确？",
+        "answer": "D. She can dance very well.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。can 用于表达能力和请求，后接动词原形。",
+          "stepByStep": "can 后接动词原形 dance；very well 修饰动词，表示跳得很好。",
+          "dailyExample": "参加才艺展示，用英语介绍自己会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. She can to dance very well.",
+          "B. She can dances very well.",
+          "C. She can dancing very well.",
+          "D. She can dance very well."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u4-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：Can you ____（做饭）?",
+        "answer": "cook",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。can 用于表达能力和请求，后接动词原形。",
+          "stepByStep": "Can you...? 中情态动词后用动词原形 cook。",
+          "dailyExample": "参加才艺展示，用英语介绍自己会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "acceptedAnswers": [
+          "cook"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u4-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“Can you swim?” 问的是会不会唱歌。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。can 用于表达能力和请求，后接动词原形。",
+          "stepByStep": "swim 是游泳，Can 表示能力，所以该句问的是会不会游泳。",
+          "dailyExample": "参加才艺展示，用英语介绍自己会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍你会的两项才艺，并表达一项请求。",
+        "answer": "I can draw and play the guitar. Can you help me with the music?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【情态动词、非谓语与固定搭配】。can 用于表达能力和请求，后接动词原形。",
+          "stepByStep": "前两句说明能力，can 后用原形；最后用 Can you...? 礼貌请求帮助。",
+          "dailyExample": "参加才艺展示，用英语介绍自己会做的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-MODAL-GERUND",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=32-41",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "speakingTarget": "I can draw and play the guitar. Can you help me with the music?"
       }
     ],
     "g5-upper-english-u5": [
@@ -485,6 +925,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u5-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "照片在墙上，应说 “The photo is ____ the wall.”",
+        "answer": "D. on",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。房间物品的位置和 There be 句型要准确对应。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“on”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "用英语介绍自己的房间，练习空间表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. in",
+          "B. under",
+          "C. between",
+          "D. on"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u5-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述房间时，哪句正确？",
+        "answer": "A. There is a big bed in my room.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。房间物品的位置和 There be 句型要准确对应。",
+          "stepByStep": "a big bed 是单数，用 There is；一般陈述句句末用句号。",
+          "dailyExample": "用英语介绍自己的房间，练习空间表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. There is a big bed in my room.",
+          "B. There are a big bed in my room.",
+          "C. There is a big bed in my room?",
+          "D. There a big bed in my room."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：There ____ a clock and two pictures on the wall.",
+        "answer": "is",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。房间物品的位置和 There be 句型要准确对应。",
+          "stepByStep": "There be 遵循就近原则，最近的名词 a clock 是单数，所以用 is。",
+          "dailyExample": "用英语介绍自己的房间，练习空间表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "acceptedAnswers": [
+          "is"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u5-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“The cat is behind the curtain.” 说明猫在窗帘后面。",
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。房间物品的位置和 There be 句型要准确对应。",
+          "stepByStep": "behind 表示在物体后面，curtain 是窗帘，句子与释义一致。",
+          "dailyExample": "用英语介绍自己的房间，练习空间表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语介绍你房间里三件物品的位置。",
+        "answer": "There is a desk in my room. A lamp is on the desk, and my schoolbag is under the chair.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。房间物品的位置和 There be 句型要准确对应。",
+          "stepByStep": "先介绍房间整体，再用 on 和 under 分别描述物品位置。",
+          "dailyExample": "用英语介绍自己的房间，练习空间表达。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=42-51",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "speakingTarget": "There is a desk in my room. A lamp is on the desk, and my schoolbag is under the chair."
       }
     ],
     "g5-upper-english-u6": [
@@ -545,6 +1085,106 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u6-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "湖上可以有船，应说 “There are some ____ on the lake.”",
+        "answer": "B. boats",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。自然公园中的 There be 句型要注意单复数和就近原则。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“boats”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察公园景观，用英语写出景点介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. tree",
+          "B. boats",
+          "C. water",
+          "D. boat"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u6-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "介绍公园时，哪句正确？",
+        "answer": "C. There is a river in the nature park.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。自然公园中的 There be 句型要注意单复数和就近原则。",
+          "stepByStep": "a river 是单数，There be 用 is；名词短语保持完整。",
+          "dailyExample": "观察公园景观，用英语写出景点介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "A. There are a river in the nature park.",
+          "B. There a river in the nature park.",
+          "C. There is a river in the nature park.",
+          "D. There is a river in the nature park?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u6-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全句子：There ____ two hills and a lake in the park.",
+        "answer": "are",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。自然公园中的 There be 句型要注意单复数和就近原则。",
+          "stepByStep": "就近的名词是 two hills，复数，因此用 are。",
+          "dailyExample": "观察公园景观，用英语写出景点介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "acceptedAnswers": [
+          "are"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u6-q004",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "“There aren’t any tall buildings in the nature park.” 表示公园里有很多高楼。",
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。自然公园中的 There be 句型要注意单复数和就近原则。",
+          "stepByStep": "aren’t any 表示没有，句意是自然公园里没有高楼。",
+          "dailyExample": "观察公园景观，用英语写出景点介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "options": [
+          "正确",
+          "错误"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-upper-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：为公园写一段包含两个景观和位置关系的介绍。",
+        "answer": "There is a lake in the park. It is next to a small forest, and there are some boats on it.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。自然公园中的 There be 句型要注意单复数和就近原则。",
+          "stepByStep": "There is 引出单数景观，next to 和 on 描述位置，and 连接并列信息。",
+          "dailyExample": "观察公园景观，用英语写出景点介绍。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级上册.pdf#page=52-63",
+        "freePepBookId": "1212001501255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001501255/",
+        "speakingTarget": "There is a lake in the park. It is next to a small forest, and there are some boats on it."
       }
     ],
     "g5-lower-english-u1": [
@@ -669,6 +1309,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
         "freePepBookId": "1212001502255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u1-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "通常六点起床，应说 “I usually ____ up at six.”",
+        "answer": "C. get",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般现在时和频度副词用于描述日常作息。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“get”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "记录自己一天的活动，用英语讲述。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. gets",
+          "B. getting",
+          "C. get",
+          "D. got"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "描述日常活动时，哪句正确？",
+        "answer": "B. I often read books after dinner.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般现在时和频度副词用于描述日常作息。",
+          "stepByStep": "usually、often 等频度副词描述习惯，主语 I 后用动词原形。",
+          "dailyExample": "记录自己一天的活动，用英语讲述。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. I often to read books after dinner.",
+          "B. I often read books after dinner.",
+          "C. I often reading books after dinner.",
+          "D. I often reads books after dinner."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u1-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：I ____ (usually) go to bed at nine thirty.",
+        "answer": "usually",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般现在时和频度副词用于描述日常作息。",
+          "stepByStep": "usually 是频度副词，放在实义动词前，表示通常九点半睡觉。",
+          "dailyExample": "记录自己一天的活动，用英语讲述。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "usually"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u1-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：May 放学后通常先做什么？",
+        "answer": "A. Do her homework.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般现在时和频度副词用于描述日常作息。",
+          "stepByStep": "May 说 usually do my homework first，first 表示首先做作业。",
+          "dailyExample": "记录自己一天的活动，用英语讲述。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "listeningText": "Ben: What do you usually do after school?\nMay: I usually do my homework first, then I play badminton.\nBen: I often read in the library.",
+        "options": [
+          "A. Do her homework.",
+          "B. Read in the library.",
+          "C. Play badminton.",
+          "D. Watch TV."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u1-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：介绍你放学后的三个日常活动，并使用一个频度副词。",
+        "answer": "I usually do my homework, help my mum and read for twenty minutes after school.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。一般现在时和频度副词用于描述日常作息。",
+          "stepByStep": "usually 放在实义动词前，三个动词原形并列描述日常习惯。",
+          "dailyExample": "记录自己一天的活动，用英语讲述。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=2-11",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "I usually do my homework, help my mum and read for twenty minutes after school."
       }
     ],
     "g5-lower-english-u2": [
@@ -767,6 +1510,128 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
         "freePepBookId": "1212001502255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u2-q001",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "最喜欢春天，可以说 “I like ____ best.”",
+        "answer": "D. spring",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。季节喜常用 why 提问，用 because 说明原因。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“spring”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "和朋友讨论四季活动，表达个人偏好。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. summer",
+          "B. springs",
+          "C. winter",
+          "D. spring"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u2-q002",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "询问喜欢哪个季节，哪句正确？",
+        "answer": "C. Which season do you like best?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。季节喜常用 why 提问，用 because 说明原因。",
+          "stepByStep": "Which season do you like best? 借助 do 构成疑问句，like 用原形。",
+          "dailyExample": "和朋友讨论四季活动，表达个人偏好。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. Which season do you likes best?",
+          "B. Which season you like best?",
+          "C. Which season do you like best?",
+          "D. Which season is you like best?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u2-q003",
+        "type": "fill",
+        "difficulty": "basic",
+        "stem": "补全连词：I like winter ____ I can make a snowman.",
+        "answer": "because",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。季节喜常用 why 提问，用 because 说明原因。",
+          "stepByStep": "前后是原因关系，用 because 引导原因，不能用 but 表转折。",
+          "dailyExample": "和朋友讨论四季活动，表达个人偏好。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "because"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u2-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Anna 为什么喜欢夏天？",
+        "answer": "A. She can swim in the lake.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。季节喜常用 why 提问，用 because 说明原因。",
+          "stepByStep": "Anna 明确说 Because I can swim in the lake。",
+          "dailyExample": "和朋友讨论四季活动，表达个人偏好。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "listeningText": "Tom: Why do you like summer, Anna?\nAnna: Because I can swim in the lake. What about you?\nTom: I prefer autumn. The weather is cool.",
+        "options": [
+          "A. She can swim in the lake.",
+          "B. She can see colourful leaves.",
+          "C. She can fly a kite.",
+          "D. She can make a snowman."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u2-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：说出你最喜欢的季节，并用两个细节说明原因。",
+        "answer": "I like autumn best because the weather is cool and the leaves are colourful.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。季节喜常用 why 提问，用 because 说明原因。",
+          "stepByStep": "because 后给出两个并列原因，注意 and 连接形容词短语。",
+          "dailyExample": "和朋友讨论四季活动，表达个人偏好。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "I like autumn best because the weather is cool and the leaves are colourful."
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u2-q006",
+        "type": "fill",
+        "difficulty": "advanced",
+        "stem": "根据句意补全疑问词：____ do you like winter?（回答：Because I like snow.）",
+        "answer": "Why",
+        "explanation": {
+          "keyPointHint": "本题重点考查【疑问词与一般疑问句答语】。季节喜常用 why 提问，用 because 说明原因。",
+          "stepByStep": "答语 Because... 表示原因，提问原因用 Why。",
+          "dailyExample": "和朋友讨论四季活动，表达个人偏好。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-QUESTION",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=12-21",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "Why"
+        ]
       }
     ],
     "g5-lower-english-u3": [
@@ -890,6 +1755,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
         "freePepBookId": "1212001502255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "一年中的第一个月是 ____。",
+        "answer": "C. January",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。月份和节日词汇要与日期、活动建立联系。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“January”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "制作班级节日日历，用英语介绍重要日子。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. December",
+          "B. February",
+          "C. January",
+          "D. March"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u3-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "表达节日时间时，哪句正确？",
+        "answer": "B. Children’s Day is in June.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。月份和节日词汇要与日期、活动建立联系。",
+          "stepByStep": "月份前用 in；Children’s Day 作为单数主语用 is。",
+          "dailyExample": "制作班级节日日历，用英语介绍重要日子。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. Children’s Day is on June.",
+          "B. Children’s Day is in June.",
+          "C. Children’s Day are in June.",
+          "D. Children’s Day in June is."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u3-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全月份：October is the ____ month of a year.",
+        "answer": "tenth",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。月份和节日词汇要与日期、活动建立联系。",
+          "stepByStep": "十月是一年中的第十个月，ten 的序数词是 tenth。",
+          "dailyExample": "制作班级节日日历，用英语介绍重要日子。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "tenth"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u3-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：学校旅行在哪个月？",
+        "answer": "D. April.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。月份和节日词汇要与日期、活动建立联系。",
+          "stepByStep": "录音明确说 in April，所以月份是四月。",
+          "dailyExample": "制作班级节日日历，用英语介绍重要日子。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "listeningText": "Amy: When is the school trip?\nBen: It is in April, on the fifteenth.\nAmy: Great. I love spring outings.",
+        "options": [
+          "A. March.",
+          "B. June.",
+          "C. May.",
+          "D. April."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u3-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：介绍一个节日的时间和你通常做的活动。",
+        "answer": "The Spring Festival is usually in January or February. We visit our grandparents and eat dumplings.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。月份和节日词汇要与日期、活动建立联系。",
+          "stepByStep": "月份前用 in，两个并列动词原形描述节日活动。",
+          "dailyExample": "制作班级节日日历，用英语介绍重要日子。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=22-31",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "The Spring Festival is usually in January or February. We visit our grandparents and eat dumplings."
       }
     ],
     "g5-lower-english-u4": [
@@ -951,6 +1919,109 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u4-q001",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "生日在六月三日，应写 “June ____”.",
+        "answer": "A. third",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。序数词和日期表达要关注 th、st、nd、rd 的构成。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“third”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "查看校历，用英语说明活动日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. third",
+          "B. thirty",
+          "C. threeth",
+          "D. three"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "询问艺术展日期，哪句正确？",
+        "answer": "D. When is the art show?",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。序数词和日期表达要关注 th、st、nd、rd 的构成。",
+          "stepByStep": "the art show 是单数，疑问句用 is；定冠词 the 不能遗漏。",
+          "dailyExample": "查看校历，用英语说明活动日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. When the art show is?",
+          "B. When are the art show?",
+          "C. When is art show?",
+          "D. When is the art show?"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u4-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全序数词：The ____（第十二）month is December.",
+        "answer": "twelfth",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。序数词和日期表达要关注 th、st、nd、rd 的构成。",
+          "stepByStep": "十二的序数词是不规则变化 twelfth，注意 f 变 v。",
+          "dailyExample": "查看校历，用英语说明活动日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "twelfth"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u4-q004",
+        "type": "listening",
+        "difficulty": "standard",
+        "stem": "听浏览器朗读的对话，选择最佳答案：运动会何时举行？",
+        "answer": "D. On May 4.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。序数词和日期表达要关注 th、st、nd、rd 的构成。",
+          "stepByStep": "录音中 Lily 说 on May fourth，即 5 月 4 日。",
+          "dailyExample": "查看校历，用英语说明活动日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "listeningText": "Tom: When is the sports meet?\nLily: It is on May fourth.\nTom: Is the English party on May fifth?\nLily: Yes, you are right.",
+        "options": [
+          "A. On April 4.",
+          "B. On May 5.",
+          "C. On May 14.",
+          "D. On May 4."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u4-q005",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语表达：用英语说出学校活动的一次日期，并说明活动名称。",
+        "answer": "Our art show is on June third.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【核心词汇与词义辨析】。序数词和日期表达要关注 th、st、nd、rd 的构成。",
+          "stepByStep": "月份用名词，日用序数词，具体日期前用 on。",
+          "dailyExample": "查看校历，用英语说明活动日期。"
+        },
+        "knowledgeTag": "EN-VOCAB-DAILY",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=32-41",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "Our art show is on June third."
       }
     ],
     "g5-lower-english-u5": [
@@ -1007,6 +2078,126 @@
           "dailyExample": "每天早晨朗读 10 分钟英语，积累地道表达！"
         },
         "knowledgeTag": "EN-VOCAB-DAILY"
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u5-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "狗正在跑，应填 “The dog is ____.”",
+        "answer": "C. running",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时用于描述图片或当下正在发生的动作。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“running”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "描述正在进行的校园活动，练习动词-ing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. to run",
+          "B. run",
+          "C. running",
+          "D. runs"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u5-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "描述正在发生的动作，哪句正确？",
+        "answer": "D. They are playing basketball now.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时用于描述图片或当下正在发生的动作。",
+          "stepByStep": "now 提示现在进行时，结构为 be + doing；They 后用 are。",
+          "dailyExample": "描述正在进行的校园活动，练习动词-ing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. They play basketball now.",
+          "B. They is playing basketball now.",
+          "C. They are play basketball now.",
+          "D. They are playing basketball now."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u5-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：Look! The cat ____ (sleep) on the sofa.",
+        "answer": "is sleeping",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时用于描述图片或当下正在发生的动作。",
+          "stepByStep": "Look! 提示正在发生；The cat 是单数，所以用 is sleeping。",
+          "dailyExample": "描述正在进行的校园活动，练习动词-ing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "is sleeping"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u5-q004",
+        "type": "listening",
+        "difficulty": "basic",
+        "stem": "听浏览器朗读的对话，选择最佳答案：Mike 正在做什么？",
+        "answer": "D. Taking pictures of birds.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时用于描述图片或当下正在发生的动作。",
+          "stepByStep": "录音中 Tom 说 He is taking pictures of the birds。",
+          "dailyExample": "描述正在进行的校园活动，练习动词-ing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "listeningText": "Lucy: What is Mike doing?\nTom: He is taking pictures of the birds.\nLucy: Is Anna with him?\nTom: Yes, she is drawing them.",
+        "options": [
+          "A. Drawing birds.",
+          "B. Reading a book.",
+          "C. Feeding birds.",
+          "D. Taking pictures of birds."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u5-q005",
+        "type": "speaking",
+        "difficulty": "standard",
+        "stem": "口语表达：描述课间同学们正在做的两项活动。",
+        "answer": "Some students are reading in the library, and others are playing football on the playground.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时用于描述图片或当下正在发生的动作。",
+          "stepByStep": "现在进行时分别用 are reading 和 are playing，and 连接两个场景。",
+          "dailyExample": "描述正在进行的校园活动，练习动词-ing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "Some students are reading in the library, and others are playing football on the playground."
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u5-q006",
+        "type": "speaking",
+        "difficulty": "advanced",
+        "stem": "口语迁移任务：看情境描述：你的朋友正在厨房做饭。请用英语说两句。",
+        "answer": "My friend is cooking in the kitchen. He is making vegetable soup.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时用于描述图片或当下正在发生的动作。",
+          "stepByStep": "描述正在发生的动作用现在进行时，两句分别说明地点和具体动作。",
+          "dailyExample": "描述正在进行的校园活动，练习动词-ing。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=42-51",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "My friend is cooking in the kitchen. He is making vegetable soup."
       }
     ],
     "g5-lower-english-u6": [
@@ -1172,6 +2363,109 @@
         "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
         "freePepBookId": "1212001502255",
         "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/"
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u6-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "图书馆里有人正在说话，应提醒 “Please keep ____.”",
+        "answer": "A. quiet",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时与一般现在时的区别是阶段性考查重点。",
+          "stepByStep": "抓住题干中的中文提示和固定搭配，可直接定位“quiet”；其余三个选项放入空格后语义不通。",
+          "dailyExample": "观察公共场所的行为，用英语描述正在发生的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. quiet",
+          "B. quietly",
+          "C. quite",
+          "D. noisy"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u6-q002",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "提醒别人不要吵闹，哪句正确？",
+        "answer": "A. Please don’t talk loudly in the library.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时与一般现在时的区别是阶段性考查重点。",
+          "stepByStep": "Don’t 后接动词原形 talk；in the library 表示地点。",
+          "dailyExample": "观察公共场所的行为，用英语描述正在发生的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "options": [
+          "A. Please don’t talk loudly in the library.",
+          "B. Please don’t talks loudly in the library.",
+          "C. Please don’t talking loudly in the library.",
+          "D. Please not talk loudly in the library."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u6-q003",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "补全句子：The children ____ (play) games in the park now.",
+        "answer": "are playing",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时与一般现在时的区别是阶段性考查重点。",
+          "stepByStep": "now 提示现在进行时，children 是复数，所以填 are playing。",
+          "dailyExample": "观察公共场所的行为，用英语描述正在发生的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "acceptedAnswers": [
+          "are playing"
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u6-q004",
+        "type": "listening",
+        "difficulty": "advanced",
+        "stem": "听浏览器朗读的对话，选择最佳答案：男孩们正在做什么？",
+        "answer": "A. Eating and talking loudly.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时与一般现在时的区别是阶段性考查重点。",
+          "stepByStep": "学生回答说 eating and talking loudly，即边吃边大声说话。",
+          "dailyExample": "观察公共场所的行为，用英语描述正在发生的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "listeningText": "Librarian: What are those boys doing?\nStudent: They are eating and talking loudly.\nLibrarian: Please tell them to keep quiet.",
+        "options": [
+          "A. Eating and talking loudly.",
+          "B. Borrowing books.",
+          "C. Reading quietly.",
+          "D. Cleaning the shelves."
+        ]
+      },
+      {
+        "id": "original-batch-english-g5-lower-english-u6-q005",
+        "type": "speaking",
+        "difficulty": "basic",
+        "stem": "口语表达：用英语描述你在图书馆看到的不当行为，并礼貌提醒。",
+        "answer": "That boy is talking loudly. Please keep quiet in the library.",
+        "explanation": {
+          "keyPointHint": "本题重点考查【动词时态（进行/将来/过去/完成）】。现在进行时与一般现在时的区别是阶段性考查重点。",
+          "stepByStep": "第一句用现在进行时描述观察，第二句用祈使句礼貌提醒。",
+          "dailyExample": "观察公共场所的行为，用英语描述正在发生的事。"
+        },
+        "knowledgeTag": "EN-GRAMMAR-TENSE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/五年级/义务教育教科书 英语（PEP） （三年级起点）五年级下册.pdf#page=52-63",
+        "freePepBookId": "1212001502255",
+        "freePepReaderUrl": "https://book.pep.com.cn/1212001502255/",
+        "speakingTarget": "That boy is talking loudly. Please keep quiet in the library."
       }
     ]
   }

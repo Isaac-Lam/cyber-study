@@ -62,6 +62,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把两株同种豆苗分别放在光照和阴暗处，其他条件相同，主要研究？",
+        "options": [
+          "A. 花盆颜色对豆苗的影响",
+          "B. 人的身高对豆苗的影响",
+          "C. 土壤气味对豆苗的影响",
+          "D. 光照对豆苗生长的影响"
+        ],
+        "answer": "D. 光照对豆苗生长的影响",
+        "explanation": {
+          "keyPointHint": "对比实验只改变要研究的条件。",
+          "stepByStep": "两株苗唯一主要差异是光照。",
+          "dailyExample": "阳台和室内同种绿萝长势不同，就值得观察光照因素。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "想让豆苗获得足够阳光，又不被强光灼伤，可以？",
+        "options": [
+          "A. 直接放在最晒的地方，一周后才看叶片的情况",
+          "B. 用黑布把所有叶子包住",
+          "C. 慢慢增加光照，察看叶片",
+          "D. 突然暴晒一整天"
+        ],
+        "answer": "C. 慢慢增加光照，察看叶片",
+        "explanation": {
+          "keyPointHint": "植物光照要适量并逐步适应。",
+          "stepByStep": "观察叶色和挺立程度可调整光照。",
+          "dailyExample": "刚从室内搬出的花苗不宜立刻放到烈日下。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "种植记录中，测量豆苗高度最合适的工具是？",
+        "options": [
+          "A. 放大镜",
+          "B. 直尺",
+          "C. 量杯",
+          "D. 磁铁"
+        ],
+        "answer": "B. 直尺",
+        "explanation": {
+          "keyPointHint": "长度测量应使用合适的刻度工具。",
+          "stepByStep": "直尺可直接读取高度并保持单位一致。",
+          "dailyExample": "记录孩子身高也常用同一把直尺或卷尺。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "种子萌发通常需要适宜的____、水分和空气。",
+        "answer": "温度",
+        "acceptedAnswers": [
+          "温度"
+        ],
+        "explanation": {
+          "keyPointHint": "种子萌发受环境条件影响。",
+          "stepByStep": "适宜温度有利于生命活动，过冷过热都不利。",
+          "dailyExample": "冰箱里的种子通常不会发芽，温暖湿润处更合适。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "豆苗长高后，可以用____测量每次的高度变化。",
+        "answer": "直尺",
+        "acceptedAnswers": [
+          "直尺"
+        ],
+        "explanation": {
+          "keyPointHint": "定量记录有助于发现生长变化。",
+          "stepByStep": "每次从同一基准测量，数据才可比较。",
+          "dailyExample": "给窗台苗草画一条高度线，比目测更清楚。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "植物浇水要适量，土壤长期____可能导致根部缺氧。",
+        "answer": "积水",
+        "acceptedAnswers": [
+          "积水"
+        ],
+        "explanation": {
+          "keyPointHint": "植物需要水也需要空气。",
+          "stepByStep": "积水会减少根部氧气。",
+          "dailyExample": "多肉植物最怕盆底长期存水。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "比较两株植物长势时，应保持品种、土壤和花盆条件尽量一致。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "控制其他条件能突出研究因素。",
+          "stepByStep": "条件差异越少，结果越容易解释。",
+          "dailyExample": "同品种番茄用相同土种在相同盆里，才好比较。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "土壤中的一些小动物和植物生长没有关系。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "土壤生物参与分解和养分循环。",
+          "stepByStep": "蚯蚓等可改善土壤结构，微生物分解有机物。",
+          "dailyExample": "花园里的蚯蚓常出现在肥沃土壤中。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "发现豆叶出现小洞，最合理的探究步骤是？",
+        "options": [
+          "A. 翻看叶子两面找线索",
+          "B. 看到一个洞，就断定所有叶子都被同一种虫咬过",
+          "C. 只猜测是风刮的",
+          "D. 用水把叶片全部泡烂"
+        ],
+        "answer": "A. 翻看叶子两面找线索",
+        "explanation": {
+          "keyPointHint": "先观察证据再判断原因。",
+          "stepByStep": "虫洞和虫体可帮助识别原因。",
+          "dailyExample": "月季叶背有绿色小虫时，翻叶检查比盲目喷药更好。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=2-19",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
       }
     ],
     "g2-upper-science-u2": [
@@ -122,6 +307,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列物品放入水中后会浮在水面的是？",
+        "options": [
+          "A. 玻璃弹珠",
+          "B. 小石块",
+          "C. 干木块",
+          "D. 铁钉"
+        ],
+        "answer": "C. 干木块",
+        "explanation": {
+          "keyPointHint": "浮沉与材料、形状和排水量有关。",
+          "stepByStep": "干木块密度较小且能排开足够水。",
+          "dailyExample": "木柄牙刷放进水里会漂，金属牙刷头较重。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "把空塑料瓶按入水中，手会感到水向上托，说明？",
+        "options": [
+          "A. 水只能向下拉",
+          "B. 水对物体有浮力",
+          "C. 水完全没有力",
+          "D. 瓶子变成了磁铁"
+        ],
+        "answer": "B. 水对物体有浮力",
+        "explanation": {
+          "keyPointHint": "浸入液体的物体会受到浮力。",
+          "stepByStep": "排开的水越多，通常浮力越大。",
+          "dailyExample": "游泳时身体感觉变轻，与水的作用力有关。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "想比较两块石头谁沉得快，最合理的是？",
+        "options": [
+          "A. 同一水槽同高度同时放手",
+          "B. 先捏住石头再随便松手",
+          "C. 一块在高处一块在低处",
+          "D. 一块从水面放，另一块从水底放，只比谁先到底"
+        ],
+        "answer": "A. 同一水槽同高度同时放手",
+        "explanation": {
+          "keyPointHint": "比较沉浮要控制释放条件。",
+          "stepByStep": "同时同高度释放可减少人为差异。",
+          "dailyExample": "比赛放纸船时也常要求从同一起点出发。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "水是一种没有颜色、没有气味的____。",
+        "answer": "液体",
+        "acceptedAnswers": [
+          "液体"
+        ],
+        "explanation": {
+          "keyPointHint": "水在常温下呈液态且透明。",
+          "stepByStep": "液态水能流动并会形成水平液面。",
+          "dailyExample": "矿泉水倒入透明杯，可以看到杯底。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "把空气装进塑料袋，袋子会鼓起来，说明空气虽然看不见，却占据一定的____。",
+        "answer": "空间",
+        "acceptedAnswers": [
+          "空间"
+        ],
+        "explanation": {
+          "keyPointHint": "空气具有体积。",
+          "stepByStep": "气体充满容器并形成形状。",
+          "dailyExample": "吹气球时，气球变大就是因为里面装了空气。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "空气看不见，但可以通过气球鼓起等现象证明它____。",
+        "answer": "存在",
+        "acceptedAnswers": [
+          "存在"
+        ],
+        "explanation": {
+          "keyPointHint": "现象可提供看不见物质存在的证据。",
+          "stepByStep": "气球鼓起说明内部有空气。",
+          "dailyExample": "风吹动旗帜也证明空气存在。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "把瓶盖拧紧后，瓶中的空气仍然可以轻易从瓶口跑出。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "封闭瓶口会阻碍空气自由流出。",
+          "stepByStep": "密封使瓶内空气基本保留。",
+          "dailyExample": "拧紧水瓶盖后倒置不易漏水，也是密封作用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "同样体积的空气和水相比，水通常重得多。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "空气密度远小于水。",
+          "stepByStep": "空气质量容易通过充气实验感受。",
+          "dailyExample": "充满气的篮球比排开同体积的水轻得多。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "让空矿泉水瓶证明空气占据空间，可以？",
+        "options": [
+          "A. 瓶口向上从水龙头灌水，用灌满的时间代表空气的体积",
+          "B. 只摇一摇空瓶",
+          "C. 把瓶放在阳光下晒",
+          "D. 瓶口向下，竖直压入水中"
+        ],
+        "answer": "D. 瓶口向下，竖直压入水中",
+        "explanation": {
+          "keyPointHint": "倒扣瓶内空气会阻挡水进入。",
+          "stepByStep": "瓶口进水程度可反映空气占据空间。",
+          "dailyExample": "把玻璃杯倒扣进水里，杯里常会留着一段空气。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=20-37",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
       }
     ],
     "g2-upper-science-u3": [
@@ -182,6 +552,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "推购物车时，手对车施加了向前的？",
+        "options": [
+          "A. 浮力",
+          "B. 推力",
+          "C. 拉力",
+          "D. 磁力"
+        ],
+        "answer": "B. 推力",
+        "explanation": {
+          "keyPointHint": "推和拉都是力的作用。",
+          "stepByStep": "力可以改变物体运动状态。",
+          "dailyExample": "关门时用手推门，是在施加推力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "拉开抽屉时，手对抽屉施加的主要是？",
+        "options": [
+          "A. 拉力",
+          "B. 推力",
+          "C. 重力",
+          "D. 弹力"
+        ],
+        "answer": "A. 拉力",
+        "explanation": {
+          "keyPointHint": "拉使物体向作用方向靠近。",
+          "stepByStep": "抽屉被拉出，是拉力作用的结果。",
+          "dailyExample": "拉行李拉杆时，也是在施加拉力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小车装上轮子后更容易在平面移动，主要因为？",
+        "options": [
+          "A. 轮子能改变小车重力方向",
+          "B. 轮子能减小小车质量",
+          "C. 轮子能消除所有阻力",
+          "D. 滚动摩擦比滑动摩擦小"
+        ],
+        "answer": "D. 滚动摩擦比滑动摩擦小",
+        "explanation": {
+          "keyPointHint": "滚动可减小摩擦阻力。",
+          "stepByStep": "轮子把滑动变为滚动，移动更省力。",
+          "dailyExample": "行李箱装上轮子后，拖着走轻松很多。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用力推静止的小车，小车会运动起来，说明力可以改变物体的____。",
+        "answer": "运动状态",
+        "acceptedAnswers": [
+          "运动状态"
+        ],
+        "explanation": {
+          "keyPointHint": "力可以改变速度大小或运动方向。",
+          "stepByStep": "静止变运动是运动状态改变。",
+          "dailyExample": "足球被踢出后，从静止变成飞行。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "磁铁不用接触铁钉就能把它吸起，这种力叫做____。",
+        "answer": "磁力",
+        "acceptedAnswers": [
+          "磁力"
+        ],
+        "explanation": {
+          "keyPointHint": "磁力可隔一定距离作用。",
+          "stepByStep": "磁场使磁铁与铁钉发生相互作用。",
+          "dailyExample": "冰箱贴隔着门板吸住，就是磁力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "磁铁可以隔空吸引铁钉，说明物体间不接触____有力的作用。",
+        "answer": "也可能有",
+        "acceptedAnswers": [
+          "也可能有"
+        ],
+        "explanation": {
+          "keyPointHint": "力不一定需要直接接触。",
+          "stepByStep": "磁力和重力都可隔一定距离作用。",
+          "dailyExample": "苹果未接触地面也会受重力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "用力越大，弹簧通常伸长越明显，但要在弹性限度内。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "在弹性限度内，弹簧伸长与拉力有关。",
+          "stepByStep": "超出限度弹簧可能不能恢复原长。",
+          "dailyExample": "弹簧秤称重时要先看量程。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "拉弹簧时手感到被拉回，说明弹簧对手也有力的作用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "力的作用是相互的。",
+          "stepByStep": "手拉弹簧，弹簧也拉手。",
+          "dailyExample": "拔河时双方都会感到绳子的拉力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "要让装重物的车更省力地前进，可以？",
+        "options": [
+          "A. 故意让车陷入沙地",
+          "B. 把车轮全部固定不让它转，再推小车走过平地",
+          "C. 用轮车走平整路面",
+          "D. 把车轮换成粗糙石块"
+        ],
+        "answer": "C. 用轮车走平整路面",
+        "explanation": {
+          "keyPointHint": "减小摩擦可省力。",
+          "stepByStep": "轮子和平整地面降低运动阻力。",
+          "dailyExample": "搬家时用带轮推车比直接拖纸箱省力。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=38-55",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
       }
     ],
     "g2-upper-science-u4": [
@@ -242,6 +797,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "同样大小的橡皮泥捏成空心船形后能载更多东西，主要因为？",
+        "options": [
+          "A. 能排开更多的水",
+          "B. 橡皮泥的密度变小",
+          "C. 船形使橡皮泥质量减少",
+          "D. 船形消除了水的浮力"
+        ],
+        "answer": "A. 能排开更多的水",
+        "explanation": {
+          "keyPointHint": "空心形状可增大排水量。",
+          "stepByStep": "在重量相近时，排水量增加可提高承载能力。",
+          "dailyExample": "钢铁巨轮船体中空，所以能浮在水面。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "制作小船前，先明确它能载多少“垫片”，主要是在确定？",
+        "options": [
+          "A. 船的颜色",
+          "B. 参加人数",
+          "C. 水的味道",
+          "D. 测试指标"
+        ],
+        "answer": "D. 测试指标",
+        "explanation": {
+          "keyPointHint": "设计需要可测量的目标。",
+          "stepByStep": "以垫片数量作统一负载便于比较。",
+          "dailyExample": "比赛纸桥能承几本书，也要先定测量标准。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "小船装上货物后船身下沉，说明？",
+        "options": [
+          "A. 货物压低了船身，说明它排开的水反而更少了",
+          "B. 货物让船变成空心",
+          "C. 排开了更多水",
+          "D. 货物使水消失了"
+        ],
+        "answer": "C. 排开了更多水",
+        "explanation": {
+          "keyPointHint": "装载使船下沉并增加排水量。",
+          "stepByStep": "浮力随排水量变化，直到新的平衡。",
+          "dailyExample": "人走上小木船时，船沿会明显下降。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "设计小船时，可以先画____图，标明船体和货物位置。",
+        "answer": "设计",
+        "acceptedAnswers": [
+          "设计"
+        ],
+        "explanation": {
+          "keyPointHint": "设计图帮助明确结构和制作步骤。",
+          "stepByStep": "图纸可在制作前发现尺寸和载重问题。",
+          "dailyExample": "搭乐高前看说明书，也是在读设计图。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "测试小船稳定性时，应把它放在____的水面上轻轻释放。",
+        "answer": "平静",
+        "acceptedAnswers": [
+          "平静"
+        ],
+        "explanation": {
+          "keyPointHint": "水面平稳可减少外界晃动。",
+          "stepByStep": "控制释放方式让不同船在相同条件测试。",
+          "dailyExample": "纸船比赛通常用平静水盆，避免浪花干扰。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "橡皮泥捏成空心船形后更容易浮起，是因为____增大。",
+        "answer": "排水量",
+        "acceptedAnswers": [
+          "排水量"
+        ],
+        "explanation": {
+          "keyPointHint": "形状影响排水量。",
+          "stepByStep": "空心结构可排开更多水。",
+          "dailyExample": "钢铁巨轮船体中空所以能浮。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "测试小船时，应在相同水量和水深下逐量增加货物。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "统一条件使载重结果可比较。",
+          "stepByStep": "逐步加载还可观察稳定性和损坏位置。",
+          "dailyExample": "桥的载重测试也常按相同步骤加砝码。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "小船翻倒后，分析原因并改进船体宽度是有意义的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "测试反馈可用于改进设计。",
+          "stepByStep": "加宽底部通常有助于提高稳定性。",
+          "dailyExample": "第一次纸船太窄，第二次加宽底部就不易侧翻。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
+      },
+      {
+        "id": "original-batch-science-g2-upper-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "下列船体改进中，最可能提高稳定性的是？",
+        "options": [
+          "A. 把货物全堆在船的一侧，让另一侧船舷高高翘起",
+          "B. 加宽船底，保持对称",
+          "C. 把货物全堆到一侧",
+          "D. 在船顶放很高装饰"
+        ],
+        "answer": "B. 加宽船底，保持对称",
+        "explanation": {
+          "keyPointHint": "宽底和对称装载有利于稳定。",
+          "stepByStep": "重心降低、支撑面扩大可减少倾覆。",
+          "dailyExample": "三脚架比单支点更容易站稳。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书科学二年级上册.pdf#page=56-73",
+        "freePepBookId": "1244001201251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001201251/"
       }
     ],
     "g2-lower-science-u1": [
@@ -302,6 +1042,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "早晨草地湿漉漉，但夜里没下雨，可能的原因是？",
+        "options": [
+          "A. 草叶在夜间分泌出小水珠",
+          "B. 风把空气中的尘土变成了水",
+          "C. 土壤中的水自己流到草叶上",
+          "D. 夜里空气中的水汽凝结成露"
+        ],
+        "answer": "D. 夜里空气中的水汽凝结成露",
+        "explanation": {
+          "keyPointHint": "水蒸气遇冷可凝结成小水滴。",
+          "stepByStep": "露是近地面水汽凝结现象。",
+          "dailyExample": "夏天冷饮杯外壁出现水珠，也是凝结。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "听到“午后有雷阵雨”的预报后，出门最应该？",
+        "options": [
+          "A. 把雨衣留在家里",
+          "B. 认为预报一定不准",
+          "C. 带雨具并留意最新预警",
+          "D. 故意去树下躲雨"
+        ],
+        "answer": "C. 带雨具并留意最新预警",
+        "explanation": {
+          "keyPointHint": "天气预报可帮助安排活动并降低风险。",
+          "stepByStep": "结合预报和预警做好防护更安全。",
+          "dailyExample": "看到暴雨预警后调整郊游计划是明智做法。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "记录一天气温时，怎样做更科学？",
+        "options": [
+          "A. 用手摸墙代替温度计",
+          "B. 在相近时间、相同地点多次测量",
+          "C. 只在最热时测一次",
+          "D. 在太阳下和阴处随意换着测"
+        ],
+        "answer": "B. 在相近时间、相同地点多次测量",
+        "explanation": {
+          "keyPointHint": "气温观测需要统一方法和环境。",
+          "stepByStep": "固定条件减少数据差异。",
+          "dailyExample": "培养物观察也常需固定时间和位置记录。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用风向标判断风向时，通常看风吹来的方向，风从东来称为____风。",
+        "answer": "东",
+        "acceptedAnswers": [
+          "东"
+        ],
+        "explanation": {
+          "keyPointHint": "风向按风的来向命名。",
+          "stepByStep": "从东方吹向西方的是东风。",
+          "dailyExample": "海边旗帜向东飘，说明风大致从西边来。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "云是由大量小水滴或小冰晶组成的，天空中的云量可以用“晴、____、阴”等描述。",
+        "answer": "多云",
+        "acceptedAnswers": [
+          "多云"
+        ],
+        "explanation": {
+          "keyPointHint": "云量是天气观测的重要项目。",
+          "stepByStep": "云量变化可帮助判断天气趋势。",
+          "dailyExample": "抬头看天空被云遮住的比例，就是在估云量。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "天气是短时间的大气状况，气候则是____的平均状况。",
+        "answer": "多年天气",
+        "acceptedAnswers": [
+          "多年天气"
+        ],
+        "explanation": {
+          "keyPointHint": "气候强调长期统计。",
+          "stepByStep": "一次天气不能代表气候。",
+          "dailyExample": "判断是否多雨要看多年降水资料。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "看到远处打雷，就应该立即躲到孤立的大树下。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "孤立大树在雷雨中易遭雷击。",
+          "stepByStep": "应进入建筑物或封闭车辆等安全场所。",
+          "dailyExample": "雷雨天远离高耸物体和水边更安全。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "气温升高时，水蒸发通常会加快。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "温度升高使水分子运动更活跃。",
+          "stepByStep": "晾湿衣服在温暖有风处干得更快。",
+          "dailyExample": "阳光下晒毛巾比阴冷处快。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u1-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "同样是阴天，想比较两地气温，应该？",
+        "options": [
+          "A. 用相同温度计在相近高度同时测量",
+          "B. 一地用手摸一地用温度计",
+          "C. 一地中午一地半夜",
+          "D. 只比较云的颜色"
+        ],
+        "answer": "A. 用相同温度计在相近高度同时测量",
+        "explanation": {
+          "keyPointHint": "气温比较要控制仪器和时间。",
+          "stepByStep": "同时同条件测量才可比较。",
+          "dailyExample": "比较冰箱和室温要用同一温度计分别放置足够久。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=2-19",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
       }
     ],
     "g2-lower-science-u2": [
@@ -362,6 +1287,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "清晨太阳从地平线上升起，这一现象与？",
+        "options": [
+          "A. 太阳绕地球一天一圈有关",
+          "B. 星星熄灭有关",
+          "C. 地球自转有关",
+          "D. 月球自己发光有关"
+        ],
+        "answer": "C. 地球自转有关",
+        "explanation": {
+          "keyPointHint": "昼夜交替主要由地球自转造成。",
+          "stepByStep": "地球不断自转，使各地轮流朝向太阳。",
+          "dailyExample": "同一天北京白天时，地球另一边可能是黑夜。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "月亮的形状有时圆有时弯，主要因为？",
+        "options": [
+          "A. 地球把月光挡住了",
+          "B. 我们看到的被照亮部分不同",
+          "C. 月亮真的每天变大变小",
+          "D. 月亮被云撕掉了"
+        ],
+        "answer": "B. 我们看到的被照亮部分不同",
+        "explanation": {
+          "keyPointHint": "月相是地日月位置变化造成的视现象。",
+          "stepByStep": "月球本身不发光，反射太阳光。",
+          "dailyExample": "用手电照球体，从不同角度会看到不同明暗形状。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q003",
+        "type": "single",
+        "difficulty": "standard",
+        "stem": "一年中白昼长短和天气温度呈周期变化，形成？",
+        "options": [
+          "A. 四季",
+          "B. 潮汐",
+          "C. 月相",
+          "D. 风的形成"
+        ],
+        "answer": "A. 四季",
+        "explanation": {
+          "keyPointHint": "四季与地球公转和地轴倾斜有关。",
+          "stepByStep": "公转中各地获得太阳光照随季节变化。",
+          "dailyExample": "夏天树荫浓密，冬天同地影子常更长。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "白天天空明亮，主要是因为太阳光被地球____散射。",
+        "answer": "大气",
+        "acceptedAnswers": [
+          "大气"
+        ],
+        "explanation": {
+          "keyPointHint": "大气对太阳光有散射作用。",
+          "stepByStep": "散射使天空各方向都有光进入眼睛。",
+          "dailyExample": "阴天走进室内会暗，是因为进入的光减少。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "我们看到月亮很亮，但月亮本身____发光。",
+        "answer": "不",
+        "acceptedAnswers": [
+          "不"
+        ],
+        "explanation": {
+          "keyPointHint": "月球主要反射太阳光。",
+          "stepByStep": "没有太阳照射的月面是暗的。",
+          "dailyExample": "用手电照小球，小球亮面会随灯的位置改变。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "太阳和月亮看起来大小相近，是因为它们与地球的____不同。",
+        "answer": "距离",
+        "acceptedAnswers": [
+          "距离"
+        ],
+        "explanation": {
+          "keyPointHint": "视大小受实际大小和距离影响。",
+          "stepByStep": "月亮小但近，太阳大但远。",
+          "dailyExample": "远处山峰和近处硬币也可看起来相近。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "地球自转是昼夜交替的主要原因。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "自转使各地交替朝向太阳。",
+          "stepByStep": "面向太阳一侧为昼，背向一侧为夜。",
+          "dailyExample": "地球仪转动时，贴纸城市会进出光照区。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q008",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "月相变化是因为月球每天被地球完全遮住。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "月相主要由三者位置变化引起。",
+          "stepByStep": "只有朔望等特定位置才涉及接近一条线。",
+          "dailyExample": "用球和手电模型可观察不同月相。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u2-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "想模拟月相变化，最合适的做法是？",
+        "options": [
+          "A. 把月亮图片涂黑",
+          "B. 只关灯看天花板",
+          "C. 把地球仪放进冰箱",
+          "D. 用手电照小球，从不同角度观察明暗部分"
+        ],
+        "answer": "D. 用手电照小球，从不同角度观察明暗部分",
+        "explanation": {
+          "keyPointHint": "模型需保持光源和被照物体关系。",
+          "stepByStep": "观察角度改变可模拟可见月面变化。",
+          "dailyExample": "转动桌上的苹果看手电反射，也能看到圆缺。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=20-37",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
       }
     ],
     "g2-lower-science-u3": [
@@ -422,6 +1532,191 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-LIFE-NATURE"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "观察蚂蚁时，想让它爬过画好的路线，最合适的做法是？",
+        "options": [
+          "A. 不断吹气驱赶",
+          "B. 在自然活动路径旁静静等待并记录",
+          "C. 用热水烫蚂蚁",
+          "D. 把蚂蚁翅膀拔掉"
+        ],
+        "answer": "B. 在自然活动路径旁静静等待并记录",
+        "explanation": {
+          "keyPointHint": "动物观察应避免伤害和过度干扰。",
+          "stepByStep": "安静观察能获得自然行为。",
+          "dailyExample": "在公园看蜜蜂时，保持距离比拍打更安全。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "蜗牛爬过干燥玻璃后留下亮痕，主要因为？",
+        "options": [
+          "A. 它分泌黏液帮助爬行",
+          "B. 它体内流出了彩色液体",
+          "C. 玻璃表面被水分腐蚀发亮",
+          "D. 它的腹足像轮子一样滚动"
+        ],
+        "answer": "A. 它分泌黏液帮助爬行",
+        "explanation": {
+          "keyPointHint": "黏液可润滑并帮助腹足附着。",
+          "stepByStep": "蜗牛依靠腹足在黏液上移动。",
+          "dailyExample": "鼻涕虫在湿地上也常留下银色痕迹。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "比较蚂蚁和蜗牛，最明显的不同是？",
+        "options": [
+          "A. 蚂蚁没有头",
+          "B. 蜗牛不需要食物",
+          "C. 蚂蚁完全不变",
+          "D. 蚂蚁有足，蜗牛用腹足爬行"
+        ],
+        "answer": "D. 蚂蚁有足，蜗牛用腹足爬行",
+        "explanation": {
+          "keyPointHint": "动物身体结构与其运动方式相适应。",
+          "stepByStep": "观察足和身体形态可进行比较。",
+          "dailyExample": "蚯蚓没有足，却靠肌肉和刚毛蠕动。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蚂蚁身体分为头、____和腹三部分。",
+        "answer": "胸",
+        "acceptedAnswers": [
+          "胸"
+        ],
+        "explanation": {
+          "keyPointHint": "昆虫身体通常由头胸腹组成。",
+          "stepByStep": "胸部着生足，是运动的重要部位。",
+          "dailyExample": "观察蟑螂或蝴蝶也能找到头胸腹结构。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "蜗牛有一对触角，触角可以帮助它感知____和周围环境。",
+        "answer": "气味",
+        "acceptedAnswers": [
+          "气味"
+        ],
+        "explanation": {
+          "keyPointHint": "感觉器官帮助动物获取环境信息。",
+          "stepByStep": "触角上的感受器能探测化学和触觉刺激。",
+          "dailyExample": "苍蝇触角也很发达，对气味敏感。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "不同动物的栖息地和____不同，观察时要分别记录。",
+        "answer": "食性",
+        "acceptedAnswers": [
+          "食性"
+        ],
+        "explanation": {
+          "keyPointHint": "动物适应不同环境。",
+          "stepByStep": "食物和栖息地影响动物分布。",
+          "dailyExample": "蚂蚁和蜗牛常在不同潮湿程度处活动。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "观察完小动物后，应把它放回原来适宜的环境。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "保护动物和栖息环境是观察后的责任。",
+          "stepByStep": "随意带走可能伤害动物并影响生态。",
+          "dailyExample": "翻开的石头看完后要轻轻放回原处。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "动物的感知本领会帮助它发现危险和寻找食物。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "感觉是动物生存的重要能力。",
+          "stepByStep": "视觉、嗅觉、触觉等共同参与。",
+          "dailyExample": "狗靠嗅觉寻找食物和识别主人。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u3-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "想了解蚂蚁吃什么，最合理的做法是？",
+        "options": [
+          "A. 只凭蚂蚁颜色猜",
+          "B. 把食物放进沸水",
+          "C. 在蚁穴旁放置少量不同食物并定时观察",
+          "D. 把蚂蚁饿几天再强行灌食"
+        ],
+        "answer": "C. 在蚁穴旁放置少量不同食物并定时观察",
+        "explanation": {
+          "keyPointHint": "观察取食行为可了解食性。",
+          "stepByStep": "控制食物种类和数量并记录访问情况。",
+          "dailyExample": "在院子里放少量糖和饼干屑，可比较蚂蚁偏好。"
+        },
+        "knowledgeTag": "SC-LIFE-NATURE",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=38-55",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
       }
     ],
     "g2-lower-science-u4": [
@@ -482,6 +1777,213 @@
           "dailyExample": "联系生活中的植物与烧水现象，科学知识就记得特别牢！"
         },
         "knowledgeTag": "SC-MATTER-EARTH"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q001",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "下列物品中，属于人工产品的是？",
+        "options": [
+          "A. 塑料雨衣",
+          "B. 天然贝壳",
+          "C. 河边卵石",
+          "D. 森林里的松果"
+        ],
+        "answer": "A. 塑料雨衣",
+        "explanation": {
+          "keyPointHint": "人工产品由人利用材料加工制造。",
+          "stepByStep": "塑料雨衣经过原料加工和制造。",
+          "dailyExample": "棉线是材料，织成的布手套是人工产品。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q002",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "用沙子、水和模具做沙堡，主要改变了沙的？",
+        "options": [
+          "A. 化学元素种类",
+          "B. 质量使其消失",
+          "C. 所有沙都变成石头",
+          "D. 形状和组合方式"
+        ],
+        "answer": "D. 形状和组合方式",
+        "explanation": {
+          "keyPointHint": "加工可改变材料形态而不一定产生新物质。",
+          "stepByStep": "沙堡仍主要由沙构成。",
+          "dailyExample": "把橡皮泥捏成动物也是改变形状。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q003",
+        "type": "single",
+        "difficulty": "basic",
+        "stem": "设计一个能装文具的笔筒，最先应明确？",
+        "options": [
+          "A. 窗外天气",
+          "B. 笔筒会不会唱歌",
+          "C. 用途和需要装入的物品",
+          "D. 笔筒能不能吃"
+        ],
+        "answer": "C. 用途和需要装入的物品",
+        "explanation": {
+          "keyPointHint": "设计从实际需求出发。",
+          "stepByStep": "明确用途后才能确定尺寸和材料。",
+          "dailyExample": "买背包前先想清楚要装电脑还是运动服。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q004",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "用木材制作小木屋模型，木材主要提供____和结构支撑。",
+        "answer": "材料",
+        "acceptedAnswers": [
+          "材料"
+        ],
+        "explanation": {
+          "keyPointHint": "材料是制作产品的基础。",
+          "stepByStep": "根据性能选择木材、纸等材料。",
+          "dailyExample": "做航模时轻木和硬纸板承担不同作用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q005",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "把自然材料加工成人工产品，通常需要工具、技术和____。",
+        "answer": "创意",
+        "acceptedAnswers": [
+          "创意"
+        ],
+        "explanation": {
+          "keyPointHint": "技术制作综合材料、工具与设计。",
+          "stepByStep": "创意可帮助解决功能和外观问题。",
+          "dailyExample": "用废纸板做收纳盒既实用又体现创意。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q006",
+        "type": "fill",
+        "difficulty": "standard",
+        "stem": "自然材料经过加工可以成为____产品。",
+        "answer": "人工",
+        "acceptedAnswers": [
+          "人工"
+        ],
+        "explanation": {
+          "keyPointHint": "加工制造形成人工产品。",
+          "stepByStep": "材料来源与产品用途不同。",
+          "dailyExample": "木材加工后成为家具。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q007",
+        "type": "boolean",
+        "difficulty": "standard",
+        "stem": "只要外观好看，产品就不需要测试是否坚固。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "错误",
+        "explanation": {
+          "keyPointHint": "产品还需满足功能和安全要求。",
+          "stepByStep": "测试能发现结构缺陷。",
+          "dailyExample": "纸凳看着漂亮，也要确认能承受适当重量。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q008",
+        "type": "boolean",
+        "difficulty": "advanced",
+        "stem": "废物利用可以减少部分资源浪费，但要注意安全和清洁。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": "正确",
+        "explanation": {
+          "keyPointHint": "再利用需兼顾卫生与用途。",
+          "stepByStep": "干净纸盒可做收纳，污染材料不宜接触食物。",
+          "dailyExample": "用洗净的酸奶盒做笔筒是常见再利用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q009",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "想改进一把纸做的椅子，发现它坐上去摇晃，应优先？",
+        "options": [
+          "A. 把椅面挖一个洞",
+          "B. 加固连接处并扩大底部支撑",
+          "C. 把它涂成深色",
+          "D. 在椅背挂更重饰物"
+        ],
+        "answer": "B. 加固连接处并扩大底部支撑",
+        "explanation": {
+          "keyPointHint": "结构稳定性取决于连接和支撑。",
+          "stepByStep": "加固底部通常比改变颜色有效。",
+          "dailyExample": "折叠桌松动时，拧紧连接件比换桌布更管用。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
+      },
+      {
+        "id": "original-batch-science-g2-lower-science-u4-q010",
+        "type": "single",
+        "difficulty": "advanced",
+        "stem": "比较两个自制收纳盒，最合理的评价标准是？",
+        "options": [
+          "A. 容量、稳定性和边缘安全性",
+          "B. 谁的颜色最多",
+          "C. 谁离讲台最近",
+          "D. 谁的声音最大"
+        ],
+        "answer": "A. 容量、稳定性和边缘安全性",
+        "explanation": {
+          "keyPointHint": "产品评价应围绕用途和性能。",
+          "stepByStep": "统一标准使比较客观。",
+          "dailyExample": "选水杯也会比较容量、密封和易清洁程度。"
+        },
+        "knowledgeTag": "SC-MATTER-EARTH",
+        "textbookPdfPath": "downloads/义务教育（六三学制）/二年级/义务教育教科书 科学 二年级下册.pdf#page=56-73",
+        "freePepBookId": "1244001202251",
+        "freePepReaderUrl": "https://book.pep.com.cn/1244001202251/"
       }
     ]
   }
